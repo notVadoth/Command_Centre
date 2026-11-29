@@ -3702,5 +3702,112 @@
  "Israeli Arab|MMR": [],
  "West Bank Palestinian|MMR": [],
  "West Bank Palestinian|PSE": [],
- "West Bank Palestinian|LBN": []
+ "West Bank Palestinian|LBN": [],
+ "Cayeli|RUS,UKR": [],
+ "Turkey's Rize Province|RUS,UKR": [],
+ "Pryluky|RUS,UKR": [
+  {
+   "qid": "Q1000404",
+   "iso": "UKR",
+   "lat": 50.6,
+   "lon": 32.4
+  },
+  {
+   "qid": "Q2991937",
+   "iso": "UKR",
+   "lat": 50.56055556,
+   "lon": 32.30916667
+  },
+  {
+   "qid": "Q103826212",
+   "iso": "UKR",
+   "lat": 50.714718,
+   "lon": 32.549513
+  },
+  {
+   "qid": "Q4378592",
+   "iso": "UKR",
+   "lat": 50.581916666667,
+   "lon": 32.38375
+  },
+  {
+   "qid": "Q1981104",
+   "iso": "UKR",
+   "lat": 50.56666667,
+   "lon": 32.31666667
+  },
+  {
+   "qid": "Q4378580",
+   "iso": "UKR",
+   "lat": 47.75186564043,
+   "lon": 36.182542507253
+  },
+  {
+   "qid": "Q20091856",
+   "iso": "UKR",
+   "lat": 50.58609,
+   "lon": 32.3764
+  },
+  {
+   "qid": "Q107370256",
+   "iso": "UKR",
+   "lat": 50.6,
+   "lon": 32.4
+  }
+ ],
+ "Russia's Bryansk Oblast|MMR": [],
+ "West Bank Read|PSE": [],
+ "West Bank Read|LBN": [],
+ "Dnepropetrovsk Region|RUS,UKR": [],
+ "Al-Aqsa Mosque|PSE": [
+  {
+   "qid": "Q12192963",
+   "iso": "PSE",
+   "lat": 31.77611111111111,
+   "lon": 35.23583333333333
+  },
+  {
+   "qid": "Q22684743",
+   "iso": "PSE",
+   "lat": 31.77575,
+   "lon": 35.23577777777778
+  },
+  {
+   "qid": "Q12406927",
+   "iso": "PSE",
+   "lat": 31.77624,
+   "lon": 35.235908
+  }
+ ],
+ "East Jerusalem|PSE": [
+  {
+   "qid": "Q212938",
+   "iso": "PSE",
+   "lat": 31.78336,
+   "lon": 35.23388
+  }
+ ],
+ "Al-Aqsa Mosque|LBN": [],
+ "East Jerusalem|LBN": [],
+ "Islamabad|MMR": [],
+ "Rayskoye|RUS,UKR": [],
+ "Frontline Zero Frontline|RUS,UKR": [],
+ "Kolomiytsy Matters|RUS,UKR": [],
+ "Ukrainian|MMR": [],
+ "Luhansk|MMR": [],
+ "Devdiscourse|RUS,UKR": [],
+ "Sudan’s West Kordofan|SDN": [],
+ "Mali|BFA,MLI,NER": [],
+ "Bunyakiri|YEM": [],
+ "South Kivu Province|YEM": [],
+ "Bunyakiri|COD": [],
+ "South Kivu Province|COD": [],
+ "Bunyakiri|SOM": [],
+ "South Kivu Province|SOM": [],
+ "Goma|YEM": [],
+ "Goma|SOM": [],
+ "Somalia|SOM": [],
+ "Airstrikes Against al-Shabaab|SOM": [],
+ "Madama|PSE": [],
+ "Madama|LBN": []
 }
