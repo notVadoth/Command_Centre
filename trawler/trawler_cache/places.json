@@ -3809,5 +3809,49 @@
  "Somalia|SOM": [],
  "Airstrikes Against al-Shabaab|SOM": [],
  "Madama|PSE": [],
- "Madama|LBN": []
+ "Madama|LBN": [],
+ "South Africa|RUS,UKR": [],
+ "Zaporizhzhia Oblast|MMR": [],
+ "Kharkiv|MMR": [],
+ "Hirke|RUS,UKR": [
+  {
+   "qid": "Q4146179",
+   "iso": "UKR",
+   "lat": 47.66481122357,
+   "lon": 36.099687162659
+  }
+ ],
+ "Kuwait|RUS,UKR": [],
+ "Kherson Region’s Kakhovka|RUS,UKR": [],
+ "Kremlin|MMR": [],
+ "US Congress|PSE": [],
+ "US Congress|LBN": [],
+ "Kupyansk-Uzlovoy|RUS,UKR": [],
+ "Filiia|RUS,UKR": [
+  {
+   "qid": "Q4484206",
+   "iso": "UKR",
+   "lat": 48.084904724689,
+   "lon": 36.75235474655
+  }
+ ],
+ "Joining Russian Military|RUS,UKR": [],
+ "Lasar’s Group|RUS,UKR": [],
+ "Darfur|SDN": [
+  {
+   "qid": "Q46733",
+   "iso": "SDN",
+   "lat": 13,
+   "lon": 25
+  }
+ ],
+ "North Kivu Province|YEM": [],
+ "Kalonge|YEM": [],
+ "Luvungi|YEM": [],
+ "North Kivu Province|COD": [],
+ "Kalonge|COD": [],
+ "Luvungi|COD": [],
+ "North Kivu Province|SOM": [],
+ "Kalonge|SOM": [],
+ "Luvungi|SOM": []
 }

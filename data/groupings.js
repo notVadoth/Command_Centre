@@ -1,6 +1,6 @@
 // written by trawler.py — loaded automatically by commandcenter-map.html
 window.TRAWLER_GROUPINGS = {
- "generated": "2026-11-29T19:33:09.811761+00:00",
+ "generated": "2026-12-01T00:20:29.079999+00:00",
  "extractor": "rules",
  "verification": {
   "wikidata": true,
@@ -13,7 +13,7 @@ window.TRAWLER_GROUPINGS = {
    "conflict": "Wikidata contradicts the claim — review"
   }
  },
- "articles_in_store": 3269,
+ "articles_in_store": 3407,
  "blocs": {
   "EU": {
    "name": "European Union",
@@ -262,6 +262,16 @@ window.TRAWLER_GROUPINGS = {
        "sentence": "The new method, introduced last year, has taken “tens of thousands off the net migration figure”, she said.\n\n\nafter newsletter promotion\nThird, high migration under the previous government – and particularly under Johnson – has left a temporary legacy of high numbers of non-EU citizens leaving the UK under Labour.",
        "hedged": false,
        "syndicated_copy": false
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – as it happened",
+       "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+       "date": "2026-11-30T15:19:59+00:00",
+       "sentence": "At the turn of the millennium, between 1998 and 2002, centre-left parties were in power in 13 of the EU’s then 15 states including Britain,\nMadrid correspondent\nSpain’s anti-immigration Vox party has doubled down on its policies of national priority and remigration, vowing to become “a decisive force” in the country’s future as it attempts to become the first far-right grouping to enter government",
+       "hedged": false,
+       "syndicated_copy": false
       }
      ]
     },
@@ -346,7 +356,7 @@ window.TRAWLER_GROUPINGS = {
      "action": "left",
      "status": "conflict",
      "wikidata": "disagrees",
-     "independent_outlets": 1,
+     "independent_outlets": 2,
      "evidence": [
       {
        "source": "DW World",
@@ -355,6 +365,26 @@ window.TRAWLER_GROUPINGS = {
        "url": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-world-4025-rdf",
        "date": "2026-11-28T11:24:00+00:00",
        "sentence": "Pedro Sanchez is one of the few social democratic prime ministers left in the European Union, and Spain is the largest member state still led by one.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – as it happened",
+       "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+       "date": "2026-11-30T15:19:59+00:00",
+       "sentence": "At the turn of the millennium, between 1998 and 2002, centre-left parties were in power in 13 of the EU’s then 15 states including Britain,\nMadrid correspondent\nSpain’s anti-immigration Vox party has doubled down on its policies of national priority and remigration, vowing to become “a decisive force” in the country’s future as it attempts to become the first far-right grouping to enter government",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "Far-right Vox vows to be ‘decisive force’ in Spain’s future as Sánchez stands down",
+       "url": "https://www.theguardian.com/world/2026/nov/30/vox-party-spain-future-sanchez-stands-down",
+       "date": "2026-11-30T17:28:42+00:00",
+       "sentence": "Party leader cites national priority and ‘remigration’ policies as it prepares for key role in formation of next government\nSánchez’s defeat is latest stage of centre left’s vertiginous fall across EU\nSpanish general election: full results\nSpain’s anti-immigration Vox party has doubled down on its policies of national priority and remigration, vowing to become “a decisive force” in the country’s f",
        "hedged": false,
        "syndicated_copy": false
       }
@@ -504,7 +534,7 @@ window.TRAWLER_GROUPINGS = {
      "action": "applied",
      "status": "corroborated",
      "wikidata": "unknown",
-     "independent_outlets": 3,
+     "independent_outlets": 4,
      "evidence": [
       {
        "source": "France 24",
@@ -545,6 +575,16 @@ window.TRAWLER_GROUPINGS = {
        "sentence": "After Russia's full-scale invasion of Ukraine, the EU in June 2022 granted Ukraine and the Republic of Moldova EU candidate status through an accelerated procedure as a gesture of solidarity.",
        "hedged": false,
        "syndicated_copy": true
+      },
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "Nine nations sign charter for world’s first global defence bank",
+       "url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss",
+       "date": "2026-11-30T21:07:11+00:00",
+       "sentence": "Since February 2022, it has faced a full-scale invasion from Russia, leading it to seek military support from EU and NATO countries, including Canada and the United States.",
+       "hedged": false,
+       "syndicated_copy": false
       }
      ]
     },
@@ -1802,7 +1842,7 @@ window.TRAWLER_GROUPINGS = {
      "action": "applied",
      "status": "corroborated",
      "wikidata": "unknown",
-     "independent_outlets": 3,
+     "independent_outlets": 4,
      "evidence": [
       {
        "source": "The Guardian World",
@@ -1871,6 +1911,16 @@ window.TRAWLER_GROUPINGS = {
        "url": "https://www.npr.org/2026/11/23/g-s1-155021/up-first-newsletter-midterms-house-ai-stocks-poland-nato-cop31",
        "date": "2026-11-23T12:42:03+00:00",
        "sentence": "The incident highlights the stakes for European countries in Russia's war on Ukraine, prompting nations along NATO's eastern border to seek enhanced air defense support.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "Nine nations sign charter for world’s first global defence bank",
+       "url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss",
+       "date": "2026-11-30T21:07:11+00:00",
+       "sentence": "Since February 2022, it has faced a full-scale invasion from Russia, leading it to seek military support from EU and NATO countries, including Canada and the United States.",
        "hedged": false,
        "syndicated_copy": false
       }
@@ -3660,7 +3710,7 @@ window.TRAWLER_GROUPINGS = {
    "action": "applied",
    "status": "corroborated",
    "wikidata": "unknown",
-   "independent_outlets": 3,
+   "independent_outlets": 4,
    "evidence": [
     {
      "source": "France 24",
@@ -3701,6 +3751,16 @@ window.TRAWLER_GROUPINGS = {
      "sentence": "After Russia's full-scale invasion of Ukraine, the EU in June 2022 granted Ukraine and the Republic of Moldova EU candidate status through an accelerated procedure as a gesture of solidarity.",
      "hedged": false,
      "syndicated_copy": true
+    },
+    {
+     "source": "Al Jazeera",
+     "domain": "aljazeera.com",
+     "title": "Nine nations sign charter for world’s first global defence bank",
+     "url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss",
+     "date": "2026-11-30T21:07:11+00:00",
+     "sentence": "Since February 2022, it has faced a full-scale invasion from Russia, leading it to seek military support from EU and NATO countries, including Canada and the United States.",
+     "hedged": false,
+     "syndicated_copy": false
     }
    ]
   },
@@ -4410,7 +4470,7 @@ window.TRAWLER_GROUPINGS = {
    "action": "left",
    "status": "conflict",
    "wikidata": "disagrees",
-   "independent_outlets": 1,
+   "independent_outlets": 2,
    "evidence": [
     {
      "source": "DW World",
@@ -4419,6 +4479,26 @@ window.TRAWLER_GROUPINGS = {
      "url": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-world-4025-rdf",
      "date": "2026-11-28T11:24:00+00:00",
      "sentence": "Pedro Sanchez is one of the few social democratic prime ministers left in the European Union, and Spain is the largest member state still led by one.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – as it happened",
+     "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+     "date": "2026-11-30T15:19:59+00:00",
+     "sentence": "At the turn of the millennium, between 1998 and 2002, centre-left parties were in power in 13 of the EU’s then 15 states including Britain,\nMadrid correspondent\nSpain’s anti-immigration Vox party has doubled down on its policies of national priority and remigration, vowing to become “a decisive force” in the country’s future as it attempts to become the first far-right grouping to enter government",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "Far-right Vox vows to be ‘decisive force’ in Spain’s future as Sánchez stands down",
+     "url": "https://www.theguardian.com/world/2026/nov/30/vox-party-spain-future-sanchez-stands-down",
+     "date": "2026-11-30T17:28:42+00:00",
+     "sentence": "Party leader cites national priority and ‘remigration’ policies as it prepares for key role in formation of next government\nSánchez’s defeat is latest stage of centre left’s vertiginous fall across EU\nSpanish general election: full results\nSpain’s anti-immigration Vox party has doubled down on its policies of national priority and remigration, vowing to become “a decisive force” in the country’s f",
      "hedged": false,
      "syndicated_copy": false
     }
@@ -4790,7 +4870,7 @@ window.TRAWLER_GROUPINGS = {
    "action": "applied",
    "status": "corroborated",
    "wikidata": "unknown",
-   "independent_outlets": 3,
+   "independent_outlets": 4,
    "evidence": [
     {
      "source": "The Guardian World",
@@ -4859,6 +4939,16 @@ window.TRAWLER_GROUPINGS = {
      "url": "https://www.npr.org/2026/11/23/g-s1-155021/up-first-newsletter-midterms-house-ai-stocks-poland-nato-cop31",
      "date": "2026-11-23T12:42:03+00:00",
      "sentence": "The incident highlights the stakes for European countries in Russia's war on Ukraine, prompting nations along NATO's eastern border to seek enhanced air defense support.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "Al Jazeera",
+     "domain": "aljazeera.com",
+     "title": "Nine nations sign charter for world’s first global defence bank",
+     "url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss",
+     "date": "2026-11-30T21:07:11+00:00",
+     "sentence": "Since February 2022, it has faced a full-scale invasion from Russia, leading it to seek military support from EU and NATO countries, including Canada and the United States.",
      "hedged": false,
      "syndicated_copy": false
     }
