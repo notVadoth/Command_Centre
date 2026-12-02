@@ -8779,6 +8779,608 @@
    "url": "https://www.newarab.com/news/andrey-x-tells-tna-he-will-fight-israels-passport-revocation",
    "date": "2026-11-30T09:40:00+00:00",
    "seen": "2026-12-01T00:21:37.464788+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "BBC News",
+   "host": "bbc.co.uk",
+   "partisan": false,
+   "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+   "sentence": "The retired Israeli generals protecting Palestinians from West Bank settler attacks.",
+   "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T06:12:20+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "The Guardian",
+   "host": "theguardian.com",
+   "partisan": false,
+   "title": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches",
+   "sentence": "Italy considering joining boycott on settler goods, as attacks draw rare condemnation from across Israeli political spectrum Israeli militants have attacked two Palestinian churches and a monastery in the occupied West Bank, burning a nativity scene and altar, setting fire to a priest’s car, and lea",
+   "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism",
+   "date": "2026-12-01T14:14:49+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "CBC News",
+   "host": "cbc.ca",
+   "partisan": false,
+   "title": "Israeli settlers attack 2 churches, monastery in the West Bank: residents and church officials",
+   "sentence": "Israeli settlers attack 2 churches, monastery in the West Bank: residents and church officials.",
+   "url": "https://www.cbc.ca/news/world/west-bank-israeli-settler-attacks-9.7443067?cmp=rss",
+   "date": "2026-12-01T15:25:51+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Crimea",
+   "iso": "UKR",
+   "province": "Autonomous Republic of Crimea",
+   "province_id": "14850775B24260608407062",
+   "outlet": "Kyiv Independent",
+   "host": "kyivindependent.com",
+   "partisan": false,
+   "title": "Analysis: Ukraine tightens the noose around occupied Crimea",
+   "sentence": "Analysis: Ukraine tightens the noose around occupied Crimea.",
+   "url": "https://kyivindependent.com/analysis-ukraine-tightens-the-noose-around-occupied-crimea/",
+   "date": "2026-12-01T18:23:42+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Konotop",
+   "iso": "UKR",
+   "province": "Sumy Oblast",
+   "province_id": "14850775B14512392274127",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Russian attack on Konotop disables several boiler houses and disrupts gas supplies",
+   "sentence": "Russian attack on Konotop disables several boiler houses and disrupts gas supplies.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065619/",
+   "date": "2026-12-02T08:38:00+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Kalynove",
+   "iso": "UKR",
+   "province": "Kharkiv Oblast",
+   "province_id": "14850775B15913324833724",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Man, 24, killed in Russian attack on house in Kalynove, Kharkiv Oblast",
+   "sentence": "Man, 24, killed in Russian attack on house in Kalynove, Kharkiv Oblast.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065611/",
+   "date": "2026-12-02T07:38:00+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Odesa",
+   "iso": "UKR",
+   "province": "Odessa Oblast",
+   "province_id": "14850775B53240635394722",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Russian attack damages warehouse storing food and chemicals in Odesa",
+   "sentence": "Russian attack damages warehouse storing food and chemicals in Odesa.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065597/",
+   "date": "2026-12-02T06:25:00+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "RT",
+   "host": "rt-english.com",
+   "partisan": false,
+   "title": "Israeli settlers attack Catholic churches and Russian monastery (PHOTOS, VIDEOS)",
+   "sentence": "Israeli settlers have set fire to Christian places of worship and desecrated religious icons in the occupied West Bank ahead of Christmas Read Full Article at RT.com",
+   "url": "https://rt-english.com/news/649560-israeli-settlers-violence-churches/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+   "date": "2026-12-01T18:03:33+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Melitopol",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "TASS",
+   "host": "tass.com",
+   "partisan": true,
+   "title": "Ukrainian attack on bus stop in Melitopol kills civilian",
+   "sentence": "Ukrainian attack on bus stop in Melitopol kills civilian.",
+   "url": "https://tass.com/politics/2227985",
+   "date": "2026-12-02T05:38:52+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Zaporozhye Region",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "TASS",
+   "host": "tass.com",
+   "partisan": true,
+   "title": "Three killed, three injured after Ukraine’s attack on passenger bus in Zaporozhye Region",
+   "sentence": "Three killed, three injured after Ukraine’s attack on passenger bus in Zaporozhye Region.",
+   "url": "https://tass.com/emergencies/2227909",
+   "date": "2026-12-01T20:26:54+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "CGTN",
+   "host": "news.cgtn.com",
+   "partisan": false,
+   "title": "Israeli settlers set fire to West Bank churches, sparking outcry",
+   "sentence": "Israeli settlers set fire to churches and a priest's vehicle in two Palestinian villages in the occupied West Bank on Tuesday, prompting condemnation from religious leaders, Israeli politicians and foreign officials, who called for those responsible to be brought to justice.",
+   "url": "https://news.cgtn.com/news/2026-12-01/news-1SwjXxf61FK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "date": "2026-12-01T08:22:23+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Japan Times",
+   "host": "japantimes.co.jp",
+   "partisan": false,
+   "title": "Israeli settler attacks on West Bank churches spark outcry",
+   "sentence": "Israeli settler attacks on West Bank churches spark outcry.",
+   "url": "https://www.japantimes.co.jp/news/2026/12/02/world/israel-west-bank-churches/",
+   "date": "2026-12-02T05:49:00+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Al Jazeera",
+   "host": "aljazeera.com",
+   "partisan": false,
+   "title": "Israeli landfill closure fuels environmental crisis in occupied West Bank",
+   "sentence": "Israeli landfill closure fuels environmental crisis in occupied West Bank.",
+   "url": "https://www.aljazeera.com/news/2026/12/2/israeli-landfill-closure-fuels-environmental-crisis-in-occupied-west-bank?traffic_source=rss",
+   "date": "2026-12-02T05:52:42+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Taybeh",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Tehran Times",
+   "host": "tehrantimes.com",
+   "partisan": false,
+   "title": "Burned churches, broken homes, and a West Bank pushed toward the edge",
+   "sentence": "Israeli settlers attacked two Palestinian churches and a fourth-century monastery in the occupied West Bank early on December 1, setting fire to a sanctuary in Taybeh, burning a priest’s car in Aboud and leaving racist graffiti at Faran Monastery.",
+   "url": "https://www.tehrantimes.com/news/532758/Burned-churches-broken-homes-and-a-West-Bank-pushed-toward",
+   "date": "2026-12-02T09:20:49+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Anadolu Agency",
+   "host": "aa.com.tr",
+   "partisan": false,
+   "title": "Israeli army launches operation in West Bank after occupiers attack churches",
+   "sentence": "Israeli army launches operation in West Bank after occupiers attack churches.",
+   "url": "https://www.aa.com.tr/en/world/israeli-army-launches-operation-in-west-bank-after-occupiers-attack-churches/4144879",
+   "date": "2026-12-02T07:37:07+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Anadolu Agency",
+   "host": "aa.com.tr",
+   "partisan": false,
+   "title": "Jerusalem church leaders urge global action after Israeli occupiers attack churches in West Bank",
+   "sentence": "Jerusalem church leaders urge global action after Israeli occupiers attack churches in West Bank.",
+   "url": "https://www.aa.com.tr/en/middle-east/jerusalem-church-leaders-urge-global-action-after-israeli-occupiers-attack-churches-in-west-bank/4144567",
+   "date": "2026-12-01T19:02:15+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "The Hindu",
+   "host": "thehindu.com",
+   "partisan": false,
+   "title": "Israeli settler attacks on West Bank churches spark outcry",
+   "sentence": "Israeli settler attacks on West Bank churches spark outcry.",
+   "url": "https://www.thehindu.com/news/international/israeli-settler-attacks-on-west-bank-churches-spark-outcry/article71766451.ece",
+   "date": "2026-12-01T17:33:14+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Dawn",
+   "host": "dawn.com",
+   "partisan": false,
+   "title": "Israeli settler attacks on West Bank churches spark outcry",
+   "sentence": "Israeli settler attacks on West Bank churches spark outcry.",
+   "url": "https://www.dawn.com/news/2048445/israeli-settler-attacks-on-west-bank-churches-spark-outcry",
+   "date": "2026-12-02T01:44:29+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Palestinian",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "UN News",
+   "host": "news.un.org",
+   "partisan": false,
+   "title": "World News in Brief: Guterres condemns West Bank church attacks, first Ebola vaccine trial doses given, Yemen water crisis",
+   "sentence": "UN Secretary-General António Guterres on Tuesday strongly condemned an arson attack by Israeli settlers on a church in the Palestinian village of Taybeh and a separate attack on another church near the village of Aboud, in the occupied West Bank.",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168914",
+   "date": "2026-12-01T12:00:00+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Yunakovka",
+   "iso": "UKR",
+   "province": "Sumy Oblast",
+   "province_id": "14850775B14512392274127",
+   "outlet": "Voennoe Delo",
+   "host": "voennoedelo.com",
+   "partisan": false,
+   "title": "Ukraine Frontline Update, December 1: Russian Advances and Heavy Fighting Across Seven Sectors",
+   "sentence": "Ukraine frontline update for December 1: fighting intensifies near Yunakovka and Tokarevka as Russian troops report gains around Dibrova, Gorkoye and Yurkovka.",
+   "url": "https://voennoedelo.com/en/posts/id22896-ukraine-frontline-update-fighting-across-seven-sectors",
+   "date": "2026-12-01T02:00:00+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Sumy",
+   "iso": "UKR",
+   "province": "Sumy Oblast",
+   "province_id": "14850775B14512392274127",
+   "outlet": "Voennoe Delo",
+   "host": "voennoedelo.com",
+   "partisan": false,
+   "title": "Ukraine War Update, December 2: Russian Forces Report Advances Across Multiple Frontline Sectors",
+   "sentence": "Russian forces claim gains in Sumy, Kupyansk and Primorskoye as fighting continues across seven major sectors.",
+   "url": "https://voennoedelo.com/en/posts/id22948-ukraine-frontline-update-russian-advances-on-december-2",
+   "date": "2026-12-01T12:01:00+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Zaporizhzhia",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "UA.NEWS",
+   "host": "ua.news",
+   "partisan": false,
+   "title": "Video: Russian volunteers took occupiers prisoner in the Zaporizhzhia sector",
+   "sentence": "Video: Russian volunteers took occupiers prisoner in the Zaporizhzhia sector.",
+   "url": "https://ua.news/en/war-vs-rf/video-rosiiski-dobrovoltsi-vziali-okupantiv-u-polon-na-zaporizkomu-napriamku",
+   "date": "2026-12-01T12:44:00+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Main Intelligence Directorate",
+   "iso": "RUS",
+   "province": "Moscow",
+   "province_id": "28173009B19676032168465",
+   "outlet": "UA.NEWS",
+   "host": "ua.news",
+   "partisan": false,
+   "title": "Video: Russian volunteers took occupiers prisoner in the Zaporizhzhia sector",
+   "sentence": "Fighters from the “Siberian Battalion,” part of the “Timur Special Forces Unit” of the Main Intelligence Directorate of the Ukrainian Ministry of Defense, cleared a section of the front line in the ...",
+   "url": "https://ua.news/en/war-vs-rf/video-rosiiski-dobrovoltsi-vziali-okupantiv-u-polon-na-zaporizkomu-napriamku",
+   "date": "2026-12-01T12:44:00+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Sumy",
+   "iso": "UKR",
+   "province": "Sumy Oblast",
+   "province_id": "14850775B14512392274127",
+   "outlet": "UA.NEWS",
+   "host": "ua.news",
+   "partisan": false,
+   "title": "The Ukrainian Armed Forces have denied Russia's claims that it captured Velyka Rybitsa in the Sumy region",
+   "sentence": "The Ukrainian Armed Forces have denied Russia's claims that it captured Velyka Rybitsa in the Sumy region.",
+   "url": "https://ua.news/en/war-vs-rf/zsu-sprostuvali-zaiavi-rosiyi-pro-zakhoplennia-velikoyi-ribitsi-na-sumshchini",
+   "date": "2026-12-01T06:39:00+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Zaporizhzhia Region",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Kyiv Post",
+   "host": "kyivpost.com",
+   "partisan": false,
+   "title": "Ukraine Repels Russian Armored Push in Zaporizhzhia Region as Winter Offensive Begins",
+   "sentence": "Ukraine Repels Russian Armored Push in Zaporizhzhia Region as Winter Offensive Begins.",
+   "url": "https://www.kyivpost.com/post/91763",
+   "date": "2026-12-01T09:45:00+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Stepnogorsk",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "EADaily",
+   "host": "eadaily.com",
+   "partisan": false,
+   "title": "The Russian Armed Forces are developing an attack north of Stepnogorsk — summary",
+   "sentence": "The Russian Armed Forces are developing an attack north of Stepnogorsk",
+   "url": "https://eadaily.com/en/news/2026/12/01/the-russian-armed-forces-are-developing-an-attack-north-of-stepnogorsk-summary",
+   "date": "2026-12-01T14:39:00+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Donetsk",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "UNITED24 Media",
+   "host": "united24media.com",
+   "partisan": false,
+   "title": "Ukraine’s Special Forces Seize Strategic High Ground in Donetsk After Crushing Russian Positions",
+   "sentence": "Ukrainian special operations forces seized a strategic height in the Donetsk sector, using attack drones to destroy Russian fortifications and control airspace.",
+   "url": "https://united24media.com/war-in-ukraine/ukraines-special-forces-seize-strategic-high-ground-in-donetsk-after-crushing-russian-positions-24882",
+   "date": "2026-12-01T11:49:00+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "sudan",
+   "sides": [
+    "SAF",
+    "RSF"
+   ],
+   "place": "Darfur",
+   "iso": "SDN",
+   "province": "North Darfur",
+   "province_id": "86620642B32784125865646",
+   "outlet": "The New Arab",
+   "host": "newarab.com",
+   "partisan": false,
+   "title": "How Sudan's shifting battle lines could prolong a bloody war",
+   "sentence": "Analysis: As Sudan’s army advances towards Darfur and the RSF pushes into Blue Nile, both risk a war of attrition that is difficult to win and harder to end ...",
+   "url": "https://www.newarab.com/analysis/how-sudans-shifting-battle-lines-could-prolong-bloody-war",
+   "date": "2026-12-01T07:11:00+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "sudan",
+   "sides": [
+    "SAF",
+    "RSF"
+   ],
+   "place": "Blue Nile",
+   "iso": "SDN",
+   "province": "Blue Nile",
+   "province_id": "86620642B86272532082738",
+   "outlet": "The New Arab",
+   "host": "newarab.com",
+   "partisan": false,
+   "title": "How Sudan's shifting battle lines could prolong a bloody war",
+   "sentence": "Analysis: As Sudan’s army advances towards Darfur and the RSF pushes into Blue Nile, both risk a war of attrition that is difficult to win and harder to end ...",
+   "url": "https://www.newarab.com/analysis/how-sudans-shifting-battle-lines-could-prolong-bloody-war",
+   "date": "2026-12-01T07:11:00+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "sudan",
+   "sides": [
+    "SAF",
+    "RSF"
+   ],
+   "place": "Blue Nile",
+   "iso": "SDN",
+   "province": "Blue Nile",
+   "province_id": "86620642B86272532082738",
+   "outlet": "Sudan Tribune",
+   "host": "sudantribune.com",
+   "partisan": false,
+   "title": "Sudanese army says it repelled RSF, SPLM-N attack in Blue Nile",
+   "sentence": "Sudanese army says it repelled RSF, SPLM-N attack in Blue Nile.",
+   "url": "https://sudantribune.com/article/321850",
+   "date": "2026-12-01T10:35:00+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "drc-m23",
+   "sides": [
+    "M23"
+   ],
+   "place": "North Kivu",
+   "iso": "COD",
+   "province": "North Kivu",
+   "province_id": "28894549B19306184040235",
+   "outlet": "The Standard",
+   "host": "standardmedia.co.ke",
+   "partisan": false,
+   "title": "DR Congo armed rebellion advances, threatening strategic city",
+   "sentence": "After seizing swathes of North Kivu and South Kivu provinces since taking up arms again in 2021, the M23 captured their provincial capitals early last year.",
+   "url": "https://www.standardmedia.co.ke/business/africa/article/2001563484/dr-congo-armed-rebellion-advances-threatening-strategic-city",
+   "date": "2026-12-01T10:29:00+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Khan Yunis",
+   "iso": "PSE",
+   "province": "Gaza",
+   "province_id": "83478781B7121896376882",
+   "outlet": "Israel National News",
+   "host": "israelnationalnews.com",
+   "partisan": false,
+   "title": "60 km of tunnels, over 550 launch sites: IDF reveals Hamas stronghold in Khan Yunis",
+   "sentence": "IDF: Thousands of terror sites found during fighting in Khan Yunis, including over 550 rocket-launch sites; about 60 km of tunnels destroyed.",
+   "url": "https://www.israelnationalnews.com/news/437578",
+   "date": "2026-12-01T10:51:00+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel",
+    "Hamas"
+   ],
+   "place": "Gaza",
+   "iso": "PSE",
+   "province": "Gaza",
+   "province_id": "83478781B7121896376882",
+   "outlet": "Asharq Al-Awsat",
+   "host": "english.aawsat.com",
+   "partisan": false,
+   "title": "Hamas Sources to Asharq Al-Awsat: Israel Refuses to Commit to Temporary Halt in Attacks",
+   "sentence": "A senior Hamas official said Tuesday that Israel had rejected calls from the United States and the Board of Peace to commit to a temporary halt to its attacks in Gaza, particularly targeted killings ...",
+   "url": "https://english.aawsat.com/arab-world/5348015-hamas-sources-asharq-al-awsat-israel-refuses-commit-temporary-halt-attacks",
+   "date": "2026-12-01T21:49:00+00:00",
+   "seen": "2026-12-02T09:25:30.169958+00:00"
   }
  ],
  "truce": [

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T00:20:29.079999+00:00",
+ "generated": "2026-12-02T09:24:35.238853+00:00",
  "extractor": "rules",
  "verification": {
   "wikidata": true,
@@ -12,7 +12,7 @@
    "conflict": "Wikidata contradicts the claim — review"
   }
  },
- "articles_in_store": 3407,
+ "articles_in_store": 3549,
  "blocs": {
   "EU": {
    "name": "European Union",
@@ -533,7 +533,7 @@
      "action": "applied",
      "status": "corroborated",
      "wikidata": "unknown",
-     "independent_outlets": 4,
+     "independent_outlets": 5,
      "evidence": [
       {
        "source": "France 24",
@@ -584,6 +584,16 @@
        "sentence": "Since February 2022, it has faced a full-scale invasion from Russia, leading it to seek military support from EU and NATO countries, including Canada and the United States.",
        "hedged": false,
        "syndicated_copy": false
+      },
+      {
+       "source": "CBC World",
+       "domain": "cbc.ca",
+       "title": "Surviving Russia's strikes 'absolutely random,' says Kyiv resident after missile barrage kills 5",
+       "url": "https://www.cbc.ca/news/world/russia-ukraine-missile-attack-day-1742-9.7442876?cmp=rss",
+       "date": "2026-12-01T11:33:53+00:00",
+       "sentence": "Zelenskyy criticizes Trump for cozying up to Putin as EU kicks Ukraine funding down the road\nRussia uses border crossings to get people to commit sabotage — and Canadians are not immune, experts warn\nRoads near the bridges were clogged with traffic, and some residents headed underground to the city’s metro stations to seek shelter.",
+       "hedged": false,
+       "syndicated_copy": false
       }
      ]
     },
@@ -592,7 +602,7 @@
      "action": "applied",
      "status": "corroborated",
      "wikidata": "unknown",
-     "independent_outlets": 3,
+     "independent_outlets": 4,
      "evidence": [
       {
        "source": "The Guardian World",
@@ -661,6 +671,16 @@
        "url": "https://www.theguardian.com/world/live/2026/nov/24/russia-ukraine-poland-drone-patriots-latest-news-updates",
        "date": "2026-11-24T16:24:49+00:00",
        "sentence": "But the visit comes just days after Hungary dropped its opposition to opening of the remaining “clusters” in Ukraine’s talks on accession to the EU, as reported by Euronews, with Magyar seeking a more constructive relationship with Ukraine.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "CBC World",
+       "domain": "cbc.ca",
+       "title": "Surviving Russia's strikes 'absolutely random,' says Kyiv resident after missile barrage kills 5",
+       "url": "https://www.cbc.ca/news/world/russia-ukraine-missile-attack-day-1742-9.7442876?cmp=rss",
+       "date": "2026-12-01T11:33:53+00:00",
+       "sentence": "Zelenskyy criticizes Trump for cozying up to Putin as EU kicks Ukraine funding down the road\nRussia uses border crossings to get people to commit sabotage — and Canadians are not immune, experts warn\nRoads near the bridges were clogged with traffic, and some residents headed underground to the city’s metro stations to seek shelter.",
        "hedged": false,
        "syndicated_copy": false
       }
@@ -1305,6 +1325,25 @@
      ]
     },
     {
+     "country": "CHN",
+     "action": "applied",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "independent_outlets": 1,
+     "evidence": [
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "EVs outsell petrol cars in EU over a full year for the first time",
+       "url": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
+       "date": "2026-12-02T07:00:23+00:00",
+       "sentence": "In 2023, the EU agreed to in effect ban the sale of new petrol and diesel cars by 2035, but has since sought to water down the rules after pushback from an automobile industry beset by high production costs and competition from China.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
      "country": "MNE",
      "action": "joined",
      "status": "speculative",
@@ -1695,6 +1734,16 @@
        "sentence": "One way would be if Ukraine joins Nato, but that's something Russia would only accept if it had been comprehensively defeated.",
        "hedged": true,
        "syndicated_copy": false
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened",
+       "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+       "date": "2026-12-01T17:43:22+00:00",
+       "sentence": "In a Q&A with journalists, Rutte said that Ukraine remains on a “irreversible” path to Nato membership, but hinted there are divisions among the alliance’s 32 members. (Rutte has previously suggested that Germany, Slovakia, Hungary and the US were holding back Ukraine’s accession to the alliance).",
+       "hedged": false,
+       "syndicated_copy": false
       }
      ]
     },
@@ -2070,6 +2119,26 @@
        "sentence": "Zelenskyy said the US floated the idea of Ukraine withdrawing its remaining forces from the eastern Donbas region in exchange for NATO membership.",
        "hedged": false,
        "syndicated_copy": false
+      },
+      {
+       "source": "France 24",
+       "domain": "france24.com",
+       "title": "US envoy Jared Kushner reports ‘very positive progress’ in Ukraine peace talks",
+       "url": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks",
+       "date": "2026-12-02T02:54:40+00:00",
+       "sentence": "US Secretary of State Marco Rubio left for Europe on Tuesday to attend a NATO meeting amid growing concerns over what European countries consider Russian provocations, including the recent crash of three Russian cruise missiles in Poland, a NATO member.",
+       "hedged": true,
+       "syndicated_copy": false
+      },
+      {
+       "source": "France 24",
+       "domain": "france24.com",
+       "title": "US envoy Jared Kushner reports ‘very positive progress’ in Ukraine peace talks",
+       "url": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks",
+       "date": "2026-12-02T02:54:40+00:00",
+       "sentence": "US Secretary of State Marco Rubio left for Europe on Tuesday to attend a NATO meeting amid growing concerns over what European countries consider Russian provocations, including the recent crash of three Russian cruise missiles in Poland, a NATO member.",
+       "hedged": true,
+       "syndicated_copy": true
       }
      ]
     },
@@ -2650,7 +2719,27 @@
     "label": null
    },
    "baseline_audit": null,
-   "changes": []
+   "changes": [
+    {
+     "country": "ARE",
+     "action": "left",
+     "status": "speculative",
+     "wikidata": "unknown",
+     "independent_outlets": 0,
+     "evidence": [
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "Everyone can break the Middle East, but who can rebuild it?",
+       "url": "https://www.aljazeera.com/opinions/2026/12/2/everyone-can-break-the-middle-east-but-who-can-rebuild-it?traffic_source=rss",
+       "date": "2026-12-02T07:07:44+00:00",
+       "sentence": "None of Riyadh’s Gulf neighbours joined its pact; the UAE quit OPEC in May.",
+       "hedged": true,
+       "syndicated_copy": false
+      }
+     ]
+    }
+   ]
   },
   "USMCA": {
    "name": "USMCA",
@@ -2784,6 +2873,92 @@
        "url": "https://www.theguardian.com/us-news/2026/nov/17/peace-through-strength-albanese-and-trump-hail-progress-on-quad-alliance",
        "date": "2026-11-17T12:22:56+00:00",
        "sentence": "It’s about our own sovereignty, but also about peace and security in the region,” he said\nThe Quad leaders want the group to present a multilateral coalition of resistance against Beijing, seeking to undermine its dominance, including in the South and East China seas.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "ARE",
+     "action": "left",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "independent_outlets": 1,
+     "evidence": [
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "UAE withdraws from Quad group set up to end war in Sudan",
+       "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan?traffic_source=rss",
+       "date": "2026-12-02T08:59:25+00:00",
+       "sentence": "Save\nShare\nThe United Arab Emirates says it is withdrawing with ⁠immediate effect ⁠from the four-country Quad group set up to try to end the war in ⁠Sudan after Abu Dhabi’s vision for peace did not win consensus in the group.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "UAE withdraws from Quad group set up to end war in Sudan",
+       "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan?traffic_source=rss",
+       "date": "2026-12-02T08:59:25+00:00",
+       "sentence": "“The Ministry of Foreign Affairs informed the United States of America, Saudi Arabia and Egypt, of the United Arab Emirates’ decision to withdraw from the Quad on Sudan, effective immediately,” the UAE foreign ministry said in a statement on X on Wednesday.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "USA",
+     "action": "left",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "independent_outlets": 1,
+     "evidence": [
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "UAE withdraws from Quad group set up to end war in Sudan",
+       "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan?traffic_source=rss",
+       "date": "2026-12-02T08:59:25+00:00",
+       "sentence": "“The Ministry of Foreign Affairs informed the United States of America, Saudi Arabia and Egypt, of the United Arab Emirates’ decision to withdraw from the Quad on Sudan, effective immediately,” the UAE foreign ministry said in a statement on X on Wednesday.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "SAU",
+     "action": "left",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "independent_outlets": 1,
+     "evidence": [
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "UAE withdraws from Quad group set up to end war in Sudan",
+       "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan?traffic_source=rss",
+       "date": "2026-12-02T08:59:25+00:00",
+       "sentence": "“The Ministry of Foreign Affairs informed the United States of America, Saudi Arabia and Egypt, of the United Arab Emirates’ decision to withdraw from the Quad on Sudan, effective immediately,” the UAE foreign ministry said in a statement on X on Wednesday.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "EGY",
+     "action": "left",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "independent_outlets": 1,
+     "evidence": [
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "UAE withdraws from Quad group set up to end war in Sudan",
+       "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan?traffic_source=rss",
+       "date": "2026-12-02T08:59:25+00:00",
+       "sentence": "“The Ministry of Foreign Affairs informed the United States of America, Saudi Arabia and Egypt, of the United Arab Emirates’ decision to withdraw from the Quad on Sudan, effective immediately,” the UAE foreign ministry said in a statement on X on Wednesday.",
        "hedged": false,
        "syndicated_copy": false
       }
@@ -3709,7 +3884,7 @@
    "action": "applied",
    "status": "corroborated",
    "wikidata": "unknown",
-   "independent_outlets": 4,
+   "independent_outlets": 5,
    "evidence": [
     {
      "source": "France 24",
@@ -3760,6 +3935,16 @@
      "sentence": "Since February 2022, it has faced a full-scale invasion from Russia, leading it to seek military support from EU and NATO countries, including Canada and the United States.",
      "hedged": false,
      "syndicated_copy": false
+    },
+    {
+     "source": "CBC World",
+     "domain": "cbc.ca",
+     "title": "Surviving Russia's strikes 'absolutely random,' says Kyiv resident after missile barrage kills 5",
+     "url": "https://www.cbc.ca/news/world/russia-ukraine-missile-attack-day-1742-9.7442876?cmp=rss",
+     "date": "2026-12-01T11:33:53+00:00",
+     "sentence": "Zelenskyy criticizes Trump for cozying up to Putin as EU kicks Ukraine funding down the road\nRussia uses border crossings to get people to commit sabotage — and Canadians are not immune, experts warn\nRoads near the bridges were clogged with traffic, and some residents headed underground to the city’s metro stations to seek shelter.",
+     "hedged": false,
+     "syndicated_copy": false
     }
    ]
   },
@@ -3789,7 +3974,7 @@
    "action": "applied",
    "status": "corroborated",
    "wikidata": "unknown",
-   "independent_outlets": 3,
+   "independent_outlets": 4,
    "evidence": [
     {
      "source": "The Guardian World",
@@ -3858,6 +4043,16 @@
      "url": "https://www.theguardian.com/world/live/2026/nov/24/russia-ukraine-poland-drone-patriots-latest-news-updates",
      "date": "2026-11-24T16:24:49+00:00",
      "sentence": "But the visit comes just days after Hungary dropped its opposition to opening of the remaining “clusters” in Ukraine’s talks on accession to the EU, as reported by Euronews, with Magyar seeking a more constructive relationship with Ukraine.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "CBC World",
+     "domain": "cbc.ca",
+     "title": "Surviving Russia's strikes 'absolutely random,' says Kyiv resident after missile barrage kills 5",
+     "url": "https://www.cbc.ca/news/world/russia-ukraine-missile-attack-day-1742-9.7442876?cmp=rss",
+     "date": "2026-12-01T11:33:53+00:00",
+     "sentence": "Zelenskyy criticizes Trump for cozying up to Putin as EU kicks Ukraine funding down the road\nRussia uses border crossings to get people to commit sabotage — and Canadians are not immune, experts warn\nRoads near the bridges were clogged with traffic, and some residents headed underground to the city’s metro stations to seek shelter.",
      "hedged": false,
      "syndicated_copy": false
     }
@@ -4504,6 +4699,26 @@
    ]
   },
   {
+   "group": "European Union",
+   "country": "CHN",
+   "action": "applied",
+   "status": "single-source",
+   "wikidata": "unknown",
+   "independent_outlets": 1,
+   "evidence": [
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "EVs outsell petrol cars in EU over a full year for the first time",
+     "url": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
+     "date": "2026-12-02T07:00:23+00:00",
+     "sentence": "In 2023, the EU agreed to in effect ban the sale of new petrol and diesel cars by 2035, but has since sought to water down the rules after pushback from an automobile industry beset by high production costs and competition from China.",
+     "hedged": false,
+     "syndicated_copy": false
+    }
+   ]
+  },
+  {
    "group": "NATO",
    "country": "UKR",
    "action": "joined",
@@ -4689,6 +4904,16 @@
      "date": "2026-11-27T18:42:50+00:00",
      "sentence": "One way would be if Ukraine joins Nato, but that's something Russia would only accept if it had been comprehensively defeated.",
      "hedged": true,
+     "syndicated_copy": false
+    },
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened",
+     "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+     "date": "2026-12-01T17:43:22+00:00",
+     "sentence": "In a Q&A with journalists, Rutte said that Ukraine remains on a “irreversible” path to Nato membership, but hinted there are divisions among the alliance’s 32 members. (Rutte has previously suggested that Germany, Slovakia, Hungary and the US were holding back Ukraine’s accession to the alliance).",
+     "hedged": false,
      "syndicated_copy": false
     }
    ]
@@ -5120,6 +5345,26 @@
      "sentence": "Zelenskyy said the US floated the idea of Ukraine withdrawing its remaining forces from the eastern Donbas region in exchange for NATO membership.",
      "hedged": false,
      "syndicated_copy": false
+    },
+    {
+     "source": "France 24",
+     "domain": "france24.com",
+     "title": "US envoy Jared Kushner reports ‘very positive progress’ in Ukraine peace talks",
+     "url": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks",
+     "date": "2026-12-02T02:54:40+00:00",
+     "sentence": "US Secretary of State Marco Rubio left for Europe on Tuesday to attend a NATO meeting amid growing concerns over what European countries consider Russian provocations, including the recent crash of three Russian cruise missiles in Poland, a NATO member.",
+     "hedged": true,
+     "syndicated_copy": false
+    },
+    {
+     "source": "France 24",
+     "domain": "france24.com",
+     "title": "US envoy Jared Kushner reports ‘very positive progress’ in Ukraine peace talks",
+     "url": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks",
+     "date": "2026-12-02T02:54:40+00:00",
+     "sentence": "US Secretary of State Marco Rubio left for Europe on Tuesday to attend a NATO meeting amid growing concerns over what European countries consider Russian provocations, including the recent crash of three Russian cruise missiles in Poland, a NATO member.",
+     "hedged": true,
+     "syndicated_copy": true
     }
    ]
   },
@@ -5238,6 +5483,96 @@
      "url": "https://www.theguardian.com/us-news/2026/nov/17/peace-through-strength-albanese-and-trump-hail-progress-on-quad-alliance",
      "date": "2026-11-17T12:22:56+00:00",
      "sentence": "It’s about our own sovereignty, but also about peace and security in the region,” he said\nThe Quad leaders want the group to present a multilateral coalition of resistance against Beijing, seeking to undermine its dominance, including in the South and East China seas.",
+     "hedged": false,
+     "syndicated_copy": false
+    }
+   ]
+  },
+  {
+   "group": "Quad",
+   "country": "ARE",
+   "action": "left",
+   "status": "single-source",
+   "wikidata": "unknown",
+   "independent_outlets": 1,
+   "evidence": [
+    {
+     "source": "Al Jazeera",
+     "domain": "aljazeera.com",
+     "title": "UAE withdraws from Quad group set up to end war in Sudan",
+     "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan?traffic_source=rss",
+     "date": "2026-12-02T08:59:25+00:00",
+     "sentence": "Save\nShare\nThe United Arab Emirates says it is withdrawing with ⁠immediate effect ⁠from the four-country Quad group set up to try to end the war in ⁠Sudan after Abu Dhabi’s vision for peace did not win consensus in the group.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "Al Jazeera",
+     "domain": "aljazeera.com",
+     "title": "UAE withdraws from Quad group set up to end war in Sudan",
+     "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan?traffic_source=rss",
+     "date": "2026-12-02T08:59:25+00:00",
+     "sentence": "“The Ministry of Foreign Affairs informed the United States of America, Saudi Arabia and Egypt, of the United Arab Emirates’ decision to withdraw from the Quad on Sudan, effective immediately,” the UAE foreign ministry said in a statement on X on Wednesday.",
+     "hedged": false,
+     "syndicated_copy": false
+    }
+   ]
+  },
+  {
+   "group": "Quad",
+   "country": "USA",
+   "action": "left",
+   "status": "single-source",
+   "wikidata": "unknown",
+   "independent_outlets": 1,
+   "evidence": [
+    {
+     "source": "Al Jazeera",
+     "domain": "aljazeera.com",
+     "title": "UAE withdraws from Quad group set up to end war in Sudan",
+     "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan?traffic_source=rss",
+     "date": "2026-12-02T08:59:25+00:00",
+     "sentence": "“The Ministry of Foreign Affairs informed the United States of America, Saudi Arabia and Egypt, of the United Arab Emirates’ decision to withdraw from the Quad on Sudan, effective immediately,” the UAE foreign ministry said in a statement on X on Wednesday.",
+     "hedged": false,
+     "syndicated_copy": false
+    }
+   ]
+  },
+  {
+   "group": "Quad",
+   "country": "SAU",
+   "action": "left",
+   "status": "single-source",
+   "wikidata": "unknown",
+   "independent_outlets": 1,
+   "evidence": [
+    {
+     "source": "Al Jazeera",
+     "domain": "aljazeera.com",
+     "title": "UAE withdraws from Quad group set up to end war in Sudan",
+     "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan?traffic_source=rss",
+     "date": "2026-12-02T08:59:25+00:00",
+     "sentence": "“The Ministry of Foreign Affairs informed the United States of America, Saudi Arabia and Egypt, of the United Arab Emirates’ decision to withdraw from the Quad on Sudan, effective immediately,” the UAE foreign ministry said in a statement on X on Wednesday.",
+     "hedged": false,
+     "syndicated_copy": false
+    }
+   ]
+  },
+  {
+   "group": "Quad",
+   "country": "EGY",
+   "action": "left",
+   "status": "single-source",
+   "wikidata": "unknown",
+   "independent_outlets": 1,
+   "evidence": [
+    {
+     "source": "Al Jazeera",
+     "domain": "aljazeera.com",
+     "title": "UAE withdraws from Quad group set up to end war in Sudan",
+     "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan?traffic_source=rss",
+     "date": "2026-12-02T08:59:25+00:00",
+     "sentence": "“The Ministry of Foreign Affairs informed the United States of America, Saudi Arabia and Egypt, of the United Arab Emirates’ decision to withdraw from the Quad on Sudan, effective immediately,” the UAE foreign ministry said in a statement on X on Wednesday.",
      "hedged": false,
      "syndicated_copy": false
     }
