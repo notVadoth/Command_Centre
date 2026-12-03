@@ -9381,6 +9381,393 @@
    "url": "https://english.aawsat.com/arab-world/5348015-hamas-sources-asharq-al-awsat-israel-refuses-commit-temporary-halt-attacks",
    "date": "2026-12-01T21:49:00+00:00",
    "seen": "2026-12-02T09:25:30.169958+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "CBC News",
+   "host": "cbc.ca",
+   "partisan": false,
+   "title": "Pope Leo condemns 'racist' Israeli settler attacks on churches in West Bank",
+   "sentence": "Pope Leo condemns 'racist' Israeli settler attacks on churches in West Bank.",
+   "url": "https://www.cbc.ca/news/world/pope-leo-west-bank-violence-9.7444944?cmp=rss",
+   "date": "2026-12-02T17:53:24+00:00",
+   "seen": "2026-12-03T13:50:26.130282+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Fastiv",
+   "iso": "UKR",
+   "province": "Kyiv Oblast",
+   "province_id": "14850775B37539954297462",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "One person killed and two children among those injured in Russian attacks on Kyiv Oblast",
+   "sentence": "One person was killed and 13 others, including two children, have been injured in Russian attacks on the Fastiv and Vyshhorod districts of Kyiv Oblast.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/03/8065829/",
+   "date": "2026-12-03T11:55:00+00:00",
+   "seen": "2026-12-03T13:50:26.130282+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Libya",
+   "iso": "RUS",
+   "province": "Novgorod Oblast",
+   "province_id": "28173009B16533507618293",
+   "outlet": "RT",
+   "host": "rt-english.com",
+   "partisan": true,
+   "title": "Russia demands answers on Libya port attacks",
+   "sentence": "Russia demands answers on Libya port attacks.",
+   "url": "https://rt-english.com/news/649623-russia-summons-libya-albania-envoys-port-attacks/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+   "date": "2026-12-02T21:22:31+00:00",
+   "seen": "2026-12-03T13:50:26.130282+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Heroiv Dnipra",
+   "iso": "UKR",
+   "province": "Kyiv",
+   "province_id": "14850775B22712718081002",
+   "outlet": "Meduza",
+   "host": "meduza.io",
+   "partisan": false,
+   "title": "Russian strike hits Kyiv shopping center, killing four and injuring seven",
+   "sentence": "Russia attacked Kyiv on the morning of December 3, striking a shopping mall near the Heroiv Dnipra metro station in the city’s Obolonskyi district, Kyiv Mayor Vitali Klitschko said.",
+   "url": "https://meduza.io/en/news/2026/12/03/russian-strike-hits-kyiv-shopping-center-killing-four-and-injuring-seven",
+   "date": "2026-12-03T08:38:25+00:00",
+   "seen": "2026-12-03T13:50:26.130282+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Anadolu Agency",
+   "host": "aa.com.tr",
+   "partisan": false,
+   "title": "Israeli occupiers burn Palestinian vehicle, steal sheep in occupied West Bank",
+   "sentence": "Israeli occupiers burn Palestinian vehicle, steal sheep in occupied West Bank.",
+   "url": "https://www.aa.com.tr/en/middle-east/israeli-occupiers-burn-palestinian-vehicle-steal-sheep-in-occupied-west-bank-/4146348",
+   "date": "2026-12-03T08:45:37+00:00",
+   "seen": "2026-12-03T13:50:26.130282+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Taybeh",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Anadolu Agency",
+   "host": "aa.com.tr",
+   "partisan": false,
+   "title": "US lawmaker calls occupier attacks on West Bank churches 'terrorism,' urges terror designation",
+   "sentence": "Joaquin Castro accuses Israeli occupiers of attacking Palestinians ‘with total impunity’ after church arson attacks in Taybeh and Aboud",
+   "url": "https://www.aa.com.tr/en/americas/us-lawmaker-calls-occupier-attacks-on-west-bank-churches-terrorism-urges-terror-designation/4146248",
+   "date": "2026-12-03T08:04:28+00:00",
+   "seen": "2026-12-03T13:50:26.130282+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Anadolu Agency",
+   "host": "aa.com.tr",
+   "partisan": false,
+   "title": "King Charles condemns attacks by Israeli occupiers on West Bank churches, Texas mosque fires",
+   "sentence": "King Charles condemns attacks by Israeli occupiers on West Bank churches, Texas mosque fires.",
+   "url": "https://www.aa.com.tr/en/world/king-charles-condemns-attacks-by-israeli-occupiers-on-west-bank-churches-texas-mosque-fires/4146025",
+   "date": "2026-12-02T22:22:21+00:00",
+   "seen": "2026-12-03T13:50:26.130282+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Anadolu Agency",
+   "host": "aa.com.tr",
+   "partisan": false,
+   "title": "BBC announces independent review of coverage of Israeli-Palestinian conflict",
+   "sentence": "Former senior civil servant Jonathan Stephens will chair review, which will examine BBC coverage of Israel, Gaza, the occupied West Bank and hostilities in southern Lebanon over a two-year period",
+   "url": "https://www.aa.com.tr/en/world/bbc-announces-independent-review-of-coverage-of-israeli-palestinian-conflict/4146015",
+   "date": "2026-12-02T21:26:00+00:00",
+   "seen": "2026-12-03T13:50:26.130282+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Anadolu Agency",
+   "host": "aa.com.tr",
+   "partisan": false,
+   "title": "Russia condemns Israeli occupier attacks on West Bank churches",
+   "sentence": "Russia condemns Israeli occupier attacks on West Bank churches.",
+   "url": "https://www.aa.com.tr/en/world/russia-condemns-israeli-occupier-attacks-on-west-bank-churches/4145903",
+   "date": "2026-12-02T18:50:13+00:00",
+   "seen": "2026-12-03T13:50:26.130282+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Kharkiv",
+   "iso": "UKR",
+   "province": "Kharkiv Oblast",
+   "province_id": "14850775B15913324833724",
+   "outlet": "The Hindu",
+   "host": "thehindu.com",
+   "partisan": false,
+   "title": "Russian attack on bus station in Kharkiv kills 6 people, Ukrainian officials say",
+   "sentence": "Russian attack on bus station in Kharkiv kills 6 people, Ukrainian officials say.",
+   "url": "https://www.thehindu.com/news/international/russian-attack-on-bus-station-in-kharkiv/article71770554.ece",
+   "date": "2026-12-02T17:33:48+00:00",
+   "seen": "2026-12-03T13:50:26.130282+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "The Hindu",
+   "host": "thehindu.com",
+   "partisan": false,
+   "title": "Pope slams ‘racist’ attacks on churches in West Bank",
+   "sentence": "Israel said it had dismantled six settler outposts in the West Bank, a day after the attacks on two churches and a monastery",
+   "url": "https://www.thehindu.com/news/international/pope-slams-racist-attacks-on-churches-in-west-bank/article71768736.ece",
+   "date": "2026-12-02T10:33:12+00:00",
+   "seen": "2026-12-03T13:50:26.130282+00:00"
+  },
+  {
+   "war": "sudan",
+   "sides": [
+    "SAF",
+    "RSF"
+   ],
+   "place": "Sudan",
+   "iso": "SDN",
+   "province": "North Kordofan",
+   "province_id": "86620642B75144405979625",
+   "outlet": "ReliefWeb",
+   "host": "reliefweb.int",
+   "partisan": false,
+   "title": "Attacks on Health Care in Sudan, 01-15 November 2026",
+   "sentence": "Data collected by Insecurity Insight shows that at least 820 incidents affecting health care took place in Sudan since fighting started between the SAF and RSF in April 2023 and 31 October 2026: View the incidents on our interactive map.",
+   "url": "https://reliefweb.int/report/sudan/attacks-health-care-sudan-01-15-november-2026",
+   "date": "2026-12-03T11:06:33+00:00",
+   "seen": "2026-12-03T13:50:26.130282+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Kupyansk",
+   "iso": "UKR",
+   "province": "Kharkiv Oblast",
+   "province_id": "14850775B15913324833724",
+   "outlet": "Voennoe Delo",
+   "host": "voennoedelo.com",
+   "partisan": false,
+   "title": "Ukraine War Update, December 3: Russian Forces Advance as Fighting Continues Across Six Frontline Sectors",
+   "sentence": "Russian troops report gains near Kupyansk and Konstantinovka, with heavy fighting in Sumy, Dobropolye and Zaporozhye.",
+   "url": "https://voennoedelo.com/en/posts/id22997-ukraine-frontline-update-russian-advances-on-december-3",
+   "date": "2026-12-03T02:00:00+00:00",
+   "seen": "2026-12-03T13:50:26.130282+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Sumy",
+   "iso": "UKR",
+   "province": "Sumy Oblast",
+   "province_id": "14850775B14512392274127",
+   "outlet": "Voennoe Delo",
+   "host": "voennoedelo.com",
+   "partisan": false,
+   "title": "Ukraine War Update, December 3: Russian Forces Advance as Fighting Continues Across Six Frontline Sectors",
+   "sentence": "Russian troops report gains near Kupyansk and Konstantinovka, with heavy fighting in Sumy, Dobropolye and Zaporozhye.",
+   "url": "https://voennoedelo.com/en/posts/id22997-ukraine-frontline-update-russian-advances-on-december-3",
+   "date": "2026-12-03T02:00:00+00:00",
+   "seen": "2026-12-03T13:50:26.130282+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Kostiantynivka",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "The New Voice of Ukraine",
+   "host": "english.nv.ua",
+   "partisan": false,
+   "title": "Russian troops advance inside key Donetsk city as street battles rage",
+   "sentence": "Russian forces have advanced inside the city of Kostiantynivka in Donetsk Oblast amid ongoing street fighting, the Ukrainian battlefield monitoring project DeepState reported late on Dec.",
+   "url": "https://english.nv.ua/russian-war/russian-forces-advance-in-kostiantynivka-deepstate-says-50664731.html",
+   "date": "2026-12-02T13:23:00+00:00",
+   "seen": "2026-12-03T13:50:26.130282+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Zaporizhzhia",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Military.com",
+   "host": "military.com",
+   "partisan": false,
+   "title": "Zelenskyy Meets Troops Stationed in Zaporizhzhia Area and Hands Out Awards to Soldiers",
+   "sentence": "Ukrainian President Volodymyr Zelenskyy visited troops of the 128th Separate Mountain Assault Zakarpattia Brigade stationed in the Zaporizhzhia area, as Russian and Ukrainian forces continue fighting ...",
+   "url": "https://www.military.com/video/zelenskyy-meets-troops-stationed-in-zaporizhzhia-area-and-hands-out-awards-to-soldiers",
+   "date": "2026-12-03T05:25:00+00:00",
+   "seen": "2026-12-03T13:50:26.130282+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Donetsk",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "sofx.com",
+   "host": "sofx.com",
+   "partisan": false,
+   "title": "Ukrainian Special Forces Capture Strategic High Ground in Donetsk After Drone Strikes",
+   "sentence": "Ukrainian special operations forces have captured a strategically important elevated position in the Donetsk region after using ...",
+   "url": "https://www.sofx.com/ukrainian-special-forces-capture-strategic-high-ground-in-donetsk-after-drone-strikes/",
+   "date": "2026-12-02T20:38:00+00:00",
+   "seen": "2026-12-03T13:50:26.130282+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Kharkiv",
+   "iso": "UKR",
+   "province": "Kharkiv Oblast",
+   "province_id": "14850775B15913324833724",
+   "outlet": "UA.NEWS",
+   "host": "ua.news",
+   "partisan": false,
+   "title": "A Russian occupier who escaped from captivity and kidnapped a civilian will stand trial in the Kharkiv region",
+   "sentence": "In July 2026, in the Kharkiv region, four Russian occupiers escaped from captivity and took a local resident hostage.",
+   "url": "https://ua.news/en/ukraine/na-kharkivshchini-suditimut-rosiiskogo-okupanta-iakii-utik-iz-polonu-ta-vikrav-tsivilnogo",
+   "date": "2026-12-02T16:38:00+00:00",
+   "seen": "2026-12-03T13:50:26.130282+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Sumy",
+   "iso": "UKR",
+   "province": "Sumy Oblast",
+   "province_id": "14850775B14512392274127",
+   "outlet": "EADaily",
+   "host": "eadaily.com",
+   "partisan": false,
+   "title": "The Russian Armed Forces delivered a sudden blow to the Ukrainian Armed Forces in the Sumy direction — summary",
+   "sentence": "Russian troops intend to disrupt the operation of the Armed Forces of Ukraine in the Sumy direction by forming an alternative base line of attack on the regional center.",
+   "url": "https://eadaily.com/en/news/2026/12/02/the-russian-armed-forces-delivered-a-sudden-blow-to-the-ukrainian-armed-forces-in-the-sumy-direction-summary",
+   "date": "2026-12-02T15:59:00+00:00",
+   "seen": "2026-12-03T13:50:26.130282+00:00"
+  },
+  {
+   "war": "sudan",
+   "sides": [
+    "SAF",
+    "RSF"
+   ],
+   "place": "Blue Nile",
+   "iso": "SDN",
+   "province": "Blue Nile",
+   "province_id": "86620642B86272532082738",
+   "outlet": "Anadolu Agency",
+   "host": "aa.com.tr",
+   "partisan": false,
+   "title": "Sudanese army captures key area in Blue Nile state",
+   "sentence": "The Sudanese army and allied forces captured Madim al-Jabal in Blue Nile state after clashes with the paramilitary Rapid Support Forces (RSF) and the allied Sudan People’s Liberation Movement-North ...",
+   "url": "https://www.aa.com.tr/en/middle-east/sudanese-army-captures-key-area-in-blue-nile-state/4146048",
+   "date": "2026-12-02T16:00:00+00:00",
+   "seen": "2026-12-03T13:50:26.130282+00:00"
+  },
+  {
+   "war": "sudan",
+   "sides": [
+    "SAF",
+    "RSF"
+   ],
+   "place": "Blue Nile State",
+   "iso": "SDN",
+   "province": "Blue Nile",
+   "province_id": "86620642B86272532082738",
+   "outlet": "UA.NEWS",
+   "host": "ua.news",
+   "partisan": false,
+   "title": "Sudan governor says army captured Madim al-Jabal — Anadolu",
+   "sentence": "Sudan’s army and allied forces captured Madim al-Jabal in Blue Nile State after clashes with the RSF and SPLM-N, according to the governor of Bao district.",
+   "url": "https://ua.news/en/dovkolo-svitu/u-sudani-gubernator-zaiaviv-shcho-armiia-zakhopila-madim-al-dzhabal-anadolu",
+   "date": "2026-12-02T20:33:00+00:00",
+   "seen": "2026-12-03T13:50:26.130282+00:00"
   }
  ],
  "truce": [
@@ -9583,6 +9970,26 @@
    "sentence": "Days on the run, nights in the bush as renewed fighting tears families apart in DR Congo.",
    "url": "https://eastleighvoice.co.ke/democratic-republic-of-congo/429565/days-on-the-run-nights-in-the-bush-as-renewed-fighting-tears-families-apart-in-dr-congo",
    "date": "2026-11-29T10:43:00+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "Africanews",
+   "partisan": false,
+   "title": "Thousands of Congolese flee into Burundi amid renewed fighting",
+   "sentence": "Thousands of Congolese flee into Burundi amid renewed fighting.",
+   "url": "http://www.africanews.com/2026/12/02/thousands-of-congolese-flee-into-burundi-amid-renewed-fighting/",
+   "date": "2026-12-02T09:09:53+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "UN News",
+   "partisan": false,
+   "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
+   "sentence": "The relative calm that followed Yemen’s 2022 truce has collapsed.",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168917",
+   "date": "2026-12-02T12:00:00+00:00"
   }
  ],
  "withdrawals": [],
