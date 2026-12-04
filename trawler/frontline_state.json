@@ -9768,6 +9768,222 @@
    "url": "https://ua.news/en/dovkolo-svitu/u-sudani-gubernator-zaiaviv-shcho-armiia-zakhopila-madim-al-dzhabal-anadolu",
    "date": "2026-12-02T20:33:00+00:00",
    "seen": "2026-12-03T13:50:26.130282+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "National Guard",
+   "iso": "RUS",
+   "province": "Moscow",
+   "province_id": "28173009B19676032168465",
+   "outlet": "Kyiv Independent",
+   "host": "kyivindependent.com",
+   "partisan": false,
+   "title": "How Azov uses a Cold War gun to down Russia’s jet-powered drones",
+   "sentence": "The Kyiv Independent joins the air defense unit Strazh within the 1st Corps of the National Guard of Ukraine \"Azov \" for a night shift near the front line in eastern Ukraine to see how they defend the country's skies.",
+   "url": "https://kyivindependent.com/how-azov-uses-a-cold-war-gun-to-down-russias-jet-powered-drones/",
+   "date": "2026-12-04T16:55:11+00:00",
+   "seen": "2026-12-04T19:54:05.562197+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Dnipropetrovsk Oblast",
+   "iso": "UKR",
+   "province": "Dnipropetrovsk Oblast",
+   "province_id": "14850775B41808765507575",
+   "outlet": "Kyiv Independent",
+   "host": "kyivindependent.com",
+   "partisan": false,
+   "title": "'We pushed them back' — Operation Whale 'eliminates' 16,000 Russian troops, Ukraine's Air Assault Forces announce",
+   "sentence": "Of the 37 settlements liberated, 14 are in Dnipropetrovsk Oblast, 17 in Donetsk Oblast, and six in Zaporizhzhia Oblast, according to Ukraine's Air Assault Forces.",
+   "url": "https://kyivindependent.com/ukraines-air-assault-forces-commander-reveals-details-of-operation-whale-which-liberated-37-settlements/",
+   "date": "2026-12-04T15:31:07+00:00",
+   "seen": "2026-12-04T19:54:05.562197+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Donetsk Oblast",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "Kyiv Independent",
+   "host": "kyivindependent.com",
+   "partisan": false,
+   "title": "'We pushed them back' — Operation Whale 'eliminates' 16,000 Russian troops, Ukraine's Air Assault Forces announce",
+   "sentence": "Of the 37 settlements liberated, 14 are in Dnipropetrovsk Oblast, 17 in Donetsk Oblast, and six in Zaporizhzhia Oblast, according to Ukraine's Air Assault Forces.",
+   "url": "https://kyivindependent.com/ukraines-air-assault-forces-commander-reveals-details-of-operation-whale-which-liberated-37-settlements/",
+   "date": "2026-12-04T15:31:07+00:00",
+   "seen": "2026-12-04T19:54:05.562197+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Zaporizhzhia Oblast",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Kyiv Independent",
+   "host": "kyivindependent.com",
+   "partisan": false,
+   "title": "'We pushed them back' — Operation Whale 'eliminates' 16,000 Russian troops, Ukraine's Air Assault Forces announce",
+   "sentence": "Of the 37 settlements liberated, 14 are in Dnipropetrovsk Oblast, 17 in Donetsk Oblast, and six in Zaporizhzhia Oblast, according to Ukraine's Air Assault Forces.",
+   "url": "https://kyivindependent.com/ukraines-air-assault-forces-commander-reveals-details-of-operation-whale-which-liberated-37-settlements/",
+   "date": "2026-12-04T15:31:07+00:00",
+   "seen": "2026-12-04T19:54:05.562197+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Kherson Region",
+   "iso": "UKR",
+   "province": "Kherson Oblast",
+   "province_id": "14850775B65901307765467",
+   "outlet": "TASS",
+   "host": "tass.com",
+   "partisan": true,
+   "title": "Ukrainian attacks on Kherson Region kill 10, injure 35 over week",
+   "sentence": "Ukrainian attacks on Kherson Region kill 10, injure 35 over week.",
+   "url": "https://tass.com/politics/2229787",
+   "date": "2026-12-04T14:19:33+00:00",
+   "seen": "2026-12-04T19:54:05.562197+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Kursk",
+   "iso": "RUS",
+   "province": "Kursk Oblast",
+   "province_id": "28173009B94971452660823",
+   "outlet": "TASS",
+   "host": "tass.com",
+   "partisan": true,
+   "title": "Almost 130 kids stayed in Kursk kindergarten damaged in Ukrainian attack — commissioner",
+   "sentence": "Almost 130 kids stayed in Kursk kindergarten damaged in Ukrainian attack",
+   "url": "https://tass.com/emergencies/2229751",
+   "date": "2026-12-04T13:38:51+00:00",
+   "seen": "2026-12-04T19:54:05.562197+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "South China Morning Post",
+   "host": "scmp.com",
+   "partisan": false,
+   "title": "Christian town in West Bank celebrates Christmas despite Israeli settler attacks",
+   "sentence": "Christian town in West Bank celebrates Christmas despite Israeli settler attacks.",
+   "url": "https://www.scmp.com/news/world/middle-east/article/3376929/christian-town-west-bank-celebrates-christmas-despite-settler-attacks",
+   "date": "2026-12-04T15:41:18+00:00",
+   "seen": "2026-12-04T19:54:05.562197+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Taybeh",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Dawn",
+   "host": "dawn.com",
+   "partisan": false,
+   "title": "West Bank Christian town celebrates Christmas despite settler attacks",
+   "sentence": "As the festive season starts in the Christian West Bank town of Taybeh, residents lit their Christmas tree, adorned their churches with lights and sang carols despite Israeli settler attacks that set one of the churches ablaze.",
+   "url": "https://www.dawn.com/news/2049020/west-bank-christian-town-celebrates-christmas-despite-settler-attacks",
+   "date": "2026-12-04T16:28:52+00:00",
+   "seen": "2026-12-04T19:54:05.562197+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Taybeh",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Africanews",
+   "host": "africanews.com",
+   "partisan": false,
+   "title": "West Bank: Christian village lights Christmas tree in Taybeh days after church arson attack",
+   "sentence": "In the occupied West Bank, the Palestinian Christian village of Taybeh inaugurated its Christmas celebrations on 3 December 2026, just two days after Israeli settlers reportedly set fire to one of its churches.",
+   "url": "http://www.africanews.com/2026/12/04/west-bank-christian-village-lights-christmas-tree-in-taybeh-days-after-church-arson-attack/",
+   "date": "2026-12-04T10:31:21+00:00",
+   "seen": "2026-12-04T19:54:05.562197+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Kharkiv",
+   "iso": "UKR",
+   "province": "Kharkiv Oblast",
+   "province_id": "14850775B15913324833724",
+   "outlet": "Sky News",
+   "host": "news.sky.com",
+   "partisan": false,
+   "title": "Ukraine war latest: Russia warns UK and France of 'extreme danger' of escalation over alleged Burnham-Macron transcript",
+   "sentence": "Six people have been killed after Russian forces attacked a bus station in Kharkiv, the city's mayor has said.",
+   "url": "https://news.sky.com/story/ukraine-war-latest-six-people-killed-kharkiv-bus-station-attack-russias-starlink-uk-sanctions-12541713",
+   "date": "2026-12-04T07:48:00+00:00",
+   "seen": "2026-12-04T19:54:05.562197+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Melitopol",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Ukrainska Pravda on MSN",
+   "host": "msn.com",
+   "partisan": false,
+   "title": "13 years in prison: Russian occupation authorities sentence 67-year-old woman for donating to Ukrainian military",
+   "sentence": "The Russian occupation authorities have sentenced a 67-year-old woman from the occupied village of Pivnichne in the Melitopol district to 13 years in prison, followed by one year of restrictions on ...",
+   "url": "https://www.msn.com/en-us/news/other/13-years-in-prison-russian-occupation-authorities-sentence-67-year-old-woman-for-donating-to-ukrainian-military/ar-AA2iQwH9",
+   "date": "2026-12-04T01:33:00+00:00",
+   "seen": "2026-12-04T19:54:05.562197+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Kozacha Lopan",
+   "iso": "UKR",
+   "province": "Kharkiv Oblast",
+   "province_id": "14850775B15913324833724",
+   "outlet": "The New Voice of Ukraine",
+   "host": "english.nv.ua",
+   "partisan": false,
+   "title": "Russian forces advance toward Kozacha Lopan in Kharkiv Oblast — DeepState",
+   "sentence": "Russian forces advance toward Kozacha Lopan in Kharkiv Oblast",
+   "url": "https://english.nv.ua/russian-war/russian-troops-push-deeper-into-kharkiv-frontline-village-50665074.html",
+   "date": "2026-12-03T13:45:00+00:00",
+   "seen": "2026-12-04T19:54:05.562197+00:00"
   }
  ],
  "truce": [
@@ -9990,6 +10206,16 @@
    "sentence": "The relative calm that followed Yemen’s 2022 truce has collapsed.",
    "url": "https://news.un.org/feed/view/en/story/2026/12/1168917",
    "date": "2026-12-02T12:00:00+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "start",
+   "outlet": "Ukrainska Pravda",
+   "partisan": false,
+   "title": "German MP: any EU decisions regarding Ukraine will be possible after ceasefire",
+   "sentence": "can take effect only after a ceasefire, citing mutual defence concerns while backing early EU groundwork.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066111/",
+   "date": "2026-12-04T17:00:00+00:00"
   }
  ],
  "withdrawals": [],
