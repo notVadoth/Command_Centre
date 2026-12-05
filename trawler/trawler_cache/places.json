@@ -4617,5 +4617,50 @@
  ],
  "Southeastern Front|RUS,UKR": [],
  "Hezbollah|SDN": [],
- "Beirut|SDN": []
+ "Beirut|SDN": [],
+ "Barrick Mining’s Reko|BFA,MLI,NER": [],
+ "Pakistan|BFA,MLI,NER": [],
+ "British|RUS,UKR": [],
+ "Fort Hood|MMR": [],
+ "Nidal Hasan|MMR": [],
+ "Texas|MMR": [],
+ "Kvasyliv|RUS,UKR": [
+  {
+   "qid": "Q932221",
+   "iso": "UKR",
+   "lat": 50.556944444444,
+   "lon": 26.2675
+  },
+  {
+   "qid": "Q40546976",
+   "iso": "UKR",
+   "lat": 50.5578264,
+   "lon": 26.2601877
+  }
+ ],
+ "Savasleyka|RUS,UKR": [
+  {
+   "qid": "Q18799658",
+   "iso": "RUS",
+   "lat": 55.460555555556,
+   "lon": 42.320833333333
+  },
+  {
+   "qid": "Q4403693",
+   "iso": "RUS",
+   "lat": 55.44,
+   "lon": 42.31
+  }
+ ],
+ "Balochistan|BFA,MLI,NER": [],
+ "Houthi-controlled|YEM": [],
+ "Middle East|YEM": [
+  {
+   "qid": "Q7204",
+   "iso": "YEM",
+   "lat": 28,
+   "lon": 45
+  }
+ ],
+ "Doha|YEM": []
 }

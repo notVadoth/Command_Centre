@@ -9984,6 +9984,168 @@
    "url": "https://english.nv.ua/russian-war/russian-troops-push-deeper-into-kharkiv-frontline-village-50665074.html",
    "date": "2026-12-03T13:45:00+00:00",
    "seen": "2026-12-04T19:54:05.562197+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Sloviansk",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Russians kill four civilians and injure 12 in Donetsk Oblast in one day",
+   "sentence": "Four civilians were killed and 12 injured in Russian attacks across Donetsk Oblast on Saturday 5 December, including in Sloviansk and Kramatorsk.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066234/",
+   "date": "2026-12-05T17:21:00+00:00",
+   "seen": "2026-12-05T19:30:31.015218+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Ivano-Frankivsk",
+   "iso": "UKR",
+   "province": "Ivano-Frankivsk Oblast",
+   "province_id": "14850775B19104561075165",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Two people injured in Russian attack on infrastructure facility in Ivano-Frankivsk",
+   "sentence": "Two people injured in Russian attack on infrastructure facility in Ivano-Frankivsk.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066219/",
+   "date": "2026-12-05T17:00:00+00:00",
+   "seen": "2026-12-05T19:30:31.015218+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Rivne",
+   "iso": "UKR",
+   "province": "Rivne Oblast",
+   "province_id": "14850775B83802928232754",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Russians attack Rivne and oblast: two killed, two injured",
+   "sentence": "Two people were killed and two injured in Russian attacks on a service centre in Rivne and the settlement of Kvasyliv in Rivne Oblast on 5 December.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066212/",
+   "date": "2026-12-05T16:12:00+00:00",
+   "seen": "2026-12-05T19:30:31.015218+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Savasleyka",
+   "iso": "RUS",
+   "province": "Nizhny Novgorod Oblast",
+   "province_id": "28173009B18259284234443",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Satellite images confirm destruction of four Russian combat aircraft at Savasleyka airfield – photos",
+   "sentence": "Satellite images confirm destruction of four Russian combat aircraft at Savasleyka airfield",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066224/",
+   "date": "2026-12-05T15:24:00+00:00",
+   "seen": "2026-12-05T19:30:31.015218+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Khmelnytskyi Oblast",
+   "iso": "UKR",
+   "province": "Khmelnytskyi Oblast",
+   "province_id": "14850775B78366470925827",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Russians attack energy infrastructure in Khmelnytskyi Oblast, causing power outages",
+   "sentence": "Russians attack energy infrastructure in Khmelnytskyi Oblast, causing power outages.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066220/",
+   "date": "2026-12-05T15:00:00+00:00",
+   "seen": "2026-12-05T19:30:31.015218+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Chernihiv",
+   "iso": "UKR",
+   "province": "Chernihiv Oblast",
+   "province_id": "14850775B55286662261645",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Russians attack Nova Poshta distribution hub in Chernihiv",
+   "sentence": "Russians attack Nova Poshta distribution hub in Chernihiv.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066206/",
+   "date": "2026-12-05T13:46:00+00:00",
+   "seen": "2026-12-05T19:30:31.015218+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Dnipropetrovsk",
+   "iso": "UKR",
+   "province": "Dnipropetrovsk Oblast",
+   "province_id": "14850775B41808765507575",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Russians attack Naftogaz facilities in three oblasts",
+   "sentence": "Russia launched large-scale attacks on Naftogaz facilities in Dnipropetrovsk, Kharkiv and Kirovohrad oblasts overnight and on the morning of 5 December.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066200/",
+   "date": "2026-12-05T13:12:00+00:00",
+   "seen": "2026-12-05T19:30:31.015218+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Zaporizhzhia",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Three killed and homes devastated in Russian attack on another district in Zaporizhzhia",
+   "sentence": "Three killed and homes devastated in Russian attack on another district in Zaporizhzhia.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066199/",
+   "date": "2026-12-05T13:02:00+00:00",
+   "seen": "2026-12-05T19:30:31.015218+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Sanaa",
+   "iso": "YEM",
+   "province": "Sanʿaʾ Governorate",
+   "province_id": "18629408B64822604790923",
+   "outlet": "The Hindu",
+   "host": "thehindu.com",
+   "partisan": false,
+   "title": "Houthis threaten to target skyscraper, Aramco headquarters in Riyadh",
+   "sentence": "The warning came after the Saudi-led coalition fighting the group had earlier issued orders to evacuate a fuel depot in the Houthi-controlled capital of Sanaa in Yemen ahead of likely strikes on the area.",
+   "url": "https://www.thehindu.com/news/international/houthis-threaten-to-target-skyscraper-aramco-headquarters-in-riyadh/article71781769.ece",
+   "date": "2026-12-05T16:36:24+00:00",
+   "seen": "2026-12-05T19:30:31.015218+00:00"
   }
  ],
  "truce": [

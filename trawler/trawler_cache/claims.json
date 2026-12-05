@@ -30623,6 +30623,886 @@
    "date": "2026-12-03T15:41:54+00:00",
    "seen": "2026-12-04T19:53:08.691666+00:00",
    "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss": {
+   "title": "US military executes Fort Hood attacker by firing squad",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-05T19:27:04+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss": {
+   "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-05T08:54:40+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss": {
+   "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-05T18:08:07+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss": {
+   "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-05T10:04:08+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss": {
+   "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-05T19:04:15+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss": {
+   "title": "Highway tunnel fire in China kills 26, state media reports",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-05T06:05:38+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss": {
+   "title": "Hezbollah says it is launching political movement to defend its existence",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-05T18:55:01+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss": {
+   "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-05T15:55:50+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss": {
+   "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-05T03:44:06+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss": {
+   "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-05T01:42:21+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss": {
+   "title": "Trump renames California forest after film star John Wayne",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-05T16:59:38+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss": {
+   "title": "Meet the face behind a viral AI chatbot",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-05T06:56:25+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss": {
+   "title": "Why are Cubans scavenging for goods on a beach?",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-04T23:00:13+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss": {
+   "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-05T00:11:33+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss": {
+   "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-04T19:02:19+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss": {
+   "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-05T06:02:51+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss": {
+   "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-04T20:03:12+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss": {
+   "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-05T01:32:28+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot": {
+   "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-05T06:33:58+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel": {
+   "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-05T13:01:34+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says": {
+   "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-05T11:00:24+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb": {
+   "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-05T19:00:35+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation": {
+   "title": "Bob’s insurance costs have risen by 533% since 2010. He’s not the only Australian worried about their premiums",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-05T19:00:33+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb": {
+   "title": "At least two Australians among miners taken hostage in Pakistan",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-05T04:46:18+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb": {
+   "title": "Anthony Albanese to visit Mar-a-Lago for first time as Donald Trump relocates G20 dinner",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-05T04:23:36+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 2
+  },
+  "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature": {
+   "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-05T02:32:25+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia": {
+   "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-05T15:56:01+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece": {
+   "title": "Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-05T14:07:48+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning": {
+   "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-05T13:49:14+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/2026/dec/05/ukraine-kharkiv-clears-up-russian-bombing-resilience": {
+   "title": "City of broken glass: Kharkiv’s clear-up becomes daily toil amid Russian bombs",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-05T10:00:24+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general": {
+   "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-05T16:23:16+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding": {
+   "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-05T17:00:31+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation": {
+   "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-05T15:20:27+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset": {
+   "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-05T12:52:49+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/tv-and-radio/2026/dec/05/welsh-tv-drama-y-streic-fawr-great-strike": {
+   "title": "Welsh TV drama keeps alive story of one of UK’s longest-running strikes",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-05T12:00:25+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding": {
+   "title": "Fire chiefs in England call for funding to tackle floods amid big rise in callouts",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-05T10:00:23+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards": {
+   "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-05T19:15:21+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/us-news/2026/dec/05/chicago-man-arrested-michigan-coast-guard-boat": {
+   "title": "Chicago man arrested in Michigan after allegedly activating sprinkler system on coast guard boat",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-05T19:09:49+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/us-news/2026/dec/05/indiana-first-measles-death-outbreak": {
+   "title": "Indiana reports state’s first measles-related death amid ongoing outbreak",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-05T18:58:52+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/us-news/2026/dec/04/new-york-city-chef-dies-subway-station-attack": {
+   "title": "New York City chef dies after being beaten by youths in subway station",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-05T17:09:04+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/us-news/2026/dec/04/ice-shooting-texas": {
+   "title": "Person shot by ICE officer in Texas amid scrutiny of immigration enforcement",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-05T16:52:34+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss": {
+   "title": "Nine killed in Baloch separatist attack on Pakistan mine",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-05T19:17:39+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-two-warehouses-in-st-louis?traffic_source=rss": {
+   "title": "Massive fire engulfs two warehouses in St Louis",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-05T19:06:12+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss": {
+   "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-05T17:15:37+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss": {
+   "title": "Polls close in The Gambia as Adama Barrow seeks third term",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-05T17:04:52+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss": {
+   "title": "Stones thrown at Venezuelan opposition leader Machado’s convoy",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-05T17:00:39+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss": {
+   "title": "Armed men kill at least 30 in village attacks in central Nigeria",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-05T16:51:11+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/5/rare-white-lion-cubs-delight-visitors-at-pakistan-zoo?traffic_source=rss": {
+   "title": "Rare white lion cubs delight visitors at Pakistan zoo",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-05T16:35:31+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss": {
+   "title": "ICE officers shoot and critically injure Texas man",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-05T16:22:01+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss": {
+   "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-05T15:33:49+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss": {
+   "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-05T15:20:01+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/sports/2026/12/5/chelsea-beat-liverpool-3-0-as-caicedo-shines-but-barcola-sent-off-for-reds?traffic_source=rss": {
+   "title": "Chelsea beat Liverpool 3-0 as Caicedo shines, but Barcola sent off for Reds",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-05T15:19:25+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss": {
+   "title": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-05T15:01:59+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/5/brazil-supreme-court-weighs-law-that-could-reduce-jair-bolsonaros-sentence?traffic_source=rss": {
+   "title": "Brazil Supreme Court weighs law that could reduce Jair Bolsonaro’s sentence",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-05T14:54:31+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss": {
+   "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-05T14:15:48+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss": {
+   "title": "Jerusalem Daily: 22,000 tents flooded in Gaza",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-05T14:15:20+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/sports/2026/12/5/manchester-united-protestors-stop-team-bus-doubts-over-coventry-epl-game?traffic_source=rss": {
+   "title": "Manchester United vs Coventry: Masked protest stops team bus delaying game",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-05T14:00:29+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday?traffic_source=rss": {
+   "title": "Why has Trump granted a posthumous pardon to Billie Holiday?",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-05T13:24:16+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/sports/2026/12/5/tottenham-vs-arsenal-premier-league-teams-prediction-lineups-start?traffic_source=rss": {
+   "title": "Tottenham vs Arsenal: Premier League – teams, prediction, lineups, start",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-05T12:57:04+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites?traffic_source=rss": {
+   "title": "Iran’s influenza outbreak could be deadlier this winter as US siege bites",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-05T12:50:14+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss": {
+   "title": "Qatar’s PM says diplomacy requires courage not weakness at Doha Forum",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-05T12:44:30+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss": {
+   "title": "Saudi-led coalition launches response as Houthis threaten Riyadh",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-05T12:31:31+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/5/the-public-needs-to-know-which-voting-records-are?traffic_source=rss": {
+   "title": "‘The public needs to know which voting records are AI’",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-05T12:06:30+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss": {
+   "title": "Eight killed including three foreigners: Can Pakistan protect its mines?",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-05T11:55:42+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-kashmir-first-snowfall-of-season-brings-relief-from-smog?traffic_source=rss": {
+   "title": "First snowfall of the season blankets Kashmir, bringing relief from smog",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-05T11:54:55+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss": {
+   "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-05T11:29:30+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.dw.com/en/armenia-s-draft-equality-law-leaves-queer-citizens-skeptical/a-80135231?maca=en-rss-en-world-4025-rdf": {
+   "title": "Armenia's draft equality law leaves queer citizens skeptical",
+   "source": "DW World",
+   "domain": "dw.com",
+   "date": "2026-12-05T14:44:00+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-world-4025-rdf": {
+   "title": "'Act now' on AI weapons threat, warns UK spy chief",
+   "source": "DW World",
+   "domain": "dw.com",
+   "date": "2026-12-05T13:45:00+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-world-4025-rdf": {
+   "title": "Barrow seeking third term in Gambia's presidential election",
+   "source": "DW World",
+   "domain": "dw.com",
+   "date": "2026-12-05T10:56:00+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-rdf": {
+   "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
+   "source": "DW World",
+   "domain": "dw.com",
+   "date": "2026-12-05T06:25:00+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501?maca=en-rss-en-world-4025-rdf": {
+   "title": "Pakistan: Militants storm mining project and take foreign hostages",
+   "source": "DW World",
+   "domain": "dw.com",
+   "date": "2026-12-05T04:04:00+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-world-4025-rdf": {
+   "title": "US F-16 fighter jet goes down near Strait of Hormuz",
+   "source": "DW World",
+   "domain": "dw.com",
+   "date": "2026-12-05T00:33:00+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-world-4025-rdf": {
+   "title": "Russia: What really happened at the nuclear research center blast?",
+   "source": "DW World",
+   "domain": "dw.com",
+   "date": "2026-12-04T23:59:00+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-world-4025-rdf": {
+   "title": "Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up",
+   "source": "DW World",
+   "domain": "dw.com",
+   "date": "2026-12-04T20:03:00+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/tv-shows/a-week-in-france/20261205-emmanuel-macron-defends-his-legacy": {
+   "title": "Emmanuel Macron defends his legacy",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-05T16:39:25+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/is-friendly-fire-to-blame-for-the-us-f-16-crash-in-the-strait-of-hormuz": {
+   "title": "Is friendly fire to blame for the US F-16 crash in the Strait of Hormuz?",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-05T16:25:48+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage": {
+   "title": "At least five killed in Pakistan mine attack, dozens still held hostage",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-05T16:24:29+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan": {
+   "title": "US Army firing squad set to execute Fort Hood shooter Nidal Hasan",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-05T16:04:23+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/unesco-adds-zellige-mosaic-art-to-heritage-list-reigniting-algerian-moroccan-tensions": {
+   "title": "UNESCO adds zellige mosaic art to heritage list, reigniting Algerian-Moroccan tensions",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-05T15:57:18+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/alleged-macron-burnham-call-what-is-moscow-trying-to-achieve": {
+   "title": "'Fake' Macron-Burnham call transcript: What is Moscow trying to achieve?",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-05T15:55:18+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/in-nigeria-the-economic-crisis-is-forcing-corporate-workers-to-turn-to-street-trading": {
+   "title": "In Nigeria, the economic crisis is forcing corporate workers to turn to street trading",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-05T15:36:37+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/why-are-niger-s-arab-communities-being-forced-out-of-the-country": {
+   "title": "Why are Niger’s Arab communities being forced out of the country?",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-05T15:35:47+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/missing-in-uganda-where-is-human-rights-activist-praise-alokin-opoloje": {
+   "title": "Missing in Uganda: Where is human rights activist Praise Alokin Opoloje?",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-05T15:33:21+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/ethiopia-major-constitutional-reform-paves-the-way-for-pm-abiy-ahmed-to-become-president": {
+   "title": "Ethiopia: Major constitutional reform paves the way for PM Abiy Ahmed to become president",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-05T15:30:46+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/europe/20261205-france-to-halve-number-of-tourist-visas-to-russians-amid-fears-of-foreign-interference": {
+   "title": "France to halve number of tourist visas to Russians amid growing fears of foreign interference",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-05T15:27:36+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/europe/20261205-us-rescues-f-16-pilot-off-oman-as-iran-says-jet-was-hit-by-friendly-fire": {
+   "title": "US rescues F-16 pilot off Oman as Iran says jet was hit by friendly fire",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-05T14:55:22+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/iran-s-military-blames-friendly-fire-for-us-f-16-crash-in-the-strait-of-hormuz": {
+   "title": "Iran's military blames friendly fire for US F-16 crash in the Strait of Hormuz",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-05T14:37:16+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz": {
+   "title": "Trump says pilot rescued after US F-16 crashes in Strait of Hormuz",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-05T14:34:00+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/tv-shows/sports/20261205-ligue-1-paris-saint-germain-make-it-10-wins-in-a-row-with-victory-at-toulouse": {
+   "title": "Ligue 1: Paris Saint-Germain make it 10 wins in a row with victory at Toulouse",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-05T13:56:03+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/independence-claims-cost-of-living-what-sparked-papua-s-unrest-in-indonesia": {
+   "title": "Independence claims, cost of living... What sparked Papua's unrest in Indonesia?",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-05T13:29:29+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/france/20261205-who-pays-when-french-politicians-misbehave": {
+   "title": "Who pays when French politicians misbehave?",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-05T13:18:52+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/europe-pushes-for-ukraine-peace-talks-as-russia-fuels-new-controversy": {
+   "title": "Europe pushes for Ukraine peace talks as Russia fuels new controversy",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-05T12:58:22+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/france/20261205-french-protesters-rally-against-banquets-accused-of-fostering-far-right-ideas": {
+   "title": "French protesters rally against banquets accused of fostering far-right ideas",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-05T12:49:21+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/video/20261205-our-reporters-look-back-at-the-arab-springs-%E2%80%93-france-24-s-20th-anniversary": {
+   "title": "Our reporters look back at the Arab springs – FRANCE 24's 20th anniversary",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-05T12:25:02+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/europe/20261205-mi6-chief-warns-of-ai-s-catastropics-risks-urges-collective-action-over-peril": {
+   "title": "MI6 chief warns of AI's 'catastropics risks', urges collective action over 'peril'",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-05T12:17:20+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/trump-picks-waltz-as-press-secretary-despite-signal-chat-scandal": {
+   "title": "Trump picks Waltz as press secretary despite Signal chat scandal",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-05T11:59:54+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/us-army-set-for-first-execution-since-1961-over-2009-fort-hood-killings": {
+   "title": "US army set for first execution since 1961 over 2009 Fort Hood killings",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-05T11:57:45+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/donald-trump-s-former-security-advisor-john-bolton-sentenced-to-six-months-in-prison": {
+   "title": "Donald Trump's former security advisor John Bolton sentenced to six months in prison",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-05T11:56:56+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic": {
+   "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+   "source": "NPR World",
+   "domain": "npr.org",
+   "date": "2026-12-05T12:00:00+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage": {
+   "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+   "source": "NPR World",
+   "domain": "npr.org",
+   "date": "2026-12-05T10:43:08+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/news/world/pakistan-balochistan-mine-attack-barrick-9.7449456?cmp=rss": {
+   "title": "Militants kill 8 in attack at Canadian company Barrick's Pakistan gold mine: officials",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-05T14:01:18+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/news/world/fort-hood-shooter-execution-9.7449612?cmp=rss": {
+   "title": "U.S. army prepares to execute Fort Hood shooter by firing squad",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-05T18:33:26+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/news/world/canada-us-relations-trade-tariffs-trump-state-governments-9.7449371?cmp=rss": {
+   "title": "Canada woos state politicians with Disneyland diplomacy",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-05T09:00:00+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/news/politics/carney-charlemagne-prize-europe-eu-canada-unity-9.7449508?cmp=rss": {
+   "title": "Carney to be awarded prestigious European prize for advancing continental unity",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-05T15:30:43+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 2
+  },
+  "https://www.cbc.ca/player/play/9.7449498?cmp=rss": {
+   "title": "U.S. fighter pilot rescued after F-16 goes down over Strait of Hormuz",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-05T14:34:52+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/news/world/cuba-us-relations-flyovers-9.7448240?cmp=rss": {
+   "title": "Canadian at helm of small plane that flew over Havana, then to Florida",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-04T17:00:54+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/news/world/mangione-sentence-unitedhealthcare-9.7449441?cmp=rss": {
+   "title": "Luigi Mangione asks U.S. judge for no more than 25-year sentence for UnitedHealthcare CEO killing",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-05T13:52:06+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/news/world/mike-waltz-press-secretary-9.7449386?cmp=rss": {
+   "title": "Trump picks UN Ambassador Mike Waltz as press secretary",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-05T12:53:45+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/news/world/chinese-traffic-tunnel-fire-9.7449414?cmp=rss": {
+   "title": "Fire from truck tires in Chinese traffic tunnel kills 26",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-05T13:14:06+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/news/world/supreme-court-fort-hood-shooter-execution-9.7448663?cmp=rss": {
+   "title": "Fort Hood shooter makes last-ditch attempt to block execution after Supreme Court denial",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-04T20:00:52+00:00",
+   "seen": "2026-12-05T19:29:32.311448+00:00",
+   "n_claims": 0
   }
  },
  "claims": [
@@ -34681,6 +35561,58 @@
    "source": "France 24",
    "title": "Romania's 20 years in the EU: An unfinished European journey (part 2)",
    "date": "2026-12-04T14:57:46+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "G20",
+   "country": "USA",
+   "action": "applied",
+   "hedged": false,
+   "sentence": "US president says he invited as many as 15 world leaders from ‘very important countries’\nGet our daily political email, free app or daily news podcast\nAnthony Albanese will visit Mar-a-Lago this month for the first time after Donald Trump relocated the upcoming G20 summit dinner to his Palm Beach resort.",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb",
+   "domain": "theguardian.com",
+   "source": "The Guardian World",
+   "title": "Anthony Albanese to visit Mar-a-Lago for first time as Donald Trump relocates G20 dinner",
+   "date": "2026-12-05T04:23:36+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "G20",
+   "country": "ZAF",
+   "action": "applied",
+   "hedged": false,
+   "sentence": "Trump has said that South Africa will not be invited to G20 events in the US when it presides over the forum, a measure the African nation described as “punitive”.",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb",
+   "domain": "theguardian.com",
+   "source": "The Guardian World",
+   "title": "Anthony Albanese to visit Mar-a-Lago for first time as Donald Trump relocates G20 dinner",
+   "date": "2026-12-05T04:23:36+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "EU",
+   "country": "CAN",
+   "action": "applied",
+   "hedged": false,
+   "sentence": "Carney says, unequivocally, Canada seeking to become the EU's 1st associate member\nThe prime minister also said he, European Commission President Ursula von der Leyen and European Council President António Costa will convene the EU's College of Commissioners and Canada's federal cabinet in March.",
+   "url": "https://www.cbc.ca/news/politics/carney-charlemagne-prize-europe-eu-canada-unity-9.7449508?cmp=rss",
+   "domain": "cbc.ca",
+   "source": "CBC World",
+   "title": "Carney to be awarded prestigious European prize for advancing continental unity",
+   "date": "2026-12-05T15:30:43+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "EU",
+   "country": "CAN",
+   "action": "applied",
+   "hedged": false,
+   "sentence": "Carney says, unequivocally, Canada seeking to become the EU's 1st associate member\nThe prime minister also said he, European Commission President Ursula von der Leyen and European Council President António Costa will convene the EU's College of Commissioners and Canada's federal cabinet in March.",
+   "url": "https://www.cbc.ca/news/politics/carney-charlemagne-prize-europe-eu-canada-unity-9.7449508?cmp=rss",
+   "domain": "cbc.ca",
+   "source": "CBC World",
+   "title": "Carney to be awarded prestigious European prize for advancing continental unity",
+   "date": "2026-12-05T15:30:43+00:00"
   }
  ]
 }
