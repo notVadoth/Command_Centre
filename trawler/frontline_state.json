@@ -112,24 +112,6 @@
    "seen": "2026-11-07T16:59:52.605028+00:00"
   },
   {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Zaporizhzhia",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "Meduza",
-   "host": "meduza.io",
-   "partisan": false,
-   "title": "Russia has declared hundreds of hotels in occupied Ukraine ‘ownerless.’ Dozens have been taken over — but one Ukrainian hotelier is fighting back.",
-   "sentence": "Russian authorities have declared more than 7,000 private and commercial properties in the occupied Zaporizhzhia region “ownerless,” including 521 hotels and resort complexes, Reuters found.",
-   "url": "https://meduza.io/en/feature/2026/11/06/russia-has-declared-hundreds-of-hotels-in-occupied-ukraine-ownerless-dozens-have-been-taken-over-but-one-ukrainian-hotelier-is-fighting-back",
-   "date": "2026-11-06T16:50:03+00:00",
-   "seen": "2026-11-07T16:59:52.605028+00:00"
-  },
-  {
    "war": "yemen",
    "sides": [
     "Houthis",
@@ -203,24 +185,6 @@
    "seen": "2026-11-07T16:59:52.605028+00:00"
   },
   {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Africanews",
-   "host": "africanews.com",
-   "partisan": false,
-   "title": "West Bank: Palestinians harvest olives under Israeli military restrictions",
-   "sentence": "Palestinian farmers in the occupied West Bank have been allowed limited access to their olive groves under Israeli military restrictions.",
-   "url": "http://www.africanews.com/2026/11/05/west-bank-palestinians-harvest-olives-under-israeli-military-restrictions/",
-   "date": "2026-11-05T22:43:03+00:00",
-   "seen": "2026-11-07T16:59:52.605028+00:00"
-  },
-  {
    "war": "russia-ukraine",
    "sides": [
     "Russia",
@@ -263,25 +227,6 @@
     "Russia",
     "Ukraine"
    ],
-   "place": "Mala Tokmachka",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "UA.NEWS",
-   "host": "ua.news",
-   "partisan": false,
-   "title": "Ukrainian troops are holding Malaya Tokmachka in the Zaporizhzhia region",
-   "sentence": "The village of Mala Tokmachka in Zaporizhzhia Oblast remains under the control of the Ukrainian Defense Forces, despite regular claims by the Russian command that it has been captured.",
-   "url": "https://ua.news/en/war-vs-rf/ukrayinski-viiskovi-utrimuiut-malu-tokmachku-na-zaporizhzhi",
-   "date": "2026-11-06T10:45:00+00:00",
-   "seen": "2026-11-07T16:59:52.605028+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
    "place": "Donetsk",
    "iso": "UKR",
    "province": "Donetsk Oblast",
@@ -293,61 +238,6 @@
    "sentence": "Ukrainian forces have foiled Moscow’s offensive in the Donetsk region.",
    "url": "https://www.msn.com/en-us/news/other/ten-months-of-war-to-gain-46-square-miles-how-russia-is-failing-on-the-battlefield/ar-AA2gVrLq",
    "date": "2026-11-06T20:00:00+00:00",
-   "seen": "2026-11-07T16:59:52.605028+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Marib",
-   "iso": "YEM",
-   "province": "Ma'rib Governorate",
-   "province_id": "18629408B1777518619063",
-   "outlet": "yemenmonitor",
-   "host": "yemenmonitor.com",
-   "partisan": false,
-   "title": "Yemeni Army: Ongoing Clashes in Marib and Battles Extending to Al-Jawf",
-   "sentence": "The Yemeni Armed Forces announced today that clashes with the Houthi group are continuing on the northern front in Marib governorate for the second consecutive day, with fighting extending to fronts ...",
-   "url": "https://www.yemenmonitor.com/en/Details/ArtMID/908/ArticleID/187058",
-   "date": "2026-11-06T16:00:00+00:00",
-   "seen": "2026-11-07T16:59:52.605028+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis",
-    "Government"
-   ],
-   "place": "Taiz",
-   "iso": "YEM",
-   "province": "Ta'izz Governorate",
-   "province_id": "18629408B66245584752084",
-   "outlet": "Anadolu Agency",
-   "host": "aa.com.tr",
-   "partisan": false,
-   "title": "Yemeni army claims it recaptured areas in Taiz as Houthi missiles kill, wound dozens",
-   "sentence": "Yemeni army claims it recaptured areas in Taiz as Houthi missiles kill, wound dozens.",
-   "url": "https://www.aa.com.tr/en/middle-east/yemeni-army-claims-it-recaptured-areas-in-taiz-as-houthi-missiles-kill-wound-dozens/4114563",
-   "date": "2026-11-06T11:04:00+00:00",
-   "seen": "2026-11-07T16:59:52.605028+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Government"
-   ],
-   "place": "Taiz",
-   "iso": "YEM",
-   "province": "Ta'izz Governorate",
-   "province_id": "18629408B66245584752084",
-   "outlet": "operativmm",
-   "host": "operativmm.az",
-   "partisan": false,
-   "title": "Yemeni army says it recaptured areas in Taiz as missile attack kills civilians",
-   "sentence": "Yemeni army says it recaptured areas in Taiz as missile attack kills civilians.",
-   "url": "https://operativmm.az/en/post/yemeni-army-says-it-recaptured-areas-in-taiz-as-missile-attack-kills-civilians/85947",
-   "date": "2026-11-06T12:10:00+00:00",
    "seen": "2026-11-07T16:59:52.605028+00:00"
   },
   {
@@ -367,24 +257,6 @@
    "sentence": "Yemen's government and Houthi rebels trade blame over a deadly attack on al-Hadara market in Taiz as fighting intensifies and government forces launch an offensive ...",
    "url": "https://www.outlookindia.com/international/yemen-taiz-market-strikes-houthis-government-forces-blame-saudi-arabia",
    "date": "2026-11-07T05:45:00+00:00",
-   "seen": "2026-11-07T16:59:52.605028+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Taiz",
-   "iso": "YEM",
-   "province": "Ta'izz Governorate",
-   "province_id": "18629408B66245584752084",
-   "outlet": "Al Jazeera",
-   "host": "aljazeera.com",
-   "partisan": false,
-   "title": "Yemeni gov’t forces, Houthis trade blame for deadly strikes on Taiz market",
-   "sentence": "The attack on al-Hadara market in Taiz governorate's al-Waziiya district killed at least 30 people, Houthi rebels say.",
-   "url": "https://www.aljazeera.com/news/2026/11/6/yemeni-govt-forces-houthis-trade-blame-for-deadly-strikes-on-taiz-market",
-   "date": "2026-11-06T10:09:00+00:00",
    "seen": "2026-11-07T16:59:52.605028+00:00"
   },
   {
@@ -10146,6 +10018,204 @@
    "url": "https://www.thehindu.com/news/international/houthis-threaten-to-target-skyscraper-aramco-headquarters-in-riyadh/article71781769.ece",
    "date": "2026-12-05T16:36:24+00:00",
    "seen": "2026-12-05T19:30:31.015218+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Oleshky",
+   "iso": "UKR",
+   "province": "Kherson Oblast",
+   "province_id": "14850775B65901307765467",
+   "outlet": "Kyiv Independent",
+   "host": "kyivindependent.com",
+   "partisan": false,
+   "title": "Kyiv evacuates 29 Ukrainians from Russian-occupied territory, ombudsman says",
+   "sentence": "Several of those who made it back to Ukrainian-controlled territory in the latest evacuation traveled from occupied Oleshky.",
+   "url": "https://kyivindependent.com/kyiv-evacuates-29-ukrainians-from-russian-occupied-territory-ombudsman-says/",
+   "date": "2026-12-06T02:40:43+00:00",
+   "seen": "2026-12-06T19:30:09.101013+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Poltava Oblast",
+   "iso": "UKR",
+   "province": "Poltava Oblast",
+   "province_id": "14850775B18105645488844",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Russia attacks energy infrastructure and former business in Poltava Oblast",
+   "sentence": "Russia attacks energy infrastructure and former business in Poltava Oblast.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/06/8066307/",
+   "date": "2026-12-06T14:18:00+00:00",
+   "seen": "2026-12-06T19:30:09.101013+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Zaporizhzhia",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Russians continue attacks on Zaporizhzhia: fuel tanker catches fire, people injured – photo",
+   "sentence": "Russians continue attacks on Zaporizhzhia: fuel tanker catches fire, people injured",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/06/8066295/",
+   "date": "2026-12-06T14:17:00+00:00",
+   "seen": "2026-12-06T19:30:09.101013+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Yemeni",
+   "iso": "YEM",
+   "province": "Hadhramaut",
+   "province_id": "18629408B49078263925584",
+   "outlet": "TASS",
+   "host": "tass.com",
+   "partisan": false,
+   "title": "Riyadh’s landmark Al Faisaliah Tower struck by drone — agency",
+   "sentence": "Reuters noted that on December 5, the Houthis from the Yemeni rebel movement Ansar Allah announced their intention to attack the tower",
+   "url": "https://tass.com/emergencies/2230439",
+   "date": "2026-12-06T17:06:56+00:00",
+   "seen": "2026-12-06T19:30:09.101013+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Palestine",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Dawn",
+   "host": "dawn.com",
+   "partisan": false,
+   "title": "Broken record: A monstrous plan, protection of minorities and meeting Truman",
+   "sentence": "The subsequent Nakba carried out by the Zionists, and today’s genocide in occupied Palestine by Israel, have proven that this was a prescient description.",
+   "url": "https://www.dawn.com/news/2049245/broken-record-a-monstrous-plan-protection-of-minorities-and-meeting-truman",
+   "date": "2026-12-06T05:00:01+00:00",
+   "seen": "2026-12-06T19:30:09.101013+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Donetsk",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "Le Monde",
+   "host": "lemonde.fr",
+   "partisan": false,
+   "title": "Ukraine's intelligence agents rescue soldiers on the front: 'We almost always know where Russian bombs will fall'",
+   "sentence": "Two combat intelligence officers in the Donetsk region explain how they exploit Russian operational security gaps to gather vital information.",
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/06/ukraine-s-intelligence-agents-rescue-soldiers-on-the-front-we-almost-always-know-where-russian-bombs-will-fall_6796297_4.html",
+   "date": "2026-12-06T03:00:00+00:00",
+   "seen": "2026-12-06T19:30:09.101013+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Kharkov",
+   "iso": "UKR",
+   "province": "Kharkiv Oblast",
+   "province_id": "14850775B15913324833724",
+   "outlet": "Voennoe Delo",
+   "host": "voennoedelo.com",
+   "partisan": false,
+   "title": "Russian Forces Report Advances in Kharkov and Zaporozhye: December 6 Frontline Update",
+   "sentence": "Russian Forces Report Advances in Kharkov and Zaporozhye: December 6 Frontline Update.",
+   "url": "https://voennoedelo.com/en/posts/id23117-russia-ukraine-frontline-update-december-6-developments",
+   "date": "2026-12-06T02:01:00+00:00",
+   "seen": "2026-12-06T19:30:09.101013+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Hamas"
+   ],
+   "place": "Gaza",
+   "iso": "PSE",
+   "province": "Gaza",
+   "province_id": "83478781B7121896376882",
+   "outlet": "The New Arab",
+   "host": "newarab.com",
+   "partisan": false,
+   "title": "Houthis attack landmark Riyadh tower; Hamas commander killed in Gaza",
+   "sentence": "Houthis attack landmark Riyadh tower; Hamas commander killed in Gaza.",
+   "url": "https://www.newarab.com/news/landmark-riyadh-tower-attacked-hamas-commander-killed-gaza",
+   "date": "2026-12-06T10:28:00+00:00",
+   "seen": "2026-12-06T19:30:09.101013+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Hamas"
+   ],
+   "place": "Gaza",
+   "iso": "PSE",
+   "province": "Gaza",
+   "province_id": "83478781B7121896376882",
+   "outlet": "The New Arab",
+   "host": "newarab.com",
+   "partisan": false,
+   "title": "Riyadh tower attacked; Hamas commander killed in Gaza",
+   "sentence": "Riyadh tower attacked; Hamas commander killed in Gaza.",
+   "url": "https://www.newarab.com/news/houthis-attack-riyadh-tower-hamas-commander-killed-gaza",
+   "date": "2026-12-06T09:57:00+00:00",
+   "seen": "2026-12-06T19:30:09.101013+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Gaza Strip",
+   "iso": "PSE",
+   "province": "Gaza",
+   "province_id": "83478781B7121896376882",
+   "outlet": "VINnews",
+   "host": "vinnews.com",
+   "partisan": false,
+   "title": "IDF Releases GoPro Footage Showing Terrorists Used Gaza Aid Warehouse As Combat Base",
+   "sentence": "The Israel Defense Forces on Friday released GoPro footage recovered from eastern Rafah that it says shows armed terrorists using a humanitarian aid warehouse in the Gaza Strip as a base for attacks ...",
+   "url": "https://vinnews.com/2026/12/06/idf-releases-gopro-footage-showing-terrorists-used-gaza-aid-warehouse-as-combat-base/",
+   "date": "2026-12-06T04:22:00+00:00",
+   "seen": "2026-12-06T19:30:09.101013+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Anadolu Agency",
+   "host": "aa.com.tr",
+   "partisan": false,
+   "title": "Israeli forces injure 9 Palestinians, arrest 2 brothers in occupied West Bank raids",
+   "sentence": "Israeli forces injure 9 Palestinians, arrest 2 brothers in occupied West Bank raids.",
+   "url": "https://www.aa.com.tr/en/middle-east/israeli-forces-injure-9-palestinians-arrest-2-brothers-in-occupied-west-bank-raids/4149247",
+   "date": "2026-12-05T19:51:00+00:00",
+   "seen": "2026-12-06T19:30:09.101013+00:00"
   }
  ],
  "truce": [
@@ -10378,6 +10448,36 @@
    "sentence": "can take effect only after a ceasefire, citing mutual defence concerns while backing early EU groundwork.",
    "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066111/",
    "date": "2026-12-04T17:00:00+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "dzrh",
+   "partisan": false,
+   "title": "Hospital hit during heavy fighting in southern Somali city of Baidoa",
+   "sentence": "A hospital was hit by crossfire during renewed fighting in Somalia's southern city of Baidoa on Sunday, M&#233;decins Sans Fronti&#232;res said, adding that one person had been killed.",
+   "url": "https://www.dzrh.com.ph/post/hospital-hit-during-heavy-fighting-in-southern-somali-city-of-baidoa",
+   "date": "2026-12-06T10:09:00+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "Yahoo",
+   "partisan": false,
+   "title": "Renewed clashes in south-western Somalia kill 16, injure dozens",
+   "sentence": "At least 16 people have been killed in renewed fighting linked to a political power struggle in south-western Somalia, with eight of those killed being civilians, hospital worker Abdiaziz Abdirahman ...",
+   "url": "https://www.yahoo.com/news/world/articles/renewed-clashes-south-western-somalia-130321681.html",
+   "date": "2026-12-06T05:03:00+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "Minute Mirror",
+   "partisan": false,
+   "title": "Hospital damaged in renewed fighting in Somalia’s Baidoa",
+   "sentence": "Hospital damaged in renewed fighting in Somalia’s Baidoa.",
+   "url": "https://minutemirror.com.pk/hospital-damaged-in-renewed-fighting-in-somalias-baidoa-670311/",
+   "date": "2026-12-06T08:00:00+00:00"
   }
  ],
  "withdrawals": [],

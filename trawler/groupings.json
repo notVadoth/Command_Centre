@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T19:29:32.311448+00:00",
+ "generated": "2026-12-06T19:29:30.382860+00:00",
  "extractor": "rules",
  "verification": {
   "wikidata": true,
@@ -12,7 +12,7 @@
    "conflict": "Wikidata contradicts the claim — review"
   }
  },
- "articles_in_store": 3938,
+ "articles_in_store": 4046,
  "blocs": {
   "EU": {
    "name": "European Union",
@@ -681,6 +681,16 @@
        "url": "https://www.cbc.ca/news/world/russia-ukraine-missile-attack-day-1742-9.7442876?cmp=rss",
        "date": "2026-12-01T11:33:53+00:00",
        "sentence": "Zelenskyy criticizes Trump for cozying up to Putin as EU kicks Ukraine funding down the road\nRussia uses border crossings to get people to commit sabotage — and Canadians are not immune, experts warn\nRoads near the bridges were clogged with traffic, and some residents headed underground to the city’s metro stations to seek shelter.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "BBC World",
+       "domain": "bbc.co.uk",
+       "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+       "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+       "date": "2026-12-06T17:18:09+00:00",
+       "sentence": "She has maintained her support for Ukraine, sought a close relationship with Trump - although that has had its ups and downs - and worked to give Italy a stronger voice on migration, the EU budget and its future, while always retaining an element of Euroscepticism and a strong nationalist identity.",
        "hedged": false,
        "syndicated_copy": false
       }
@@ -3010,6 +3020,16 @@
        "sentence": "When asked about the UAE’s withdrawal, US Secretary of State Marco Rubio told reporters that what mattered was for countries with leverage over the two sides to use it to try to end the conflict, whether unilaterally or through the Quad.",
        "hedged": true,
        "syndicated_copy": false
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "British businessman released after 18 years’ imprisonment in Dubai",
+       "url": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
+       "date": "2026-12-06T08:26:16+00:00",
+       "sentence": "The UAE last week made a surprise decision to withdraw from the Quad, a diplomatic group it had been part of with Saudi Arabia, Egypt and the US and which was dedicated to ending the Sudanese civil war.",
+       "hedged": false,
+       "syndicated_copy": false
       }
      ]
     },
@@ -4387,6 +4407,16 @@
      "url": "https://www.cbc.ca/news/world/russia-ukraine-missile-attack-day-1742-9.7442876?cmp=rss",
      "date": "2026-12-01T11:33:53+00:00",
      "sentence": "Zelenskyy criticizes Trump for cozying up to Putin as EU kicks Ukraine funding down the road\nRussia uses border crossings to get people to commit sabotage — and Canadians are not immune, experts warn\nRoads near the bridges were clogged with traffic, and some residents headed underground to the city’s metro stations to seek shelter.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "BBC World",
+     "domain": "bbc.co.uk",
+     "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+     "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-06T17:18:09+00:00",
+     "sentence": "She has maintained her support for Ukraine, sought a close relationship with Trump - although that has had its ups and downs - and worked to give Italy a stronger voice on migration, the EU budget and its future, while always retaining an element of Euroscepticism and a strong nationalist identity.",
      "hedged": false,
      "syndicated_copy": false
     }
@@ -6008,6 +6038,16 @@
      "date": "2026-12-03T11:26:56+00:00",
      "sentence": "When asked about the UAE’s withdrawal, US Secretary of State Marco Rubio told reporters that what mattered was for countries with leverage over the two sides to use it to try to end the conflict, whether unilaterally or through the Quad.",
      "hedged": true,
+     "syndicated_copy": false
+    },
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "British businessman released after 18 years’ imprisonment in Dubai",
+     "url": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
+     "date": "2026-12-06T08:26:16+00:00",
+     "sentence": "The UAE last week made a surprise decision to withdraw from the Quad, a diplomatic group it had been part of with Saudi Arabia, Egypt and the US and which was dedicated to ending the Sudanese civil war.",
+     "hedged": false,
      "syndicated_copy": false
     }
    ]
