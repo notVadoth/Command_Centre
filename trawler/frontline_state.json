@@ -1,283 +1,6 @@
 {
  "reports": [
   {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Kremenchuk",
-   "iso": "UKR",
-   "province": "Poltava Oblast",
-   "province_id": "14850775B18105645488844",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Russian forces attack businesses in Kremenchuk",
-   "sentence": "Russian forces attack businesses in Kremenchuk.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/07/8061721/",
-   "date": "2026-11-07T12:50:00+00:00",
-   "seen": "2026-11-07T16:59:52.605028+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Vinnytsia Oblast",
-   "iso": "UKR",
-   "province": "Vinnytsia Oblast",
-   "province_id": "14850775B93300237551625",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Russia attacks energy infrastructure in Vinnytsia Oblast, one person in critical condition",
-   "sentence": "Russia attacks energy infrastructure in Vinnytsia Oblast, one person in critical condition.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/07/8061702/",
-   "date": "2026-11-07T09:59:00+00:00",
-   "seen": "2026-11-07T16:59:52.605028+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Solomianskyi",
-   "iso": "UKR",
-   "province": "Kyiv",
-   "province_id": "14850775B22712718081002",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Six people injured in Russian attack on Kyiv, including teenager – photos",
-   "sentence": "Five people, including a teenager, have been injured in an overnight Russian attack on the Solomianskyi district of Kyiv.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/07/8061667/",
-   "date": "2026-11-07T08:45:00+00:00",
-   "seen": "2026-11-07T16:59:52.605028+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Kiev",
-   "iso": "UKR",
-   "province": "Kyiv",
-   "province_id": "14850775B22712718081002",
-   "outlet": "TASS",
-   "host": "tass.com",
-   "partisan": true,
-   "title": "Russian forces hit rocket fuel components manufacturing facility in Kiev Region",
-   "sentence": "The Russian army launched a massive strike using precision-guided ground-based weapons and attack drones against military-industrial complex, energy and transport infrastructure facilities in the city of Kiev and Kiev Region",
-   "url": "https://tass.com/defense/2214207",
-   "date": "2026-11-07T08:40:08+00:00",
-   "seen": "2026-11-07T16:59:52.605028+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "White House",
-   "iso": "RUS",
-   "province": "Moscow",
-   "province_id": "28173009B19676032168465",
-   "outlet": "Meduza",
-   "host": "meduza.io",
-   "partisan": false,
-   "title": "Melania Trump receives Ukraine’s Order of Princess Olha at White House meeting on Oleshky evacuation",
-   "sentence": "first lady Melania Trump met with Russian and Ukrainian representatives at the White House following a humanitarian mission in the occupied town of Oleshky.",
-   "url": "https://meduza.io/en/feature/2026/11/07/melania-trump-receives-ukraine-s-order-of-princess-olha-at-white-house-meeting-on-oleshky-evacuation",
-   "date": "2026-11-06T21:07:45+00:00",
-   "seen": "2026-11-07T16:59:52.605028+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Oleshky",
-   "iso": "UKR",
-   "province": "Kherson Oblast",
-   "province_id": "14850775B65901307765467",
-   "outlet": "Meduza",
-   "host": "meduza.io",
-   "partisan": false,
-   "title": "Melania Trump receives Ukraine’s Order of Princess Olha at White House meeting on Oleshky evacuation",
-   "sentence": "first lady Melania Trump met with Russian and Ukrainian representatives at the White House following a humanitarian mission in the occupied town of Oleshky.",
-   "url": "https://meduza.io/en/feature/2026/11/07/melania-trump-receives-ukraine-s-order-of-princess-olha-at-white-house-meeting-on-oleshky-evacuation",
-   "date": "2026-11-06T21:07:45+00:00",
-   "seen": "2026-11-07T16:59:52.605028+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis",
-    "Government"
-   ],
-   "place": "Taiz",
-   "iso": "YEM",
-   "province": "Ta'izz Governorate",
-   "province_id": "18629408B66245584752084",
-   "outlet": "Middle East Eye",
-   "host": "middleeasteye.net",
-   "partisan": false,
-   "title": "Yemeni government forces claim attack on Houthi positions in al-Misrakh, while Saudi attacks on Bani Hashih kill at least 15",
-   "sentence": "Yemeni government forces have claimed three air attacks on Houthi positions in the al-Misrakh district of the Taiz governorate.",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-claim-attack-houthi-positions-al-misrakh-while",
-   "date": "2026-11-07T11:33:04+00:00",
-   "seen": "2026-11-07T16:59:52.605028+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "Gaza",
-   "iso": "PSE",
-   "province": "Gaza",
-   "province_id": "83478781B7121896376882",
-   "outlet": "Middle East Eye",
-   "host": "middleeasteye.net",
-   "partisan": false,
-   "title": "US-Israeli former soldier on visit to Netherlands accused of Gaza war crimes",
-   "sentence": "The Hind Rajab Foundation (HRF) has filed a criminal complaint in the Netherlands against a former US-Israeli soldier accused of involvement in attacks on schools sheltering displaced Palestinians, mass detentions and the destruction of residential buildings in Gaza.",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-israeli-former-soldier-visit-netherlands-accused-gaza-war-crimes",
-   "date": "2026-11-07T07:43:42+00:00",
-   "seen": "2026-11-07T16:59:52.605028+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Middle East Eye",
-   "host": "middleeasteye.net",
-   "partisan": false,
-   "title": "Israeli forces raid West Bank areas of Salfit and Nablus, detain Palestinian man",
-   "sentence": "Israeli forces have carried out raids in several parts of the occupied West Bank and detained at least one person on Saturday, Wafa reported.",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-raid-west-bank-areas-salfit-and-nablus-detain-palestinian",
-   "date": "2026-11-07T07:06:09+00:00",
-   "seen": "2026-11-07T16:59:52.605028+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Anadolu Agency",
-   "host": "aa.com.tr",
-   "partisan": false,
-   "title": "Israeli army arrests 6 Palestinians in renewed raids across occupied West Bank",
-   "sentence": "Israeli army arrests 6 Palestinians in renewed raids across occupied West Bank.",
-   "url": "https://www.aa.com.tr/en/middle-east/israeli-army-arrests-6-palestinians-in-renewed-raids-across-occupied-west-bank/4114964",
-   "date": "2026-11-07T08:13:12+00:00",
-   "seen": "2026-11-07T16:59:52.605028+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Zaporizhzhia",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "Voennoe Delo",
-   "host": "voennoedelo.com",
-   "partisan": false,
-   "title": "Russia-Ukraine Frontline Update for November 7: Fighting in Zaporizhzhia, Lyman and Kharkiv",
-   "sentence": "Russia-Ukraine Frontline Update for November 7: Fighting in Zaporizhzhia, Lyman and Kharkiv.",
-   "url": "https://voennoedelo.com/en/posts/id21900-russia-ukraine-war-update-frontline-battles-on-november-7",
-   "date": "2026-11-07T01:55:00+00:00",
-   "seen": "2026-11-07T16:59:52.605028+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Kostiantynivka",
-   "iso": "UKR",
-   "province": "Donetsk Oblast",
-   "province_id": "14850775B15615817748403",
-   "outlet": "The New Voice of Ukraine on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "DeepState reports Russian gains in Donetsk Oblast",
-   "sentence": "4, DeepState reported that Russian forces had advanced in Kostiantynivka, Donetsk Oblast.",
-   "url": "https://www.msn.com/en-us/news/news/deepstate-reports-russian-gains-in-donetsk-oblast/ar-AA2gWGBY",
-   "date": "2026-11-07T02:23:00+00:00",
-   "seen": "2026-11-07T16:59:52.605028+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Donetsk",
-   "iso": "UKR",
-   "province": "Donetsk Oblast",
-   "province_id": "14850775B15615817748403",
-   "outlet": "The Wall Street Journal on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Ten months of war to gain 46 square miles: How Russia is failing on the battlefield",
-   "sentence": "Ukrainian forces have foiled Moscow’s offensive in the Donetsk region.",
-   "url": "https://www.msn.com/en-us/news/other/ten-months-of-war-to-gain-46-square-miles-how-russia-is-failing-on-the-battlefield/ar-AA2gVrLq",
-   "date": "2026-11-06T20:00:00+00:00",
-   "seen": "2026-11-07T16:59:52.605028+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis",
-    "Government"
-   ],
-   "place": "Taiz",
-   "iso": "YEM",
-   "province": "Ta'izz Governorate",
-   "province_id": "18629408B66245584752084",
-   "outlet": "Outlook India",
-   "host": "outlookindia.com",
-   "partisan": false,
-   "title": "Who Hit Al-Hadara Market? Yemen's Govt, Houthis Trade Blame Over Deadly Taiz Attack",
-   "sentence": "Yemen's government and Houthi rebels trade blame over a deadly attack on al-Hadara market in Taiz as fighting intensifies and government forces launch an offensive ...",
-   "url": "https://www.outlookindia.com/international/yemen-taiz-market-strikes-houthis-government-forces-blame-saudi-arabia",
-   "date": "2026-11-07T05:45:00+00:00",
-   "seen": "2026-11-07T16:59:52.605028+00:00"
-  },
-  {
-   "war": "myanmar",
-   "sides": [
-    "Resistance"
-   ],
-   "place": "Sittwe",
-   "iso": "MMR",
-   "province": "Rakhine",
-   "province_id": "20573499B29373908448635",
-   "outlet": "The Business Standard",
-   "host": "tbsnews.net",
-   "partisan": false,
-   "title": "Arakan Army faces second front on Bangladesh border as it advances towards Sittwe",
-   "sentence": "Arakan Army faces second front on Bangladesh border as it advances towards Sittwe.",
-   "url": "https://www.tbsnews.net/world/south-asia/arakan-army-faces-second-front-bangladesh-border-it-advances-towards-sittwe-1595131",
-   "date": "2026-11-06T23:30:00+00:00",
-   "seen": "2026-11-07T16:59:52.605028+00:00"
-  },
-  {
    "war": "yemen",
    "sides": [
     "Houthis",
@@ -443,78 +166,6 @@
    "seen": "2026-11-08T17:15:04.768585+00:00"
   },
   {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Taiz",
-   "iso": "YEM",
-   "province": "Ta'izz Governorate",
-   "province_id": "18629408B66245584752084",
-   "outlet": "Asharq Al-Awsat",
-   "host": "english.aawsat.com",
-   "partisan": false,
-   "title": "Fighting in Yemen’s Al-Jawf and Marib Intensifies",
-   "sentence": "Fighting in Yemen intensified over the past few hours amid widespread clashes between government armed forces and the Houthi movement across the governorates of Taiz, Marib, Al-Jawf, and Lahj.",
-   "url": "https://english.aawsat.com/arab-world/5338802-fighting-yemen%E2%80%99s-al-jawf-and-marib-intensifies",
-   "date": "2026-11-07T21:52:00+00:00",
-   "seen": "2026-11-08T17:15:04.768585+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Sanaa",
-   "iso": "YEM",
-   "province": "Sanʿaʾ Governorate",
-   "province_id": "18629408B64822604790923",
-   "outlet": "Yahoo",
-   "host": "yahoo.com",
-   "partisan": false,
-   "title": "Saudi Aramco building in Riyadh damaged in ‘attempted’ attack",
-   "sentence": "The interceptions come as the Houthis report 33 people killed in a coalition air attack on a village near Sanaa.",
-   "url": "https://www.yahoo.com/news/world/articles/saudi-arabia-intercepts-houthi-missiles-074007505.html",
-   "date": "2026-11-07T23:40:00+00:00",
-   "seen": "2026-11-08T17:15:04.768585+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Sanaa",
-   "iso": "YEM",
-   "province": "Sanʿaʾ Governorate",
-   "province_id": "18629408B64822604790923",
-   "outlet": "UA.NEWS",
-   "host": "ua.news",
-   "partisan": false,
-   "title": "Yemen reports 27 dead after strikes in Sanaa province — Al Jazeera",
-   "sentence": "Houthis said strikes north of Sanaa killed at least 27 people and injured about 30, while fighting continued in Marib and Al-Jawf.",
-   "url": "https://ua.news/en/dovkolo-svitu/u-emeni-zaiavili-pro-27-zagiblikh-unaslidok-udariv-u-provintsiyi-sana-al-jazeera",
-   "date": "2026-11-07T13:35:00+00:00",
-   "seen": "2026-11-08T17:15:04.768585+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Marib",
-   "iso": "YEM",
-   "province": "Ma'rib Governorate",
-   "province_id": "18629408B1777518619063",
-   "outlet": "UA.NEWS",
-   "host": "ua.news",
-   "partisan": false,
-   "title": "Yemen reports 27 dead after strikes in Sanaa province — Al Jazeera",
-   "sentence": "Houthis said strikes north of Sanaa killed at least 27 people and injured about 30, while fighting continued in Marib and Al-Jawf.",
-   "url": "https://ua.news/en/dovkolo-svitu/u-emeni-zaiavili-pro-27-zagiblikh-unaslidok-udariv-u-provintsiyi-sana-al-jazeera",
-   "date": "2026-11-07T13:35:00+00:00",
-   "seen": "2026-11-08T17:15:04.768585+00:00"
-  },
-  {
    "war": "sudan",
    "sides": [
     "RSF"
@@ -570,25 +221,6 @@
    "seen": "2026-11-08T17:15:04.768585+00:00"
   },
   {
-   "war": "sudan",
-   "sides": [
-    "SAF",
-    "RSF"
-   ],
-   "place": "Iyal Bakhit",
-   "iso": "SDN",
-   "province": "West Kordofan",
-   "province_id": "86620642B26042209819562",
-   "outlet": "Sudan Tribune",
-   "host": "sudantribune.com",
-   "partisan": false,
-   "title": "Sudanese army captures strategic town in West Kordofan, downs drone",
-   "sentence": "The Sudanese army has captured the strategic town of Iyal Bakhit in West Kordofan and shot down a long-range RSF drone, advancing toward El Khuwei.",
-   "url": "https://sudantribune.com/article/320981",
-   "date": "2026-11-07T10:34:00+00:00",
-   "seen": "2026-11-08T17:15:04.768585+00:00"
-  },
-  {
    "war": "israel-gaza",
    "sides": [
     "Israel"
@@ -604,24 +236,6 @@
    "sentence": "Asharq Al Awsat Israel said on Sunday it had deported 14 Western activists who had gone to the occupied West Bank on solidarity missions with Palestinians facing violence from Israeli settlers.",
    "url": "https://www.msn.com/en-ae/news/other/israel-deports-14-activists-on-palestinian-solidarity-mission/ar-AA2h0qex",
    "date": "2026-11-08T04:05:47+00:00",
-   "seen": "2026-11-08T17:15:04.768585+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "The Express Tribune",
-   "host": "tribune.com.pk",
-   "partisan": false,
-   "title": "Israeli forces shoot Palestinian child, detain 2 in West Bank raids",
-   "sentence": "Israeli forces shot and wounded a Palestinian child and detained two men during raids in the occupied West Bank late Saturday, Palestinian media reported.",
-   "url": "https://tribune.com.pk/story/2639283/israeli-forces-shoot-palestinian-child-detain-2-in-west-bank-raids",
-   "date": "2026-11-08T00:40:00+00:00",
    "seen": "2026-11-08T17:15:04.768585+00:00"
   },
   {
@@ -10216,6 +9830,207 @@
    "url": "https://www.aa.com.tr/en/middle-east/israeli-forces-injure-9-palestinians-arrest-2-brothers-in-occupied-west-bank-raids/4149247",
    "date": "2026-12-05T19:51:00+00:00",
    "seen": "2026-12-06T19:30:09.101013+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Crimea",
+   "iso": "UKR",
+   "province": "Autonomous Republic of Crimea",
+   "province_id": "14850775B24260608407062",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Russian-installed authorities in Crimea say power cuts will continue throughout winter",
+   "sentence": "Power cuts will remain in place in Russian-occupied Crimea until the end of the heating season.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066503/",
+   "date": "2026-12-07T14:32:00+00:00",
+   "seen": "2026-12-08T00:47:11.569477+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Crimea",
+   "iso": "UKR",
+   "province": "Autonomous Republic of Crimea",
+   "province_id": "14850775B24260608407062",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "UK PM accuses Russia of creating \"Orwellian nightmare\" in Crimea",
+   "sentence": "UK Prime Minister Andy Burnham has told participants of the Fifth Parliamentary Summit of the Crimea Platform in London that events in Russian-occupied Crimea reveal the Kremlin's \"playbook\".",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066500/",
+   "date": "2026-12-07T14:20:00+00:00",
+   "seen": "2026-12-08T00:47:11.569477+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Zaporizhzhia",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "One killed and three injured in Russian attacks on Zaporizhzhia",
+   "sentence": "One killed and three injured in Russian attacks on Zaporizhzhia.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066493/",
+   "date": "2026-12-07T13:49:00+00:00",
+   "seen": "2026-12-08T00:47:11.569477+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "The Hindu",
+   "host": "thehindu.com",
+   "partisan": false,
+   "title": "Yemen’s Houthis say Saudi strikes kill eight after Riyadh skyscraper hit",
+   "sentence": "A dawn raid on a market in the capital Sanaa killed two restaurant workers, while attacks in Taiz and Dhaleh Provinces left another six dead, the Iran-backed Houthis’ says official media",
+   "url": "https://www.thehindu.com/news/international/yemens-houthis-say-saudi-strikes-kill-eight-after-riyadh-skyscraper-hit/article71788659.ece",
+   "date": "2026-12-07T17:53:13+00:00",
+   "seen": "2026-12-08T00:47:11.569477+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Donetsk",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "UA.NEWS",
+   "host": "ua.news",
+   "partisan": false,
+   "title": "In Ternopil, a man who fought against the Ukrainian Armed Forces was sentenced to 15 years in prison",
+   "sentence": "In Ternopil, a resident of the Donetsk region who voluntarily joined a Russian armed group and fought against Ukraine was sentenced to 15 years in prison.",
+   "url": "https://ua.news/en/ukraine/u-ternopoli-zasudili-do-15-rokiv-viaznitsi-cholovika-iakii-voiuvav-proti-zsu",
+   "date": "2026-12-07T05:19:00+00:00",
+   "seen": "2026-12-08T00:47:11.569477+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Donetsk",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "UNITED24 Media",
+   "host": "united24media.com",
+   "partisan": false,
+   "title": "Ukraine Reclaimed 17 Villages in Donetsk. What Lies Beneath Them Could Be Just as Important",
+   "sentence": "Ukraine recaptured the Shevchenkivske lithium deposit after Operation Whale, liberating 17 settlements and 800 square km in the Donetsk region.",
+   "url": "https://united24media.com/war-in-ukraine/ukraine-reclaimed-17-villages-in-donetsk-what-lies-beneath-them-could-be-just-as-important-25012",
+   "date": "2026-12-07T08:11:00+00:00",
+   "seen": "2026-12-08T00:47:11.569477+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis",
+    "Government"
+   ],
+   "place": "Marib",
+   "iso": "YEM",
+   "province": "Ma'rib Governorate",
+   "province_id": "18629408B1777518619063",
+   "outlet": "yemenmonitor",
+   "host": "yemenmonitor.com",
+   "partisan": false,
+   "title": "Airstrikes and Artillery Target Houthi Positions in Five Yemeni Governorates",
+   "sentence": "Several frontlines in Yemen have witnessed a military escalation between government forces and the Houthi group since the early hours of Monday, with fighting concentrated in the governorates of Marib ...",
+   "url": "https://www.yemenmonitor.com/en/Details/ArtMID/908/ArticleID/190171",
+   "date": "2026-12-07T11:45:00+00:00",
+   "seen": "2026-12-08T00:47:11.569477+00:00"
+  },
+  {
+   "war": "sudan",
+   "sides": [
+    "RSF"
+   ],
+   "place": "Blue Nile",
+   "iso": "SDN",
+   "province": "Blue Nile",
+   "province_id": "86620642B86272532082738",
+   "outlet": "The National on MSN",
+   "host": "msn.com",
+   "partisan": false,
+   "title": "Sudan's military moves troops into Blue Nile region to counter RSF offensive",
+   "sentence": "Sudan's military moves troops into Blue Nile region to counter RSF offensive.",
+   "url": "https://www.msn.com/en-ae/news/world/sudans-military-moves-troops-into-blue-nile-region-to-counter-rsf-offensive/ar-AA2j20Z4",
+   "date": "2026-12-07T05:31:10+00:00",
+   "seen": "2026-12-08T00:47:11.569477+00:00"
+  },
+  {
+   "war": "sudan",
+   "sides": [
+    "RSF"
+   ],
+   "place": "Sudan",
+   "iso": "SDN",
+   "province": "North Kordofan",
+   "province_id": "86620642B75144405979625",
+   "outlet": "Maktoob",
+   "host": "maktoobmedia.com",
+   "partisan": false,
+   "title": "HRW: UAE trained, instructed Colombian and RSF militiamen fighting in Sudan",
+   "sentence": "HRW: UAE trained, instructed Colombian and RSF militiamen fighting in Sudan.",
+   "url": "https://maktoobmedia.com/post?id=117111&slug=hrw-uae-trained-instructed-colombian-and-rsf-militiamen-fighting-in-sudan",
+   "date": "2026-12-07T02:45:00+00:00",
+   "seen": "2026-12-08T00:47:11.569477+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel",
+    "Hamas"
+   ],
+   "place": "Gaza Strip",
+   "iso": "PSE",
+   "province": "Gaza",
+   "province_id": "83478781B7121896376882",
+   "outlet": "VINnews",
+   "host": "vinnews.com",
+   "partisan": false,
+   "title": "IDF Releases GoPro Footage Showing Hamas Terrorists Using Gaza Aid Warehouse As Combat Base",
+   "sentence": "The IDF has released footage from a GoPro camera recovered in eastern Rafah, showing armed Hamas terrorists using a humanitarian aid warehouse in the Gaza Strip as a base for attacks against Israeli ...",
+   "url": "https://vinnews.com/2026/12/07/idf-releases-gopro-footage-showing-hamas-terrorists-using-gaza-aid-warehouse-as-combat-base/",
+   "date": "2026-12-07T00:30:00+00:00",
+   "seen": "2026-12-08T00:47:11.569477+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Gaza",
+   "iso": "PSE",
+   "province": "Gaza",
+   "province_id": "83478781B7121896376882",
+   "outlet": "CNN on MSN",
+   "host": "msn.com",
+   "partisan": false,
+   "title": "Who is Gadi Eisenkot, the little-known Israeli politician who could end the Netanyahu era?",
+   "sentence": "His son Gal, 25, a combat soldier in the Israeli military’s 699th Battalion, had been killed fighting in Gaza.",
+   "url": "https://www.msn.com/en-us/news/other/who-is-gadi-eisenkot-the-little-known-israeli-politician-who-could-end-the-netanyahu-era/ar-AA2j0J40",
+   "date": "2026-12-07T03:49:00+00:00",
+   "seen": "2026-12-08T00:47:11.569477+00:00"
   }
  ],
  "truce": [
@@ -10478,6 +10293,86 @@
    "sentence": "Hospital damaged in renewed fighting in Somalia’s Baidoa.",
    "url": "https://minutemirror.com.pk/hospital-damaged-in-renewed-fighting-in-somalias-baidoa-670311/",
    "date": "2026-12-06T08:00:00+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "UN News",
+   "partisan": false,
+   "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
+   "sentence": "Warring parties in the eastern Democratic Republic of the Congo (DRC) must take immediate action to protect civilians amid renewed fighting in North and South Kivu, investigators mandated by the UN Human Rights Council said on Monday.",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168945",
+   "date": "2026-12-07T12:00:00+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "UN News",
+   "partisan": false,
+   "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
+   "sentence": "Warring parties in the eastern Democratic Republic of the Congo (DRC) must take immediate action to protect civilians amid renewed fighting in North and South Kivu, investigators appointed by the UN ...",
+   "url": "https://news.un.org/en/story/2026/12/1168945",
+   "date": "2026-12-07T06:20:00+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "UA.NEWS",
+   "partisan": false,
+   "title": "UN Commission calls for protection of civilians in eastern DR Congo — UN News",
+   "sentence": "The UN Independent Commission of Inquiry called for immediate protection of civilians in eastern DR Congo amid renewed fighting in North and South Kivu.",
+   "url": "https://ua.news/en/dovkolo-svitu/komisiia-oon-zaklikala-zakhistiti-tsivilnikh-na-skhodi-dr-kongo-un-news",
+   "date": "2026-12-07T09:34:00+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "tradersunion",
+   "partisan": false,
+   "title": "UN commission urges urgent civilian protection in eastern DR Congo conflict",
+   "sentence": "The UN urges urgent civilian protection in eastern DR Congo as renewed fighting in North and South Kivu drives displacement and raises fears of grave abuses.",
+   "url": "https://tradersunion.com/news/geopolitics-trade/show/4600427-dr-congo-civilian-protection-conflict/",
+   "date": "2026-12-07T10:21:00+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "Mirage News",
+   "partisan": false,
+   "title": "DR Congo: UN Commission Urges Urgent Action to Protect Civilians",
+   "sentence": "Warring parties in the eastern Democratic Republic of the Congo (DRC) must take immediate action to protect civilians amid renewed fighting in North ...",
+   "url": "https://www.miragenews.com/dr-congo-un-commission-urges-urgent-action-to-1789709/",
+   "date": "2026-12-07T03:32:00+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "KahawaTungu",
+   "partisan": false,
+   "title": "At least 40 killed in renewed fighting in Somali city of Baidoa",
+   "sentence": "At least 40 killed in renewed fighting in Somali city of Baidoa.",
+   "url": "https://kahawatungu.com/at-least-40-killed-in-renewed-fighting-in-somali-city-of-baidoa/",
+   "date": "2026-12-07T16:00:00+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "Reuters on MSN",
+   "partisan": false,
+   "title": "At least 40 killed in renewed fighting in Somali city of Baidoa, residents say",
+   "sentence": "At least 40 killed in renewed fighting in Somali city of Baidoa, residents say.",
+   "url": "https://www.msn.com/en-us/news/news/at-least-40-killed-in-renewed-fighting-in-somali-city-of-baidoa-residents-say/ar-AA2j1bJ5",
+   "date": "2026-12-07T03:18:30+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "Kenya Today",
+   "partisan": false,
+   "title": "Renewed Fighting in Baidoa Leaves at Least 40 Dead, Heightening Somali Security Tensions",
+   "sentence": "Renewed Fighting in Baidoa Leaves at Least 40 Dead, Heightening Somali Security Tensions.",
+   "url": "https://kenya-today.com/report-renewed-fighting-in-baidoa-leaves-at-least-40-dead-heightening-somali-security-tensions-39569/",
+   "date": "2026-12-07T16:00:00+00:00"
   }
  ],
  "withdrawals": [],

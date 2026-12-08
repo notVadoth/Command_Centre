@@ -4677,5 +4677,186 @@
  "Somalia|YEM": [],
  "Somalia|BFA,MLI,NER": [],
  "Baidoa|YEM": [],
- "Baidoa|SOM": []
+ "Baidoa|SOM": [],
+ "Pakistan|SDN": [],
+ "Oleksa Serdiukov|RUS,UKR": [],
+ "Fifth Parliamentary Summit|RUS,UKR": [],
+ "Crimea Platform|RUS,UKR": [],
+ "London|RUS,UKR": [],
+ "Ministry|RUS,UKR": [],
+ "Energy|RUS,UKR": [],
+ "Aleksandrovka|RUS,UKR": [
+  {
+   "qid": "Q43070",
+   "iso": "UKR",
+   "lat": 48.01583333333333,
+   "lon": 37.80277777777778
+  },
+  {
+   "qid": "Q1999866",
+   "iso": "UKR",
+   "lat": 48.966666666667,
+   "lon": 32.233333333333
+  },
+  {
+   "qid": "Q603482",
+   "iso": "RUS",
+   "lat": 46.647222222222,
+   "lon": 38.397222222222
+  },
+  {
+   "qid": "Q4061323",
+   "iso": "RUS",
+   "lat": 53.355713888889,
+   "lon": 49.472138888889
+  },
+  {
+   "qid": "Q18764902",
+   "iso": "RUS",
+   "lat": 54.24639,
+   "lon": 50.04333
+  },
+  {
+   "qid": "Q18764887",
+   "iso": "RUS",
+   "lat": 54.27056,
+   "lon": 45.25278
+  },
+  {
+   "qid": "Q4061249",
+   "iso": "RUS",
+   "lat": 54.192232,
+   "lon": 56.315633
+  },
+  {
+   "qid": "Q4061311",
+   "iso": "RUS",
+   "lat": 55.273055555556,
+   "lon": 56.075833333333
+  },
+  {
+   "qid": "Q4061284",
+   "iso": "RUS",
+   "lat": 53.0369,
+   "lon": 56.2491
+  },
+  {
+   "qid": "Q1064645",
+   "iso": "RUS",
+   "lat": 55.5246,
+   "lon": 56.9579
+  },
+  {
+   "qid": "Q4061298",
+   "iso": "RUS",
+   "lat": 44.766666666667,
+   "lon": 132.95555555556
+  }
+ ],
+ "Aleksandrovka|SDN": [],
+ "Ukraine’s Armed Forces|RUS,UKR": [],
+ "Geology|RUS,UKR": [],
+ "Novodanylivka|RUS,UKR": [
+  {
+   "qid": "Q4323550",
+   "iso": "UKR",
+   "lat": 46.64582526463,
+   "lon": 35.016539032477
+  },
+  {
+   "qid": "Q4323554",
+   "iso": "UKR",
+   "lat": 47.525775318595,
+   "lon": 35.824939233674
+  },
+  {
+   "qid": "Q4323556",
+   "iso": "UKR",
+   "lat": 47.964166666667,
+   "lon": 32.8025
+  },
+  {
+   "qid": "Q4323553",
+   "iso": "UKR",
+   "lat": 47.982222222222,
+   "lon": 32.790277777778
+  },
+  {
+   "qid": "Q16709193",
+   "iso": "UKR",
+   "lat": 47.96386667,
+   "lon": 32.76894444
+  },
+  {
+   "qid": "Q4323551",
+   "iso": "UKR",
+   "lat": 47.9875,
+   "lon": 32.798055555556
+  },
+  {
+   "qid": "Q4323552",
+   "iso": "UKR",
+   "lat": 47.605833333333,
+   "lon": 32.592222222222
+  }
+ ],
+ "Shevchenkivske|RUS,UKR": [
+  {
+   "qid": "Q4522292",
+   "iso": "UKR",
+   "lat": 47.359491469218,
+   "lon": 36.933928531444
+  },
+  {
+   "qid": "Q4336047",
+   "iso": "UKR",
+   "lat": 48.098481108625,
+   "lon": 33.59499926115
+  },
+  {
+   "qid": "Q4522294",
+   "iso": "UKR",
+   "lat": 48.200636408875,
+   "lon": 35.599044399511
+  },
+  {
+   "qid": "Q4522293",
+   "iso": "UKR",
+   "lat": 47.926478041666,
+   "lon": 36.071656777169
+  },
+  {
+   "qid": "Q4522288",
+   "iso": "UKR",
+   "lat": 48.189158620108,
+   "lon": 35.734526969813
+  },
+  {
+   "qid": "Q4522286",
+   "iso": "UKR",
+   "lat": 47.763838465269,
+   "lon": 35.424573292775
+  },
+  {
+   "qid": "Q137942401",
+   "iso": "UKR",
+   "lat": 47.909,
+   "lon": 36.713
+  }
+ ],
+ "Sabr|YEM": [],
+ "Sabr|SOM": [],
+ "Burundi|SDN": [],
+ "Baraka|COD": [],
+ "Burundi|MMR": [],
+ "Burkina Faso|SDN": [],
+ "Baidoa|SDN": [],
+ "New York|PSE": [],
+ "New York|LBN": [],
+ "Hamas|MMR": [],
+ "Oct|MMR": [],
+ "Israeli|MMR": [],
+ "Oron Shaul|MMR": [],
+ "Oron Shaul|PSE": [],
+ "Oron Shaul|LBN": []
 }

@@ -1,6 +1,6 @@
 // written by trawler.py — loaded automatically by commandcenter-map.html
 window.TRAWLER_GROUPINGS = {
- "generated": "2026-12-06T19:29:30.382860+00:00",
+ "generated": "2026-12-08T00:46:12.752471+00:00",
  "extractor": "rules",
  "verification": {
   "wikidata": true,
@@ -13,7 +13,7 @@ window.TRAWLER_GROUPINGS = {
    "conflict": "Wikidata contradicts the claim — review"
   }
  },
- "articles_in_store": 4046,
+ "articles_in_store": 4176,
  "blocs": {
   "EU": {
    "name": "European Union",
@@ -50,27 +50,163 @@ window.TRAWLER_GROUPINGS = {
    "partners": [],
    "applicants": [
     "ALB",
+    "CHN",
     "GBR",
     "RUS",
-    "UKR"
+    "UKR",
+    "USA"
    ],
    "note": null,
    "wikidata": {
     "qid": "Q458",
     "label": null
    },
-   "baseline_audit": {
-    "in_wikidata_not_baseline": [],
-    "in_baseline_not_wikidata": [
-     "NLD"
-    ]
-   },
+   "baseline_audit": null,
    "changes": [
     {
      "country": "GBR",
+     "action": "applied",
+     "status": "corroborated",
+     "wikidata": "unknown",
+     "independent_outlets": 2,
+     "evidence": [
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "EU presses UK to guarantee discounted university tuition fees for European students",
+       "url": "https://www.theguardian.com/world/2026/nov/05/eu-seeks-firmer-pledge-from-uk-discounted-university-tuition-fees",
+       "date": "2026-11-05T16:58:54+00:00",
+       "sentence": "Failure to agree lower fees for EU citizens studying in UK should delay prized food and drink deal, members say\nUK politics live – latest updates\nThe EU is seeking a firmer pledge from the British government to guarantee European students discounted rates on university tuition fees before a much-anticipated summit this month.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "EU presses UK to guarantee discounted university tuition fees for European students",
+       "url": "https://www.theguardian.com/world/2026/nov/05/eu-seeks-firmer-pledge-from-uk-discounted-university-tuition-fees",
+       "date": "2026-11-05T16:58:54+00:00",
+       "sentence": "Failure to agree lower fees for EU citizens studying in UK should delay prized food and drink deal, members say\nUK politics live – latest updates\nThe EU is seeking a firmer pledge from the British government to guarantee European students discounted rates on university tuition fees before a much-anticipated summit this month.",
+       "hedged": false,
+       "syndicated_copy": true
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "Britain willing to discuss paying into EU to join electricity market, says minister",
+       "url": "https://www.theguardian.com/politics/2026/nov/10/britain-eu-electricity-market-cohesion-fund-hamish-falconer",
+       "date": "2026-11-10T17:52:07+00:00",
+       "sentence": "The UK had been seeking to join the first round of the EU’s Security Action for Europe (Safe) fund, a low-interest loan scheme that is part of the EU’s push to grow defence spending by €800bn.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "Britain willing to discuss paying into EU to join electricity market, says minister",
+       "url": "https://www.theguardian.com/politics/2026/nov/10/britain-eu-electricity-market-cohesion-fund-hamish-falconer",
+       "date": "2026-11-10T17:52:07+00:00",
+       "sentence": "The UK had been seeking to join the first round of the EU’s Security Action for Europe (Safe) fund, a low-interest loan scheme that is part of the EU’s push to grow defence spending by €800bn.",
+       "hedged": false,
+       "syndicated_copy": true
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "EU to reject UK talks on longer-term ties pending clarity from Burnham on next steps",
+       "url": "https://www.theguardian.com/politics/2026/nov/18/eu-uk-reset-summit-talks-burnham-brexit",
+       "date": "2026-11-18T19:17:19+00:00",
+       "sentence": "Diplomats says piecemeal approach of resets coming to an end and they want government decision on whether it will seek to reverse Brexit\nThe EU will shut the door to discussions with Andy Burnham about the UK’s longer-term relationship with the bloc until the government has decided whether it wants to proceed with reversing Brexit, diplomats have said.",
+       "hedged": true,
+       "syndicated_copy": false
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "UK-EU reset talks will go ‘down to the wire’ as crunch summit approaches",
+       "url": "https://www.theguardian.com/world/2026/nov/19/uk-eu-reset-talks-andy-burnham-food-farming-tuition-fees",
+       "date": "2026-11-19T17:19:17+00:00",
+       "sentence": "Asked about Britain’s status as a rule taker, No 10 said the Labour manifesto had aimed to build closer ties with the EU, adding: “We were obviously elected on a manifesto that promised to reset the relationship and seek to deepen ties with our European friends.”\nAccording to EU sources, the UK has been pushing to have a formal role in EU committees involved in implementing existing and setting ne",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "UK-EU reset talks will go ‘down to the wire’ as crunch summit approaches",
+       "url": "https://www.theguardian.com/world/2026/nov/19/uk-eu-reset-talks-andy-burnham-food-farming-tuition-fees",
+       "date": "2026-11-19T17:19:17+00:00",
+       "sentence": "Asked about Britain’s status as a rule taker, No 10 said the Labour manifesto had aimed to build closer ties with the EU, adding: “We were obviously elected on a manifesto that promised to reset the relationship and seek to deepen ties with our European friends.”\nAccording to EU sources, the UK has been pushing to have a formal role in EU committees involved in implementing existing and setting ne",
+       "hedged": false,
+       "syndicated_copy": true
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "UK-EU reset talks will go ‘down to the wire’ as crunch summit approaches",
+       "url": "https://www.theguardian.com/world/2026/nov/19/uk-eu-reset-talks-andy-burnham-food-farming-tuition-fees",
+       "date": "2026-11-19T17:19:17+00:00",
+       "sentence": "Asked about Britain’s status as a rule taker, No 10 said the Labour manifesto had aimed to build closer ties with the EU, adding: “We were obviously elected on a manifesto that promised to reset the relationship and seek to deepen ties with our European friends.”\nAccording to EU sources, the UK has been pushing to have a formal role in EU committees involved in implementing existing and setting ne",
+       "hedged": false,
+       "syndicated_copy": true
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "UK-EU reset talks will go ‘down to the wire’ as crunch summit approaches",
+       "url": "https://www.theguardian.com/world/2026/nov/19/uk-eu-reset-talks-andy-burnham-food-farming-tuition-fees",
+       "date": "2026-11-19T17:19:17+00:00",
+       "sentence": "The UK has prioritised seeking commitments on Britain’s position relating to the EU’s Made in Europe legislation.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "DW World",
+       "domain": "dw.com",
+       "title": "EU and UK strike 'landmark deal' to strengthen ties after Brexit",
+       "url": "https://www.dw.com/en/eu-and-uk-strike-landmark-deal-to-strengthen-ties-after-brexit/a-80001076?maca=en-rss-en-world-4025-rdf",
+       "date": "2026-11-20T14:30:00+00:00",
+       "sentence": "She also said Britain will rejoin the Erasmus+ program, adding, \"We miss them so much.\"\nBurnham said the agreements reached Friday, however, represent the most the UK could achieve at the moment, \"What we are announcing today is probably ‌the limit of what we can achieve in this ‌Parliament, given what needs ‌to be done to implement it.\"\nIn September, Burnham said he would seek a political consens",
+       "hedged": true,
+       "syndicated_copy": false
+      },
+      {
+       "source": "BBC World",
+       "domain": "bbc.co.uk",
+       "title": "UK to explore even closer ties with EU after agreeing deal, says Burnham",
+       "url": "https://www.bbc.co.uk/news/articles/c6jreyqgw4e9o?at_medium=RSS&at_campaign=rss",
+       "date": "2026-11-20T17:49:48+00:00",
+       "sentence": "He said over the coming months before the next UK-EU summit both sides will \"seek to conduct an informal brainstorming process\" to look at what those options are.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "EU wants ‘closest possible relationship’ with UK after agreeing Brexit reset deal – live",
+       "url": "https://www.theguardian.com/world/live/2026/nov/20/uk-eu-european-union-brexit-deal-andy-burnham-latest-news-updates",
+       "date": "2026-11-20T17:59:55+00:00",
+       "sentence": "And it’s why we need the UK-EU food trade deal announced today.”\nTo celebrate the EU-UK reset deal Andy Burnham and his cabinet are invited to lunch with the European Commission and European Council.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "EU wants ‘closest possible relationship’ with UK after agreeing Brexit reset deal – live",
+       "url": "https://www.theguardian.com/world/live/2026/nov/20/uk-eu-european-union-brexit-deal-andy-burnham-latest-news-updates",
+       "date": "2026-11-20T17:59:55+00:00",
+       "sentence": "And it’s why we need the UK-EU food trade deal announced today.”\nTo celebrate the EU-UK reset deal Andy Burnham and his cabinet are invited to lunch with the European Commission and European Council.",
+       "hedged": false,
+       "syndicated_copy": true
+      }
+     ]
+    },
+    {
+     "country": "GBR",
      "action": "left",
-     "status": "confirmed",
-     "wikidata": "agrees",
+     "status": "corroborated",
+     "wikidata": "unknown",
      "independent_outlets": 3,
      "evidence": [
       {
@@ -276,260 +412,6 @@ window.TRAWLER_GROUPINGS = {
      ]
     },
     {
-     "country": "LTU",
-     "action": "left",
-     "status": "conflict",
-     "wikidata": "disagrees",
-     "independent_outlets": 1,
-     "evidence": [
-      {
-       "source": "Al Jazeera",
-       "domain": "aljazeera.com",
-       "title": "Russia warns Ukraine of ‘dangerous trend’ after Libya and Baltic attacks",
-       "url": "https://www.aljazeera.com/news/2026/11/23/russia-warns-ukraine-of-dangerous-trend-after-libya-and-baltic-attacks?traffic_source=rss",
-       "date": "2026-11-23T16:23:33+00:00",
-       "sentence": "Lithuania restricted the transit of goods, including construction materials, from Russia to the exclave in line with European Union sanctions in 2022, leaving Kaliningrad heavily dependent on sea-borne supplies.",
-       "hedged": false,
-       "syndicated_copy": false
-      }
-     ]
-    },
-    {
-     "country": "IRL",
-     "action": "left",
-     "status": "conflict",
-     "wikidata": "disagrees",
-     "independent_outlets": 1,
-     "evidence": [
-      {
-       "source": "The Guardian World",
-       "domain": "theguardian.com",
-       "title": "Brussels on split-screen: where it flexes – and where it bends",
-       "url": "https://www.theguardian.com/world/2026/nov/25/this-is-europe-brussels-eu-uk-summit",
-       "date": "2026-11-25T15:39:54+00:00",
-       "sentence": "Second, the EU’s climate commissioner, Wopke Hoekstra, and Ireland’s Darragh O’Brien, representing the bloc’s rotating council presidency, worked in tandem, leaving little room for wedges between the Brussels bureaucrats and national capitals.",
-       "hedged": false,
-       "syndicated_copy": false
-      }
-     ]
-    },
-    {
-     "country": "FRA",
-     "action": "left",
-     "status": "conflict",
-     "wikidata": "disagrees",
-     "independent_outlets": 1,
-     "evidence": [
-      {
-       "source": "France 24",
-       "domain": "france24.com",
-       "title": "French far-left candidate Mélenchon demands ‘thorough overhaul’ of Germany ties",
-       "url": "https://www.france24.com/en/france/20261127-french-far-left-candidate-m%C3%A9lenchon-demands-thorough-overhaul-germany-ties",
-       "date": "2026-11-27T17:31:15+00:00",
-       "sentence": "Jean-Luc Mélenchon, leader of the hard-left France Unbowed (LFI) party, on Friday declared he was \"hostile\" to German economic liberalism and its dominance of the European Union.",
-       "hedged": false,
-       "syndicated_copy": false
-      }
-     ]
-    },
-    {
-     "country": "DEU",
-     "action": "left",
-     "status": "conflict",
-     "wikidata": "disagrees",
-     "independent_outlets": 1,
-     "evidence": [
-      {
-       "source": "France 24",
-       "domain": "france24.com",
-       "title": "French far-left candidate Mélenchon demands ‘thorough overhaul’ of Germany ties",
-       "url": "https://www.france24.com/en/france/20261127-french-far-left-candidate-m%C3%A9lenchon-demands-thorough-overhaul-germany-ties",
-       "date": "2026-11-27T17:31:15+00:00",
-       "sentence": "Issued on: 27/11/2026 - 18:31\nFrench hard-left presidential candidate Jean-Luc Mélenchon on Friday called for an \"overhaul\" of ties with Berlin, voicing stinging criticism of Germany's economic dominance in the EU and its record military spending.",
-       "hedged": false,
-       "syndicated_copy": false
-      }
-     ]
-    },
-    {
-     "country": "ESP",
-     "action": "left",
-     "status": "conflict",
-     "wikidata": "disagrees",
-     "independent_outlets": 2,
-     "evidence": [
-      {
-       "source": "DW World",
-       "domain": "dw.com",
-       "title": "As Spain votes, what could change for Europe?",
-       "url": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-world-4025-rdf",
-       "date": "2026-11-28T11:24:00+00:00",
-       "sentence": "Pedro Sanchez is one of the few social democratic prime ministers left in the European Union, and Spain is the largest member state still led by one.",
-       "hedged": false,
-       "syndicated_copy": false
-      },
-      {
-       "source": "The Guardian World",
-       "domain": "theguardian.com",
-       "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – as it happened",
-       "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
-       "date": "2026-11-30T15:19:59+00:00",
-       "sentence": "At the turn of the millennium, between 1998 and 2002, centre-left parties were in power in 13 of the EU’s then 15 states including Britain,\nMadrid correspondent\nSpain’s anti-immigration Vox party has doubled down on its policies of national priority and remigration, vowing to become “a decisive force” in the country’s future as it attempts to become the first far-right grouping to enter government",
-       "hedged": false,
-       "syndicated_copy": false
-      },
-      {
-       "source": "The Guardian World",
-       "domain": "theguardian.com",
-       "title": "Far-right Vox vows to be ‘decisive force’ in Spain’s future as Sánchez stands down",
-       "url": "https://www.theguardian.com/world/2026/nov/30/vox-party-spain-future-sanchez-stands-down",
-       "date": "2026-11-30T17:28:42+00:00",
-       "sentence": "Party leader cites national priority and ‘remigration’ policies as it prepares for key role in formation of next government\nSánchez’s defeat is latest stage of centre left’s vertiginous fall across EU\nSpanish general election: full results\nSpain’s anti-immigration Vox party has doubled down on its policies of national priority and remigration, vowing to become “a decisive force” in the country’s f",
-       "hedged": false,
-       "syndicated_copy": false
-      }
-     ]
-    },
-    {
-     "country": "GBR",
-     "action": "applied",
-     "status": "corroborated",
-     "wikidata": "unknown",
-     "independent_outlets": 2,
-     "evidence": [
-      {
-       "source": "The Guardian World",
-       "domain": "theguardian.com",
-       "title": "EU presses UK to guarantee discounted university tuition fees for European students",
-       "url": "https://www.theguardian.com/world/2026/nov/05/eu-seeks-firmer-pledge-from-uk-discounted-university-tuition-fees",
-       "date": "2026-11-05T16:58:54+00:00",
-       "sentence": "Failure to agree lower fees for EU citizens studying in UK should delay prized food and drink deal, members say\nUK politics live – latest updates\nThe EU is seeking a firmer pledge from the British government to guarantee European students discounted rates on university tuition fees before a much-anticipated summit this month.",
-       "hedged": false,
-       "syndicated_copy": false
-      },
-      {
-       "source": "The Guardian World",
-       "domain": "theguardian.com",
-       "title": "EU presses UK to guarantee discounted university tuition fees for European students",
-       "url": "https://www.theguardian.com/world/2026/nov/05/eu-seeks-firmer-pledge-from-uk-discounted-university-tuition-fees",
-       "date": "2026-11-05T16:58:54+00:00",
-       "sentence": "Failure to agree lower fees for EU citizens studying in UK should delay prized food and drink deal, members say\nUK politics live – latest updates\nThe EU is seeking a firmer pledge from the British government to guarantee European students discounted rates on university tuition fees before a much-anticipated summit this month.",
-       "hedged": false,
-       "syndicated_copy": true
-      },
-      {
-       "source": "The Guardian World",
-       "domain": "theguardian.com",
-       "title": "Britain willing to discuss paying into EU to join electricity market, says minister",
-       "url": "https://www.theguardian.com/politics/2026/nov/10/britain-eu-electricity-market-cohesion-fund-hamish-falconer",
-       "date": "2026-11-10T17:52:07+00:00",
-       "sentence": "The UK had been seeking to join the first round of the EU’s Security Action for Europe (Safe) fund, a low-interest loan scheme that is part of the EU’s push to grow defence spending by €800bn.",
-       "hedged": false,
-       "syndicated_copy": false
-      },
-      {
-       "source": "The Guardian World",
-       "domain": "theguardian.com",
-       "title": "Britain willing to discuss paying into EU to join electricity market, says minister",
-       "url": "https://www.theguardian.com/politics/2026/nov/10/britain-eu-electricity-market-cohesion-fund-hamish-falconer",
-       "date": "2026-11-10T17:52:07+00:00",
-       "sentence": "The UK had been seeking to join the first round of the EU’s Security Action for Europe (Safe) fund, a low-interest loan scheme that is part of the EU’s push to grow defence spending by €800bn.",
-       "hedged": false,
-       "syndicated_copy": true
-      },
-      {
-       "source": "The Guardian World",
-       "domain": "theguardian.com",
-       "title": "EU to reject UK talks on longer-term ties pending clarity from Burnham on next steps",
-       "url": "https://www.theguardian.com/politics/2026/nov/18/eu-uk-reset-summit-talks-burnham-brexit",
-       "date": "2026-11-18T19:17:19+00:00",
-       "sentence": "Diplomats says piecemeal approach of resets coming to an end and they want government decision on whether it will seek to reverse Brexit\nThe EU will shut the door to discussions with Andy Burnham about the UK’s longer-term relationship with the bloc until the government has decided whether it wants to proceed with reversing Brexit, diplomats have said.",
-       "hedged": true,
-       "syndicated_copy": false
-      },
-      {
-       "source": "The Guardian World",
-       "domain": "theguardian.com",
-       "title": "UK-EU reset talks will go ‘down to the wire’ as crunch summit approaches",
-       "url": "https://www.theguardian.com/world/2026/nov/19/uk-eu-reset-talks-andy-burnham-food-farming-tuition-fees",
-       "date": "2026-11-19T17:19:17+00:00",
-       "sentence": "Asked about Britain’s status as a rule taker, No 10 said the Labour manifesto had aimed to build closer ties with the EU, adding: “We were obviously elected on a manifesto that promised to reset the relationship and seek to deepen ties with our European friends.”\nAccording to EU sources, the UK has been pushing to have a formal role in EU committees involved in implementing existing and setting ne",
-       "hedged": false,
-       "syndicated_copy": false
-      },
-      {
-       "source": "The Guardian World",
-       "domain": "theguardian.com",
-       "title": "UK-EU reset talks will go ‘down to the wire’ as crunch summit approaches",
-       "url": "https://www.theguardian.com/world/2026/nov/19/uk-eu-reset-talks-andy-burnham-food-farming-tuition-fees",
-       "date": "2026-11-19T17:19:17+00:00",
-       "sentence": "Asked about Britain’s status as a rule taker, No 10 said the Labour manifesto had aimed to build closer ties with the EU, adding: “We were obviously elected on a manifesto that promised to reset the relationship and seek to deepen ties with our European friends.”\nAccording to EU sources, the UK has been pushing to have a formal role in EU committees involved in implementing existing and setting ne",
-       "hedged": false,
-       "syndicated_copy": true
-      },
-      {
-       "source": "The Guardian World",
-       "domain": "theguardian.com",
-       "title": "UK-EU reset talks will go ‘down to the wire’ as crunch summit approaches",
-       "url": "https://www.theguardian.com/world/2026/nov/19/uk-eu-reset-talks-andy-burnham-food-farming-tuition-fees",
-       "date": "2026-11-19T17:19:17+00:00",
-       "sentence": "Asked about Britain’s status as a rule taker, No 10 said the Labour manifesto had aimed to build closer ties with the EU, adding: “We were obviously elected on a manifesto that promised to reset the relationship and seek to deepen ties with our European friends.”\nAccording to EU sources, the UK has been pushing to have a formal role in EU committees involved in implementing existing and setting ne",
-       "hedged": false,
-       "syndicated_copy": true
-      },
-      {
-       "source": "The Guardian World",
-       "domain": "theguardian.com",
-       "title": "UK-EU reset talks will go ‘down to the wire’ as crunch summit approaches",
-       "url": "https://www.theguardian.com/world/2026/nov/19/uk-eu-reset-talks-andy-burnham-food-farming-tuition-fees",
-       "date": "2026-11-19T17:19:17+00:00",
-       "sentence": "The UK has prioritised seeking commitments on Britain’s position relating to the EU’s Made in Europe legislation.",
-       "hedged": false,
-       "syndicated_copy": false
-      },
-      {
-       "source": "DW World",
-       "domain": "dw.com",
-       "title": "EU and UK strike 'landmark deal' to strengthen ties after Brexit",
-       "url": "https://www.dw.com/en/eu-and-uk-strike-landmark-deal-to-strengthen-ties-after-brexit/a-80001076?maca=en-rss-en-world-4025-rdf",
-       "date": "2026-11-20T14:30:00+00:00",
-       "sentence": "She also said Britain will rejoin the Erasmus+ program, adding, \"We miss them so much.\"\nBurnham said the agreements reached Friday, however, represent the most the UK could achieve at the moment, \"What we are announcing today is probably ‌the limit of what we can achieve in this ‌Parliament, given what needs ‌to be done to implement it.\"\nIn September, Burnham said he would seek a political consens",
-       "hedged": true,
-       "syndicated_copy": false
-      },
-      {
-       "source": "BBC World",
-       "domain": "bbc.co.uk",
-       "title": "UK to explore even closer ties with EU after agreeing deal, says Burnham",
-       "url": "https://www.bbc.co.uk/news/articles/c6jreyqgw4e9o?at_medium=RSS&at_campaign=rss",
-       "date": "2026-11-20T17:49:48+00:00",
-       "sentence": "He said over the coming months before the next UK-EU summit both sides will \"seek to conduct an informal brainstorming process\" to look at what those options are.",
-       "hedged": false,
-       "syndicated_copy": false
-      },
-      {
-       "source": "The Guardian World",
-       "domain": "theguardian.com",
-       "title": "EU wants ‘closest possible relationship’ with UK after agreeing Brexit reset deal – live",
-       "url": "https://www.theguardian.com/world/live/2026/nov/20/uk-eu-european-union-brexit-deal-andy-burnham-latest-news-updates",
-       "date": "2026-11-20T17:59:55+00:00",
-       "sentence": "And it’s why we need the UK-EU food trade deal announced today.”\nTo celebrate the EU-UK reset deal Andy Burnham and his cabinet are invited to lunch with the European Commission and European Council.",
-       "hedged": false,
-       "syndicated_copy": false
-      },
-      {
-       "source": "The Guardian World",
-       "domain": "theguardian.com",
-       "title": "EU wants ‘closest possible relationship’ with UK after agreeing Brexit reset deal – live",
-       "url": "https://www.theguardian.com/world/live/2026/nov/20/uk-eu-european-union-brexit-deal-andy-burnham-latest-news-updates",
-       "date": "2026-11-20T17:59:55+00:00",
-       "sentence": "And it’s why we need the UK-EU food trade deal announced today.”\nTo celebrate the EU-UK reset deal Andy Burnham and his cabinet are invited to lunch with the European Commission and European Council.",
-       "hedged": false,
-       "syndicated_copy": true
-      }
-     ]
-    },
-    {
      "country": "RUS",
      "action": "applied",
      "status": "corroborated",
@@ -698,6 +580,35 @@ window.TRAWLER_GROUPINGS = {
      ]
     },
     {
+     "country": "USA",
+     "action": "applied",
+     "status": "corroborated",
+     "wikidata": "unknown",
+     "independent_outlets": 2,
+     "evidence": [
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "World leaders head to Asia for back-to-back diplomatic summits",
+       "url": "https://www.theguardian.com/world/2026/nov/15/asia-diplomatic-summits-trump-xi-putin-apec-asean",
+       "date": "2026-11-15T04:00:02+00:00",
+       "sentence": "Jayant Menon, an economist at Singapore’s Iseas-Yusof Ishak Institute, said that countries in south-east Asia had been “laying the groundwork for a future with reduced dependence on the United States” by seeking deals elsewhere, including with each other and the EU.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "DW World",
+       "domain": "dw.com",
+       "title": "Germany-China diplomacy stuck on trade tensions, Russia support",
+       "url": "https://www.dw.com/en/germany-china-diplomacy-stuck-on-trade-tensions-russia-support/a-80158989?maca=en-rss-en-world-4025-rdf",
+       "date": "2026-12-07T13:09:00+00:00",
+       "sentence": "The EU says the pause also applies to European companies, although Brussels was not party to the US-China agreement.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
      "country": "ALB",
      "action": "applied",
      "status": "corroborated",
@@ -741,6 +652,74 @@ window.TRAWLER_GROUPINGS = {
        "url": "https://www.cbc.ca/news/world/albania-student-protest-violence-9.7440320?cmp=rss",
        "date": "2026-11-28T16:08:54+00:00",
        "sentence": "Albania is leading a posse of Balkan countries seeking to join the European Union and is aiming for entry by 2030.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "ESP",
+     "action": "left",
+     "status": "corroborated",
+     "wikidata": "unknown",
+     "independent_outlets": 2,
+     "evidence": [
+      {
+       "source": "DW World",
+       "domain": "dw.com",
+       "title": "As Spain votes, what could change for Europe?",
+       "url": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-world-4025-rdf",
+       "date": "2026-11-28T11:24:00+00:00",
+       "sentence": "Pedro Sanchez is one of the few social democratic prime ministers left in the European Union, and Spain is the largest member state still led by one.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – as it happened",
+       "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+       "date": "2026-11-30T15:19:59+00:00",
+       "sentence": "At the turn of the millennium, between 1998 and 2002, centre-left parties were in power in 13 of the EU’s then 15 states including Britain,\nMadrid correspondent\nSpain’s anti-immigration Vox party has doubled down on its policies of national priority and remigration, vowing to become “a decisive force” in the country’s future as it attempts to become the first far-right grouping to enter government",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "Far-right Vox vows to be ‘decisive force’ in Spain’s future as Sánchez stands down",
+       "url": "https://www.theguardian.com/world/2026/nov/30/vox-party-spain-future-sanchez-stands-down",
+       "date": "2026-11-30T17:28:42+00:00",
+       "sentence": "Party leader cites national priority and ‘remigration’ policies as it prepares for key role in formation of next government\nSánchez’s defeat is latest stage of centre left’s vertiginous fall across EU\nSpanish general election: full results\nSpain’s anti-immigration Vox party has doubled down on its policies of national priority and remigration, vowing to become “a decisive force” in the country’s f",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "CHN",
+     "action": "applied",
+     "status": "corroborated",
+     "wikidata": "unknown",
+     "independent_outlets": 2,
+     "evidence": [
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "EVs outsell petrol cars in EU over a full year for the first time",
+       "url": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
+       "date": "2026-12-02T07:00:23+00:00",
+       "sentence": "In 2023, the EU agreed to in effect ban the sale of new petrol and diesel cars by 2035, but has since sought to water down the rules after pushback from an automobile industry beset by high production costs and competition from China.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "DW World",
+       "domain": "dw.com",
+       "title": "Germany-China diplomacy stuck on trade tensions, Russia support",
+       "url": "https://www.dw.com/en/germany-china-diplomacy-stuck-on-trade-tensions-russia-support/a-80158989?maca=en-rss-en-world-4025-rdf",
+       "date": "2026-12-07T13:09:00+00:00",
+       "sentence": "The EU says the pause also applies to European companies, although Brussels was not party to the US-China agreement.",
        "hedged": false,
        "syndicated_copy": false
       }
@@ -1046,25 +1025,6 @@ window.TRAWLER_GROUPINGS = {
      ]
     },
     {
-     "country": "USA",
-     "action": "applied",
-     "status": "single-source",
-     "wikidata": "unknown",
-     "independent_outlets": 1,
-     "evidence": [
-      {
-       "source": "The Guardian World",
-       "domain": "theguardian.com",
-       "title": "World leaders head to Asia for back-to-back diplomatic summits",
-       "url": "https://www.theguardian.com/world/2026/nov/15/asia-diplomatic-summits-trump-xi-putin-apec-asean",
-       "date": "2026-11-15T04:00:02+00:00",
-       "sentence": "Jayant Menon, an economist at Singapore’s Iseas-Yusof Ishak Institute, said that countries in south-east Asia had been “laying the groundwork for a future with reduced dependence on the United States” by seeking deals elsewhere, including with each other and the EU.",
-       "hedged": false,
-       "syndicated_copy": false
-      }
-     ]
-    },
-    {
      "country": "GBR",
      "action": "joined",
      "status": "single-source",
@@ -1130,6 +1090,25 @@ window.TRAWLER_GROUPINGS = {
        "hedged": true,
        "syndicated_copy": false
       },
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "Russia warns Ukraine of ‘dangerous trend’ after Libya and Baltic attacks",
+       "url": "https://www.aljazeera.com/news/2026/11/23/russia-warns-ukraine-of-dangerous-trend-after-libya-and-baltic-attacks?traffic_source=rss",
+       "date": "2026-11-23T16:23:33+00:00",
+       "sentence": "Lithuania restricted the transit of goods, including construction materials, from Russia to the exclave in line with European Union sanctions in 2022, leaving Kaliningrad heavily dependent on sea-borne supplies.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "LTU",
+     "action": "left",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "independent_outlets": 1,
+     "evidence": [
       {
        "source": "Al Jazeera",
        "domain": "aljazeera.com",
@@ -1299,6 +1278,25 @@ window.TRAWLER_GROUPINGS = {
      ]
     },
     {
+     "country": "IRL",
+     "action": "left",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "independent_outlets": 1,
+     "evidence": [
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "Brussels on split-screen: where it flexes – and where it bends",
+       "url": "https://www.theguardian.com/world/2026/nov/25/this-is-europe-brussels-eu-uk-summit",
+       "date": "2026-11-25T15:39:54+00:00",
+       "sentence": "Second, the EU’s climate commissioner, Wopke Hoekstra, and Ireland’s Darragh O’Brien, representing the bloc’s rotating council presidency, worked in tandem, leaving little room for wedges between the Brussels bureaucrats and national capitals.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
      "country": "IDN",
      "action": "applied",
      "status": "single-source",
@@ -1356,19 +1354,76 @@ window.TRAWLER_GROUPINGS = {
      ]
     },
     {
-     "country": "CHN",
-     "action": "applied",
+     "country": "FRA",
+     "action": "left",
      "status": "single-source",
      "wikidata": "unknown",
      "independent_outlets": 1,
      "evidence": [
       {
-       "source": "The Guardian World",
-       "domain": "theguardian.com",
-       "title": "EVs outsell petrol cars in EU over a full year for the first time",
-       "url": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
-       "date": "2026-12-02T07:00:23+00:00",
-       "sentence": "In 2023, the EU agreed to in effect ban the sale of new petrol and diesel cars by 2035, but has since sought to water down the rules after pushback from an automobile industry beset by high production costs and competition from China.",
+       "source": "France 24",
+       "domain": "france24.com",
+       "title": "French far-left candidate Mélenchon demands ‘thorough overhaul’ of Germany ties",
+       "url": "https://www.france24.com/en/france/20261127-french-far-left-candidate-m%C3%A9lenchon-demands-thorough-overhaul-germany-ties",
+       "date": "2026-11-27T17:31:15+00:00",
+       "sentence": "Jean-Luc Mélenchon, leader of the hard-left France Unbowed (LFI) party, on Friday declared he was \"hostile\" to German economic liberalism and its dominance of the European Union.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "DEU",
+     "action": "left",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "independent_outlets": 1,
+     "evidence": [
+      {
+       "source": "France 24",
+       "domain": "france24.com",
+       "title": "French far-left candidate Mélenchon demands ‘thorough overhaul’ of Germany ties",
+       "url": "https://www.france24.com/en/france/20261127-french-far-left-candidate-m%C3%A9lenchon-demands-thorough-overhaul-germany-ties",
+       "date": "2026-11-27T17:31:15+00:00",
+       "sentence": "Issued on: 27/11/2026 - 18:31\nFrench hard-left presidential candidate Jean-Luc Mélenchon on Friday called for an \"overhaul\" of ties with Berlin, voicing stinging criticism of Germany's economic dominance in the EU and its record military spending.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "SEN",
+     "action": "left",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "independent_outlets": 1,
+     "evidence": [
+      {
+       "source": "BBC World",
+       "domain": "bbc.co.uk",
+       "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+       "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+       "date": "2026-12-07T07:11:13+00:00",
+       "sentence": "The difficulties affect people seeking to travel to Europe for tourism, education and work\nHundreds of people have marched through Senegal's capital, Dakar, demanding easier access to European Union visas, days after a boat carrying hundreds of migrants sank off the coast of Mauritania, leaving scores of Senegalese feared dead.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "MRT",
+     "action": "left",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "independent_outlets": 1,
+     "evidence": [
+      {
+       "source": "BBC World",
+       "domain": "bbc.co.uk",
+       "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+       "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+       "date": "2026-12-07T07:11:13+00:00",
+       "sentence": "The difficulties affect people seeking to travel to Europe for tourism, education and work\nHundreds of people have marched through Senegal's capital, Dakar, demanding easier access to European Union visas, days after a boat carrying hundreds of migrants sank off the coast of Mauritania, leaving scores of Senegalese feared dead.",
        "hedged": false,
        "syndicated_copy": false
       }
@@ -1577,122 +1632,8 @@ window.TRAWLER_GROUPINGS = {
     "qid": "Q7184",
     "label": null
    },
-   "baseline_audit": {
-    "in_wikidata_not_baseline": [],
-    "in_baseline_not_wikidata": [
-     "DNK",
-     "NLD"
-    ]
-   },
+   "baseline_audit": null,
    "changes": [
-    {
-     "country": "FRA",
-     "action": "left",
-     "status": "conflict",
-     "wikidata": "disagrees",
-     "independent_outlets": 1,
-     "evidence": [
-      {
-       "source": "France 24",
-       "domain": "france24.com",
-       "title": "🔴 Watch live: 'We must change everything,' French far-left presidential candidate Mélenchon says",
-       "url": "https://www.france24.com/en/france/20261107-french-presidential-hopeful-m%C3%A9lenchon-launches-campaign-by-vowing-lower-retirement-age",
-       "date": "2026-11-07T14:44:24+00:00",
-       "sentence": "On ​foreign policy, Mélenchon's programme reiterates his long-standing criticism of NATO and calls for France's gradual withdrawal from the military alliance, starting with an exit from its integrated military command.",
-       "hedged": false,
-       "syndicated_copy": false
-      },
-      {
-       "source": "France 24",
-       "domain": "france24.com",
-       "title": "🔴 Watch live: 'We must change everything,' French far-left presidential candidate Mélenchon says",
-       "url": "https://www.france24.com/en/france/20261107-french-presidential-hopeful-m%C3%A9lenchon-launches-campaign-by-vowing-lower-retirement-age",
-       "date": "2026-11-07T14:44:24+00:00",
-       "sentence": "France previously withdrew from NATO's integrated military command in 1966 under president Charles de Gaulle, a decision later reversed under right-wing president Nicolas Sarkozy in 2009.",
-       "hedged": false,
-       "syndicated_copy": false
-      }
-     ]
-    },
-    {
-     "country": "USA",
-     "action": "left",
-     "status": "conflict",
-     "wikidata": "disagrees",
-     "independent_outlets": 2,
-     "evidence": [
-      {
-       "source": "DW World",
-       "domain": "dw.com",
-       "title": "Ukraine: Zelenskyy says security deal could go to referendum",
-       "url": "https://www.dw.com/en/ukraine-zelenskyy-says-security-deal-could-go-to-referendum/a-79947535?maca=en-rss-en-world-4025-rdf",
-       "date": "2026-11-14T11:40:00+00:00",
-       "sentence": "Ukrainian President Volodymyr Zelenskyy said US peace envoys asked whether Kyiv would withdraw from its eastern region of ‌Donbas ⁠in exchange ⁠for joining NATO, according to remarks to the media published on Saturday.",
-       "hedged": true,
-       "syndicated_copy": false
-      },
-      {
-       "source": "Al Jazeera",
-       "domain": "aljazeera.com",
-       "title": "Three killed in Russia as Ukraine claims US floated NATO membership option",
-       "url": "https://www.aljazeera.com/news/2026/11/14/three-killed-in-russia-as-ukraine-claims-us-floated-nato-membership-option?traffic_source=rss",
-       "date": "2026-11-14T11:43:06+00:00",
-       "sentence": "Meanwhile, in Friday’s comments to reporters that were under embargo until Saturday, Ukrainian President Volodymyr Zelenskyy said United States negotiators had asked during this week’s Abu Dhabi talks whether Ukraine would withdraw its troops from its eastern region of Donbas in exchange for joining NATO, the transatlantic military alliance.",
-       "hedged": true,
-       "syndicated_copy": false
-      },
-      {
-       "source": "BBC World",
-       "domain": "bbc.co.uk",
-       "title": "US has floated Ukraine ceding Donbas for Nato membership, Zelensky says",
-       "url": "https://www.bbc.co.uk/news/articles/cwvg2l312ylqo?at_medium=RSS&at_campaign=rss",
-       "date": "2026-11-14T15:15:57+00:00",
-       "sentence": "US negotiators have touted the idea of Ukraine withdrawing its remaining forces from the eastern Donbas region in exchange for Nato membership, Volodymyr Zelensky has said.",
-       "hedged": false,
-       "syndicated_copy": false
-      },
-      {
-       "source": "CBC World",
-       "domain": "cbc.ca",
-       "title": "European security plan floated by U.S. would benefit Putin, Zelenskyy says",
-       "url": "https://www.cbc.ca/news/world/european-security-zelenskyy-putin-9.7422273?cmp=rss",
-       "date": "2026-11-14T19:06:09+00:00",
-       "sentence": "Zelenskyy said the U.S. had asked for the first time whether Ukraine would withdraw from parts of the Donbas region in eastern Ukraine that Russia does not control if Kyiv were admitted to NATO.",
-       "hedged": true,
-       "syndicated_copy": false
-      },
-      {
-       "source": "Al Jazeera",
-       "domain": "aljazeera.com",
-       "title": "Starshield restrictions help Russia’s energy attacks on Ukraine: Zelenskyy",
-       "url": "https://www.aljazeera.com/news/2026/11/15/starshield-restrictions-help-russias-energy-attacks-on-ukraine-zelenskyy?traffic_source=rss",
-       "date": "2026-11-15T13:37:08+00:00",
-       "sentence": "Zelenskyy said the US floated the idea of Ukraine withdrawing its remaining forces from the eastern Donbas region in exchange for NATO membership.",
-       "hedged": false,
-       "syndicated_copy": false
-      },
-      {
-       "source": "France 24",
-       "domain": "france24.com",
-       "title": "US envoy Jared Kushner reports ‘very positive progress’ in Ukraine peace talks",
-       "url": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks",
-       "date": "2026-12-02T02:54:40+00:00",
-       "sentence": "US Secretary of State Marco Rubio left for Europe on Tuesday to attend a NATO meeting amid growing concerns over what European countries consider Russian provocations, including the recent crash of three Russian cruise missiles in Poland, a NATO member.",
-       "hedged": true,
-       "syndicated_copy": false
-      },
-      {
-       "source": "France 24",
-       "domain": "france24.com",
-       "title": "US envoy Jared Kushner reports ‘very positive progress’ in Ukraine peace talks",
-       "url": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks",
-       "date": "2026-12-02T02:54:40+00:00",
-       "sentence": "US Secretary of State Marco Rubio left for Europe on Tuesday to attend a NATO meeting amid growing concerns over what European countries consider Russian provocations, including the recent crash of three Russian cruise missiles in Poland, a NATO member.",
-       "hedged": true,
-       "syndicated_copy": true
-      }
-     ]
-    },
     {
      "country": "UKR",
      "action": "joined",
@@ -2027,6 +1968,16 @@ window.TRAWLER_GROUPINGS = {
        "sentence": "Dated November 10, the document reportedly calls not only for an end to Western arms deliveries to Ukraine but also for NATO to withdraw its troops and bases and move them back to where they were in 1997.",
        "hedged": true,
        "syndicated_copy": false
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - live",
+       "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+       "date": "2026-12-08T00:17:18+00:00",
+       "sentence": "The news of Hegseth’s memo comes after Donald Trump publicly threatened to end aid to Ukraine and withdraw US troops from Nato countries if Congress does not agree to extend government funding beyond Friday.",
+       "hedged": true,
+       "syndicated_copy": false
       }
      ]
     },
@@ -2205,6 +2156,114 @@ window.TRAWLER_GROUPINGS = {
        "sentence": "The draft agreement with NATO also proposed that Russia and NATO members that had already joined the alliance as of May 27, 1997, refrain from deploying additional troops or weapons on the territory of other European countries beyond the levels stationed there on that date.",
        "hedged": true,
        "syndicated_copy": true
+      }
+     ]
+    },
+    {
+     "country": "USA",
+     "action": "left",
+     "status": "corroborated",
+     "wikidata": "unknown",
+     "independent_outlets": 2,
+     "evidence": [
+      {
+       "source": "DW World",
+       "domain": "dw.com",
+       "title": "Ukraine: Zelenskyy says security deal could go to referendum",
+       "url": "https://www.dw.com/en/ukraine-zelenskyy-says-security-deal-could-go-to-referendum/a-79947535?maca=en-rss-en-world-4025-rdf",
+       "date": "2026-11-14T11:40:00+00:00",
+       "sentence": "Ukrainian President Volodymyr Zelenskyy said US peace envoys asked whether Kyiv would withdraw from its eastern region of ‌Donbas ⁠in exchange ⁠for joining NATO, according to remarks to the media published on Saturday.",
+       "hedged": true,
+       "syndicated_copy": false
+      },
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "Three killed in Russia as Ukraine claims US floated NATO membership option",
+       "url": "https://www.aljazeera.com/news/2026/11/14/three-killed-in-russia-as-ukraine-claims-us-floated-nato-membership-option?traffic_source=rss",
+       "date": "2026-11-14T11:43:06+00:00",
+       "sentence": "Meanwhile, in Friday’s comments to reporters that were under embargo until Saturday, Ukrainian President Volodymyr Zelenskyy said United States negotiators had asked during this week’s Abu Dhabi talks whether Ukraine would withdraw its troops from its eastern region of Donbas in exchange for joining NATO, the transatlantic military alliance.",
+       "hedged": true,
+       "syndicated_copy": false
+      },
+      {
+       "source": "BBC World",
+       "domain": "bbc.co.uk",
+       "title": "US has floated Ukraine ceding Donbas for Nato membership, Zelensky says",
+       "url": "https://www.bbc.co.uk/news/articles/cwvg2l312ylqo?at_medium=RSS&at_campaign=rss",
+       "date": "2026-11-14T15:15:57+00:00",
+       "sentence": "US negotiators have touted the idea of Ukraine withdrawing its remaining forces from the eastern Donbas region in exchange for Nato membership, Volodymyr Zelensky has said.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "CBC World",
+       "domain": "cbc.ca",
+       "title": "European security plan floated by U.S. would benefit Putin, Zelenskyy says",
+       "url": "https://www.cbc.ca/news/world/european-security-zelenskyy-putin-9.7422273?cmp=rss",
+       "date": "2026-11-14T19:06:09+00:00",
+       "sentence": "Zelenskyy said the U.S. had asked for the first time whether Ukraine would withdraw from parts of the Donbas region in eastern Ukraine that Russia does not control if Kyiv were admitted to NATO.",
+       "hedged": true,
+       "syndicated_copy": false
+      },
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "Starshield restrictions help Russia’s energy attacks on Ukraine: Zelenskyy",
+       "url": "https://www.aljazeera.com/news/2026/11/15/starshield-restrictions-help-russias-energy-attacks-on-ukraine-zelenskyy?traffic_source=rss",
+       "date": "2026-11-15T13:37:08+00:00",
+       "sentence": "Zelenskyy said the US floated the idea of Ukraine withdrawing its remaining forces from the eastern Donbas region in exchange for NATO membership.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "France 24",
+       "domain": "france24.com",
+       "title": "US envoy Jared Kushner reports ‘very positive progress’ in Ukraine peace talks",
+       "url": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks",
+       "date": "2026-12-02T02:54:40+00:00",
+       "sentence": "US Secretary of State Marco Rubio left for Europe on Tuesday to attend a NATO meeting amid growing concerns over what European countries consider Russian provocations, including the recent crash of three Russian cruise missiles in Poland, a NATO member.",
+       "hedged": true,
+       "syndicated_copy": false
+      },
+      {
+       "source": "France 24",
+       "domain": "france24.com",
+       "title": "US envoy Jared Kushner reports ‘very positive progress’ in Ukraine peace talks",
+       "url": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks",
+       "date": "2026-12-02T02:54:40+00:00",
+       "sentence": "US Secretary of State Marco Rubio left for Europe on Tuesday to attend a NATO meeting amid growing concerns over what European countries consider Russian provocations, including the recent crash of three Russian cruise missiles in Poland, a NATO member.",
+       "hedged": true,
+       "syndicated_copy": true
+      }
+     ]
+    },
+    {
+     "country": "FRA",
+     "action": "left",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "independent_outlets": 1,
+     "evidence": [
+      {
+       "source": "France 24",
+       "domain": "france24.com",
+       "title": "🔴 Watch live: 'We must change everything,' French far-left presidential candidate Mélenchon says",
+       "url": "https://www.france24.com/en/france/20261107-french-presidential-hopeful-m%C3%A9lenchon-launches-campaign-by-vowing-lower-retirement-age",
+       "date": "2026-11-07T14:44:24+00:00",
+       "sentence": "On ​foreign policy, Mélenchon's programme reiterates his long-standing criticism of NATO and calls for France's gradual withdrawal from the military alliance, starting with an exit from its integrated military command.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "France 24",
+       "domain": "france24.com",
+       "title": "🔴 Watch live: 'We must change everything,' French far-left presidential candidate Mélenchon says",
+       "url": "https://www.france24.com/en/france/20261107-french-presidential-hopeful-m%C3%A9lenchon-launches-campaign-by-vowing-lower-retirement-age",
+       "date": "2026-11-07T14:44:24+00:00",
+       "sentence": "France previously withdrew from NATO's integrated military command in 1966 under president Charles de Gaulle, a decision later reversed under right-wing president Nicolas Sarkozy in 2009.",
+       "hedged": false,
+       "syndicated_copy": false
       }
      ]
     },
@@ -2475,7 +2534,27 @@ window.TRAWLER_GROUPINGS = {
     "description": "group of finance ministers and central bank governors"
    },
    "baseline_audit": null,
-   "changes": []
+   "changes": [
+    {
+     "country": "UKR",
+     "action": "applied",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "independent_outlets": 1,
+     "evidence": [
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy",
+       "url": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy",
+       "date": "2026-12-07T19:16:38+00:00",
+       "sentence": "Defence secretary also says missile package for Ukraine is direct response to Putin’s attempts to divide Kyiv’s allies\nAndy Burnham must be at the G20 despite Donald Trump’s invitation to Vladimir Putin and exclusion of Ukraine, Wes Streeting has said.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    }
+   ]
   },
   "ASEAN": {
    "name": "ASEAN",
@@ -4215,6 +4294,216 @@ window.TRAWLER_GROUPINGS = {
   },
   {
    "group": "European Union",
+   "country": "GBR",
+   "action": "left",
+   "status": "corroborated",
+   "wikidata": "unknown",
+   "independent_outlets": 3,
+   "evidence": [
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "Home Office sued after stripping almost 1,500 EU citizens of right to live in UK",
+     "url": "https://www.theguardian.com/politics/2026/nov/07/home-office-sued-the3million-eu-citizens-right-to-live-in-uk-pre-settled",
+     "date": "2026-11-07T09:15:35+00:00",
+     "sentence": "Campaign group the3million lodges court papers after EU citizens told pre-settled status was an ‘error’\nThe Home Office is being sued for alleged breach of the Brexit withdrawal agreement after stripping almost 1,500 EU citizens of their full rights to live in the UK.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "Home Office sued after stripping almost 1,500 EU citizens of right to live in UK",
+     "url": "https://www.theguardian.com/politics/2026/nov/07/home-office-sued-the3million-eu-citizens-right-to-live-in-uk-pre-settled",
+     "date": "2026-11-07T09:15:35+00:00",
+     "sentence": "Campaign group the3million lodges court papers after EU citizens told pre-settled status was an ‘error’\nThe Home Office is being sued for alleged breach of the Brexit withdrawal agreement after stripping almost 1,500 EU citizens of their full rights to live in the UK.",
+     "hedged": false,
+     "syndicated_copy": true
+    },
+    {
+     "source": "BBC World",
+     "domain": "bbc.co.uk",
+     "title": "UK cannot 'cherry pick' EU single market deal, Barnier tells BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c9kgjj206nzpo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-11-07T15:19:35+00:00",
+     "sentence": "The prime minister has said rejoining the bloc's internal market was among options he could pursue as part of a reshaping of ties since the UK's exit from the EU nearly six years ago.",
+     "hedged": true,
+     "syndicated_copy": false
+    },
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "Britain willing to discuss paying into EU to join electricity market, says minister",
+     "url": "https://www.theguardian.com/politics/2026/nov/10/britain-eu-electricity-market-cohesion-fund-hamish-falconer",
+     "date": "2026-11-10T17:52:07+00:00",
+     "sentence": "Clearly it’s something that on the EU side there’s real interest, so we are engaging in that discussion but I can’t comment in detail on the negotiations.”\nFalconer was firmly positive about the UK’s return next year to the Erasmus+ student exchange scheme, which the UK left under Boris Johnson’s Brexit deal in 2020, and will be open not just to universities but also to schools and colleges.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "Andy Burnham says UK has ‘lost more than we gained’ through Brexit",
+     "url": "https://www.theguardian.com/world/2026/nov/14/andy-burnham-says-uk-lost-more-than-we-gained-brexit",
+     "date": "2026-11-14T15:34:54+00:00",
+     "sentence": "PM accuses Tories of burning ‘all our bridges’ and says deal he is pursuing with EU will ‘get food prices down’\nAndy Burnham has said the UK has “lost more than we gained” since leaving the EU, the prime minister’s latest in a string of comments criticising Brexit.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "Andy Burnham says UK has ‘lost more than we gained’ through Brexit",
+     "url": "https://www.theguardian.com/world/2026/nov/14/andy-burnham-says-uk-lost-more-than-we-gained-brexit",
+     "date": "2026-11-14T15:34:54+00:00",
+     "sentence": "PM accuses Tories of burning ‘all our bridges’ and says deal he is pursuing with EU will ‘get food prices down’\nAndy Burnham has said the UK has “lost more than we gained” since leaving the EU, the prime minister’s latest in a string of comments criticising Brexit.",
+     "hedged": false,
+     "syndicated_copy": true
+    },
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "Monday briefing: The many stages of the UK-EU relationship – and what’s next",
+     "url": "https://www.theguardian.com/world/2026/nov/16/monday-briefing-the-many-stages-of-the-uk-eu-relationship-and-whats-next",
+     "date": "2026-11-16T06:46:27+00:00",
+     "sentence": "While the guy you really want to hear from right now – David Cameron, the prime minister who lost the 2016 Brexit referendum – has insisted the UK’s problems have nothing to do with its exit from the EU.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "Andy Burnham to say Brexit ‘has not worked’ and he will sign new deal with EU",
+     "url": "https://www.theguardian.com/politics/2026/nov/16/andy-burnham-brexit-has-not-worked-sign-new-deal-with-eu",
+     "date": "2026-11-16T07:00:38+00:00",
+     "sentence": "It is the latest in a string of comments by the prime minister criticising Brexit, after he told the Welsh Labour conference on Saturday that the UK has “lost more than we gained” through leaving the EU.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "Al Jazeera",
+     "domain": "aljazeera.com",
+     "title": "As Burnham heads to Brussels, are new Brexit wars about to begin?",
+     "url": "https://www.aljazeera.com/news/2026/11/19/as-burnham-heads-to-brussels-are-new-brexit-wars-about-to-begin?traffic_source=rss",
+     "date": "2026-11-19T15:24:51+00:00",
+     "sentence": "In September, 55 percent of respondents told YouGov that leaving the EU was a wrong turn for the UK.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "Election date? Brexit reset outcome? Farage’s survival chances? Andrew Sparrow answered readers questions",
+     "url": "https://www.theguardian.com/politics/live/2026/nov/19/kemi-badenoch-andy-burnham-uk-politics-latest-news-updates",
+     "date": "2026-11-19T18:02:33+00:00",
+     "sentence": "I don’t think Brexit had an impact on the rise of far-right parties in the EU countries – other than to discourage some of them, which had been toying with the idea of backing withdrawal from the EU, to give up on the idea because it ended so badly for the UK.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "Election date? Brexit reset outcome? Farage’s survival chances? Andrew Sparrow answered readers questions",
+     "url": "https://www.theguardian.com/politics/live/2026/nov/19/kemi-badenoch-andy-burnham-uk-politics-latest-news-updates",
+     "date": "2026-11-19T18:02:33+00:00",
+     "sentence": "I don’t think Brexit had an impact on the rise of far-right parties in the EU countries – other than to discourage some of them, which had been toying with the idea of backing withdrawal from the EU, to give up on the idea because it ended so badly for the UK.",
+     "hedged": false,
+     "syndicated_copy": true
+    },
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "Theresa May’s blast from the past calls Tories back to their unhappy place | Peter Walker",
+     "url": "https://www.theguardian.com/politics/2026/nov/22/theresa-may-blast-from-the-past-tories-brexit",
+     "date": "2026-11-22T16:12:54+00:00",
+     "sentence": "In her BBC interview, May, who comments sparingly on live political subjects despite being an active Tory peer, did not even try to argue that Brexit had been a success, instead saying it was impossible to know, given events such as Covid and Russia’s invasion of Ukraine, and then adding: “I don’t think Britain’s state today is about whether or not we left the European Union.”\nMany voters are much",
+     "hedged": true,
+     "syndicated_copy": false
+    },
+    {
+     "source": "CBC World",
+     "domain": "cbc.ca",
+     "title": "'Brexit means Brexit' no more? Why the U.K. now wants closer ties with the EU",
+     "url": "https://www.cbc.ca/news/world/brexit-breturn-andy-burnham-uk-eu-ties-9.7433260?cmp=rss",
+     "date": "2026-11-24T09:00:00+00:00",
+     "sentence": "It was relentlessly repeated by former British prime minister Theresa May — herself a remainer — as she sought to convince her own governing Conservatives that she wouldn’t allow any backsliding on the decision while negotiating the terms of Britain’s exit from the EU.",
+     "hedged": true,
+     "syndicated_copy": false
+    },
+    {
+     "source": "CBC World",
+     "domain": "cbc.ca",
+     "title": "'Brexit means Brexit' no more? Why the U.K. now wants closer ties with the EU",
+     "url": "https://www.cbc.ca/news/world/brexit-breturn-andy-burnham-uk-eu-ties-9.7433260?cmp=rss",
+     "date": "2026-11-24T09:00:00+00:00",
+     "sentence": "Since leaving the EU, the U.K.'s GDP per capita is now six to eight per cent lower than it would have been had the country remained, by one estimate.",
+     "hedged": true,
+     "syndicated_copy": false
+    },
+    {
+     "source": "CBC World",
+     "domain": "cbc.ca",
+     "title": "'Brexit means Brexit' no more? Why the U.K. now wants closer ties with the EU",
+     "url": "https://www.cbc.ca/news/world/brexit-breturn-andy-burnham-uk-eu-ties-9.7433260?cmp=rss",
+     "date": "2026-11-24T09:00:00+00:00",
+     "sentence": "Reset talks spark debate over Britain rejoining the EU\nAnd Theresa May, of \"Brexit means Brexit\" fame, told the BBC that she was \"aghast\" at the talk of rejoining, saying Burnham needed to \"move on.\" \nMay was eventually felled by divisions within her Conservative Party over how \"hard\" Britain’s exit from the EU should be and replaced by Boris Johnson, who recently told the Daily Telegraph that Bri",
+     "hedged": true,
+     "syndicated_copy": false
+    },
+    {
+     "source": "CBC World",
+     "domain": "cbc.ca",
+     "title": "'Brexit means Brexit' no more? Why the U.K. now wants closer ties with the EU",
+     "url": "https://www.cbc.ca/news/world/brexit-breturn-andy-burnham-uk-eu-ties-9.7433260?cmp=rss",
+     "date": "2026-11-24T09:00:00+00:00",
+     "sentence": "Reset talks spark debate over Britain rejoining the EU\nAnd Theresa May, of \"Brexit means Brexit\" fame, told the BBC that she was \"aghast\" at the talk of rejoining, saying Burnham needed to \"move on.\" \nMay was eventually felled by divisions within her Conservative Party over how \"hard\" Britain’s exit from the EU should be and replaced by Boris Johnson, who recently told the Daily Telegraph that Bri",
+     "hedged": true,
+     "syndicated_copy": true
+    },
+    {
+     "source": "CBC World",
+     "domain": "cbc.ca",
+     "title": "'Brexit means Brexit' no more? Why the U.K. now wants closer ties with the EU",
+     "url": "https://www.cbc.ca/news/world/brexit-breturn-andy-burnham-uk-eu-ties-9.7433260?cmp=rss",
+     "date": "2026-11-24T09:00:00+00:00",
+     "sentence": "Mitchell/Getty Images)\nEconomist Patrick Minford, who campaigned for Brexit, argues Britain’s sluggish economy isn’t suffering from leaving the EU, but from bad management.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "CBC World",
+     "domain": "cbc.ca",
+     "title": "'Brexit means Brexit' no more? Why the U.K. now wants closer ties with the EU",
+     "url": "https://www.cbc.ca/news/world/brexit-breturn-andy-burnham-uk-eu-ties-9.7433260?cmp=rss",
+     "date": "2026-11-24T09:00:00+00:00",
+     "sentence": "I do feel that we lost something in the U.K. when we left the EU.\"\nKenneth Robbie, another resident, says he decided how to vote on his way to the polls during the last referendum, eventually casting his ballot to remain.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "How much of the sharp fall in UK immigration is due to Labour’s policies?",
+     "url": "https://www.theguardian.com/uk-news/2026/nov/26/how-much-sharp-fall-uk-immigration-labour-policies",
+     "date": "2026-11-26T19:38:26+00:00",
+     "sentence": "The new method, introduced last year, has taken “tens of thousands off the net migration figure”, she said.\n\n\nafter newsletter promotion\nThird, high migration under the previous government – and particularly under Johnson – has left a temporary legacy of high numbers of non-EU citizens leaving the UK under Labour.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – as it happened",
+     "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+     "date": "2026-11-30T15:19:59+00:00",
+     "sentence": "At the turn of the millennium, between 1998 and 2002, centre-left parties were in power in 13 of the EU’s then 15 states including Britain,\nMadrid correspondent\nSpain’s anti-immigration Vox party has doubled down on its policies of national priority and remigration, vowing to become “a decisive force” in the country’s future as it attempts to become the first far-right grouping to enter government",
+     "hedged": false,
+     "syndicated_copy": false
+    }
+   ]
+  },
+  {
+   "group": "European Union",
    "country": "CAN",
    "action": "joined",
    "status": "single-source",
@@ -4597,9 +4886,9 @@ window.TRAWLER_GROUPINGS = {
    "group": "European Union",
    "country": "USA",
    "action": "applied",
-   "status": "single-source",
+   "status": "corroborated",
    "wikidata": "unknown",
-   "independent_outlets": 1,
+   "independent_outlets": 2,
    "evidence": [
     {
      "source": "The Guardian World",
@@ -4608,6 +4897,16 @@ window.TRAWLER_GROUPINGS = {
      "url": "https://www.theguardian.com/world/2026/nov/15/asia-diplomatic-summits-trump-xi-putin-apec-asean",
      "date": "2026-11-15T04:00:02+00:00",
      "sentence": "Jayant Menon, an economist at Singapore’s Iseas-Yusof Ishak Institute, said that countries in south-east Asia had been “laying the groundwork for a future with reduced dependence on the United States” by seeking deals elsewhere, including with each other and the EU.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "DW World",
+     "domain": "dw.com",
+     "title": "Germany-China diplomacy stuck on trade tensions, Russia support",
+     "url": "https://www.dw.com/en/germany-china-diplomacy-stuck-on-trade-tensions-russia-support/a-80158989?maca=en-rss-en-world-4025-rdf",
+     "date": "2026-12-07T13:09:00+00:00",
+     "sentence": "The EU says the pause also applies to European companies, although Brussels was not party to the US-China agreement.",
      "hedged": false,
      "syndicated_copy": false
     }
@@ -4697,8 +4996,8 @@ window.TRAWLER_GROUPINGS = {
    "group": "European Union",
    "country": "LTU",
    "action": "left",
-   "status": "conflict",
-   "wikidata": "disagrees",
+   "status": "single-source",
+   "wikidata": "unknown",
    "independent_outlets": 1,
    "evidence": [
     {
@@ -4927,8 +5226,8 @@ window.TRAWLER_GROUPINGS = {
    "group": "European Union",
    "country": "IRL",
    "action": "left",
-   "status": "conflict",
-   "wikidata": "disagrees",
+   "status": "single-source",
+   "wikidata": "unknown",
    "independent_outlets": 1,
    "evidence": [
     {
@@ -5007,8 +5306,8 @@ window.TRAWLER_GROUPINGS = {
    "group": "European Union",
    "country": "FRA",
    "action": "left",
-   "status": "conflict",
-   "wikidata": "disagrees",
+   "status": "single-source",
+   "wikidata": "unknown",
    "independent_outlets": 1,
    "evidence": [
     {
@@ -5027,8 +5326,8 @@ window.TRAWLER_GROUPINGS = {
    "group": "European Union",
    "country": "DEU",
    "action": "left",
-   "status": "conflict",
-   "wikidata": "disagrees",
+   "status": "single-source",
+   "wikidata": "unknown",
    "independent_outlets": 1,
    "evidence": [
     {
@@ -5047,8 +5346,8 @@ window.TRAWLER_GROUPINGS = {
    "group": "European Union",
    "country": "ESP",
    "action": "left",
-   "status": "conflict",
-   "wikidata": "disagrees",
+   "status": "corroborated",
+   "wikidata": "unknown",
    "independent_outlets": 2,
    "evidence": [
     {
@@ -5087,9 +5386,9 @@ window.TRAWLER_GROUPINGS = {
    "group": "European Union",
    "country": "CHN",
    "action": "applied",
-   "status": "single-source",
+   "status": "corroborated",
    "wikidata": "unknown",
-   "independent_outlets": 1,
+   "independent_outlets": 2,
    "evidence": [
     {
      "source": "The Guardian World",
@@ -5098,6 +5397,56 @@ window.TRAWLER_GROUPINGS = {
      "url": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
      "date": "2026-12-02T07:00:23+00:00",
      "sentence": "In 2023, the EU agreed to in effect ban the sale of new petrol and diesel cars by 2035, but has since sought to water down the rules after pushback from an automobile industry beset by high production costs and competition from China.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "DW World",
+     "domain": "dw.com",
+     "title": "Germany-China diplomacy stuck on trade tensions, Russia support",
+     "url": "https://www.dw.com/en/germany-china-diplomacy-stuck-on-trade-tensions-russia-support/a-80158989?maca=en-rss-en-world-4025-rdf",
+     "date": "2026-12-07T13:09:00+00:00",
+     "sentence": "The EU says the pause also applies to European companies, although Brussels was not party to the US-China agreement.",
+     "hedged": false,
+     "syndicated_copy": false
+    }
+   ]
+  },
+  {
+   "group": "European Union",
+   "country": "SEN",
+   "action": "left",
+   "status": "single-source",
+   "wikidata": "unknown",
+   "independent_outlets": 1,
+   "evidence": [
+    {
+     "source": "BBC World",
+     "domain": "bbc.co.uk",
+     "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+     "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-07T07:11:13+00:00",
+     "sentence": "The difficulties affect people seeking to travel to Europe for tourism, education and work\nHundreds of people have marched through Senegal's capital, Dakar, demanding easier access to European Union visas, days after a boat carrying hundreds of migrants sank off the coast of Mauritania, leaving scores of Senegalese feared dead.",
+     "hedged": false,
+     "syndicated_copy": false
+    }
+   ]
+  },
+  {
+   "group": "European Union",
+   "country": "MRT",
+   "action": "left",
+   "status": "single-source",
+   "wikidata": "unknown",
+   "independent_outlets": 1,
+   "evidence": [
+    {
+     "source": "BBC World",
+     "domain": "bbc.co.uk",
+     "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+     "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-07T07:11:13+00:00",
+     "sentence": "The difficulties affect people seeking to travel to Europe for tourism, education and work\nHundreds of people have marched through Senegal's capital, Dakar, demanding easier access to European Union visas, days after a boat carrying hundreds of migrants sank off the coast of Mauritania, leaving scores of Senegalese feared dead.",
      "hedged": false,
      "syndicated_copy": false
     }
@@ -5307,8 +5656,8 @@ window.TRAWLER_GROUPINGS = {
    "group": "NATO",
    "country": "FRA",
    "action": "left",
-   "status": "conflict",
-   "wikidata": "disagrees",
+   "status": "single-source",
+   "wikidata": "unknown",
    "independent_outlets": 1,
    "evidence": [
     {
@@ -5468,6 +5817,16 @@ window.TRAWLER_GROUPINGS = {
      "url": "https://www.dw.com/en/back-to-1997-russia-wants-nato-to-roll-back-its-eastern-expansion/a-79970289?maca=en-rss-en-world-4025-rdf",
      "date": "2026-11-17T16:20:00+00:00",
      "sentence": "Dated November 10, the document reportedly calls not only for an end to Western arms deliveries to Ukraine but also for NATO to withdraw its troops and bases and move them back to where they were in 1997.",
+     "hedged": true,
+     "syndicated_copy": false
+    },
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - live",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+     "date": "2026-12-08T00:17:18+00:00",
+     "sentence": "The news of Hegseth’s memo comes after Donald Trump publicly threatened to end aid to Ukraine and withdraw US troops from Nato countries if Congress does not agree to extend government funding beyond Friday.",
      "hedged": true,
      "syndicated_copy": false
     }
@@ -5677,8 +6036,8 @@ window.TRAWLER_GROUPINGS = {
    "group": "NATO",
    "country": "USA",
    "action": "left",
-   "status": "conflict",
-   "wikidata": "disagrees",
+   "status": "corroborated",
+   "wikidata": "unknown",
    "independent_outlets": 2,
    "evidence": [
     {
@@ -5768,6 +6127,26 @@ window.TRAWLER_GROUPINGS = {
      "url": "https://www.theguardian.com/world/live/2026/nov/11/europe-ukraine-russia-us-talks-abu-dhabi-zelenskyy-latest-news-updates",
      "date": "2026-11-11T16:08:20+00:00",
      "sentence": "The G7 top diplomats stressed the need to secure long-term financial aid for Ukraine, as Kyiv’s allies sought ways to cover its budget beyond 2026, AFP reported.",
+     "hedged": false,
+     "syndicated_copy": false
+    }
+   ]
+  },
+  {
+   "group": "G20 (countries)",
+   "country": "UKR",
+   "action": "applied",
+   "status": "single-source",
+   "wikidata": "unknown",
+   "independent_outlets": 1,
+   "evidence": [
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy",
+     "url": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy",
+     "date": "2026-12-07T19:16:38+00:00",
+     "sentence": "Defence secretary also says missile package for Ukraine is direct response to Putin’s attempts to divide Kyiv’s allies\nAndy Burnham must be at the G20 despite Donald Trump’s invitation to Vladimir Putin and exclusion of Ukraine, Wes Streeting has said.",
      "hedged": false,
      "syndicated_copy": false
     }
