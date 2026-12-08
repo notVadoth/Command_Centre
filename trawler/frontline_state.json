@@ -1,244 +1,6 @@
 {
  "reports": [
   {
-   "war": "yemen",
-   "sides": [
-    "Houthis",
-    "Government"
-   ],
-   "place": "Yemeni",
-   "iso": "YEM",
-   "province": "Hadhramaut",
-   "province_id": "18629408B49078263925584",
-   "outlet": "France 24",
-   "host": "france24.com",
-   "partisan": false,
-   "title": "Yemen's humanitarian crisis worsens",
-   "sentence": "One month into the Yemeni government's offensive against the Iran-aligned Houthis, fighting continues to escalate along the Red Sea coast.",
-   "url": "https://www.france24.com/en/yemen-s-humanitarian-crisis-worsens",
-   "date": "2026-11-08T14:22:14+00:00",
-   "seen": "2026-11-08T17:15:04.768585+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Khmelnytskyi Oblast",
-   "iso": "UKR",
-   "province": "Khmelnytskyi Oblast",
-   "province_id": "14850775B78366470925827",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "People injured and houses damaged in Russian attack on Khmelnytskyi Oblast",
-   "sentence": "People injured and houses damaged in Russian attack on Khmelnytskyi Oblast.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/08/8061817/",
-   "date": "2026-11-08T13:02:00+00:00",
-   "seen": "2026-11-08T17:15:04.768585+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Dnipro",
-   "iso": "UKR",
-   "province": "Dnipropetrovsk Oblast",
-   "province_id": "14850775B41808765507575",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "One killed and three injured in Russian attack on Dnipro suburb – photos",
-   "sentence": "One killed and three injured in Russian attack on Dnipro suburb",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/08/8061782/",
-   "date": "2026-11-08T10:48:00+00:00",
-   "seen": "2026-11-08T17:15:04.768585+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Yemeni",
-   "iso": "YEM",
-   "province": "Hadhramaut",
-   "province_id": "18629408B49078263925584",
-   "outlet": "TASS",
-   "host": "tass.com",
-   "partisan": false,
-   "title": "Saudi-led coalition hits Houthi missile launchers used to attack Riyadh",
-   "sentence": "The Houthis from the Yemeni rebel movement Ansar Allah used launchers \"to try to attack Riyadh on Sunday\", the coalition’s spokesman Turki al-Maliki said",
-   "url": "https://tass.com/world/2214505",
-   "date": "2026-11-08T17:05:56+00:00",
-   "seen": "2026-11-08T17:15:04.768585+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Middle East Eye",
-   "host": "middleeasteye.net",
-   "partisan": false,
-   "title": "Israeli forces detain teacher following school raid in Masafer Yatta, install gate east of Tammun",
-   "sentence": "Israeli forces have detained a teacher following a raid on a school in Hebron's Masafer Yatta in the southern occupied West Bank, Wafa reports citing a \"media activist\".",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-detain-teacher-following-school-raid-masafer-yatta",
-   "date": "2026-11-08T15:56:43+00:00",
-   "seen": "2026-11-08T17:15:04.768585+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "Salfit",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Middle East Eye",
-   "host": "middleeasteye.net",
-   "partisan": false,
-   "title": "What is happening in the occupied West Bank?",
-   "sentence": "Three Palestinians have been wounded after being severely beaten with clubs by Israeli settlers near Salfit city in the central occupied West Bank, Wafa reports, citing local sources.",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/what-happening-occupied-west-bank",
-   "date": "2026-11-08T13:14:28+00:00",
-   "seen": "2026-11-08T17:15:04.768585+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "Qalqilya",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Middle East Eye",
-   "host": "middleeasteye.net",
-   "partisan": false,
-   "title": "Palestinian injured, six others detained during raids in West Bank",
-   "sentence": "A Palestinian youth was wounded in the leg by Israeli gunfire during a raid in the Kafr Saba neighbourhood of Qalqilya in the occupied West Bank, Quds News Network reported.",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-injured-six-others-detained-during-raids-west-bank",
-   "date": "2026-11-08T07:45:00+00:00",
-   "seen": "2026-11-08T17:15:04.768585+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Dobropolye",
-   "iso": "RUS",
-   "province": "Belgorod Oblast",
-   "province_id": "28173009B21416061393121",
-   "outlet": "Voennoe Delo",
-   "host": "voennoedelo.com",
-   "partisan": false,
-   "title": "Ukraine Frontline Report for November 8: Russian Operations Across Seven Directions",
-   "sentence": "November 8 Ukraine frontline update covers reported Russian advances near Dobropolye and Orekhov, with fighting in Sumy, Kharkov, Gulyaypole and Zaporozhye.",
-   "url": "https://voennoedelo.com/en/posts/id21929-ukraine-frontline-update-russian-advances-on-november-8",
-   "date": "2026-11-08T02:09:00+00:00",
-   "seen": "2026-11-08T17:15:04.768585+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Sumy",
-   "iso": "UKR",
-   "province": "Sumy Oblast",
-   "province_id": "14850775B14512392274127",
-   "outlet": "Voennoe Delo",
-   "host": "voennoedelo.com",
-   "partisan": false,
-   "title": "Ukraine Frontline Report for November 8: Russian Operations Across Seven Directions",
-   "sentence": "November 8 Ukraine frontline update covers reported Russian advances near Dobropolye and Orekhov, with fighting in Sumy, Kharkov, Gulyaypole and Zaporozhye.",
-   "url": "https://voennoedelo.com/en/posts/id21929-ukraine-frontline-update-russian-advances-on-november-8",
-   "date": "2026-11-08T02:09:00+00:00",
-   "seen": "2026-11-08T17:15:04.768585+00:00"
-  },
-  {
-   "war": "sudan",
-   "sides": [
-    "RSF"
-   ],
-   "place": "Blue Nile",
-   "iso": "SDN",
-   "province": "Blue Nile",
-   "province_id": "86620642B86272532082738",
-   "outlet": "Asharq Al-Awsat on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Sudan’s RSF claims new gains in Blue Nile fighting",
-   "sentence": "Sudan’s RSF claims new gains in Blue Nile fighting.",
-   "url": "https://www.msn.com/en-ae/news/news/sudan-s-rsf-claims-new-gains-in-blue-nile-fighting/ar-AA2gZYvn",
-   "date": "2026-11-08T05:03:37+00:00",
-   "seen": "2026-11-08T17:15:04.768585+00:00"
-  },
-  {
-   "war": "sudan",
-   "sides": [
-    "SAF",
-    "RSF"
-   ],
-   "place": "West Kordofan",
-   "iso": "SDN",
-   "province": "West Kordofan",
-   "province_id": "86620642B26042209819562",
-   "outlet": "Middle East Monitor",
-   "host": "middleeastmonitor.com",
-   "partisan": false,
-   "title": "Sudanese army takes control of key area in West Kordofan",
-   "sentence": "The Sudanese army and allied forces took control of Ayyal Bakhit in West Kordofan state on Saturday after clashes with the paramilitary Rapid Support Forces (RSF), military sources told Anadolu ...",
-   "url": "https://www.middleeastmonitor.com/20261108-sudanese-army-takes-control-of-key-area-in-west-kordofan/",
-   "date": "2026-11-08T01:47:00+00:00",
-   "seen": "2026-11-08T17:15:04.768585+00:00"
-  },
-  {
-   "war": "sudan",
-   "sides": [
-    "RSF"
-   ],
-   "place": "Blue Nile State",
-   "iso": "SDN",
-   "province": "Blue Nile",
-   "province_id": "86620642B86272532082738",
-   "outlet": "UA.NEWS",
-   "host": "ua.news",
-   "partisan": false,
-   "title": "Rapid Support Forces claim capture of Makja in Sudan — Asharq Al-Awsat",
-   "sentence": "Sudan’s Rapid Support Forces claimed they captured Makja in Blue Nile State.",
-   "url": "https://ua.news/en/dovkolo-svitu/sili-shvidkoyi-pidtrimki-zaiavili-pro-zakhoplennia-makdzhi-v-sudani-asharq-al-awsat",
-   "date": "2026-11-08T04:22:00+00:00",
-   "seen": "2026-11-08T17:15:04.768585+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Asharq Al-Awsat on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Israel Deports 14 Activists on Palestinian Solidarity Mission",
-   "sentence": "Asharq Al Awsat Israel said on Sunday it had deported 14 Western activists who had gone to the occupied West Bank on solidarity missions with Palestinians facing violence from Israeli settlers.",
-   "url": "https://www.msn.com/en-ae/news/other/israel-deports-14-activists-on-palestinian-solidarity-mission/ar-AA2h0qex",
-   "date": "2026-11-08T04:05:47+00:00",
-   "seen": "2026-11-08T17:15:04.768585+00:00"
-  },
-  {
    "war": "russia-ukraine",
    "sides": [
     "Russia"
@@ -417,97 +179,6 @@
    "sentence": "Aden: Fighting escalated across several fronts in Yemen on Monday as the government-aligned Nation Shield Forces announced a large-scale offensive against Houthi positions in Lahj province, while ...",
    "url": "https://www.msn.com/en-ae/news/other/yemeni-army-launches-surprise-attack-on-houthis-in-al-mudaribah-killing-and-wounding-dozens/ar-AA2h4ZRA",
    "date": "2026-11-09T08:03:38+00:00",
-   "seen": "2026-11-09T20:08:51.082501+00:00"
-  },
-  {
-   "war": "sudan",
-   "sides": [
-    "SAF",
-    "RSF"
-   ],
-   "place": "West Kordofan State",
-   "iso": "SDN",
-   "province": "West Kordofan",
-   "province_id": "86620642B26042209819562",
-   "outlet": "Sudan Tribune on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Sudan army, allies advance against RSF in West Kordofan, down third drone",
-   "sentence": "Clashes intensified on Sunday between the Sudanese army, backed by allied forces, and the paramilitary Rapid Support Forces (RSF) in West Kordofan State.The military also ...",
-   "url": "https://www.msn.com/en-xl/news/other/sudan-army-allies-advance-against-rsf-in-west-kordofan-down-third-drone/ar-AA2h2ijR",
-   "date": "2026-11-08T17:07:52+00:00",
-   "seen": "2026-11-09T20:08:51.082501+00:00"
-  },
-  {
-   "war": "sudan",
-   "sides": [
-    "SAF"
-   ],
-   "place": "West Kordofan",
-   "iso": "SDN",
-   "province": "West Kordofan",
-   "province_id": "86620642B26042209819562",
-   "outlet": "Radio Tamazuj",
-   "host": "radiotamazuj.org",
-   "partisan": false,
-   "title": "Sudanese army reports gains in West Kordofan offensive",
-   "sentence": "Sudanese army reports gains in West Kordofan offensive.",
-   "url": "https://www.radiotamazuj.org/en/news/article/sudanese-army-reports-gains-in-west-kordofan-offensive",
-   "date": "2026-11-08T12:41:00+00:00",
-   "seen": "2026-11-09T20:08:51.082501+00:00"
-  },
-  {
-   "war": "sudan",
-   "sides": [
-    "RSF"
-   ],
-   "place": "Damazin",
-   "iso": "SDN",
-   "province": "Blue Nile",
-   "province_id": "86620642B86272532082738",
-   "outlet": "Radio Tamazuj",
-   "host": "radiotamazuj.org",
-   "partisan": false,
-   "title": "Damazin residents fear worsening insecurity amid escalating military operations",
-   "sentence": "Residents of Damazin, the capital of Sudan’s Blue Nile Region, are increasingly anxious amid rapidly unfolding military and security developments, reports of advances by the Rapid Support Forces (RSF) ...",
-   "url": "https://www.radiotamazuj.org/en/news/article/damazin-residents-fear-worsening-insecurity-amid-escalating-military-operations",
-   "date": "2026-11-08T16:00:00+00:00",
-   "seen": "2026-11-09T20:08:51.082501+00:00"
-  },
-  {
-   "war": "sudan",
-   "sides": [
-    "SAF"
-   ],
-   "place": "West Kordofan",
-   "iso": "SDN",
-   "province": "West Kordofan",
-   "province_id": "86620642B26042209819562",
-   "outlet": "IDN-InDepthNews",
-   "host": "indepthnews.net",
-   "partisan": false,
-   "title": "EEPA reports on ENDF reinforcements sent to Rama and Sheraro",
-   "sentence": "The following are the situation reports on ENDF reinforcements sent to Rama and Sheraro, SAF advance into West Kordofan, Tigrayans allegedly trafficked to fight in Sudan war, the situation in Ethiopia ...",
-   "url": "https://indepthnews.net/eepa-reports-on-endf-reinforcements-sent-to-rama-and-sheraro/",
-   "date": "2026-11-08T16:00:00+00:00",
-   "seen": "2026-11-09T20:08:51.082501+00:00"
-  },
-  {
-   "war": "sudan",
-   "sides": [
-    "SAF"
-   ],
-   "place": "Sudan",
-   "iso": "SDN",
-   "province": "North Kordofan",
-   "province_id": "86620642B75144405979625",
-   "outlet": "IDN-InDepthNews",
-   "host": "indepthnews.net",
-   "partisan": false,
-   "title": "EEPA reports on ENDF reinforcements sent to Rama and Sheraro",
-   "sentence": "The following are the situation reports on ENDF reinforcements sent to Rama and Sheraro, SAF advance into West Kordofan, Tigrayans allegedly trafficked to fight in Sudan war, the situation in Ethiopia ...",
-   "url": "https://indepthnews.net/eepa-reports-on-endf-reinforcements-sent-to-rama-and-sheraro/",
-   "date": "2026-11-08T16:00:00+00:00",
    "seen": "2026-11-09T20:08:51.082501+00:00"
   },
   {
@@ -10031,6 +9702,115 @@
    "url": "https://www.msn.com/en-us/news/other/who-is-gadi-eisenkot-the-little-known-israeli-politician-who-could-end-the-netanyahu-era/ar-AA2j0J40",
    "date": "2026-12-07T03:49:00+00:00",
    "seen": "2026-12-08T00:47:11.569477+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Dnipropetrovsk Oblast",
+   "iso": "UKR",
+   "province": "Dnipropetrovsk Oblast",
+   "province_id": "14850775B41808765507575",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Russian strike leaves Dnipro completely without power",
+   "sentence": "A Russian attack on a DTEK energy facility has left Dnipro and two districts of Dnipropetrovsk Oblast without electricity, the company said.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/08/8066743/",
+   "date": "2026-12-08T16:45:00+00:00",
+   "seen": "2026-12-08T22:38:05.011952+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Yemen",
+   "iso": "YEM",
+   "province": "‘Adan Governorate",
+   "province_id": "18629408B11945654439238",
+   "outlet": "Arab News",
+   "host": "arabnews.com",
+   "partisan": false,
+   "title": "Yemen’s military carries out 1,124 strikes on Houthi positions",
+   "sentence": "A military spokesperson said in a statement the attacks were part of the Dawn of Yemen campaign, targeting Houthi capabilities and funding sources.",
+   "url": "https://www.arabnews.com/middle-east/yemens-military-carries-out-1124-strikes-on-houthi-positions-3015687",
+   "date": "2026-12-08T16:43:18+00:00",
+   "seen": "2026-12-08T22:38:05.011952+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Tehran Times",
+   "host": "tehrantimes.com",
+   "partisan": false,
+   "title": "Israeli raids, settler attacks, and land orders squeeze West Bank communities",
+   "sentence": "Israeli troops arrested 14 Palestinians across the occupied West Bank early Tuesday, December 8, including a 15-year-old boy and two former prisoners, as military raids, land orders, press assaults, and settler attacks on utility crews squeeze Palestinian communities on multiple fronts.",
+   "url": "https://www.tehrantimes.com/news/532983/Israeli-raids-settler-attacks-and-land-orders-squeeze-West",
+   "date": "2026-12-08T17:21:51+00:00",
+   "seen": "2026-12-08T22:38:05.011952+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Kharkiv",
+   "iso": "UKR",
+   "province": "Kharkiv Oblast",
+   "province_id": "14850775B15913324833724",
+   "outlet": "Le Monde",
+   "host": "lemonde.fr",
+   "partisan": false,
+   "title": "'Stuck in the dark, you never know what's in front of you': Ukraine's underground battle in the Kharkiv region",
+   "sentence": "'Stuck in the dark, you never know what's in front of you': Ukraine's underground battle in the Kharkiv region.",
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/08/stuck-in-the-dark-you-never-know-what-s-in-front-of-you-ukraine-s-underground-battle-in-the-kharkiv-region_6798112_4.html",
+   "date": "2026-12-07T16:00:00+00:00",
+   "seen": "2026-12-08T22:38:05.011952+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis",
+    "Government"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Middle East Monitor",
+   "host": "middleeastmonitor.com",
+   "partisan": false,
+   "title": "Yemeni army says 107 Houthis ‘neutralized’ in Taiz as fighting displaces 400,000",
+   "sentence": "Yemeni army says 107 Houthis ‘neutralized’ in Taiz as fighting displaces 400,000.",
+   "url": "https://www.middleeastmonitor.com/20261208-yemeni-army-says-107-houthis-neutralized-in-taiz-as-fighting-displaces-400000/",
+   "date": "2026-12-08T09:08:00+00:00",
+   "seen": "2026-12-08T22:38:05.011952+00:00"
+  },
+  {
+   "war": "israel-lebanon",
+   "sides": [
+    "Hezbollah"
+   ],
+   "place": "Grand Serail",
+   "iso": "LBN",
+   "province": "Beyrouth",
+   "province_id": "68408151B13555465262434",
+   "outlet": "The Express Tribune",
+   "host": "tribune.com.pk",
+   "partisan": false,
+   "title": "Hezbollah supporters clash with security forces near government headquarters in Beirut",
+   "sentence": "Hezbollah supporters clashed on Monday with Lebanese security forces near the Grand Serail, the government headquarters in Beirut, as protests over the Dahr al-Baydar explosives truck case entered ...",
+   "url": "https://tribune.com.pk/story/2644528/hezbollah-supporters-clash-with-security-forces-near-government-headquarters-in-beirut",
+   "date": "2026-12-08T00:49:00+00:00",
+   "seen": "2026-12-08T22:38:05.011952+00:00"
   }
  ],
  "truce": [
@@ -10373,8 +10153,47 @@
    "sentence": "Renewed Fighting in Baidoa Leaves at Least 40 Dead, Heightening Somali Security Tensions.",
    "url": "https://kenya-today.com/report-renewed-fighting-in-baidoa-leaves-at-least-40-dead-heightening-somali-security-tensions-39569/",
    "date": "2026-12-07T16:00:00+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "Daily Tribune",
+   "partisan": false,
+   "title": "Fighting control of Somali city kills at least 20",
+   "sentence": "At least 20 people have reportedly been killed in renewed fighting between Somali federal troops and regional forces in Baidoa, southwestern Somalia, as rival factions battle for control of the region ...",
+   "url": "https://tribune.net.ph/2026/12/08/fighting-control-of-somali-city-kills-at-least-20",
+   "date": "2026-12-08T10:38:00+00:00"
   }
  ],
  "withdrawals": [],
- "candidates": []
+ "candidates": [
+  {
+   "iso": "SYR",
+   "outlets": [
+    "France 24"
+   ],
+   "examples": [
+    {
+     "outlet": "France 24",
+     "title": "Two years after Assad's fall: Inside Syria's political transition",
+     "url": "https://www.france24.com/en/video/20261208-two-years-after-assad-s-fall-inside-syria-s-political-transition"
+    }
+   ],
+   "last": "2026-12-08"
+  },
+  {
+   "iso": "ISR",
+   "outlets": [
+    "Tehran Times"
+   ],
+   "examples": [
+    {
+     "outlet": "Tehran Times",
+     "title": "Israeli raids, settler attacks, and land orders squeeze West Bank communities",
+     "url": "https://www.tehrantimes.com/news/532983/Israeli-raids-settler-attacks-and-land-orders-squeeze-West"
+    }
+   ],
+   "last": "2026-12-08"
+  }
+ ]
 }

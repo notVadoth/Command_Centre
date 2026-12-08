@@ -4858,5 +4858,21 @@
  "Israeli|MMR": [],
  "Oron Shaul|MMR": [],
  "Oron Shaul|PSE": [],
- "Oron Shaul|LBN": []
+ "Oron Shaul|LBN": [],
+ "Afghanistan-based|BFA,MLI,NER": [],
+ "Dawn|YEM": [],
+ "Dawn|MMR": [],
+ "Resistance Art|PSE": [],
+ "Resistance Art|LBN": [],
+ "Downing Street|RUS,UKR": [],
+ "Latvia|RUS,UKR": [],
+ "Baidoa|BFA,MLI,NER": [],
+ "Grand Serail|LBN": [
+  {
+   "qid": "Q2920431",
+   "iso": "LBN",
+   "lat": 33.895926,
+   "lon": 35.500934
+  }
+ ]
 }
