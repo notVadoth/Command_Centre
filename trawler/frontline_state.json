@@ -5,223 +5,6 @@
    "sides": [
     "Russia"
    ],
-   "place": "Dnipro",
-   "iso": "UKR",
-   "province": "Dnipropetrovsk Oblast",
-   "province_id": "14850775B41808765507575",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Russian attack leaves large parts of Dnipro and Kamianske without power",
-   "sentence": "Russian attack leaves large parts of Dnipro and Kamianske without power.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/09/8062040/",
-   "date": "2026-11-09T19:34:00+00:00",
-   "seen": "2026-11-09T20:08:51.082501+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Trypilska Thermal Power",
-   "iso": "UKR",
-   "province": "Kyiv Oblast",
-   "province_id": "14850775B37539954297462",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Russia strikes Trypilska power plant crucial for three oblasts: consequences \"extremely serious\" – photos",
-   "sentence": "A recent Russian attack on the Trypilska Thermal Power Plant in Kyiv Oblast has caused \"extremely serious\" damage, Centrenergo reports.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/09/8062006/",
-   "date": "2026-11-09T16:00:00+00:00",
-   "seen": "2026-11-09T20:08:51.082501+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Zaporizhzhia",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Russian attack damages Actor's House theatre building in Zaporizhzhia",
-   "sentence": "Russian attack damages Actor's House theatre building in Zaporizhzhia.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/09/8061962/",
-   "date": "2026-11-09T13:21:00+00:00",
-   "seen": "2026-11-09T20:08:51.082501+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Ukraine"
-   ],
-   "place": "ZNPP",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "TASS",
-   "host": "tass.com",
-   "partisan": true,
-   "title": "IAEA experts informed of ZNPP electrical technician’s death in Ukrainian attack — plant",
-   "sentence": "IAEA experts informed of ZNPP electrical technician’s death in Ukrainian attack",
-   "url": "https://tass.com/world/2214825",
-   "date": "2026-11-09T12:05:32+00:00",
-   "seen": "2026-11-09T20:08:51.082501+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "Gaza",
-   "iso": "PSE",
-   "province": "Gaza",
-   "province_id": "83478781B7121896376882",
-   "outlet": "Middle East Eye",
-   "host": "middleeasteye.net",
-   "partisan": false,
-   "title": "Nearly 80 percent of Britons see Israel as a threat to world peace",
-   "sentence": "The figure rose from 48 percent in 2005 to 78 percent this spring, two-and-a-half years into the genocide in Gaza and just after Israel and the US had attacked Iran.",
-   "url": "https://www.middleeasteye.net/news/nearly-80-percent-britons-see-israel-threat-world-peace-gaza-iran",
-   "date": "2026-11-09T13:21:20+00:00",
-   "seen": "2026-11-09T20:08:51.082501+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "Bethlehem",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Anadolu Agency",
-   "host": "aa.com.tr",
-   "partisan": false,
-   "title": "Israel issues tender for over 700 settlement units near Bethlehem in occupied West Bank",
-   "sentence": "Israel issues tender for over 700 settlement units near Bethlehem in occupied West Bank.",
-   "url": "https://www.aa.com.tr/en/middle-east/israel-issues-tender-for-over-700-settlement-units-near-bethlehem-in-occupied-west-bank/4117276",
-   "date": "2026-11-09T11:58:18+00:00",
-   "seen": "2026-11-09T20:08:51.082501+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Lahj",
-   "iso": "YEM",
-   "province": "Lahij Governorate",
-   "province_id": "18629408B46389326189415",
-   "outlet": "Yemen Online",
-   "host": "yemenonline.info",
-   "partisan": false,
-   "title": "Yemeni Forces Capture Houthi Positions in Lahj, Repel Assaults on Kahlan Front...",
-   "sentence": "Yemeni Forces Capture Houthi Positions in Lahj, Repel Assaults on Kahlan Front....",
-   "url": "https://yemenonline.info/special-reports/14397",
-   "date": "2026-11-09T10:01:00+00:00",
-   "seen": "2026-11-09T20:08:51.082501+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Lahj",
-   "iso": "YEM",
-   "province": "Lahij Governorate",
-   "province_id": "18629408B46389326189415",
-   "outlet": "Asharq Al-Awsat",
-   "host": "english.aawsat.com",
-   "partisan": false,
-   "title": "Yemeni Army Launches Surprise Attack on Houthis in Al-Mudaribah, Killing and Wounding Dozens",
-   "sentence": "Fighting escalated across several fronts in Yemen on Monday as the government-aligned Nation Shield Forces announced a large-scale offensive against Houthi positions in Lahj province, while government ...",
-   "url": "https://english.aawsat.com/arab-world/5339346-yemeni-army-launches-surprise-attack-houthis-al-mudaribah-killing-and-wounding",
-   "date": "2026-11-09T07:59:00+00:00",
-   "seen": "2026-11-09T20:08:51.082501+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Yemen",
-   "iso": "YEM",
-   "province": "‘Adan Governorate",
-   "province_id": "18629408B11945654439238",
-   "outlet": "Asharq Al-Awsat on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Yemeni army launches surprise attack on Houthis in Al-Mudaribah, killing and wounding dozens",
-   "sentence": "Aden: Fighting escalated across several fronts in Yemen on Monday as the government-aligned Nation Shield Forces announced a large-scale offensive against Houthi positions in Lahj province, while ...",
-   "url": "https://www.msn.com/en-ae/news/other/yemeni-army-launches-surprise-attack-on-houthis-in-al-mudaribah-killing-and-wounding-dozens/ar-AA2h4ZRA",
-   "date": "2026-11-09T08:03:38+00:00",
-   "seen": "2026-11-09T20:08:51.082501+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Lahj",
-   "iso": "YEM",
-   "province": "Lahij Governorate",
-   "province_id": "18629408B46389326189415",
-   "outlet": "Asharq Al-Awsat on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Yemeni army launches surprise attack on Houthis in Al-Mudaribah, killing and wounding dozens",
-   "sentence": "Aden: Fighting escalated across several fronts in Yemen on Monday as the government-aligned Nation Shield Forces announced a large-scale offensive against Houthi positions in Lahj province, while ...",
-   "url": "https://www.msn.com/en-ae/news/other/yemeni-army-launches-surprise-attack-on-houthis-in-al-mudaribah-killing-and-wounding-dozens/ar-AA2h4ZRA",
-   "date": "2026-11-09T08:03:38+00:00",
-   "seen": "2026-11-09T20:08:51.082501+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Taiz",
-   "iso": "YEM",
-   "province": "Ta'izz Governorate",
-   "province_id": "18629408B66245584752084",
-   "outlet": "yemenmonitor",
-   "host": "yemenmonitor.com",
-   "partisan": false,
-   "title": "Yemeni Army and Popular Resistance Repel Major Houthi Offensive on Al-Aqroudh Front in Taiz",
-   "sentence": "Yemeni Army and Popular Resistance Repel Major Houthi Offensive on Al-Aqroudh Front in Taiz.",
-   "url": "https://www.yemenmonitor.com/en/Details/ArtMID/908/ArticleID/187340",
-   "date": "2026-11-09T02:01:00+00:00",
-   "seen": "2026-11-09T21:37:51.848437+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Taiz",
-   "iso": "YEM",
-   "province": "Ta'izz Governorate",
-   "province_id": "18629408B66245584752084",
-   "outlet": "yemenmonitor",
-   "host": "yemenmonitor.com",
-   "partisan": false,
-   "title": "Yemeni Army Repels Two Houthi Attacks South of Taiz",
-   "sentence": "Yemeni Army Repels Two Houthi Attacks South of Taiz.",
-   "url": "https://www.yemenmonitor.com/en/Details/ArtMID/908/ArticleID/187348",
-   "date": "2026-11-09T02:01:00+00:00",
-   "seen": "2026-11-09T21:37:51.848437+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
    "place": "Oleshky",
    "iso": "UKR",
    "province": "Kherson Oblast",
@@ -9811,6 +9594,282 @@
    "url": "https://tribune.com.pk/story/2644528/hezbollah-supporters-clash-with-security-forces-near-government-headquarters-in-beirut",
    "date": "2026-12-08T00:49:00+00:00",
    "seen": "2026-12-08T22:38:05.011952+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Chernihiv",
+   "iso": "UKR",
+   "province": "Chernihiv Oblast",
+   "province_id": "14850775B55286662261645",
+   "outlet": "Kyiv Independent",
+   "host": "kyivindependent.com",
+   "partisan": false,
+   "title": "'Vile war crime' — Russia attacks shopping mall in Chernihiv, killing 1, injuring 33",
+   "sentence": "Russia attacks shopping mall in Chernihiv, killing 1, injuring 33.",
+   "url": "https://kyivindependent.com/russia-attacks-central-chernihiv-injurs-17-including-4-year-old-child/",
+   "date": "2026-12-09T18:21:18+00:00",
+   "seen": "2026-12-10T01:44:28.597007+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Luhansk Oblast",
+   "iso": "UKR",
+   "province": "Luhansk Oblast",
+   "province_id": "14850775B31033086218351",
+   "outlet": "Kyiv Independent",
+   "host": "kyivindependent.com",
+   "partisan": false,
+   "title": "Russia sentences 2 young Ukrainian men in occupied Luhansk Oblast over alleged spying charges",
+   "sentence": "Russia sentences 2 young Ukrainian men in occupied Luhansk Oblast over alleged spying charges.",
+   "url": "https://kyivindependent.com/russia-sentences-2-young-men-in-occupied-luhansk-oblast-for-alleged-spying-for-ukraine/",
+   "date": "2026-12-09T19:14:42+00:00",
+   "seen": "2026-12-10T01:44:28.597007+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Zaporozhye",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "TASS",
+   "host": "tass.com",
+   "partisan": true,
+   "title": "Russia’s advance toward Zaporozhye, Kiev’s illusion of success: General Staff’s report",
+   "sentence": "Russia’s advance toward Zaporozhye, Kiev’s illusion of success: General Staff’s report.",
+   "url": "https://tass.com/defense/2232007",
+   "date": "2026-12-09T14:09:59+00:00",
+   "seen": "2026-12-10T01:44:28.597007+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Taganrog",
+   "iso": "RUS",
+   "province": "Rostov Oblast",
+   "province_id": "28173009B46424166303156",
+   "outlet": "Meduza",
+   "host": "meduza.io",
+   "partisan": false,
+   "title": "Ukrainian strike kills eight, injures nearly 80 in Russia’s Taganrog, regional governor says",
+   "sentence": "A Ukrainian attack on Taganrog on the afternoon of December 9 killed eight people, Rostov region Gov.",
+   "url": "https://meduza.io/en/news/2026/12/09/ukrainian-strike-kills-eight-injures-nearly-80-in-russia-s-taganrog-regional-governor-says",
+   "date": "2026-12-09T17:36:15+00:00",
+   "seen": "2026-12-10T01:44:28.597007+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Middle East Eye",
+   "host": "middleeasteye.net",
+   "partisan": false,
+   "title": "Campaigners urge Netherlands to investigate Microsoft hosting Israeli military app in Dutch data centres",
+   "sentence": "Microsoft is allowing its data centres in the Netherlands to host an Israeli military application used to control the movement of Palestinians in the occupied West Bank and Gaza, a new complaint against the company has claimed.",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/campaigners-urge-netherlands-investigate-microsoft-hosting-israeli",
+   "date": "2026-12-09T23:44:45+00:00",
+   "seen": "2026-12-10T01:44:28.597007+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Bethlehem",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Middle East Eye",
+   "host": "middleeasteye.net",
+   "partisan": false,
+   "title": "Israeli settlers kill Palestinian near Bethlehem",
+   "sentence": "Israeli settlers shot and killed a Palestinian man near Bethlehem in the occupied West Bank on Wednesday night, a day after Israeli forces detained him from his home in Beit Ummar, north of Hebron.",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-settlers-kill-palestinian-near-bethlehem",
+   "date": "2026-12-09T21:18:41+00:00",
+   "seen": "2026-12-10T01:44:28.597007+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Donetsk",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "RBC Ukraine on MSN",
+   "host": "msn.com",
+   "partisan": false,
+   "title": "Ukrainian paratroopers liberate Komar village in Donetsk region, forcing Russian troops to shift focus",
+   "sentence": "During Operation Kit, Ukrainian paratroopers liberated Komar in the Donetsk region and helped pull Russian forces away from the Zaporizhzhia and Pokrovsk directions, according to the Air Assault ...",
+   "url": "https://www.msn.com/en-us/news/other/ukrainian-paratroopers-liberate-komar-village-in-donetsk-region-forcing-russian-troops-to-shift-focus/ar-AA2jcwjc",
+   "date": "2026-12-09T04:53:07+00:00",
+   "seen": "2026-12-10T01:44:28.597007+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Zaporizhzhia",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "RBC Ukraine on MSN",
+   "host": "msn.com",
+   "partisan": false,
+   "title": "Ukrainian paratroopers liberate Komar village in Donetsk region, forcing Russian troops to shift focus",
+   "sentence": "During Operation Kit, Ukrainian paratroopers liberated Komar in the Donetsk region and helped pull Russian forces away from the Zaporizhzhia and Pokrovsk directions, according to the Air Assault ...",
+   "url": "https://www.msn.com/en-us/news/other/ukrainian-paratroopers-liberate-komar-village-in-donetsk-region-forcing-russian-troops-to-shift-focus/ar-AA2jcwjc",
+   "date": "2026-12-09T04:53:07+00:00",
+   "seen": "2026-12-10T01:44:28.597007+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Zaporozhye Region",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Voennoe Delo",
+   "host": "voennoedelo.com",
+   "partisan": false,
+   "title": "Russian Forces Liberate Blakitnoye and Odarovka in Zaporozhye Region",
+   "sentence": "Russian forces have captured Blakitnoye and Odarovka in Zaporozhye Region, taking control of over 43 sq km of Ukrainian defensive positions, Moscow reports.",
+   "url": "https://voennoedelo.com/en/posts/id23276-russian-forces-take-blakitnoye-and-odarovka-in-zaporozhye",
+   "date": "2026-12-09T13:00:00+00:00",
+   "seen": "2026-12-10T01:44:28.597007+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Komar",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "Interfax-Ukraine",
+   "host": "en.interfax.com.ua",
+   "partisan": false,
+   "title": "Ukraine retakes Komar in Donetsk region in Operation Whale",
+   "sentence": "The Ukrainian Armed Forces' Air Assault Forces have managed to open up the Velyka Novosilka sector of the front following the liberation of the strategically important village of Komar in Volnovakha ...",
+   "url": "https://en.interfax.com.ua/news/general/1249475.html",
+   "date": "2026-12-09T04:44:00+00:00",
+   "seen": "2026-12-10T01:44:28.597007+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Lyman",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "UA.NEWS",
+   "host": "ua.news",
+   "partisan": false,
+   "title": "Ukrainian troops repelled two Russian assaults on the outskirts of Lyman",
+   "sentence": "Ukrainian troops repelled two Russian assaults on the outskirts of Lyman.",
+   "url": "https://ua.news/en/war-vs-rf/ukrayinski-viiskovi-vidbili-dva-shturmi-rosiian-na-pidstupakh-do-limana",
+   "date": "2026-12-09T14:23:00+00:00",
+   "seen": "2026-12-10T01:44:28.597007+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Zaporizhzhia",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Censor.NET",
+   "host": "censor.net",
+   "partisan": false,
+   "title": "General Staff of Armed Forces of Ukraine \"thanks\" Gerasimov for systematically misleading Putin and fabricating Russian victories",
+   "sentence": "Ukraine’s General Staff sarcastically thanked Gerasimov for misleading Putin and fabricating victories after his claims of Russian advances towards Zaporizhzhia.",
+   "url": "https://censor.net/en/news/4037860/general-staff-of-armed-forces-of-ukraine-thanks-gerasimov-for-systematically-misleading-putin-and",
+   "date": "2026-12-09T09:05:00+00:00",
+   "seen": "2026-12-10T01:44:28.597007+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Lyman",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "Interfax-Ukraine",
+   "host": "en.interfax.com.ua",
+   "partisan": false,
+   "title": "63rd Mechanised Brigade thwarts Russian breakthrough attempt in Lyman sector, repels two assaults in two days",
+   "sentence": "63rd Mechanised Brigade thwarts Russian breakthrough attempt in Lyman sector, repels two assaults in two days.",
+   "url": "https://en.interfax.com.ua/news/general/1249793.html",
+   "date": "2026-12-09T11:21:00+00:00",
+   "seen": "2026-12-10T01:44:28.597007+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Arab News",
+   "host": "arabnews.com",
+   "partisan": false,
+   "title": "Yemeni military reports fresh clashes in Taiz and 675 strikes on Houthi positions",
+   "sentence": "Yemeni military reports fresh clashes in Taiz and 675 strikes on Houthi positions.",
+   "url": "https://www.arabnews.com/middle-east/yemeni-military-reports-fresh-clashes-in-taiz-and-675-strikes-on-houthi-positions-3015825",
+   "date": "2026-12-09T00:46:00+00:00",
+   "seen": "2026-12-10T01:44:28.597007+00:00"
+  },
+  {
+   "war": "sudan",
+   "sides": [
+    "SAF"
+   ],
+   "place": "North Kordofan",
+   "iso": "SDN",
+   "province": "North Kordofan",
+   "province_id": "86620642B75144405979625",
+   "outlet": "UA.NEWS",
+   "host": "ua.news",
+   "partisan": false,
+   "title": "Sudanese army says it retook Abu Zayma in North Kordofan — Anadolu",
+   "sentence": "Sudanese army says it retook Abu Zayma in North Kordofan",
+   "url": "https://ua.news/en/dovkolo-svitu/sudanska-armiia-zaiavila-pro-povernennia-abu-zayimi-v-pivnichnomu-kordofani-anadolu",
+   "date": "2026-12-08T17:53:00+00:00",
+   "seen": "2026-12-10T01:44:28.597007+00:00"
   }
  ],
  "truce": [
@@ -10163,24 +10222,20 @@
    "sentence": "At least 20 people have reportedly been killed in renewed fighting between Somali federal troops and regional forces in Baidoa, southwestern Somalia, as rival factions battle for control of the region ...",
    "url": "https://tribune.net.ph/2026/12/08/fighting-control-of-somali-city-kills-at-least-20",
    "date": "2026-12-08T10:38:00+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "The Media Line",
+   "partisan": false,
+   "title": "Saudi-Led Coalition Intensifies Yemen Offensive After Houthi Strike on Riyadh Landmark",
+   "sentence": "Yemeni government forces backed by the Saudi-led military coalition intensified their offensive against the Iran-backed Houthis on Wednesday, reporting renewed fighting around the besieged city of ...",
+   "url": "https://themedialine.org/headlines/saudi-led-coalition-intensifies-yemen-offensive-after-houthi-strike-on-riyadh-landmark/",
+   "date": "2026-12-09T15:11:00+00:00"
   }
  ],
  "withdrawals": [],
  "candidates": [
-  {
-   "iso": "SYR",
-   "outlets": [
-    "France 24"
-   ],
-   "examples": [
-    {
-     "outlet": "France 24",
-     "title": "Two years after Assad's fall: Inside Syria's political transition",
-     "url": "https://www.france24.com/en/video/20261208-two-years-after-assad-s-fall-inside-syria-s-political-transition"
-    }
-   ],
-   "last": "2026-12-08"
-  },
   {
    "iso": "ISR",
    "outlets": [
@@ -10191,6 +10246,25 @@
      "outlet": "Tehran Times",
      "title": "Israeli raids, settler attacks, and land orders squeeze West Bank communities",
      "url": "https://www.tehrantimes.com/news/532983/Israeli-raids-settler-attacks-and-land-orders-squeeze-West"
+    },
+    {
+     "outlet": "Tehran Times",
+     "title": "Israeli raids, settler attacks, and land orders squeeze West Bank communities",
+     "url": "https://www.tehrantimes.com/news/532983/Israeli-raids-settler-attacks-and-land-orders-squeeze-West"
+    }
+   ],
+   "last": "2026-12-10"
+  },
+  {
+   "iso": "SYR",
+   "outlets": [
+    "France 24"
+   ],
+   "examples": [
+    {
+     "outlet": "France 24",
+     "title": "Two years after Assad's fall: Inside Syria's political transition",
+     "url": "https://www.france24.com/en/video/20261208-two-years-after-assad-s-fall-inside-syria-s-political-transition"
     }
    ],
    "last": "2026-12-08"

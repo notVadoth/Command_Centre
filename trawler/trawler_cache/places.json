@@ -4874,5 +4874,124 @@
    "lat": 33.895926,
    "lon": 35.500934
   }
- ]
+ ],
+ "Benjamin Netanyahu|PSE": [],
+ "Benjamin Netanyahu|LBN": [],
+ "Taganrog|RUS,UKR": [
+  {
+   "qid": "Q170513",
+   "iso": "RUS",
+   "lat": 47.233333333333,
+   "lon": 38.9
+  },
+  {
+   "qid": "Q4449573",
+   "iso": "RUS",
+   "lat": 47.20278,
+   "lon": 38.94861
+  },
+  {
+   "qid": "Q4449549",
+   "iso": "RUS",
+   "lat": 55.44153334,
+   "lon": 88.82065834
+  },
+  {
+   "qid": "Q2324386",
+   "iso": "RUS",
+   "lat": 47.2022,
+   "lon": 38.9352
+  },
+  {
+   "qid": "Q28966963",
+   "iso": "RUS",
+   "lat": 47.202236,
+   "lon": 38.945939
+  },
+  {
+   "qid": "Q143460",
+   "iso": "RUS",
+   "lat": 46.9859,
+   "lon": 38.4494
+  },
+  {
+   "qid": "Q111387095",
+   "iso": "RUS",
+   "lat": 47.2,
+   "lon": 38.95
+  },
+  {
+   "qid": "Q4449561",
+   "iso": "RUS",
+   "lat": 47.2637,
+   "lon": 38.916
+  }
+ ],
+ "Beirut's Grand Serail|LBN": [],
+ "Lebanon's PM|LBN": [],
+ "Netherlands|MMR": [],
+ "Palestinians|MMR": [],
+ "Beit Ummar|PSE": [
+  {
+   "qid": "Q2893117",
+   "iso": "PSE",
+   "lat": 31.621388888889,
+   "lon": 35.102222222222
+  }
+ ],
+ "Hebron|PSE": [
+  {
+   "qid": "Q168225",
+   "iso": "PSE",
+   "lat": 31.535,
+   "lon": 35.098611111111
+  },
+  {
+   "qid": "Q264180",
+   "iso": "PSE",
+   "lat": 31.5,
+   "lon": 35.1
+  }
+ ],
+ "Beit Ummar|LBN": [],
+ "Hebron|LBN": [],
+ "Saudi Arabia’s Riyadh|YEM": [],
+ "Komar|RUS,UKR": [
+  {
+   "qid": "Q4229225",
+   "iso": "UKR",
+   "lat": 47.9775,
+   "lon": 36.759166666667
+  },
+  {
+   "qid": "Q4229259",
+   "iso": "UKR",
+   "lat": 48.988888888889,
+   "lon": 23.041944444444
+  }
+ ],
+ "Blakitnoye|RUS,UKR": [
+  {
+   "qid": "Q4087971",
+   "iso": "UKR",
+   "lat": 47.408333333333,
+   "lon": 33.437222222222
+  },
+  {
+   "qid": "Q4087970",
+   "iso": "UKR",
+   "lat": 48.751111111111,
+   "lon": 27.743333333333
+  },
+  {
+   "qid": "Q4087972",
+   "iso": "UKR",
+   "lat": 47.717871705304,
+   "lon": 35.652781015873
+  }
+ ],
+ "Al-Aqroud|YEM": [],
+ "Riyadh|MMR": [],
+ "Saudi Arabian|YEM": [],
+ "Abu Zayma|SDN": []
 }
