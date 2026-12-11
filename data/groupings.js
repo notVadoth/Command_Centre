@@ -1,6 +1,6 @@
 // written by trawler.py — loaded automatically by commandcenter-map.html
 window.TRAWLER_GROUPINGS = {
- "generated": "2026-12-10T01:43:40.792920+00:00",
+ "generated": "2026-12-11T04:44:26.464142+00:00",
  "extractor": "rules",
  "verification": {
   "wikidata": true,
@@ -13,7 +13,7 @@ window.TRAWLER_GROUPINGS = {
    "conflict": "Wikidata contradicts the claim — review"
   }
  },
- "articles_in_store": 4445,
+ "articles_in_store": 4581,
  "blocs": {
   "EU": {
    "name": "European Union",
@@ -586,6 +586,26 @@ window.TRAWLER_GROUPINGS = {
        "sentence": "She has maintained her support for Ukraine, sought a close relationship with Trump - although that has had its ups and downs - and worked to give Italy a stronger voice on migration, the EU budget and its future, while always retaining an element of Euroscepticism and a strong nationalist identity.",
        "hedged": false,
        "syndicated_copy": false
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened",
+       "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+       "date": "2026-12-10T16:23:31+00:00",
+       "sentence": "Far-right candidate Marine Le Pen, who is leading in opinion polls, wants a smaller EU budget and to end French support for Ukraine – a potentially huge problem as current EU financial aid is agreed via unanimity.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened",
+       "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+       "date": "2026-12-10T16:23:31+00:00",
+       "sentence": "Far-right candidate Marine Le Pen, who is leading in opinion polls, wants a smaller EU budget and to end French support for Ukraine – a potentially huge problem as current EU financial aid is agreed via unanimity.",
+       "hedged": false,
+       "syndicated_copy": true
       }
      ]
     },
@@ -1956,6 +1976,26 @@ window.TRAWLER_GROUPINGS = {
        "sentence": "Ukraine's bid for NATO membership and more air defense remains controversial.",
        "hedged": false,
        "syndicated_copy": false
+      },
+      {
+       "source": "NPR World",
+       "domain": "npr.org",
+       "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+       "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+       "date": "2026-12-10T13:18:59+00:00",
+       "sentence": "Putin has long insisted any agreement to end the fighting must include Ukraine pulling its troops back from Donetsk, abandoning its bid to join NATO, accepting strict limits on its military, and dropping restrictions on the Russian language and the Moscow-affiliated Orthodox Church in Ukraine.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "CBC World",
+       "domain": "cbc.ca",
+       "title": "Putin vows to capture parts of Donetsk before considering any 'agreements'",
+       "url": "https://www.cbc.ca/news/world/putin-yearend-news-conference-ukraine-nato-9.7455493?cmp=rss",
+       "date": "2026-12-10T14:39:47+00:00",
+       "sentence": "Putin has long insisted any agreement to end the fighting must include Ukraine pulling its troops back from Donetsk, abandoning its bid to join NATO, accepting strict limits on its military, and dropping restrictions within the country on both the Russian language and the Moscow-affiliated Orthodox Church.",
+       "hedged": false,
+       "syndicated_copy": true
       }
      ]
     },
@@ -4032,6 +4072,68 @@ window.TRAWLER_GROUPINGS = {
    ]
   },
   {
+   "name": "Abraham Accords",
+   "status": "single-source",
+   "wikidata": {
+    "qid": "Q135641904",
+    "label": "Abraham Accords Peace Institute",
+    "description": "U.S. nonprofit organization"
+   },
+   "color": "#46095d",
+   "members": [
+    {
+     "country": "ARE",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "action": "joined",
+     "independent_outlets": 1,
+     "hedged_only": false,
+     "evidence": [
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
+       "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss",
+       "date": "2026-12-11T00:38:41+00:00",
+       "sentence": "Relations between the UAE and Israel – established under the 2020 Abraham Accords – have included regional security coordination linked to Iran.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "ISR",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "action": "joined",
+     "independent_outlets": 1,
+     "hedged_only": false,
+     "evidence": [
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "Why is Jared Kushner suing over a book about his Middle East dealings?",
+       "url": "https://www.aljazeera.com/news/2026/12/4/why-is-jared-kushner-suing-over-a-book-about-his-middle-east-dealings?traffic_source=rss",
+       "date": "2026-12-04T19:28:06+00:00",
+       "sentence": "As a senior White House adviser during Trump’s first term, Kushner helped negotiate the 2020 Abraham Accords, under which Israel established diplomatic ties with Arab states including the UAE and Bahrain.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
+       "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss",
+       "date": "2026-12-11T00:38:41+00:00",
+       "sentence": "Relations between the UAE and Israel – established under the 2020 Abraham Accords – have included regional security coordination linked to Iran.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    }
+   ]
+  },
+  {
    "name": "Government of National Accord",
    "status": "single-source",
    "wikidata": {
@@ -5010,6 +5112,26 @@ window.TRAWLER_GROUPINGS = {
      "sentence": "She has maintained her support for Ukraine, sought a close relationship with Trump - although that has had its ups and downs - and worked to give Italy a stronger voice on migration, the EU budget and its future, while always retaining an element of Euroscepticism and a strong nationalist identity.",
      "hedged": false,
      "syndicated_copy": false
+    },
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened",
+     "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+     "date": "2026-12-10T16:23:31+00:00",
+     "sentence": "Far-right candidate Marine Le Pen, who is leading in opinion polls, wants a smaller EU budget and to end French support for Ukraine – a potentially huge problem as current EU financial aid is agreed via unanimity.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened",
+     "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+     "date": "2026-12-10T16:23:31+00:00",
+     "sentence": "Far-right candidate Marine Le Pen, who is leading in opinion polls, wants a smaller EU budget and to end French support for Ukraine – a potentially huge problem as current EU financial aid is agreed via unanimity.",
+     "hedged": false,
+     "syndicated_copy": true
     }
    ]
   },
@@ -6100,6 +6222,26 @@ window.TRAWLER_GROUPINGS = {
      "sentence": "Ukraine's bid for NATO membership and more air defense remains controversial.",
      "hedged": false,
      "syndicated_copy": false
+    },
+    {
+     "source": "NPR World",
+     "domain": "npr.org",
+     "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+     "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+     "date": "2026-12-10T13:18:59+00:00",
+     "sentence": "Putin has long insisted any agreement to end the fighting must include Ukraine pulling its troops back from Donetsk, abandoning its bid to join NATO, accepting strict limits on its military, and dropping restrictions on the Russian language and the Moscow-affiliated Orthodox Church in Ukraine.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "CBC World",
+     "domain": "cbc.ca",
+     "title": "Putin vows to capture parts of Donetsk before considering any 'agreements'",
+     "url": "https://www.cbc.ca/news/world/putin-yearend-news-conference-ukraine-nato-9.7455493?cmp=rss",
+     "date": "2026-12-10T14:39:47+00:00",
+     "sentence": "Putin has long insisted any agreement to end the fighting must include Ukraine pulling its troops back from Donetsk, abandoning its bid to join NATO, accepting strict limits on its military, and dropping restrictions within the country on both the Russian language and the Moscow-affiliated Orthodox Church.",
+     "hedged": false,
+     "syndicated_copy": true
     }
    ]
   },
@@ -7360,6 +7502,44 @@ window.TRAWLER_GROUPINGS = {
      "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
      "date": "2026-11-29T11:29:44+00:00",
      "sentence": "By \n\n \n The Associated Press\n \n \n\n From center, Turkish Foreign Minister Hakan Fidan poses for a family photo with Pakistan's Foreign Minister Ishaq Dar, right, Saudi Foreign Minister Prince Faisal bin Farhan Al Saud, second right, and senior military and civilian officials from Turkey, Pakistan and Saudi Arabia at the first meeting of the Strategic Political and Defense Committee established unde",
+     "hedged": false,
+     "syndicated_copy": false
+    }
+   ]
+  },
+  {
+   "group": "Abraham Accords",
+   "country": "ISR,ARE",
+   "action": "new grouping",
+   "status": "single-source",
+   "evidence": [
+    {
+     "source": "Al Jazeera",
+     "domain": "aljazeera.com",
+     "title": "Why is Jared Kushner suing over a book about his Middle East dealings?",
+     "url": "https://www.aljazeera.com/news/2026/12/4/why-is-jared-kushner-suing-over-a-book-about-his-middle-east-dealings?traffic_source=rss",
+     "date": "2026-12-04T19:28:06+00:00",
+     "sentence": "As a senior White House adviser during Trump’s first term, Kushner helped negotiate the 2020 Abraham Accords, under which Israel established diplomatic ties with Arab states including the UAE and Bahrain.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "Al Jazeera",
+     "domain": "aljazeera.com",
+     "title": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
+     "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss",
+     "date": "2026-12-11T00:38:41+00:00",
+     "sentence": "Relations between the UAE and Israel – established under the 2020 Abraham Accords – have included regional security coordination linked to Iran.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "Al Jazeera",
+     "domain": "aljazeera.com",
+     "title": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
+     "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss",
+     "date": "2026-12-11T00:38:41+00:00",
+     "sentence": "Relations between the UAE and Israel – established under the 2020 Abraham Accords – have included regional security coordination linked to Iran.",
      "hedged": false,
      "syndicated_copy": false
     }

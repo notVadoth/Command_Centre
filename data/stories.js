@@ -1,6 +1,6 @@
 // written by news.py — loaded automatically by commandcenter-map.html
 window.CC_STORIES = {
- "generated": "2026-12-10T01:44:12.784717+00:00",
+ "generated": "2026-12-11T04:44:57.924628+00:00",
  "focus": [
   "IND",
   "CHN",
@@ -34,1692 +34,251 @@ window.CC_STORIES = {
   "CHE"
  ],
  "diplomacy": [
-  "c8417c7161",
-  "9af014b1dc",
-  "23e3c6b970"
+  "8e3f7ba56b",
+  "7edd6a2f38",
+  "7dd3dd0f8d",
+  "1b3b1e451d",
+  "1cb1e7e403",
+  "655083600a",
+  "901110a890",
+  "c04b075839"
  ],
  "by_country": {
-  "SAU": [
-   "e97c3a69e4"
-  ],
-  "IRN": [
-   "e97c3a69e4",
-   "99290af02a",
-   "8f7236a61b",
-   "cf1c478dba"
+  "RUS": [
+   "d3ccf511cc",
+   "f0dcb06fdf",
+   "d86d52fca3",
+   "1c1e50ae85"
   ],
   "USA": [
-   "c0b016d990",
-   "dd067dc9e5",
-   "741e5eee7d",
-   "99290af02a"
-  ],
-  "RUS": [
-   "c0b016d990",
-   "741e5eee7d",
-   "5064447a27",
-   "fd50a03158"
+   "d3ccf511cc",
+   "1e1dbb174a",
+   "b96c85e862",
+   "d86d52fca3"
   ],
   "CHN": [
-   "dd067dc9e5",
-   "16f52cdf8c",
-   "421d5455b4",
-   "e1bbb467ac"
+   "1e1dbb174a",
+   "b96c85e862",
+   "1abf928792",
+   "51796cb1b3"
   ],
-  "GBR": [
-   "53565a8c43",
-   "cf1c478dba",
-   "9f5a9d6065",
-   "54332dc01e"
-  ],
-  "DEU": [
-   "5064447a27",
-   "b429ac3d8b",
-   "59cb96114d",
-   "0cef2f396a"
-  ],
-  "NLD": [
-   "85431d3ba3"
-  ],
-  "COD": [
-   "a972d7d997",
-   "a1b7513a0d",
-   "2811681e71",
-   "752eb0b78f"
-  ],
-  "AUS": [
-   "cdfadfa9bc",
-   "0bf183702b",
-   "34f4db9cfa"
-  ],
-  "KOR": [
-   "72d1339fd4",
-   "e56b17464e",
-   "932c1b3b0b",
-   "e77b994ac5"
-  ],
-  "JPN": [
-   "7bedc0526d",
-   "baf005d12b",
-   "2e6d8a7544",
-   "27d5bb2794"
-  ],
-  "TUR": [
-   "d18215a229",
-   "771808c3ba",
-   "fa57f8558d"
-  ],
-  "FRA": [
-   "b1a08ec150",
-   "b8a11cf2f5",
-   "1b3db5faf7",
-   "236ede26aa"
-  ],
-  "IND": [
-   "6d6355fb37",
-   "cb1e0c7e13",
-   "ddc88c5a6f",
-   "346946852c"
+  "IRN": [
+   "09eea68bc4",
+   "6be20b7159",
+   "f9a2f975f9",
+   "6a955102ca"
   ],
   "CAN": [
-   "1317b41048",
-   "936aae983c",
-   "a65049fa21",
-   "3475c29d9d"
+   "43b4a115da",
+   "e2fb7a0d0c",
+   "6a955102ca",
+   "a5d2200dc1"
   ],
-  "BGD": [
-   "cb1e0c7e13"
-  ],
-  "PAK": [
-   "ee743a35c4",
-   "be223603e7",
-   "a517be3916",
-   "973f545700"
-  ],
-  "ETH": [
-   "d6bd64037c",
-   "6fe858ca29",
-   "3e2bf8e11a",
-   "219157113f"
-  ],
-  "EGY": [
-   "a45cec3e41"
+  "IND": [
+   "43b4a115da",
+   "67a9396db3",
+   "aa1ac3f615",
+   "b8b35c069c"
   ],
   "NGA": [
-   "75c072e66a",
-   "ab9d6b008c",
-   "474016d64e",
-   "7df82f77b6"
+   "1abf928792",
+   "52d91806a3",
+   "9e22144b09",
+   "fe1641cea9"
+  ],
+  "KOR": [
+   "f5b520ca46",
+   "cb235b019d",
+   "9d626e86a1",
+   "b8b35c069c"
+  ],
+  "FRA": [
+   "05724fb075",
+   "51796cb1b3",
+   "6f9f81e6b9",
+   "508ab1d971"
+  ],
+  "COD": [
+   "e763dc13de",
+   "e7e9788c48"
+  ],
+  "GBR": [
+   "ae1b2cee06",
+   "0b430355b8",
+   "0b0324d44e",
+   "1d17bf18cf"
+  ],
+  "DEU": [
+   "f2646f7a32",
+   "466dfd7fb5",
+   "84d5ed2c8a",
+   "3f3651cdc8"
   ],
   "THA": [
-   "12ea2feadf",
-   "34f4db9cfa",
-   "0d259cd280"
-  ],
-  "ESP": [
-   "89a74a7a3c",
-   "ace6206b9d"
+   "c6775f41e0"
   ],
   "BRA": [
+   "f8bd58e4d8",
    "e2fb7a0d0c",
-   "e05c881026",
-   "1b773a1f09",
-   "2d15369f11"
+   "876403c069",
+   "bf103fad8d"
   ],
-  "MEX": [
-   "ab9d6b008c",
-   "d1e70aa4c8"
+  "JPN": [
+   "ebc583e1f8",
+   "d427899ad1",
+   "71faed9c82",
+   "55d92968ba"
   ],
-  "CHE": [
-   "63843356c5",
-   "dbc9c51903"
+  "AUS": [
+   "3ae6152fc0",
+   "290e8a6fba",
+   "42d5a2c267",
+   "ba4be09411"
+  ],
+  "PAK": [
+   "c7b2a61966",
+   "fd5dbf609e",
+   "983a773cfe"
+  ],
+  "ITA": [
+   "d427899ad1"
+  ],
+  "ESP": [
+   "d938a16323",
+   "2d3699a965"
+  ],
+  "EGY": [
+   "27c05a89de",
+   "ab40d6e950",
+   "0d7bb7771c",
+   "d3d08879ef"
+  ],
+  "TUR": [
+   "cfa72a1cb8"
+  ],
+  "BGD": [
+   "4ac882cc2d",
+   "fb099744b0"
   ],
   "PHL": [
    "35aa81f35f"
   ],
   "IDN": [
-   "36d42259dc",
-   "d24c7a58b5"
-  ],
-  "ITA": [
-   "fe5682c391",
-   "e25e261c7a"
-  ],
-  "VNM": [
-   "84456bb923",
-   "fa088321c2"
+   "36d42259dc"
   ]
  },
  "other": [
-  "63a33a6b0b",
-  "7dc5caabf5",
-  "0fb5ceb2cc",
-  "74668ae164",
-  "31e1860ef7",
-  "9bc4072e2d",
-  "5fa7a77453",
-  "928d250245"
+  "cf928e830b",
+  "c1314a79b6",
+  "d36eeac018",
+  "fbe823bf27",
+  "00d21ca409",
+  "1be7a97259",
+  "c0e32e1db0",
+  "ce8b9d1722",
+  "0a67169776",
+  "2b0033b5d1",
+  "513c11545d"
  ],
  "stories": {
-  "0bf183702b": {
+  "1abf928792": {
    "bodies": [],
-   "id": "0bf183702b",
-   "headline": "Australia cyber-attacks live updates: Banks and regulators to hold emergency meeting with cybersecurity agency as PM says ‘no indication’ foreign actor behind hacks",
+   "id": "1abf928792",
+   "headline": "Nigeria demands justice after citizen is shot dead by South African police",
    "countries": [
-    "AUS"
-   ],
-   "score": 9.99,
-   "outlets": 2,
-   "camps": 2,
-   "updated": "2026-12-10T01:34:17+00:00",
-   "sources": [
-    {
-     "outlet": "The Guardian",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "UK private (trust-owned)",
-     "title": "Australia cyber-attacks live updates: Banks and regulators to hold emergency meeting with cybersecurity agency as PM says ‘no indication’ foreign actor behind hacks",
-     "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
-     "date": "2026-12-10T01:34:17+00:00"
-    },
-    {
-     "outlet": "Anadolu Agency",
-     "camp": "turkey-state",
-     "camp_label": "Turkish state",
-     "ownership": "Turkish state agency",
-     "title": "Cyberattack disrupts National Australia Bank's online services",
-     "url": "https://www.aa.com.tr/en/asia-pacific/cyberattack-disrupts-national-australia-banks-online-services/4153516",
-     "date": "2026-12-09T17:33:20+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "e56b17464e": {
-   "bodies": [],
-   "id": "e56b17464e",
-   "headline": "Public Growth Fund to invest 40 tln won in key sectors next year",
-   "countries": [
-    "KOR"
-   ],
-   "score": 4.98,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-10T01:30:01+00:00",
-   "sources": [
-    {
-     "outlet": "Yonhap",
-     "camp": "asia-pacific",
-     "camp_label": "Asia-Pacific",
-     "ownership": "South Korean state-funded agency",
-     "title": "Public Growth Fund to invest 40 tln won in key sectors next year",
-     "url": "https://en.yna.co.kr/view/AEN20261210003000320",
-     "date": "2026-12-10T01:30:01+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "dd067dc9e5": {
-   "bodies": [],
-   "id": "dd067dc9e5",
-   "headline": "Federal Reserve defies Trump with second rate hike",
-   "countries": [
-    "USA",
-    "HKG",
+    "NGA",
+    "ZAF",
     "CHN"
    ],
-   "score": 37.98,
-   "outlets": 10,
-   "camps": 6,
-   "updated": "2026-12-10T01:28:00+00:00",
-   "sources": [
-    {
-     "outlet": "France 24",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "French public broadcaster",
-     "title": "Federal Reserve defies Trump with second rate hike",
-     "url": "https://www.france24.com/en/federal-reserve-defies-trump-with-second-rate-hike",
-     "date": "2026-12-09T21:50:39+00:00"
-    },
-    {
-     "outlet": "Japan Times",
-     "camp": "asia-pacific",
-     "camp_label": "Asia-Pacific",
-     "ownership": "Japanese private",
-     "title": "Yen reaches weakest level since July as Fed hikes interest rates",
-     "url": "https://www.japantimes.co.jp/business/2026/12/10/yen-slumps-july-level/",
-     "date": "2026-12-10T01:28:00+00:00"
-    },
-    {
-     "outlet": "TASS",
-     "camp": "russia-state",
-     "camp_label": "Russian state",
-     "ownership": "Russian state agency",
-     "title": "Federal Reserve seeks to destroy US economy — Trump",
-     "url": "https://tass.com/world/2232203",
-     "date": "2026-12-10T01:08:19+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "932c1b3b0b": {
-   "bodies": [],
-   "id": "932c1b3b0b",
-   "headline": "FM nominee Lim vows to create conditions for N. Korea dialogue through U.S. coordination",
-   "countries": [
-    "KOR",
-    "USA"
-   ],
-   "score": 4.97,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-10T01:23:26+00:00",
-   "sources": [
-    {
-     "outlet": "Yonhap",
-     "camp": "asia-pacific",
-     "camp_label": "Asia-Pacific",
-     "ownership": "South Korean state-funded agency",
-     "title": "FM nominee Lim vows to create conditions for N. Korea dialogue through U.S. coordination",
-     "url": "https://en.yna.co.kr/view/AEN20261210003200315",
-     "date": "2026-12-10T01:23:26+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "western",
-     "label": "Western",
-     "search": [
-      {
-       "outlet": "BBC News",
-       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20nominee%20korea%20dialogue%20vows%20through"
-      },
-      {
-       "outlet": "The Guardian",
-       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20nominee%20korea%20dialogue%20vows%20through"
-      }
-     ]
-    }
-   ]
-  },
-  "7dc5caabf5": {
-   "bodies": [],
-   "id": "7dc5caabf5",
-   "headline": "Explosives, street clashes and a security court: Lebanon's high-stakes showdown with Hezbollah",
-   "countries": [
-    "LBN",
-    "ISR"
-   ],
-   "score": 21.96,
+   "score": 18.99,
    "outlets": 5,
-   "camps": 4,
-   "updated": "2026-12-10T01:16:11+00:00",
-   "sources": [
-    {
-     "outlet": "Al Jazeera",
-     "camp": "arab",
-     "camp_label": "Arab / Gulf",
-     "ownership": "Qatari state-funded",
-     "title": "Hezbollah supporters clash with riot police on ninth day of protests",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss",
-     "date": "2026-12-10T01:16:11+00:00"
-    },
-    {
-     "outlet": "RT",
-     "camp": "russia-state",
-     "camp_label": "Russian state",
-     "ownership": "Russian state-funded",
-     "title": "Hezbollah supporters block roads in Lebanon over explosives case (VIDEOS)",
-     "url": "https://rt-english.com/news/649863-hezbollah-supporters-block-roads-in/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-     "date": "2026-12-09T17:15:14+00:00"
-    },
-    {
-     "outlet": "CBC News",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "Canadian public broadcaster",
-     "title": "Explosives, street clashes and a security court: Lebanon's high-stakes showdown with Hezbollah",
-     "url": "https://www.cbc.ca/news/world/explosives-street-clashes-and-a-security-court-lebanon-s-high-stakes-showdown-with-hezbollah-9.7453778?cmp=rss",
-     "date": "2026-12-09T15:06:22+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "israel",
-     "label": "Israeli",
-     "search": [
-      {
-       "outlet": "Times of Israel",
-       "url": "https://duckduckgo.com/?q=site%3Atimesofisrael.com%20hezbollah%20supporter%20protest%20lebanon%20block"
-      }
-     ]
-    }
-   ]
-  },
-  "74668ae164": {
-   "bodies": [],
-   "id": "74668ae164",
-   "headline": "Colombian President says his helicopter targeted by drone strike, one dead",
-   "countries": [
-    "COL"
-   ],
-   "score": 9.95,
-   "outlets": 2,
-   "camps": 2,
-   "updated": "2026-12-10T01:11:40+00:00",
-   "sources": [
-    {
-     "outlet": "The Hindu",
-     "camp": "india",
-     "camp_label": "Indian",
-     "ownership": "Indian private",
-     "title": "Colombian President says his helicopter targeted by drone strike, one dead",
-     "url": "https://www.thehindu.com/news/international/colombian-president-says-his-helicopter-targeted-by-drone-strike-one-dead/article71798146.ece",
-     "date": "2026-12-10T01:11:40+00:00"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "camp": "arab",
-     "camp_label": "Arab / Gulf",
-     "ownership": "Qatari state-funded",
-     "title": "One killed in drone attack that Colombian president says targeted him",
-     "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
-     "date": "2026-12-09T22:26:58+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "latam",
-     "label": "Latin American",
-     "search": [
-      {
-       "outlet": "MercoPress",
-       "url": "https://duckduckgo.com/?q=site%3Amercopress.com%20colombian%20targeted%20drone%20president%20helicopter"
-      }
-     ]
-    }
-   ]
-  },
-  "63a33a6b0b": {
-   "bodies": [],
-   "id": "63a33a6b0b",
-   "headline": "Israel's likely coalition government is already facing threats from political rival Netanyahu",
-   "countries": [
-    "ISR"
-   ],
-   "score": 42.95,
-   "outlets": 11,
-   "camps": 7,
-   "updated": "2026-12-10T01:08:00+00:00",
-   "sources": [
-    {
-     "outlet": "CBC News",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "Canadian public broadcaster",
-     "title": "Israel's likely coalition government is already facing threats from political rival Netanyahu",
-     "url": "https://www.cbc.ca/news/world/eisenkot-netanyahu-confidence-vote-analysis-9.7454990?cmp=rss",
-     "date": "2026-12-10T00:38:45+00:00"
-    },
-    {
-     "outlet": "The Hindu",
-     "camp": "india",
-     "camp_label": "Indian",
-     "ownership": "Indian private",
-     "title": "Israel’s Eisenkot names Liberman, centrist Lapid as Ministers",
-     "url": "https://www.thehindu.com/news/international/israels-eisenkot-names-liberman-centrist-lapid-as-ministers/article71797396.ece",
-     "date": "2026-12-09T23:20:20+00:00"
-    },
-    {
-     "outlet": "Middle East Eye",
-     "camp": "arab",
-     "camp_label": "Arab / Gulf",
-     "ownership": "UK-based private",
-     "title": "Ben Gvir vows protests ‘on steroids’ as Eisenkot’s ouster of Netanyahu nears",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ben-gvir-vows-protests-steroids-eisenkots-ouster-netanyahu-nears",
-     "date": "2026-12-09T20:59:06+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "israel",
-     "label": "Israeli",
-     "search": [
-      {
-       "outlet": "Times of Israel",
-       "url": "https://duckduckgo.com/?q=site%3Atimesofisrael.com%20eisenkot%20israel%20netanyahu%20government%20deal"
-      }
-     ]
-    }
-   ]
-  },
-  "12ea2feadf": {
-   "bodies": [],
-   "id": "12ea2feadf",
-   "headline": "Thailand bets on Tomorrowland to spur tourism, shed Pattaya’s ‘sin city’ image",
-   "countries": [
-    "THA"
-   ],
-   "score": 4.94,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-10T01:00:10+00:00",
-   "sources": [
-    {
-     "outlet": "South China Morning Post",
-     "camp": "asia-pacific",
-     "camp_label": "Asia-Pacific",
-     "ownership": "Hong Kong private (Alibaba)",
-     "title": "Thailand bets on Tomorrowland to spur tourism, shed Pattaya’s ‘sin city’ image",
-     "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3377467/thailand-bets-tomorrowland-spur-tourism-shed-pattayas-sin-city-image",
-     "date": "2026-12-10T01:00:10+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "72d1339fd4": {
-   "bodies": [],
-   "id": "72d1339fd4",
-   "headline": "Are Russia and North Korea no longer partners?",
-   "countries": [
-    "KOR",
-    "USA",
-    "PRK"
-   ],
-   "score": 16.94,
-   "outlets": 4,
    "camps": 3,
-   "updated": "2026-12-10T01:00:05+00:00",
-   "sources": [
-    {
-     "outlet": "Yonhap",
-     "camp": "asia-pacific",
-     "camp_label": "Asia-Pacific",
-     "ownership": "South Korean state-funded agency",
-     "title": "S. Korea's fiscal balance improves through Oct.: budget ministry",
-     "url": "https://en.yna.co.kr/view/AEN20261210002000320",
-     "date": "2026-12-10T01:00:05+00:00"
-    },
-    {
-     "outlet": "DW",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "German public broadcaster",
-     "title": "Are Russia and North Korea no longer partners?",
-     "url": "https://www.dw.com/en/are-russia-and-north-korea-no-longer-partners/a-80170149?maca=en-rss-en-world-4025-rdf",
-     "date": "2026-12-08T15:31:00+00:00"
-    },
-    {
-     "outlet": "The Hindu",
-     "camp": "india",
-     "camp_label": "Indian",
-     "ownership": "Indian private",
-     "title": "South Korea says North Korea launched unidentified projectile toward sea",
-     "url": "https://www.thehindu.com/news/international/south-korea-says-north-korea-launched-unidentified-projectile-toward-sea/article71794791.ece",
-     "date": "2026-12-09T09:57:59+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "e77b994ac5": {
-   "bodies": [],
-   "id": "e77b994ac5",
-   "headline": "(Yonhap Interview) Shield seeks to help S. Korea build indigenous military AI capabilities",
-   "countries": [
-    "KOR",
-    "USA"
-   ],
-   "score": 4.94,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-10T00:58:23+00:00",
-   "sources": [
-    {
-     "outlet": "Yonhap",
-     "camp": "asia-pacific",
-     "camp_label": "Asia-Pacific",
-     "ownership": "South Korean state-funded agency",
-     "title": "(Yonhap Interview) Shield seeks to help S. Korea build indigenous military AI capabilities",
-     "url": "https://en.yna.co.kr/view/AEN20261210002800320",
-     "date": "2026-12-10T00:58:23+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "western",
-     "label": "Western",
-     "search": [
-      {
-       "outlet": "BBC News",
-       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20yonhap%20interview%20shield%20seek%20help"
-      },
-      {
-       "outlet": "The Guardian",
-       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20yonhap%20interview%20shield%20seek%20help"
-      }
-     ]
-    }
-   ]
-  },
-  "d18215a229": {
-   "bodies": [],
-   "id": "d18215a229",
-   "headline": "Turkey nears deal to sell Russian S-400s as it eyes US F-35 jets",
-   "countries": [
-    "TUR",
-    "RUS",
-    "ARE"
-   ],
-   "score": 9.92,
-   "outlets": 2,
-   "camps": 2,
-   "updated": "2026-12-10T00:45:41+00:00",
-   "sources": [
-    {
-     "outlet": "TASS",
-     "camp": "russia-state",
-     "camp_label": "Russian state",
-     "ownership": "Russian state agency",
-     "title": "Turkey has no plans of re-exporting Russian-made S-400 to UAE or Saudi Arabia — newspaper",
-     "url": "https://tass.com/world/2232199",
-     "date": "2026-12-10T00:45:41+00:00"
-    },
-    {
-     "outlet": "Middle East Eye",
-     "camp": "arab",
-     "camp_label": "Arab / Gulf",
-     "ownership": "UK-based private",
-     "title": "Turkey nears deal to sell Russian S-400s as it eyes US F-35 jets",
-     "url": "https://www.middleeasteye.net/news/turkey-nears-deal-sell-russian-s-400s-it-eyes-us-f-35-jets",
-     "date": "2026-12-09T17:41:31+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "turkey-state",
-     "label": "Turkish state",
-     "search": [
-      {
-       "outlet": "Anadolu Agency",
-       "url": "https://duckduckgo.com/?q=site%3Aaa.com.tr%20turkey%20plan%20re-exporting%20russian-made%20uae"
-      }
-     ]
-    }
-   ]
-  },
-  "741e5eee7d": {
-   "bodies": [],
-   "id": "741e5eee7d",
-   "headline": "U.S. confirms FBI Director Kash Patel went to Russia in recent days — but shares little about why",
-   "countries": [
-    "RUS",
-    "USA",
-    "UKR"
-   ],
-   "score": 32.9,
-   "outlets": 9,
-   "camps": 5,
-   "updated": "2026-12-10T00:32:00+00:00",
-   "sources": [
-    {
-     "outlet": "TASS",
-     "camp": "russia-state",
-     "camp_label": "Russian state",
-     "ownership": "Russian state agency",
-     "title": "FBI chiefs visited Russia before — official",
-     "url": "https://tass.com/world/2232195",
-     "date": "2026-12-09T23:47:43+00:00"
-    },
-    {
-     "outlet": "CBC News",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "Canadian public broadcaster",
-     "title": "U.S. confirms FBI Director Kash Patel went to Russia in recent days — but shares little about why",
-     "url": "https://www.cbc.ca/news/world/kash-patel-russia-trip-9.7455024?cmp=rss",
-     "date": "2026-12-09T23:09:54+00:00"
-    },
-    {
-     "outlet": "Japan Times",
-     "camp": "asia-pacific",
-     "camp_label": "Asia-Pacific",
-     "ownership": "Japanese private",
-     "title": "FBI director goes to Russia in latest high-level U.S. visit",
-     "url": "https://www.japantimes.co.jp/news/2026/12/10/world/politics/fbi-director-russia-visit/",
-     "date": "2026-12-10T00:32:00+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "9f5a9d6065": {
-   "bodies": [],
-   "id": "9f5a9d6065",
-   "headline": "Influencer Andrew Tate faces 4 sexual offence charges involving 15-year-old",
-   "countries": [
-    "GBR"
-   ],
-   "score": 16.88,
-   "outlets": 4,
-   "camps": 3,
-   "updated": "2026-12-10T00:18:22+00:00",
-   "sources": [
-    {
-     "outlet": "CBC News",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "Canadian public broadcaster",
-     "title": "Influencer Andrew Tate faces 4 sexual offence charges involving 15-year-old",
-     "url": "https://www.cbc.ca/news/entertainment/andrew-tate-charges-15-year-old-9.7454400?cmp=rss",
-     "date": "2026-12-09T19:00:35+00:00"
-    },
-    {
-     "outlet": "RT",
-     "camp": "russia-state",
-     "camp_label": "Russian state",
-     "ownership": "Russian state-funded",
-     "title": "Andrew Tate faces new sex crime charges involving a child",
-     "url": "https://rt-english.com/news/649881-andrew-tate-sex-crime-child/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-     "date": "2026-12-10T00:18:22+00:00"
-    },
-    {
-     "outlet": "South China Morning Post",
-     "camp": "asia-pacific",
-     "camp_label": "Asia-Pacific",
-     "ownership": "Hong Kong private (Alibaba)",
-     "title": "Andrew Tate charged in UK with 4 new counts of sexual activity with girl, 15",
-     "url": "https://www.scmp.com/news/world/europe/article/3377485/andrew-tate-charged-uk-4-new-counts-sexual-activity-girl-15",
-     "date": "2026-12-09T16:47:55+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "a1b7513a0d": {
-   "bodies": [],
-   "id": "a1b7513a0d",
-   "headline": "Who are the foreign military contractors operating in eastern DRC?",
-   "countries": [
-    "COD"
-   ],
-   "score": 9.86,
-   "outlets": 2,
-   "camps": 2,
-   "updated": "2026-12-10T00:06:18+00:00",
-   "sources": [
-    {
-     "outlet": "Africanews",
-     "camp": "africa",
-     "camp_label": "African",
-     "ownership": "Pan-African (Euronews group)",
-     "title": "DR Congo armed forces could double in size over next four years, bill shows",
-     "url": "http://www.africanews.com/2026/12/09/dr-congo-armed-forces-could-double-in-size-over-next-four-years-bill-shows/",
-     "date": "2026-12-09T13:44:52+00:00"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "camp": "arab",
-     "camp_label": "Arab / Gulf",
-     "ownership": "Qatari state-funded",
-     "title": "Who are the foreign military contractors operating in eastern DRC?",
-     "url": "https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc?traffic_source=rss",
-     "date": "2026-12-10T00:06:18+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "936aae983c": {
-   "bodies": [],
-   "id": "936aae983c",
-   "headline": "Carney says ‘suspicious activity’ detected at other government departments after cyberattack on Global Affairs Canada",
-   "countries": [
-    "CAN"
-   ],
-   "score": 4.86,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-10T00:01:13+00:00",
-   "sources": [
-    {
-     "outlet": "Anadolu Agency",
-     "camp": "turkey-state",
-     "camp_label": "Turkish state",
-     "ownership": "Turkish state agency",
-     "title": "Carney says ‘suspicious activity’ detected at other government departments after cyberattack on Global Affairs Canada",
-     "url": "https://www.aa.com.tr/en/americas/carney-says-suspicious-activity-detected-at-other-government-departments-after-cyberattack-on-global-affairs-canada/4153784",
-     "date": "2026-12-10T00:01:13+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "western",
-     "label": "Western",
-     "search": [
-      {
-       "outlet": "BBC News",
-       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20carney%20suspiciou%20activity%20detected%20other"
-      },
-      {
-       "outlet": "The Guardian",
-       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20carney%20suspiciou%20activity%20detected%20other"
-      }
-     ]
-    }
-   ]
-  },
-  "31e1860ef7": {
-   "bodies": [],
-   "id": "31e1860ef7",
-   "headline": "Fiji | NEOC Situation Report 12: National Drought Response 2026",
-   "countries": [
-    "FJI",
-    "PNG"
-   ],
-   "score": 9.86,
-   "outlets": 2,
-   "camps": 2,
-   "updated": "2026-12-10T00:01:12+00:00",
-   "sources": [
-    {
-     "outlet": "ReliefWeb",
-     "camp": "multilateral",
-     "camp_label": "UN / multilateral",
-     "ownership": "UN OCHA",
-     "title": "Fiji | NEOC Situation Report 12: National Drought Response 2026",
-     "url": "https://reliefweb.int/report/fiji/fiji-neoc-situation-report-12-national-drought-response-2026",
-     "date": "2026-12-09T21:24:41+00:00"
-    },
-    {
-     "outlet": "The Guardian",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "UK private (trust-owned)",
-     "title": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists",
-     "url": "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change",
-     "date": "2026-12-10T00:01:12+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "a45cec3e41": {
-   "bodies": [],
-   "id": "a45cec3e41",
-   "headline": "From African classrooms to Egypt's medical app, China's open-source AI initiative trains Global South teachers in affordable computing to build local solutions",
-   "countries": [
-    "CHN",
-    "ZAF",
-    "EGY"
-   ],
-   "score": 6.86,
-   "outlets": 2,
-   "camps": 1,
-   "updated": "2026-12-10T00:00:00+00:00",
-   "sources": [
-    {
-     "outlet": "Global Times",
-     "camp": "china-state",
-     "camp_label": "Chinese state",
-     "ownership": "Chinese state (People's Daily)",
-     "title": "From African classrooms to Egypt's medical app, China's open-source AI initiative trains Global South teachers in affordable computing to build local solutions",
-     "url": "https://www.globaltimes.cn/page/202612/1375961.shtml",
-     "date": "2026-12-10T00:00:00+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "africa",
-     "label": "African",
-     "search": [
-      {
-       "outlet": "Africanews",
-       "url": "https://duckduckgo.com/?q=site%3Aafricanews.com%20china%20african%20south%20classroom%20egypt"
-      },
-      {
-       "outlet": "Premium Times",
-       "url": "https://duckduckgo.com/?q=site%3Apremiumtimesng.com%20china%20african%20south%20classroom%20egypt"
-      }
-     ]
-    }
-   ]
-  },
-  "8f7236a61b": {
-   "bodies": [],
-   "id": "8f7236a61b",
-   "headline": "Suicide deaths and attempts raise alarm over mental health crisis in US Navy",
-   "countries": [
-    "USA",
-    "UKR",
-    "IRN"
-   ],
-   "score": 23.86,
-   "outlets": 6,
-   "camps": 4,
-   "updated": "2026-12-10T00:00:00+00:00",
-   "sources": [
-    {
-     "outlet": "Ukrainska Pravda",
-     "camp": "ukraine",
-     "camp_label": "Ukrainian",
-     "ownership": "Ukrainian private",
-     "title": "Europeans believe Ukraine can hold out without external funding for up to three months – Rapporteur",
-     "url": "https://www.pravda.com.ua/eng/news/2026/12/09/8066956/",
-     "date": "2026-12-09T16:47:00+00:00"
-    },
-    {
-     "outlet": "Tehran Times",
-     "camp": "iran-state",
-     "camp_label": "Iranian state",
-     "ownership": "Iranian state-aligned",
-     "title": "Suicide deaths and attempts raise alarm over mental health crisis in US Navy",
-     "url": "https://www.tehrantimes.com/news/532992/Suicide-deaths-and-attempts-raise-alarm-over-mental-health-crisis",
-     "date": "2026-12-08T17:01:08+00:00"
-    },
-    {
-     "outlet": "RT",
-     "camp": "russia-state",
-     "camp_label": "Russian state",
-     "ownership": "Russian state-funded",
-     "title": "US push for regime change in Iran has backfired – ex-UK diplomat (VIDEO)",
-     "url": "https://rt-english.com/news/649876-us-iran-regime-change-failure/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-     "date": "2026-12-09T22:08:42+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "western",
-     "label": "Western",
-     "search": [
-      {
-       "outlet": "BBC News",
-       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20ukraine%20iran%20diplomat%20rubio%20top"
-      },
-      {
-       "outlet": "The Guardian",
-       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20ukraine%20iran%20diplomat%20rubio%20top"
-      }
-     ]
-    }
-   ]
-  },
-  "a65049fa21": {
-   "bodies": [],
-   "id": "a65049fa21",
-   "headline": "Canada PM Mark Carney to skip Modi rally in Toronto",
-   "countries": [
-    "CAN",
-    "IND"
-   ],
-   "score": 4.85,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T23:55:30+00:00",
-   "sources": [
-    {
-     "outlet": "Al Jazeera",
-     "camp": "arab",
-     "camp_label": "Arab / Gulf",
-     "ownership": "Qatari state-funded",
-     "title": "Canada PM Mark Carney to skip Modi rally in Toronto",
-     "url": "https://www.aljazeera.com/news/2026/12/9/canada-pm-mark-carney-to-skip-modi-rally-in-toronto?traffic_source=rss",
-     "date": "2026-12-09T23:55:30+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "western",
-     "label": "Western",
-     "search": [
-      {
-       "outlet": "BBC News",
-       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20canada%20mark%20carney%20skip%20modi"
-      },
-      {
-       "outlet": "The Guardian",
-       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20canada%20mark%20carney%20skip%20modi"
-      }
-     ]
-    },
-    {
-     "camp": "india",
-     "label": "Indian",
-     "search": [
-      {
-       "outlet": "The Hindu",
-       "url": "https://duckduckgo.com/?q=site%3Athehindu.com%20canada%20mark%20carney%20skip%20modi"
-      }
-     ]
-    }
-   ]
-  },
-  "85431d3ba3": {
-   "bodies": [],
-   "id": "85431d3ba3",
-   "headline": "Freezing rain, blocked medicine, and Israeli attacks push Gaza deeper into disaster",
-   "countries": [
-    "PSE",
-    "ISR",
-    "NLD"
-   ],
-   "score": 24.83,
-   "outlets": 5,
-   "camps": 5,
-   "updated": "2026-12-09T23:44:45+00:00",
-   "sources": [
-    {
-     "outlet": "Middle East Eye",
-     "camp": "arab",
-     "camp_label": "Arab / Gulf",
-     "ownership": "UK-based private",
-     "title": "Campaigners urge Netherlands to investigate Microsoft hosting Israeli military app in Dutch data centres",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/campaigners-urge-netherlands-investigate-microsoft-hosting-israeli",
-     "date": "2026-12-09T23:44:45+00:00"
-    },
-    {
-     "outlet": "Tehran Times",
-     "camp": "iran-state",
-     "camp_label": "Iranian state",
-     "ownership": "Iranian state-aligned",
-     "title": "Freezing rain, blocked medicine, and Israeli attacks push Gaza deeper into disaster",
-     "url": "https://www.tehrantimes.com/news/533014/Freezing-rain-blocked-medicine-and-Israeli-attacks-push-Gaza",
-     "date": "2026-12-09T13:58:14+00:00"
-    },
-    {
-     "outlet": "Anadolu Agency",
-     "camp": "turkey-state",
-     "camp_label": "Turkish state",
-     "ownership": "Turkish state agency",
-     "title": "Gaza declares all displacement camps ‘disaster-stricken,’ calls for urgent international aid amid severe weather",
-     "url": "https://www.aa.com.tr/en/middle-east/gaza-declares-all-displacement-camps-disaster-stricken-calls-for-urgent-international-aid-amid-severe-weather/4153067",
-     "date": "2026-12-09T12:08:27+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "israel",
-     "label": "Israeli",
-     "search": [
-      {
-       "outlet": "Times of Israel",
-       "url": "https://duckduckgo.com/?q=site%3Atimesofisrael.com%20israeli%20settler%20attack%20gaza%20kill"
-      }
-     ]
-    }
-   ]
-  },
-  "b1a08ec150": {
-   "bodies": [],
-   "id": "b1a08ec150",
-   "headline": "Andy Burnham expected to publish dossier of Man City links on Thursday",
-   "countries": [
-    "RUS",
-    "FRA",
-    "GBR"
-   ],
-   "score": 9.83,
-   "outlets": 2,
-   "camps": 2,
-   "updated": "2026-12-09T23:41:22+00:00",
-   "sources": [
-    {
-     "outlet": "TASS",
-     "camp": "russia-state",
-     "camp_label": "Russian state",
-     "ownership": "Russian state agency",
-     "title": "Russia’s intel chief comments on meeting with his foreign counterparts, West’s Russophobia",
-     "url": "https://tass.com/politics/2231981",
-     "date": "2026-12-09T13:29:34+00:00"
-    },
-    {
-     "outlet": "The Guardian",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "UK private (trust-owned)",
-     "title": "Andy Burnham expected to publish dossier of Man City links on Thursday",
-     "url": "https://www.theguardian.com/politics/2026/dec/09/andy-burnham-expected-to-publish-dossier-into-man-city-links-on-thursday",
-     "date": "2026-12-09T23:41:22+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "c0b016d990": {
-   "bodies": [],
-   "id": "c0b016d990",
-   "headline": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-   "countries": [
-    "USA",
-    "UKR",
-    "RUS"
-   ],
-   "score": 46.78,
-   "outlets": 10,
-   "camps": 9,
-   "updated": "2026-12-09T23:07:03+00:00",
-   "sources": [
-    {
-     "outlet": "BBC News",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "UK public broadcaster",
-     "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-     "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-09T19:25:51+00:00"
-    },
-    {
-     "outlet": "Kyiv Independent",
-     "camp": "ukraine",
-     "camp_label": "Ukrainian",
-     "ownership": "Ukrainian independent",
-     "title": "Rubio calls Zelensky 'ungrateful' for questioning Trump's G20 snub",
-     "url": "https://kyivindependent.com/rubio-calls-zelensky-ungrateful-for-questioning-trumps-g20-snub/",
-     "date": "2026-12-09T21:19:15+00:00"
-    },
-    {
-     "outlet": "The Hindu",
-     "camp": "india",
-     "camp_label": "Indian",
-     "ownership": "Indian private",
-     "title": "Not scheduled to announce trade deal with India at G20 in Miami: U.S. State Secretary Rubio",
-     "url": "https://www.thehindu.com/news/international/us-state-secretary-rubio-on-trade-deal-with-india/article71797393.ece",
-     "date": "2026-12-09T23:07:03+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "cdfadfa9bc": {
-   "bodies": [],
-   "id": "cdfadfa9bc",
-   "headline": "TikTok first company to be fined under Australia's social media ban",
-   "countries": [
-    "AUS",
-    "USA"
-   ],
-   "score": 21.77,
-   "outlets": 5,
-   "camps": 4,
-   "updated": "2026-12-09T22:59:20+00:00",
-   "sources": [
-    {
-     "outlet": "BBC News",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "UK public broadcaster",
-     "title": "TikTok first company to be fined under Australia's social media ban",
-     "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-09T11:01:36+00:00"
-    },
-    {
-     "outlet": "South China Morning Post",
-     "camp": "asia-pacific",
-     "camp_label": "Asia-Pacific",
-     "ownership": "Hong Kong private (Alibaba)",
-     "title": "Australia fines TikTok US$240,000 in first penalty under teen social media ban",
-     "url": "https://www.scmp.com/news/asia/australasia/article/3377475/australia-fines-tiktok-us240000-first-penalty-under-teen-social-media-ban",
-     "date": "2026-12-09T15:02:14+00:00"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "camp": "arab",
-     "camp_label": "Arab / Gulf",
-     "ownership": "Qatari state-funded",
-     "title": "One year on, has Australia’s social media ban for under-16s worked?",
-     "url": "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked?traffic_source=rss",
-     "date": "2026-12-09T22:59:20+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "53565a8c43": {
-   "bodies": [],
-   "id": "53565a8c43",
-   "headline": "Diana's 'revenge dress' sells for record $5.8 mn at New York auction",
-   "countries": [
-    "USA",
-    "GBR"
-   ],
-   "score": 26.73,
-   "outlets": 6,
-   "camps": 5,
-   "updated": "2026-12-09T22:30:54+00:00",
-   "sources": [
-    {
-     "outlet": "France 24",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "French public broadcaster",
-     "title": "Diana's 'revenge dress' sells for record $5.8 mn at New York auction",
-     "url": "https://www.france24.com/en/video/20261209-diana-s-revenge-dress-sells-for-record-5-8-mn-at-new-york-auction",
-     "date": "2026-12-09T22:30:54+00:00"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "camp": "arab",
-     "camp_label": "Arab / Gulf",
-     "ownership": "Qatari state-funded",
-     "title": "Princess Diana’s ‘revenge dress’ sells for $7.2m, setting a world record",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record?traffic_source=rss",
-     "date": "2026-12-09T22:18:06+00:00"
-    },
-    {
-     "outlet": "Anadolu Agency",
-     "camp": "turkey-state",
-     "camp_label": "Turkish state",
-     "ownership": "Turkish state agency",
-     "title": "Princess Diana's iconic 'revenge dress' sells for record $5.8M at auction",
-     "url": "https://www.aa.com.tr/en/world/princess-dianas-iconic-revenge-dress-sells-for-record-58m-at-auction/4153647",
-     "date": "2026-12-09T19:45:55+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "1b3db5faf7": {
-   "bodies": [],
-   "id": "1b3db5faf7",
-   "headline": "France deports pro-Palestine Swedish academic",
-   "countries": [
-    "FRA",
-    "PSE",
-    "SWE"
-   ],
-   "score": 4.72,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T22:24:55+00:00",
-   "sources": [
-    {
-     "outlet": "Al Jazeera",
-     "camp": "arab",
-     "camp_label": "Arab / Gulf",
-     "ownership": "Qatari state-funded",
-     "title": "France deports pro-Palestine Swedish academic",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/france-deports-pro-palestine-swedish-academic?traffic_source=rss",
-     "date": "2026-12-09T22:24:55+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "western",
-     "label": "Western",
-     "search": [
-      {
-       "outlet": "BBC News",
-       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20france%20deport%20pro-palestine%20swedish%20academic"
-      },
-      {
-       "outlet": "The Guardian",
-       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20france%20deport%20pro-palestine%20swedish%20academic"
-      }
-     ]
-    }
-   ]
-  },
-  "0fb5ceb2cc": {
-   "bodies": [],
-   "id": "0fb5ceb2cc",
-   "headline": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
-   "countries": [
-    "HTI"
-   ],
-   "score": 11.72,
-   "outlets": 3,
-   "camps": 2,
-   "updated": "2026-12-09T22:21:04+00:00",
-   "sources": [
-    {
-     "outlet": "The Guardian",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "UK private (trust-owned)",
-     "title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
-     "url": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
-     "date": "2026-12-09T22:21:04+00:00"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "camp": "arab",
-     "camp_label": "Arab / Gulf",
-     "ownership": "Qatari state-funded",
-     "title": "Haiti gang violence drives families from their homes in Carrefour",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/haiti-gang-violence-drives-families-from-their-homes-in-carrefour?traffic_source=rss",
-     "date": "2026-12-09T22:10:12+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "89a74a7a3c": {
-   "bodies": [],
-   "id": "89a74a7a3c",
-   "headline": "Mbappe breaks Messi’s Champions League record as Real Madrid beat Arsenal",
-   "countries": [
-    "ESP"
-   ],
-   "score": 4.7,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T22:10:15+00:00",
-   "sources": [
-    {
-     "outlet": "Al Jazeera",
-     "camp": "arab",
-     "camp_label": "Arab / Gulf",
-     "ownership": "Qatari state-funded",
-     "title": "Mbappe breaks Messi’s Champions League record as Real Madrid beat Arsenal",
-     "url": "https://www.aljazeera.com/sports/2026/12/9/mbappe-breaks-messis-champions-league-record-as-real-madrid-beat-arsenal?traffic_source=rss",
-     "date": "2026-12-09T22:10:15+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "western",
-     "label": "Western",
-     "search": [
-      {
-       "outlet": "BBC News",
-       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20mbappe%20break%20messi%20champion%20league"
-      },
-      {
-       "outlet": "The Guardian",
-       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20mbappe%20break%20messi%20champion%20league"
-      }
-     ]
-    }
-   ]
-  },
-  "baf005d12b": {
-   "bodies": [],
-   "id": "baf005d12b",
-   "headline": "Russian court rejects Hokkaido Shimbun journalist’s appeal against detention",
-   "countries": [
-    "JPN",
-    "RUS",
-    "UKR"
-   ],
-   "score": 9.7,
-   "outlets": 2,
-   "camps": 2,
-   "updated": "2026-12-09T22:07:04+00:00",
-   "sources": [
-    {
-     "outlet": "Japan Times",
-     "camp": "asia-pacific",
-     "camp_label": "Asia-Pacific",
-     "ownership": "Japanese private",
-     "title": "Russian court rejects Hokkaido Shimbun journalist’s appeal against detention",
-     "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/politics/imai-detention/",
-     "date": "2026-12-09T04:49:00+00:00"
-    },
-    {
-     "outlet": "Meduza",
-     "camp": "russia-independent",
-     "camp_label": "Russian independent (exile)",
-     "ownership": "Russian independent, in exile",
-     "title": "Kremlin could release Japanese journalist Yuki Imai, held on spying charges since October, if Japan Tobacco leaves Ukraine, Shueisha Online reports",
-     "url": "https://meduza.io/en/news/2026/12/10/kremlin-could-release-japanese-journalist-yuki-imai-held-on-spying-charges-since-october-if-japan-tobacco-leaves-ukraine-shueisha-online-reports",
-     "date": "2026-12-09T22:07:04+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "russia-state",
-     "label": "Russian state",
-     "search": [
-      {
-       "outlet": "RT",
-       "url": "https://duckduckgo.com/?q=site%3Art.com%20journalist%20kremlin%20release%20japanese%20yuki"
-      },
-      {
-       "outlet": "TASS",
-       "url": "https://duckduckgo.com/?q=site%3Atass.com%20journalist%20kremlin%20release%20japanese%20yuki"
-      }
-     ]
-    }
-   ]
-  },
-  "9bc4072e2d": {
-   "bodies": [],
-   "id": "9bc4072e2d",
-   "headline": "Governor General criticized for saying war crime allegations against Israel are 'very credible'",
-   "countries": [
-    "ISR",
-    "PSE"
-   ],
-   "score": 9.68,
-   "outlets": 2,
-   "camps": 2,
-   "updated": "2026-12-09T21:56:44+00:00",
-   "sources": [
-    {
-     "outlet": "CBC News",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "Canadian public broadcaster",
-     "title": "Governor General criticized for saying war crime allegations against Israel are 'very credible'",
-     "url": "https://www.cbc.ca/news/politics/louise-arbour-israel-war-crimes-comments-9.7454780?cmp=rss",
-     "date": "2026-12-09T21:56:44+00:00"
-    },
-    {
-     "outlet": "Africanews",
-     "camp": "africa",
-     "camp_label": "African",
-     "ownership": "Pan-African (Euronews group)",
-     "title": "Amnesty hands top rights award to critics of Israel's war in Gaza",
-     "url": "http://www.africanews.com/2026/12/08/amnesty-international-hands-top-rights-award-to-critics-of-israels-war-in-gaza/",
-     "date": "2026-12-08T13:47:36+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "israel",
-     "label": "Israeli",
-     "search": [
-      {
-       "outlet": "Times of Israel",
-       "url": "https://duckduckgo.com/?q=site%3Atimesofisrael.com%20war%20israel%20governor%20general%20criticized"
-      }
-     ]
-    },
-    {
-     "camp": "arab",
-     "label": "Arab / Gulf",
-     "search": [
-      {
-       "outlet": "Al Jazeera",
-       "url": "https://duckduckgo.com/?q=site%3Aaljazeera.com%20war%20israel%20governor%20general%20criticized"
-      },
-      {
-       "outlet": "Middle East Eye",
-       "url": "https://duckduckgo.com/?q=site%3Amiddleeasteye.net%20war%20israel%20governor%20general%20criticized"
-      }
-     ]
-    }
-   ]
-  },
-  "236ede26aa": {
-   "bodies": [],
-   "id": "236ede26aa",
-   "headline": "France’s last two captive orcas are stuck at an abandoned marine park",
-   "countries": [
-    "FRA"
-   ],
-   "score": 4.68,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T21:51:24+00:00",
-   "sources": [
-    {
-     "outlet": "Al Jazeera",
-     "camp": "arab",
-     "camp_label": "Arab / Gulf",
-     "ownership": "Qatari state-funded",
-     "title": "France’s last two captive orcas are stuck at an abandoned marine park",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/frances-last-two-captive-orcas-are-stuck-at-an-abandoned-marine-park?traffic_source=rss",
-     "date": "2026-12-09T21:51:24+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "western",
-     "label": "Western",
-     "search": [
-      {
-       "outlet": "BBC News",
-       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20france%20captive%20orca%20stuck%20abandoned"
-      },
-      {
-       "outlet": "The Guardian",
-       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20france%20captive%20orca%20stuck%20abandoned"
-      }
-     ]
-    }
-   ]
-  },
-  "3475c29d9d": {
-   "bodies": [
-    "WTO"
-   ],
-   "id": "3475c29d9d",
-   "headline": "Trump administration notifies WTO of plans to block Canadian businesses from selling to U.S. government",
-   "countries": [
-    "USA",
-    "CAN"
-   ],
-   "score": 4.67,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T21:50:00+00:00",
-   "sources": [
-    {
-     "outlet": "CBC News",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "Canadian public broadcaster",
-     "title": "Trump administration notifies WTO of plans to block Canadian businesses from selling to U.S. government",
-     "url": "https://www.cbc.ca/news/politics/trump-block-procurement-canadian-goods-trade-war-9.7454798?cmp=rss",
-     "date": "2026-12-09T21:50:00+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "9af014b1dc": {
-   "bodies": [
-    "EU"
-   ],
-   "id": "9af014b1dc",
-   "headline": "An African lens for Mario Van Peebles",
-   "countries": [
-    "RUS",
-    "NGA",
-    "MLI"
-   ],
-   "score": 9.67,
-   "outlets": 2,
-   "camps": 2,
-   "updated": "2026-12-09T21:48:22+00:00",
-   "sources": [
-    {
-     "outlet": "Africanews",
-     "camp": "africa",
-     "camp_label": "African",
-     "ownership": "Pan-African (Euronews group)",
-     "title": "EU vows to engage with Sahel bloc that has strengthened ties with Russia",
-     "url": "http://www.africanews.com/2026/12/08/eu-vows-to-engage-with-sahel-bloc-strengthening-ties-with-russia/",
-     "date": "2026-12-09T08:48:28+00:00"
-    },
-    {
-     "outlet": "France 24",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "French public broadcaster",
-     "title": "An African lens for Mario Van Peebles",
-     "url": "https://www.france24.com/en/an-african-lens-for-mario-van-peebles",
-     "date": "2026-12-09T21:48:22+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "russia-state",
-     "label": "Russian state",
-     "search": [
-      {
-       "outlet": "RT",
-       "url": "https://duckduckgo.com/?q=site%3Art.com%20african%20lens%20mario%20van%20peeble"
-      },
-      {
-       "outlet": "TASS",
-       "url": "https://duckduckgo.com/?q=site%3Atass.com%20african%20lens%20mario%20van%20peeble"
-      }
-     ]
-    }
-   ]
-  },
-  "99290af02a": {
-   "bodies": [],
-   "id": "99290af02a",
-   "headline": "Abbas Araghchi says US failed its military goals",
-   "countries": [
-    "IRN",
-    "USA",
-    "IRQ"
-   ],
-   "score": 29.65,
-   "outlets": 6,
-   "camps": 6,
-   "updated": "2026-12-09T21:35:06+00:00",
-   "sources": [
-    {
-     "outlet": "Tehran Times",
-     "camp": "iran-state",
-     "camp_label": "Iranian state",
-     "ownership": "Iranian state-aligned",
-     "title": "Araghchi: US pressuring countries to tighten sanctions on Iran",
-     "url": "https://www.tehrantimes.com/news/533011/Araghchi-US-pressuring-countries-to-tighten-sanctions-on-Iran",
-     "date": "2026-12-09T13:04:02+00:00"
-    },
-    {
-     "outlet": "Middle East Eye",
-     "camp": "arab",
-     "camp_label": "Arab / Gulf",
-     "ownership": "UK-based private",
-     "title": "Abbas Araghchi says US failed its military goals",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/abbas-araghchi-says-us-failed-its-military-goals",
-     "date": "2026-12-09T21:35:06+00:00"
-    },
-    {
-     "outlet": "Dawn",
-     "camp": "pakistan",
-     "camp_label": "Pakistani",
-     "ownership": "Pakistani private",
-     "title": "PM Shehbaz emphasises cooperation between Pakistan, US in countering terrorism",
-     "url": "https://www.dawn.com/news/2050110/pm-shehbaz-emphasises-cooperation-between-pakistan-us-in-countering-terrorism",
-     "date": "2026-12-09T16:28:20+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "western",
-     "label": "Western",
-     "search": [
-      {
-       "outlet": "BBC News",
-       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20iran%20araghchi%20araghchi%20shehbaz%20defend"
-      },
-      {
-       "outlet": "The Guardian",
-       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20iran%20araghchi%20araghchi%20shehbaz%20defend"
-      }
-     ]
-    }
-   ]
-  },
-  "e2fb7a0d0c": {
-   "bodies": [],
-   "id": "e2fb7a0d0c",
-   "headline": "What to know for the Women's World Cup draw",
-   "countries": [
-    "BRA",
-    "CAN"
-   ],
-   "score": 4.65,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T21:32:31+00:00",
-   "sources": [
-    {
-     "outlet": "CBC News",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "Canadian public broadcaster",
-     "title": "What to know for the Women's World Cup draw",
-     "url": "https://www.cbc.ca/sports/soccer/the-buzzer-newsletter-womens-world-cup-draw-preview-9.7454836?cmp=rss",
-     "date": "2026-12-09T21:32:31+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "latam",
-     "label": "Latin American",
-     "search": [
-      {
-       "outlet": "MercoPress",
-       "url": "https://duckduckgo.com/?q=site%3Amercopress.com%20know%20women%20world%20cup%20draw"
-      }
-     ]
-    }
-   ]
-  },
-  "ab9d6b008c": {
-   "bodies": [],
-   "id": "ab9d6b008c",
-   "headline": "Nigeria’s ambassador rejects content creator’s apology over false Mexico visa claim",
-   "countries": [
-    "NGA",
-    "MEX"
-   ],
-   "score": 4.65,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T21:30:58+00:00",
+   "updated": "2026-12-11T04:35:07+00:00",
    "sources": [
     {
      "outlet": "Premium Times",
      "camp": "africa",
      "camp_label": "African",
      "ownership": "Nigerian private",
-     "title": "Nigeria’s ambassador rejects content creator’s apology over false Mexico visa claim",
-     "url": "https://www.premiumtimesng.com/foreign/931372-nigerias-ambassador-rejects-content-creators-apology-over-false-mexico-visa-claim.html",
-     "date": "2026-12-09T21:30:58+00:00"
-    }
-   ],
-   "missing": [
+     "title": "Another Nigerian is dead, while Abuja is still clearing its throat, By Ademola Rabiu",
+     "url": "https://www.premiumtimesng.com/opinion/931653-another-nigerian-is-dead-while-abuja-is-still-clearing-its-throat-by-ademola-rabiu.html",
+     "date": "2026-12-11T04:35:07+00:00"
+    },
     {
-     "camp": "latam",
-     "label": "Latin American",
-     "search": [
-      {
-       "outlet": "MercoPress",
-       "url": "https://duckduckgo.com/?q=site%3Amercopress.com%20nigeria%20ambassador%20reject%20content%20creator"
-      }
-     ]
+     "outlet": "CGTN",
+     "camp": "china-state",
+     "camp_label": "Chinese state",
+     "ownership": "Chinese state broadcaster",
+     "title": "South African media executive sees new opportunities in China",
+     "url": "https://news.cgtn.com/news/2026-12-10/South-African-media-executive-sees-new-opportunities-in-China-1SLmAfLHCNi/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "date": "2026-12-10T10:04:26+00:00"
+    },
+    {
+     "outlet": "BBC News",
+     "camp": "western",
+     "camp_label": "Western",
+     "ownership": "UK public broadcaster",
+     "title": "Nigeria demands justice after citizen is shot dead by South African police",
+     "url": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-10T12:14:04+00:00"
     }
-   ]
-  },
-  "54332dc01e": {
-   "bodies": [],
-   "id": "54332dc01e",
-   "headline": "US, allies discuss European security, support for Kiev — envoy",
-   "countries": [
-    "UKR",
-    "USA",
-    "GBR"
    ],
-   "score": 14.63,
-   "outlets": 3,
-   "camps": 3,
-   "updated": "2026-12-09T21:17:53+00:00",
+   "missing": []
+  },
+  "f2646f7a32": {
+   "bodies": [],
+   "id": "f2646f7a32",
+   "headline": "AfD’s Ulrich Siegmund joins Germany’s 16 state leaders at meeting led by Merz",
+   "countries": [
+    "DEU"
+   ],
+   "score": 9.98,
+   "outlets": 2,
+   "camps": 2,
+   "updated": "2026-12-11T04:32:00+00:00",
    "sources": [
     {
-     "outlet": "Ukrainska Pravda",
-     "camp": "ukraine",
-     "camp_label": "Ukrainian",
-     "ownership": "Ukrainian private",
-     "title": "Ukraine's foreign intelligence head: Ukraine aligns negotiating positions with European partners",
-     "url": "https://www.pravda.com.ua/eng/news/2026/12/09/8066964/",
-     "date": "2026-12-09T16:43:00+00:00"
+     "outlet": "The Guardian",
+     "camp": "western",
+     "camp_label": "Western",
+     "ownership": "UK private (trust-owned)",
+     "title": "AfD’s Ulrich Siegmund joins Germany’s 16 state leaders at meeting led by Merz",
+     "url": "https://www.theguardian.com/world/2026/dec/10/afd-ulrich-siegmund-germany-state-leaders-meeting-merz",
+     "date": "2026-12-10T17:22:57+00:00"
     },
     {
-     "outlet": "TASS",
-     "camp": "russia-state",
-     "camp_label": "Russian state",
-     "ownership": "Russian state agency",
-     "title": "US, allies discuss European security, support for Kiev — envoy",
-     "url": "https://tass.com/world/2232175",
-     "date": "2026-12-09T21:17:53+00:00"
-    },
+     "outlet": "Japan Times",
+     "camp": "asia-pacific",
+     "camp_label": "Asia-Pacific",
+     "ownership": "Japanese private",
+     "title": "AfD premier challenges Germany’s ‘firewall’ against far right",
+     "url": "https://www.japantimes.co.jp/news/2026/12/11/world/politics/afd-challenges-german-firewall/",
+     "date": "2026-12-11T04:32:00+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "3ae6152fc0": {
+   "bodies": [],
+   "id": "3ae6152fc0",
+   "headline": "POSCO acquires 30 pct stake in Australian lithium mining subsidiary",
+   "countries": [
+    "AUS",
+    "KOR"
+   ],
+   "score": 4.97,
+   "outlets": 1,
+   "camps": 1,
+   "updated": "2026-12-11T04:23:45+00:00",
+   "sources": [
     {
-     "outlet": "Anadolu Agency",
-     "camp": "turkey-state",
-     "camp_label": "Turkish state",
-     "ownership": "Turkish state agency",
-     "title": "Ukraine, US, European partners discuss security guarantees, postwar recovery plan",
-     "url": "https://www.aa.com.tr/en/russia-ukraine-war/ukraine-us-european-partners-discuss-security-guarantees-postwar-recovery-plan/4153615",
-     "date": "2026-12-09T19:12:32+00:00"
+     "outlet": "Yonhap",
+     "camp": "asia-pacific",
+     "camp_label": "Asia-Pacific",
+     "ownership": "South Korean state-funded agency",
+     "title": "POSCO acquires 30 pct stake in Australian lithium mining subsidiary",
+     "url": "https://en.yna.co.kr/view/AEN20261211005100320",
+     "date": "2026-12-11T04:23:45+00:00"
     }
    ],
    "missing": [
@@ -1729,47 +288,339 @@ window.CC_STORIES = {
      "search": [
       {
        "outlet": "BBC News",
-       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20ukraine%20european%20security%20discuss%20partner"
+       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20posco%20acquire%20pct%20stake%20australian"
       },
       {
        "outlet": "The Guardian",
-       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20ukraine%20european%20security%20discuss%20partner"
+       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20posco%20acquire%20pct%20stake%20australian"
       }
      ]
     }
    ]
   },
-  "b429ac3d8b": {
+  "d3ccf511cc": {
    "bodies": [],
-   "id": "b429ac3d8b",
-   "headline": "IN BRIEF: European wish to escalate: Russian Foreign Ministry comment",
+   "id": "d3ccf511cc",
+   "headline": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
    "countries": [
+    "ISR",
     "RUS",
-    "UKR",
-    "DEU"
+    "USA"
    ],
-   "score": 9.62,
+   "score": 68.97,
+   "outlets": 18,
+   "camps": 11,
+   "updated": "2026-12-11T04:22:31+00:00",
+   "sources": [
+    {
+     "outlet": "RT",
+     "camp": "russia-state",
+     "camp_label": "Russian state",
+     "ownership": "Russian state-funded",
+     "title": "Europe seeks ‘reset’ with Israel after Netanyahu’s ouster",
+     "url": "https://rt-english.com/news/649998-eu-seeks-reset-israel/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+     "date": "2026-12-11T03:47:53+00:00"
+    },
+    {
+     "outlet": "BBC News",
+     "camp": "western",
+     "camp_label": "Western",
+     "ownership": "UK public broadcaster",
+     "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+     "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-11T04:22:31+00:00"
+    },
+    {
+     "outlet": "Anadolu Agency",
+     "camp": "turkey-state",
+     "camp_label": "Turkish state",
+     "ownership": "Turkish state agency",
+     "title": "US senator-elect says Netanyahu’s ouster ‘for the better,’ calls for accountability",
+     "url": "https://www.aa.com.tr/en/americas/us-senator-elect-says-netanyahu-s-ouster-for-the-better-calls-for-accountability/4155257",
+     "date": "2026-12-11T03:43:09+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "israel",
+     "label": "Israeli",
+     "search": [
+      {
+       "outlet": "Times of Israel",
+       "url": "https://duckduckgo.com/?q=site%3Atimesofisrael.com%20israel%20eisenkot%20netanyahu%20minister%20israeli"
+      }
+     ]
+    }
+   ]
+  },
+  "43b4a115da": {
+   "bodies": [],
+   "id": "43b4a115da",
+   "headline": "Canada launches first foreign spy agency ‘to determine own destiny’",
+   "countries": [
+    "CAN",
+    "IND",
+    "USA"
+   ],
+   "score": 23.96,
+   "outlets": 6,
+   "camps": 4,
+   "updated": "2026-12-11T04:19:00+00:00",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "camp": "western",
+     "camp_label": "Western",
+     "ownership": "UK private (trust-owned)",
+     "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+     "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+     "date": "2026-12-10T20:12:34+00:00"
+    },
+    {
+     "outlet": "The Hindu",
+     "camp": "india",
+     "camp_label": "Indian",
+     "ownership": "Indian private",
+     "title": "India trusted partner, says Canada’s vision document; Carney to skip Modi rally in Toronto amid protests",
+     "url": "https://www.thehindu.com/news/national/canada-calls-india-trusted-partner-ahead-of-modis-visit-in-first-foreign-policy-framework-in-over-two-decades/article71799134.ece",
+     "date": "2026-12-10T16:15:09+00:00"
+    },
+    {
+     "outlet": "Japan Times",
+     "camp": "asia-pacific",
+     "camp_label": "Asia-Pacific",
+     "ownership": "Japanese private",
+     "title": "Canada to launch foreign intel service, Carney says",
+     "url": "https://www.japantimes.co.jp/news/2026/12/11/world/canada-foreign-spy-agency/",
+     "date": "2026-12-11T04:19:00+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "fbe823bf27": {
+   "bodies": [],
+   "id": "fbe823bf27",
+   "headline": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
+   "countries": [],
+   "score": 9.96,
    "outlets": 2,
    "camps": 2,
-   "updated": "2026-12-09T21:08:56+00:00",
+   "updated": "2026-12-11T04:18:58+00:00",
    "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "camp": "arab",
+     "camp_label": "Arab / Gulf",
+     "ownership": "Qatari state-funded",
+     "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
+     "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment?traffic_source=rss",
+     "date": "2026-12-11T04:18:58+00:00"
+    },
+    {
+     "outlet": "Anadolu Agency",
+     "camp": "turkey-state",
+     "camp_label": "Turkish state",
+     "ownership": "Turkish state agency",
+     "title": "Anthropic raises AI risk assessment, says security concerns cloud automated AI research",
+     "url": "https://www.aa.com.tr/en/americas/anthropic-raises-ai-risk-assessment-says-security-concerns-cloud-automated-ai-research/4155253",
+     "date": "2026-12-11T03:20:39+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "09eea68bc4": {
+   "bodies": [],
+   "id": "09eea68bc4",
+   "headline": "House passes war powers act directing Trump to withdraw US forces from Iran conflict – as it happened",
+   "countries": [
+    "USA",
+    "IRN"
+   ],
+   "score": 24.96,
+   "outlets": 5,
+   "camps": 5,
+   "updated": "2026-12-11T04:16:11+00:00",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "camp": "western",
+     "camp_label": "Western",
+     "ownership": "UK private (trust-owned)",
+     "title": "House passes war powers act directing Trump to withdraw US forces from Iran conflict – as it happened",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+     "date": "2026-12-11T02:59:20+00:00"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "camp": "arab",
+     "camp_label": "Arab / Gulf",
+     "ownership": "Qatari state-funded",
+     "title": "US House votes again to end war on Iran, with support of four Republicans",
+     "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss",
+     "date": "2026-12-11T04:16:11+00:00"
+    },
+    {
+     "outlet": "Anadolu Agency",
+     "camp": "turkey-state",
+     "camp_label": "Turkish state",
+     "ownership": "Turkish state agency",
+     "title": "US House approves resolution directing Trump to withdraw forces from hostilities with Iran",
+     "url": "https://www.aa.com.tr/en/americas/us-house-approves-resolution-directing-trump-to-withdraw-forces-from-hostilities-with-iran/4155222",
+     "date": "2026-12-10T23:03:42+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "iran-state",
+     "label": "Iranian state",
+     "search": [
+      {
+       "outlet": "Tehran Times",
+       "url": "https://duckduckgo.com/?q=site%3Atehrantimes.com%20house%20war%20iran%20end%20passe"
+      }
+     ]
+    }
+   ]
+  },
+  "290e8a6fba": {
+   "bodies": [],
+   "id": "290e8a6fba",
+   "headline": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news",
+   "countries": [
+    "AUS"
+   ],
+   "score": 4.96,
+   "outlets": 1,
+   "camps": 1,
+   "updated": "2026-12-11T04:13:42+00:00",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "camp": "western",
+     "camp_label": "Western",
+     "ownership": "UK private (trust-owned)",
+     "title": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news",
+     "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+     "date": "2026-12-11T04:13:42+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "c6775f41e0": {
+   "bodies": [],
+   "id": "c6775f41e0",
+   "headline": "Thai PM Anutin wins no-confidence vote in parliament over corruption",
+   "countries": [
+    "THA"
+   ],
+   "score": 9.95,
+   "outlets": 2,
+   "camps": 2,
+   "updated": "2026-12-11T04:09:27+00:00",
+   "sources": [
+    {
+     "outlet": "South China Morning Post",
+     "camp": "asia-pacific",
+     "camp_label": "Asia-Pacific",
+     "ownership": "Hong Kong private (Alibaba)",
+     "title": "Thai PM Anutin wins no-confidence vote in parliament over corruption",
+     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377678/thai-pm-anutin-wins-no-confidence-vote-parliament-over-corruption",
+     "date": "2026-12-11T04:09:27+00:00"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "camp": "arab",
+     "camp_label": "Arab / Gulf",
+     "ownership": "Qatari state-funded",
+     "title": "Thai PM Anutin Charnvirakul survives no-confidence vote",
+     "url": "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss",
+     "date": "2026-12-11T03:25:55+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "8e3f7ba56b": {
+   "bodies": [
+    "EU"
+   ],
+   "id": "8e3f7ba56b",
+   "headline": "Ursula von der Leyen rules out third term as EU chief",
+   "countries": [],
+   "score": 14.94,
+   "outlets": 3,
+   "camps": 3,
+   "updated": "2026-12-11T04:01:00+00:00",
+   "sources": [
+    {
+     "outlet": "DW",
+     "camp": "western",
+     "camp_label": "Western",
+     "ownership": "German public broadcaster",
+     "title": "Ursula von der Leyen rules out third term as EU chief",
+     "url": "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-world-4025-rdf",
+     "date": "2026-12-11T04:01:00+00:00"
+    },
+    {
+     "outlet": "Anadolu Agency",
+     "camp": "turkey-state",
+     "camp_label": "Turkish state",
+     "ownership": "Turkish state agency",
+     "title": "Von der Leyen rules out seeking 3rd term as European Commission president",
+     "url": "https://www.aa.com.tr/en/europe/von-der-leyen-rules-out-seeking-3rd-term-as-european-commission-president/4155254",
+     "date": "2026-12-11T03:21:49+00:00"
+    },
     {
      "outlet": "TASS",
      "camp": "russia-state",
      "camp_label": "Russian state",
      "ownership": "Russian state agency",
-     "title": "IN BRIEF: European wish to escalate: Russian Foreign Ministry comment",
-     "url": "https://tass.com/politics/2232173",
-     "date": "2026-12-09T21:08:56+00:00"
+     "title": "Von der Leyen rules out third term as European Commission chief",
+     "url": "https://tass.com/world/2233331",
+     "date": "2026-12-10T22:15:00+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "51796cb1b3": {
+   "bodies": [],
+   "id": "51796cb1b3",
+   "headline": "Live: French FM calls on China to help avoid Ukraine war escalation",
+   "countries": [
+    "CHN",
+    "UKR",
+    "FRA"
+   ],
+   "score": 14.93,
+   "outlets": 3,
+   "camps": 3,
+   "updated": "2026-12-11T03:57:03+00:00",
+   "sources": [
+    {
+     "outlet": "CGTN",
+     "camp": "china-state",
+     "camp_label": "Chinese state",
+     "ownership": "Chinese state broadcaster",
+     "title": "Chinese, French foreign ministers hold talks in Beijing",
+     "url": "https://news.cgtn.com/news/2026-12-11/Chinese-French-foreign-ministers-hold-talks-in-Beijing-1SMiYz4aR6E/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "date": "2026-12-11T01:33:16+00:00"
     },
     {
-     "outlet": "Meduza",
-     "camp": "russia-independent",
-     "camp_label": "Russian independent (exile)",
-     "ownership": "Russian independent, in exile",
-     "title": "One in four Russians wants to ask Putin when the war will end, according to Levada Center poll",
-     "url": "https://meduza.io/en/news/2026/12/09/one-in-four-russians-wants-to-ask-putin-when-the-war-will-end-according-to-levada-center-poll",
-     "date": "2026-12-09T12:34:45+00:00"
+     "outlet": "France 24",
+     "camp": "western",
+     "camp_label": "Western",
+     "ownership": "French public broadcaster",
+     "title": "Live: French FM calls on China to help avoid Ukraine war escalation",
+     "url": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation",
+     "date": "2026-12-11T03:57:03+00:00"
+    },
+    {
+     "outlet": "Africanews",
+     "camp": "africa",
+     "camp_label": "African",
+     "ownership": "Pan-African (Euronews group)",
+     "title": "Africa-China: Countries seek to rebalance economic ties with Beijing [Business Africa]",
+     "url": "http://www.africanews.com/2026/12/10/africa-china-countries-seek-to-rebalance-economic-ties-with-beijing-business-africa/",
+     "date": "2026-12-10T15:53:18+00:00"
     }
    ],
    "missing": [
@@ -1779,382 +630,61 @@ window.CC_STORIES = {
      "search": [
       {
        "outlet": "Kyiv Independent",
-       "url": "https://duckduckgo.com/?q=site%3Akyivindependent.com%20russian%20brief%20european%20foreign%20ministry"
+       "url": "https://duckduckgo.com/?q=site%3Akyivindependent.com%20french%20china%20beijing%20call%20help"
       },
       {
        "outlet": "Ukrainska Pravda",
-       "url": "https://duckduckgo.com/?q=site%3Apravda.com.ua%20russian%20brief%20european%20foreign%20ministry"
+       "url": "https://duckduckgo.com/?q=site%3Apravda.com.ua%20french%20china%20beijing%20call%20help"
       }
      ]
     }
    ]
   },
-  "34f4db9cfa": {
+  "42d5a2c267": {
    "bodies": [],
-   "id": "34f4db9cfa",
-   "headline": "Australian on trial for murder in Thailand says teen victim died during struggle and ‘fell’ into suitcase",
+   "id": "42d5a2c267",
+   "headline": "Myefo was never going to break Australia’s cost-of-living crisis – but does that mean Jim Chalmers has failed?",
    "countries": [
-    "AUS",
-    "THA"
+    "AUS"
    ],
-   "score": 4.61,
+   "score": 4.93,
    "outlets": 1,
    "camps": 1,
-   "updated": "2026-12-09T21:04:15+00:00",
+   "updated": "2026-12-11T03:52:14+00:00",
    "sources": [
     {
      "outlet": "The Guardian",
      "camp": "western",
      "camp_label": "Western",
      "ownership": "UK private (trust-owned)",
-     "title": "Australian on trial for murder in Thailand says teen victim died during struggle and ‘fell’ into suitcase",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/10/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb",
-     "date": "2026-12-09T21:04:15+00:00"
+     "title": "Myefo was never going to break Australia’s cost-of-living crisis – but does that mean Jim Chalmers has failed?",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-inflation-jim-chalmers-mid-year-budget-cost-of-living-australia",
+     "date": "2026-12-11T03:52:14+00:00"
     }
    ],
    "missing": []
   },
-  "e97c3a69e4": {
+  "c7b2a61966": {
    "bodies": [],
-   "id": "e97c3a69e4",
-   "headline": "Houthi strikes on Saudi Arabia: Fake videos of real attacks go viral",
+   "id": "c7b2a61966",
+   "headline": "Reko Diq lessons",
    "countries": [
-    "SAU",
-    "YEM",
-    "IRN"
+    "PAK",
+    "ZAF"
    ],
-   "score": 56.56,
-   "outlets": 15,
-   "camps": 9,
-   "updated": "2026-12-09T20:24:03+00:00",
-   "sources": [
-    {
-     "outlet": "Middle East Eye",
-     "camp": "arab",
-     "camp_label": "Arab / Gulf",
-     "ownership": "UK-based private",
-     "title": "Saudi skyscraper hit by Houthi strike, with at least 13 wounded",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-skyscraper-hit-houthi-strike-least-13-wounded",
-     "date": "2026-12-09T18:39:48+00:00"
-    },
-    {
-     "outlet": "Tehran Times",
-     "camp": "iran-state",
-     "camp_label": "Iranian state",
-     "ownership": "Iranian state-aligned",
-     "title": "Yemen hits Saudi iconic Kingdom Tower",
-     "url": "https://www.tehrantimes.com/news/533013/Yemen-hits-Saudi-iconic-Kingdom-Tower",
-     "date": "2026-12-09T13:19:10+00:00"
-    },
-    {
-     "outlet": "France 24",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "French public broadcaster",
-     "title": "Houthi strikes on Saudi Arabia: Fake videos of real attacks go viral",
-     "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261209-houthi-strikes-on-saudi-arabia-fake-videos-of-real-attacks-go-viral",
-     "date": "2026-12-09T20:24:03+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "75c072e66a": {
-   "bodies": [],
-   "id": "75c072e66a",
-   "headline": "Nigeria’s ₦66.46 trillion budget: ₦20.29 trillion for debt, ₦150.9 billion more for elections; who is counting for the household?, By Jude Dike",
-   "countries": [
-    "NGA"
-   ],
-   "score": 6.54,
-   "outlets": 2,
-   "camps": 1,
-   "updated": "2026-12-09T20:13:21+00:00",
-   "sources": [
-    {
-     "outlet": "Premium Times",
-     "camp": "africa",
-     "camp_label": "African",
-     "ownership": "Nigerian private",
-     "title": "Nigeria’s ₦66.46 trillion budget: ₦20.29 trillion for debt, ₦150.9 billion more for elections; who is counting for the household?, By Jude Dike",
-     "url": "https://www.premiumtimesng.com/opinion/931027-nigerias-%e2%82%a666-46-trillion-budget-%e2%82%a620-29-trillion-for-debt-%e2%82%a6150-9-billion-more-for-elections-who-is-counting-for-the-household-by-jude-dike.html",
-     "date": "2026-12-09T20:13:21+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "421d5455b4": {
-   "bodies": [],
-   "id": "421d5455b4",
-   "headline": "China 'serious concern' at report CIA sharing AI intel with US firms",
-   "countries": [
-    "CHN",
-    "USA"
-   ],
-   "score": 14.51,
-   "outlets": 3,
-   "camps": 3,
-   "updated": "2026-12-09T19:54:07+00:00",
-   "sources": [
-    {
-     "outlet": "France 24",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "French public broadcaster",
-     "title": "China 'serious concern' at report CIA sharing AI intel with US firms",
-     "url": "https://www.france24.com/en/china-serious-concern-at-report-cia-sharing-ai-intel-with-us-firms",
-     "date": "2026-12-09T19:54:07+00:00"
-    },
-    {
-     "outlet": "South China Morning Post",
-     "camp": "asia-pacific",
-     "camp_label": "Asia-Pacific",
-     "ownership": "Hong Kong private (Alibaba)",
-     "title": "Western ‘double standards’ hinder China’s anti-corruption push, Beijing official warns",
-     "url": "https://www.scmp.com/news/china/politics/article/3377448/western-double-standards-hinder-chinas-anti-corruption-push-beijing-official-warns",
-     "date": "2026-12-09T12:00:07+00:00"
-    },
-    {
-     "outlet": "RT",
-     "camp": "russia-state",
-     "camp_label": "Russian state",
-     "ownership": "Russian state-funded",
-     "title": "CIA sharing Chinese AI secrets with US labs – WaPo",
-     "url": "https://rt-english.com/news/649855-cia-china-ai-secrets/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-     "date": "2026-12-09T12:45:02+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "china-state",
-     "label": "Chinese state",
-     "search": [
-      {
-       "outlet": "Global Times",
-       "url": "https://duckduckgo.com/?q=site%3Aglobaltimes.cn%20china%20sharing%20seriou%20concern%20cia"
-      },
-      {
-       "outlet": "CGTN",
-       "url": "https://duckduckgo.com/?q=site%3Acgtn.com%20china%20sharing%20seriou%20concern%20cia"
-      }
-     ]
-    }
-   ]
-  },
-  "63843356c5": {
-   "bodies": [],
-   "id": "63843356c5",
-   "headline": "The absurdity of dictatorship and the loneliness of exile in Yuri Andrukhovych's 'Radio Night'",
-   "countries": [
-    "CHE"
-   ],
-   "score": 4.51,
+   "score": 4.92,
    "outlets": 1,
    "camps": 1,
-   "updated": "2026-12-09T19:53:42+00:00",
+   "updated": "2026-12-11T03:49:49+00:00",
    "sources": [
-    {
-     "outlet": "Kyiv Independent",
-     "camp": "ukraine",
-     "camp_label": "Ukrainian",
-     "ownership": "Ukrainian independent",
-     "title": "The absurdity of dictatorship and the loneliness of exile in Yuri Andrukhovych's 'Radio Night'",
-     "url": "https://kyivindependent.com/the-absurdity-of-dictatorship-and-the-loneliness-of-exile-in-yuri-andrukhovychs-radio-night/",
-     "date": "2026-12-09T19:53:42+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "6d6355fb37": {
-   "bodies": [],
-   "id": "6d6355fb37",
-   "headline": "Nipah virus outbreak in India kills five, nearly 700 quarantined",
-   "countries": [
-    "IND"
-   ],
-   "score": 9.51,
-   "outlets": 2,
-   "camps": 2,
-   "updated": "2026-12-09T19:48:54+00:00",
-   "sources": [
-    {
-     "outlet": "Al Jazeera",
-     "camp": "arab",
-     "camp_label": "Arab / Gulf",
-     "ownership": "Qatari state-funded",
-     "title": "Nipah virus outbreak in India kills five, nearly 700 quarantined",
-     "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
-     "date": "2026-12-09T19:48:54+00:00"
-    },
     {
      "outlet": "Dawn",
      "camp": "pakistan",
      "camp_label": "Pakistani",
      "ownership": "Pakistani private",
-     "title": "Authorities race to contain spread of Nipah virus in southern India",
-     "url": "https://www.dawn.com/news/2050079/authorities-race-to-contain-spread-of-nipah-virus-in-southern-india",
-     "date": "2026-12-09T08:33:06+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "india",
-     "label": "Indian",
-     "search": [
-      {
-       "outlet": "The Hindu",
-       "url": "https://duckduckgo.com/?q=site%3Athehindu.com%20viru%20india%20nipah%20outbreak%20kill"
-      }
-     ]
-    }
-   ]
-  },
-  "1317b41048": {
-   "bodies": [],
-   "id": "1317b41048",
-   "headline": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
-   "countries": [
-    "CAN",
-    "CHN",
-    "USA"
-   ],
-   "score": 9.44,
-   "outlets": 2,
-   "camps": 2,
-   "updated": "2026-12-09T19:04:07+00:00",
-   "sources": [
-    {
-     "outlet": "The Guardian",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "UK private (trust-owned)",
-     "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
-     "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
-     "date": "2026-12-09T19:04:07+00:00"
-    },
-    {
-     "outlet": "South China Morning Post",
-     "camp": "asia-pacific",
-     "camp_label": "Asia-Pacific",
-     "ownership": "Hong Kong private (Alibaba)",
-     "title": "Canada unveils ‘responsible’ China pivot in first foreign policy plan in 20 years",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3377479/canada-unveils-responsible-china-pivot-first-foreign-policy-plan-20-years",
-     "date": "2026-12-09T15:34:43+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "china-state",
-     "label": "Chinese state",
-     "search": [
-      {
-       "outlet": "Global Times",
-       "url": "https://duckduckgo.com/?q=site%3Aglobaltimes.cn%20canada%20unveil%20foreign%20policy%20plan"
-      },
-      {
-       "outlet": "CGTN",
-       "url": "https://duckduckgo.com/?q=site%3Acgtn.com%20canada%20unveil%20foreign%20policy%20plan"
-      }
-     ]
-    }
-   ]
-  },
-  "fd50a03158": {
-   "bodies": [],
-   "id": "fd50a03158",
-   "headline": "Work to build Russia’s orbital outpost moving forward — Putin",
-   "countries": [
-    "RUS",
-    "UKR",
-    "USA"
-   ],
-   "score": 19.44,
-   "outlets": 4,
-   "camps": 4,
-   "updated": "2026-12-09T18:59:01+00:00",
-   "sources": [
-    {
-     "outlet": "TASS",
-     "camp": "russia-state",
-     "camp_label": "Russian state",
-     "ownership": "Russian state agency",
-     "title": "Work to build Russia’s orbital outpost moving forward — Putin",
-     "url": "https://tass.com/science/2232027",
-     "date": "2026-12-09T14:25:33+00:00"
-    },
-    {
-     "outlet": "Kyiv Independent",
-     "camp": "ukraine",
-     "camp_label": "Ukrainian",
-     "ownership": "Ukrainian independent",
-     "title": "Ukraine war latest: Russian military claims capture of Orikhiv, gets mocked by Ukraine's General Staff",
-     "url": "https://kyivindependent.com/ukraine-war-latest-russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/",
-     "date": "2026-12-09T18:59:01+00:00"
-    },
-    {
-     "outlet": "Meduza",
-     "camp": "russia-independent",
-     "camp_label": "Russian independent (exile)",
-     "ownership": "Russian independent, in exile",
-     "title": "Russian General Staff chief Valery Gerasimov says his troops are about to reach the Ukrainian city of Zaporizhzhia. Front-line videos tell a different story.",
-     "url": "https://meduza.io/en/feature/2026/12/09/russian-general-staff-chief-valery-gerasimov-says-his-troops-are-about-to-reach-the-ukrainian-city-of-zaporizhzhia-front-line-videos-tell-a-different-story",
-     "date": "2026-12-09T17:27:55+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "59cb96114d": {
-   "bodies": [],
-   "id": "59cb96114d",
-   "headline": "Farage says he would speak to Germany’s AfD – and Burnham should too",
-   "countries": [
-    "DEU"
-   ],
-   "score": 9.42,
-   "outlets": 2,
-   "camps": 2,
-   "updated": "2026-12-09T18:48:59+00:00",
-   "sources": [
-    {
-     "outlet": "The Guardian",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "UK private (trust-owned)",
-     "title": "Farage says he would speak to Germany’s AfD – and Burnham should too",
-     "url": "https://www.theguardian.com/politics/2026/dec/09/nigel-farage-germany-far-right-afd-andy-burnham",
-     "date": "2026-12-09T18:07:39+00:00"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "camp": "arab",
-     "camp_label": "Arab / Gulf",
-     "ownership": "Qatari state-funded",
-     "title": "Why has the far-right won power in Germany?",
-     "url": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss",
-     "date": "2026-12-09T18:48:59+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "2811681e71": {
-   "bodies": [],
-   "id": "2811681e71",
-   "headline": "DR Congo: RDC MSNA 2026 – Ituri, Nord-Kivu, Sud-Kivu, Maniema et Tanganyika - Ménages où des enfants contribuent au revenu du ménage (18/09/2026)",
-   "countries": [
-    "COD"
-   ],
-   "score": 4.4,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T18:35:21+00:00",
-   "sources": [
-    {
-     "outlet": "ReliefWeb",
-     "camp": "multilateral",
-     "camp_label": "UN / multilateral",
-     "ownership": "UN OCHA",
-     "title": "DR Congo: RDC MSNA 2026 – Ituri, Nord-Kivu, Sud-Kivu, Maniema et Tanganyika - Ménages où des enfants contribuent au revenu du ménage (18/09/2026)",
-     "url": "https://reliefweb.int/map/democratic-republic-congo/rdc-msna-2026-ituri-nord-kivu-sud-kivu-maniema-et-tanganyika-menages-ou-des-enfants-contribuent-au-revenu-du-menage-18092026",
-     "date": "2026-12-09T18:35:21+00:00"
+     "title": "Reko Diq lessons",
+     "url": "https://www.dawn.com/news/2050449/reko-diq-lessons",
+     "date": "2026-12-11T03:49:49+00:00"
     }
    ],
    "missing": [
@@ -2164,134 +694,729 @@ window.CC_STORIES = {
      "search": [
       {
        "outlet": "Africanews",
-       "url": "https://duckduckgo.com/?q=site%3Aafricanews.com%20congo%20besoin%20rdc%20msna%20ituri"
+       "url": "https://duckduckgo.com/?q=site%3Aafricanews.com%20reko%20diq%20lesson"
       },
       {
        "outlet": "Premium Times",
-       "url": "https://duckduckgo.com/?q=site%3Apremiumtimesng.com%20congo%20besoin%20rdc%20msna%20ituri"
+       "url": "https://duckduckgo.com/?q=site%3Apremiumtimesng.com%20reko%20diq%20lesson"
       }
      ]
     }
    ]
   },
-  "5064447a27": {
+  "aa1ac3f615": {
    "bodies": [],
-   "id": "5064447a27",
-   "headline": "Merz furiously denies own party helped AfD seize power in Saxony-Anhalt",
+   "id": "aa1ac3f615",
+   "headline": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21",
    "countries": [
-    "DEU",
-    "UKR",
-    "RUS"
+    "UZB",
+    "IND"
    ],
-   "score": 25.4,
-   "outlets": 7,
-   "camps": 4,
-   "updated": "2026-12-09T18:31:33+00:00",
+   "score": 14.9,
+   "outlets": 3,
+   "camps": 3,
+   "updated": "2026-12-11T03:35:01+00:00",
    "sources": [
     {
-     "outlet": "The Guardian",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "UK private (trust-owned)",
-     "title": "Merz furiously denies own party helped AfD seize power in Saxony-Anhalt",
-     "url": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt",
-     "date": "2026-12-09T18:31:33+00:00"
+     "outlet": "Al Jazeera",
+     "camp": "arab",
+     "camp_label": "Arab / Gulf",
+     "ownership": "Qatari state-funded",
+     "title": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21",
+     "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21?traffic_source=rss",
+     "date": "2026-12-11T01:42:30+00:00"
     },
     {
-     "outlet": "Ukrainska Pravda",
-     "camp": "ukraine",
-     "camp_label": "Ukrainian",
-     "ownership": "Ukrainian private",
-     "title": "German chancellor pledges to continue supporting Ukraine amid declining public backing",
-     "url": "https://www.pravda.com.ua/eng/news/2026/12/09/8066978/",
-     "date": "2026-12-09T18:29:00+00:00"
+     "outlet": "Anadolu Agency",
+     "camp": "turkey-state",
+     "camp_label": "Turkish state",
+     "ownership": "Turkish state agency",
+     "title": "Uzbekistan's Sindarov becomes world chess champion",
+     "url": "https://www.aa.com.tr/en/world/uzbekistans-sindarov-becomes-world-chess-champion/4155255",
+     "date": "2026-12-11T03:35:01+00:00"
     },
     {
-     "outlet": "TASS",
-     "camp": "russia-state",
-     "camp_label": "Russian state",
-     "ownership": "Russian state agency",
-     "title": "Russia not to allow Baltic to become someone’s inland sea — Foreign Ministry",
-     "url": "https://tass.com/politics/2232059",
-     "date": "2026-12-09T15:13:37+00:00"
+     "outlet": "Meduza",
+     "camp": "russia-independent",
+     "camp_label": "Russian independent (exile)",
+     "ownership": "Russian independent, in exile",
+     "title": "21-year-old Uzbek grandmaster Javokhir Sindarov becomes the 19th world chess champion",
+     "url": "https://meduza.io/en/news/2026/12/10/21-year-old-uzbek-grandmaster-javokhir-sindarov-becomes-the-19th-world-chess-champion",
+     "date": "2026-12-10T20:30:37+00:00"
     }
    ],
-   "missing": []
+   "missing": [
+    {
+     "camp": "india",
+     "label": "Indian",
+     "search": [
+      {
+       "outlet": "The Hindu",
+       "url": "https://duckduckgo.com/?q=site%3Athehindu.com%20world%20chess%20become%20champion%20uzbekistan"
+      }
+     ]
+    }
+   ]
   },
-  "cb1e0c7e13": {
+  "0b0324d44e": {
    "bodies": [],
-   "id": "cb1e0c7e13",
-   "headline": "At UN conference, Pakistan calls India 'serial violator' of international law over IWT conduct",
+   "id": "0b0324d44e",
+   "headline": "India, U.K. ease Scotch whisky standoff with release of 50,000 litres, but tariff dispute persists",
    "countries": [
     "IND",
-    "BGD",
-    "PAK"
+    "GBR"
    ],
-   "score": 9.4,
-   "outlets": 2,
-   "camps": 2,
-   "updated": "2026-12-09T18:31:28+00:00",
+   "score": 4.87,
+   "outlets": 1,
+   "camps": 1,
+   "updated": "2026-12-11T03:08:17+00:00",
    "sources": [
     {
      "outlet": "The Hindu",
      "camp": "india",
      "camp_label": "Indian",
      "ownership": "Indian private",
-     "title": "Ganga Water Treaty should not become a casualty of India-Bangladesh political differences: Deve Gowda",
-     "url": "https://www.thehindu.com/news/national/ganga-water-treaty-should-not-become-a-casualty-of-india-bangladesh-political-differences-deve-gowda/article71796885.ece",
-     "date": "2026-12-09T18:31:28+00:00"
-    },
-    {
-     "outlet": "Dawn",
-     "camp": "pakistan",
-     "camp_label": "Pakistani",
-     "ownership": "Pakistani private",
-     "title": "At UN conference, Pakistan calls India 'serial violator' of international law over IWT conduct",
-     "url": "https://www.dawn.com/news/2050081/at-un-conference-pakistan-calls-india-serial-violator-of-international-law-over-iwt-conduct",
-     "date": "2026-12-09T10:50:52+00:00"
+     "title": "India, U.K. ease Scotch whisky standoff with release of 50,000 litres, but tariff dispute persists",
+     "url": "https://www.thehindu.com/news/national/india-uk-ease-scotch-whisky-standoff-with-release-of-50000-litres-but-tariff-dispute-persists/article71802608.ece",
+     "date": "2026-12-11T03:08:17+00:00"
     }
    ],
-   "missing": []
+   "missing": [
+    {
+     "camp": "western",
+     "label": "Western",
+     "search": [
+      {
+       "outlet": "BBC News",
+       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20india%20ease%20scotch%20whisky%20standoff"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20india%20ease%20scotch%20whisky%20standoff"
+      }
+     ]
+    }
+   ]
   },
-  "16f52cdf8c": {
+  "9d626e86a1": {
    "bodies": [],
-   "id": "16f52cdf8c",
-   "headline": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+   "id": "9d626e86a1",
+   "headline": "U.S. Fed rate hike: Fed chair says not late in raising rates to fight inflation",
    "countries": [
-    "CHN",
-    "USA"
+    "USA",
+    "KOR"
    ],
-   "score": 23.38,
-   "outlets": 6,
-   "camps": 4,
-   "updated": "2026-12-09T18:17:57+00:00",
+   "score": 9.85,
+   "outlets": 2,
+   "camps": 2,
+   "updated": "2026-12-11T03:00:06+00:00",
    "sources": [
     {
-     "outlet": "NPR",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "US public radio",
-     "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
-     "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
-     "date": "2026-12-09T12:10:33+00:00"
+     "outlet": "Yonhap",
+     "camp": "asia-pacific",
+     "camp_label": "Asia-Pacific",
+     "ownership": "South Korean state-funded agency",
+     "title": "Foreigners sell Korean stocks for 3rd month in Nov.",
+     "url": "https://en.yna.co.kr/view/AEN20261211002100320",
+     "date": "2026-12-11T03:00:06+00:00"
     },
     {
      "outlet": "The Hindu",
      "camp": "india",
      "camp_label": "Indian",
      "ownership": "Indian private",
-     "title": "Megaspeed denies link to intermediary in Chinese Nvidia chip scam",
-     "url": "https://www.thehindu.com/news/international/megaspeed-denies-link-to-intermediary-in-chinese-nvidia-chip-scam/article71797124.ece",
-     "date": "2026-12-09T18:17:57+00:00"
+     "title": "U.S. Fed rate hike: Fed chair says not late in raising rates to fight inflation",
+     "url": "https://www.thehindu.com/business/Economy/us-fed-rate-hike-fed-chair-says-not-late-in-raising-rates-to-fight-inflation/article71797209.ece",
+     "date": "2026-12-10T00:31:01+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "western",
+     "label": "Western",
+     "search": [
+      {
+       "outlet": "BBC News",
+       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20korean%20rate%20fed%20hike%20foreigner"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20korean%20rate%20fed%20hike%20foreigner"
+      }
+     ]
+    }
+   ]
+  },
+  "7edd6a2f38": {
+   "bodies": [
+    "G20"
+   ],
+   "id": "7edd6a2f38",
+   "headline": "Saudi crown prince will skip G20 summit in Florida as Houthi attacks escalate",
+   "countries": [
+    "YEM",
+    "SAU"
+   ],
+   "score": 9.85,
+   "outlets": 2,
+   "camps": 2,
+   "updated": "2026-12-11T02:56:43+00:00",
+   "sources": [
+    {
+     "outlet": "The Hindu",
+     "camp": "india",
+     "camp_label": "Indian",
+     "ownership": "Indian private",
+     "title": "Saudi crown prince will skip G20 summit in Florida as Houthi attacks escalate",
+     "url": "https://www.thehindu.com/news/international/saudi-crown-prince-will-skip-g20-summit-in-florida-as-houthi-attacks-escalate/article71802600.ece",
+     "date": "2026-12-11T02:56:43+00:00"
+    },
+    {
+     "outlet": "Africanews",
+     "camp": "africa",
+     "camp_label": "African",
+     "ownership": "Pan-African (Euronews group)",
+     "title": "Houthi media say Saudis hit Yemen after Riyadh tower attack",
+     "url": "http://www.africanews.com/2026/12/10/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/",
+     "date": "2026-12-10T14:30:51+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "arab",
+     "label": "Arab / Gulf",
+     "search": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://duckduckgo.com/?q=site%3Aaljazeera.com%20saudi%20houthi%20attack%20media%20hit"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "url": "https://duckduckgo.com/?q=site%3Amiddleeasteye.net%20saudi%20houthi%20attack%20media%20hit"
+      }
+     ]
+    },
+    {
+     "camp": "arab",
+     "label": "Arab / Gulf",
+     "search": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://duckduckgo.com/?q=site%3Aaljazeera.com%20saudi%20houthi%20attack%20media%20hit"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "url": "https://duckduckgo.com/?q=site%3Amiddleeasteye.net%20saudi%20houthi%20attack%20media%20hit"
+      }
+     ]
+    }
+   ]
+  },
+  "1e1dbb174a": {
+   "bodies": [],
+   "id": "1e1dbb174a",
+   "headline": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+   "countries": [
+    "USA",
+    "CHN",
+    "RUS"
+   ],
+   "score": 52.85,
+   "outlets": 13,
+   "camps": 9,
+   "updated": "2026-12-11T02:56:00+00:00",
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "camp": "western",
+     "camp_label": "Western",
+     "ownership": "UK public broadcaster",
+     "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+     "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-10T23:43:05+00:00"
+    },
+    {
+     "outlet": "CGTN",
+     "camp": "china-state",
+     "camp_label": "Chinese state",
+     "ownership": "Chinese state broadcaster",
+     "title": "Jacky Liang's killing puts New York subway safety under scrutiny",
+     "url": "https://news.cgtn.com/news/2026-12-10/Jacky-Liang-s-killing-puts-New-York-subway-safety-under-scrutiny-1SKVSYUia9W/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "date": "2026-12-10T06:06:28+00:00"
     },
     {
      "outlet": "South China Morning Post",
      "camp": "asia-pacific",
      "camp_label": "Asia-Pacific",
      "ownership": "Hong Kong private (Alibaba)",
-     "title": "Nvidia scandal: Megaspeed denies letting Chinese businessman Shuwei Shao act on its behalf",
-     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377486/nvidia-scandal-megaspeed-denies-authorising-chinese-businessman-act-its-behalf",
-     "date": "2026-12-09T17:24:13+00:00"
+     "title": "US-China ties face new uncertainty as Trump and Xi prepare to meet in Miami",
+     "url": "https://www.scmp.com/news/us/article/3377669/us-china-ties-face-new-uncertainty-trump-and-xi-prepare-meet-miami",
+     "date": "2026-12-11T02:56:00+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "f5b520ca46": {
+   "bodies": [],
+   "id": "f5b520ca46",
+   "headline": "US, South Korea agree to resume nuclear submarine and fuel talks",
+   "countries": [
+    "KOR",
+    "USA"
+   ],
+   "score": 16.84,
+   "outlets": 4,
+   "camps": 3,
+   "updated": "2026-12-11T02:52:36+00:00",
+   "sources": [
+    {
+     "outlet": "Yonhap",
+     "camp": "asia-pacific",
+     "camp_label": "Asia-Pacific",
+     "ownership": "South Korean state-funded agency",
+     "title": "S. Korea eyes resuming talks with U.S. on nuclear-powered subs, nuclear pact early next year",
+     "url": "https://en.yna.co.kr/view/AEN20261211003100315",
+     "date": "2026-12-11T02:52:36+00:00"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "camp": "arab",
+     "camp_label": "Arab / Gulf",
+     "ownership": "Qatari state-funded",
+     "title": "US, South Korea agree to resume nuclear submarine and fuel talks",
+     "url": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
+     "date": "2026-12-11T02:04:58+00:00"
+    },
+    {
+     "outlet": "The Hindu",
+     "camp": "india",
+     "camp_label": "Indian",
+     "ownership": "Indian private",
+     "title": "South Korea parliament impeaches Chief Justice over martial law cases",
+     "url": "https://www.thehindu.com/news/international/south-korea-parliament-impeaches-chief-justice-over-martial-law-cases/article71799100.ece",
+     "date": "2026-12-10T09:46:55+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "western",
+     "label": "Western",
+     "search": [
+      {
+       "outlet": "BBC News",
+       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20korea%20talk%20nuclear-powered%20nuclear%20agree"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20korea%20talk%20nuclear-powered%20nuclear%20agree"
+      }
+     ]
+    }
+   ]
+  },
+  "cb235b019d": {
+   "bodies": [],
+   "id": "cb235b019d",
+   "headline": "North Korea fires ballistic missiles into sea for second straight day",
+   "countries": [
+    "KOR",
+    "PRK",
+    "USA"
+   ],
+   "score": 11.83,
+   "outlets": 3,
+   "camps": 2,
+   "updated": "2026-12-11T02:39:00+00:00",
+   "sources": [
+    {
+     "outlet": "Yonhap",
+     "camp": "asia-pacific",
+     "camp_label": "Asia-Pacific",
+     "ownership": "South Korean state-funded agency",
+     "title": "Spy chief nominee calls for stronger S. Korea-U.S. intelligence cooperation",
+     "url": "https://en.yna.co.kr/view/AEN20261211004500315",
+     "date": "2026-12-11T02:39:00+00:00"
+    },
+    {
+     "outlet": "The Hindu",
+     "camp": "india",
+     "camp_label": "Indian",
+     "ownership": "Indian private",
+     "title": "North Korea fires ballistic missiles into sea for second straight day",
+     "url": "https://www.thehindu.com/news/international/north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day/article71799482.ece",
+     "date": "2026-12-10T12:11:11+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "05724fb075": {
+   "bodies": [],
+   "id": "05724fb075",
+   "headline": "Artificial Intelligence: World entering ‘new age’ of warfare, says Macron",
+   "countries": [
+    "UKR",
+    "FRA",
+    "RUS"
+   ],
+   "score": 16.82,
+   "outlets": 4,
+   "camps": 3,
+   "updated": "2026-12-11T02:38:09+00:00",
+   "sources": [
+    {
+     "outlet": "Kyiv Independent",
+     "camp": "ukraine",
+     "camp_label": "Ukrainian",
+     "ownership": "Ukrainian independent",
+     "title": "Macron, Zelensky agree to convene ballistic missile defense coalition in Paris",
+     "url": "https://kyivindependent.com/macron-to-convene-ballistic-missile-defense-coalition-in-paris/",
+     "date": "2026-12-11T02:38:09+00:00"
+    },
+    {
+     "outlet": "France 24",
+     "camp": "western",
+     "camp_label": "Western",
+     "ownership": "French public broadcaster",
+     "title": "Artificial Intelligence: World entering ‘new age’ of warfare, says Macron",
+     "url": "https://www.france24.com/en/video/20261210-artificial-intelligence-world-entering-new-age-of-warfare-says-macron",
+     "date": "2026-12-10T16:12:20+00:00"
+    },
+    {
+     "outlet": "Anadolu Agency",
+     "camp": "turkey-state",
+     "camp_label": "Turkish state",
+     "ownership": "Turkish state agency",
+     "title": "Paris to host Ukraine air defense coalition meeting on Dec. 16, Macron says",
+     "url": "https://www.aa.com.tr/en/world/paris-to-host-ukraine-air-defense-coalition-meeting-on-dec-16-macron-says/4155040",
+     "date": "2026-12-10T19:32:53+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "00d21ca409": {
+   "bodies": [],
+   "id": "00d21ca409",
+   "headline": "El Nino rains flood coastal Ecuador, causing deaths and property losses",
+   "countries": [
+    "ECU"
+   ],
+   "score": 9.82,
+   "outlets": 2,
+   "camps": 2,
+   "updated": "2026-12-11T02:36:00+00:00",
+   "sources": [
+    {
+     "outlet": "Japan Times",
+     "camp": "asia-pacific",
+     "camp_label": "Asia-Pacific",
+     "ownership": "Japanese private",
+     "title": "El Nino rains flood coastal Ecuador, causing deaths and property losses",
+     "url": "https://www.japantimes.co.jp/environment/2026/12/11/climate-change/ecuador-flood-el-nino/",
+     "date": "2026-12-11T02:36:00+00:00"
+    },
+    {
+     "outlet": "CGTN",
+     "camp": "china-state",
+     "camp_label": "Chinese state",
+     "ownership": "Chinese state broadcaster",
+     "title": "Four more killed as El Nino-related rains batter Ecuador",
+     "url": "https://news.cgtn.com/news/2026-12-10/Four-more-killed-as-El-Nino-related-rains-batter-Ecuador-1SKPBj9z7xe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "date": "2026-12-10T03:58:59+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "latam",
+     "label": "Latin American",
+     "search": [
+      {
+       "outlet": "MercoPress",
+       "url": "https://duckduckgo.com/?q=site%3Amercopress.com%20rain%20ecuador%20nino%20flood%20coastal"
+      }
+     ]
+    }
+   ]
+  },
+  "e763dc13de": {
+   "bodies": [],
+   "id": "e763dc13de",
+   "headline": "UNICEF Burundi Humanitarian Flash Update No. 1 (DR Congo New Refugee Influx into Burundi) (9 December 2026)",
+   "countries": [
+    "COD",
+    "BDI"
+   ],
+   "score": 14.82,
+   "outlets": 3,
+   "camps": 3,
+   "updated": "2026-12-11T02:33:55+00:00",
+   "sources": [
+    {
+     "outlet": "Africanews",
+     "camp": "africa",
+     "camp_label": "African",
+     "ownership": "Pan-African (Euronews group)",
+     "title": "UN warns against insecurity in eastern DRC as MONUSCO mandate nears expiry",
+     "url": "http://www.africanews.com/2026/12/10/un-warns-against-insecurity-in-eastern-drc-as-monusco-mandate-nears-expiry/",
+     "date": "2026-12-10T08:43:06+00:00"
+    },
+    {
+     "outlet": "ReliefWeb",
+     "camp": "multilateral",
+     "camp_label": "UN / multilateral",
+     "ownership": "UN OCHA",
+     "title": "UNICEF Burundi Humanitarian Flash Update No. 1 (DR Congo New Refugee Influx into Burundi) (9 December 2026)",
+     "url": "https://reliefweb.int/report/burundi/unicef-burundi-humanitarian-flash-update-no-1-dr-congo-new-refugee-influx-burundi-9-december-2026",
+     "date": "2026-12-11T02:33:55+00:00"
+    },
+    {
+     "outlet": "CGTN",
+     "camp": "china-state",
+     "camp_label": "Chinese state",
+     "ownership": "Chinese state broadcaster",
+     "title": "WHO chief calls for six-month truce in eastern DRC",
+     "url": "https://newsaf.cgtn.com/news/2026-12-10/WHO-chief-calls-for-six-month-truce-in-eastern-DRC--1SLiikcUWcM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "date": "2026-12-10T09:49:38+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "d427899ad1": {
+   "bodies": [],
+   "id": "d427899ad1",
+   "headline": "Japanese women shine alongside Ilia Malinin at Grand Prix Final",
+   "countries": [
+    "JPN",
+    "ITA"
+   ],
+   "score": 4.81,
+   "outlets": 1,
+   "camps": 1,
+   "updated": "2026-12-11T02:25:00+00:00",
+   "sources": [
+    {
+     "outlet": "Japan Times",
+     "camp": "asia-pacific",
+     "camp_label": "Asia-Pacific",
+     "ownership": "Japanese private",
+     "title": "Japanese women shine alongside Ilia Malinin at Grand Prix Final",
+     "url": "https://www.japantimes.co.jp/sports/2026/12/11/more-sports/grand-prix-final-japanese-women/",
+     "date": "2026-12-11T02:25:00+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "western",
+     "label": "Western",
+     "search": [
+      {
+       "outlet": "BBC News",
+       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20japanese%20women%20shine%20alongside%20ilia"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20japanese%20women%20shine%20alongside%20ilia"
+      }
+     ]
+    }
+   ]
+  },
+  "71faed9c82": {
+   "bodies": [],
+   "id": "71faed9c82",
+   "headline": "Man’s Atherton steps up Japan AI bets as fear drives others out",
+   "countries": [
+    "JPN"
+   ],
+   "score": 4.8,
+   "outlets": 1,
+   "camps": 1,
+   "updated": "2026-12-11T02:24:00+00:00",
+   "sources": [
+    {
+     "outlet": "Japan Times",
+     "camp": "asia-pacific",
+     "camp_label": "Asia-Pacific",
+     "ownership": "Japanese private",
+     "title": "Man’s Atherton steps up Japan AI bets as fear drives others out",
+     "url": "https://www.japantimes.co.jp/business/2026/12/11/companies/man-group-ai-stocks-japan/",
+     "date": "2026-12-11T02:24:00+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "b96c85e862": {
+   "bodies": [],
+   "id": "b96c85e862",
+   "headline": "Nvidia's Huang pledges new safeguards to prevent chip smuggling to China",
+   "countries": [
+    "CHN",
+    "USA",
+    "TWN"
+   ],
+   "score": 35.8,
+   "outlets": 9,
+   "camps": 6,
+   "updated": "2026-12-11T02:20:26+00:00",
+   "sources": [
+    {
+     "outlet": "CGTN",
+     "camp": "china-state",
+     "camp_label": "Chinese state",
+     "ownership": "Chinese state broadcaster",
+     "title": "China opposes US bills targeting chip, AI and computing sectors",
+     "url": "https://news.cgtn.com/news/2026-12-10/China-opposes-US-bills-targeting-chip-AI-and-computing-sectors-1SLDdH6GTNm/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "date": "2026-12-10T14:50:20+00:00"
+    },
+    {
+     "outlet": "France 24",
+     "camp": "western",
+     "camp_label": "Western",
+     "ownership": "French public broadcaster",
+     "title": "Nvidia's Huang pledges new safeguards to prevent chip smuggling to China",
+     "url": "https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china",
+     "date": "2026-12-11T01:14:34+00:00"
+    },
+    {
+     "outlet": "The Hindu",
+     "camp": "india",
+     "camp_label": "Indian",
+     "ownership": "Indian private",
+     "title": "Nvidia boss pledges overhaul of AI chip sales to stop China diversion",
+     "url": "https://www.thehindu.com/news/international/nvidia-boss-pledges-overhaul-of-ai-chip-sales-to-stop-china-diversion/article71802540.ece",
+     "date": "2026-12-11T02:20:26+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "fd5dbf609e": {
+   "bodies": [],
+   "id": "fd5dbf609e",
+   "headline": "Pakistan close to tariff, trade agreement with US: Aurangzeb",
+   "countries": [
+    "PAK",
+    "USA",
+    "GBR"
+   ],
+   "score": 4.8,
+   "outlets": 1,
+   "camps": 1,
+   "updated": "2026-12-11T02:19:54+00:00",
+   "sources": [
+    {
+     "outlet": "Dawn",
+     "camp": "pakistan",
+     "camp_label": "Pakistani",
+     "ownership": "Pakistani private",
+     "title": "Pakistan close to tariff, trade agreement with US: Aurangzeb",
+     "url": "https://www.dawn.com/news/2050494/pakistan-close-to-tariff-trade-agreement-with-us-aurangzeb",
+     "date": "2026-12-11T02:19:54+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "western",
+     "label": "Western",
+     "search": [
+      {
+       "outlet": "BBC News",
+       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20pakistan%20close%20tariff%20trade%20agreement"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20pakistan%20close%20tariff%20trade%20agreement"
+      }
+     ]
+    }
+   ]
+  },
+  "1be7a97259": {
+   "bodies": [],
+   "id": "1be7a97259",
+   "headline": "Rights of Children Born as a Result of Rape in Sudan: An Analytical Study Reviewing the Legal Framework",
+   "countries": [
+    "SDN"
+   ],
+   "score": 9.8,
+   "outlets": 2,
+   "camps": 2,
+   "updated": "2026-12-11T02:18:01+00:00",
+   "sources": [
+    {
+     "outlet": "Africanews",
+     "camp": "africa",
+     "camp_label": "African",
+     "ownership": "Pan-African (Euronews group)",
+     "title": "Sudan's paramilitary chief denies personal responsibility for atrocities",
+     "url": "http://www.africanews.com/2026/12/10/sudans-paramilitary-chief-denies-personal-responsibility-for-atrocities/",
+     "date": "2026-12-10T15:28:01+00:00"
+    },
+    {
+     "outlet": "ReliefWeb",
+     "camp": "multilateral",
+     "camp_label": "UN / multilateral",
+     "ownership": "UN OCHA",
+     "title": "Rights of Children Born as a Result of Rape in Sudan: An Analytical Study Reviewing the Legal Framework",
+     "url": "https://reliefweb.int/report/sudan/rights-children-born-result-rape-sudan-analytical-study-reviewing-legal-framework",
+     "date": "2026-12-11T02:18:01+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "55d92968ba": {
+   "bodies": [],
+   "id": "55d92968ba",
+   "headline": "Japanese foodies are giving in to their guilty pleasures",
+   "countries": [
+    "JPN"
+   ],
+   "score": 4.78,
+   "outlets": 1,
+   "camps": 1,
+   "updated": "2026-12-11T02:06:00+00:00",
+   "sources": [
+    {
+     "outlet": "Japan Times",
+     "camp": "asia-pacific",
+     "camp_label": "Asia-Pacific",
+     "ownership": "Japanese private",
+     "title": "Japanese foodies are giving in to their guilty pleasures",
+     "url": "https://www.japantimes.co.jp/life/2026/12/11/language/guilty-pleasure-japanese-language/",
+     "date": "2026-12-11T02:06:00+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "f8bd58e4d8": {
+   "bodies": [],
+   "id": "f8bd58e4d8",
+   "headline": "China’s Starlink rival likely to miss deadline for Brazil debut",
+   "countries": [
+    "CHN",
+    "BRA",
+    "USA"
+   ],
+   "score": 9.78,
+   "outlets": 2,
+   "camps": 2,
+   "updated": "2026-12-11T02:05:00+00:00",
+   "sources": [
+    {
+     "outlet": "Japan Times",
+     "camp": "asia-pacific",
+     "camp_label": "Asia-Pacific",
+     "ownership": "Japanese private",
+     "title": "China’s Starlink rival likely to miss deadline for Brazil debut",
+     "url": "https://www.japantimes.co.jp/business/2026/12/11/companies/china-starlink-rival/",
+     "date": "2026-12-11T02:05:00+00:00"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "camp": "arab",
+     "camp_label": "Arab / Gulf",
+     "ownership": "Qatari state-funded",
+     "title": "Can Brazil’s ‘panda bonds’ in China undercut the US dollar?",
+     "url": "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss",
+     "date": "2026-12-10T23:07:06+00:00"
     }
    ],
    "missing": [
@@ -2301,15 +1426,2052 @@ window.CC_STORIES = {
      "search": [
       {
        "outlet": "Global Times",
-       "url": "https://duckduckgo.com/?q=site%3Aglobaltimes.cn%20chinese%20megaspeed%20nvidia%20chip%20behalf"
+       "url": "https://duckduckgo.com/?q=site%3Aglobaltimes.cn%20china%20brazil%20starlink%20rival%20likely"
       },
       {
        "outlet": "CGTN",
-       "url": "https://duckduckgo.com/?q=site%3Acgtn.com%20chinese%20megaspeed%20nvidia%20chip%20behalf"
+       "url": "https://duckduckgo.com/?q=site%3Acgtn.com%20china%20brazil%20starlink%20rival%20likely"
+      }
+     ]
+    },
+    {
+     "camp": "latam",
+     "label": "Latin American",
+     "search": [
+      {
+       "outlet": "MercoPress",
+       "url": "https://duckduckgo.com/?q=site%3Amercopress.com%20china%20brazil%20starlink%20rival%20likely"
       }
      ]
     }
    ]
+  },
+  "e7e9788c48": {
+   "bodies": [],
+   "id": "e7e9788c48",
+   "headline": "WHO Weekly Situation Update on Ongoing Health Emergency Events in South Sudan - Week #49, Date: 30 Nov – 6 Dec 2026",
+   "countries": [
+    "SSD",
+    "COD"
+   ],
+   "score": 4.76,
+   "outlets": 1,
+   "camps": 1,
+   "updated": "2026-12-11T01:55:14+00:00",
+   "sources": [
+    {
+     "outlet": "ReliefWeb",
+     "camp": "multilateral",
+     "camp_label": "UN / multilateral",
+     "ownership": "UN OCHA",
+     "title": "WHO Weekly Situation Update on Ongoing Health Emergency Events in South Sudan - Week #49, Date: 30 Nov – 6 Dec 2026",
+     "url": "https://reliefweb.int/report/south-sudan/who-weekly-situation-update-ongoing-health-emergency-events-south-sudan-week-49-date-30-nov-6-dec-2026",
+     "date": "2026-12-11T01:55:14+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "africa",
+     "label": "African",
+     "search": [
+      {
+       "outlet": "Africanews",
+       "url": "https://duckduckgo.com/?q=site%3Aafricanews.com%20weekly%20situation%20ongoing%20health%20emergency"
+      },
+      {
+       "outlet": "Premium Times",
+       "url": "https://duckduckgo.com/?q=site%3Apremiumtimesng.com%20weekly%20situation%20ongoing%20health%20emergency"
+      }
+     ]
+    },
+    {
+     "camp": "africa",
+     "label": "African",
+     "search": [
+      {
+       "outlet": "Africanews",
+       "url": "https://duckduckgo.com/?q=site%3Aafricanews.com%20weekly%20situation%20ongoing%20health%20emergency"
+      },
+      {
+       "outlet": "Premium Times",
+       "url": "https://duckduckgo.com/?q=site%3Apremiumtimesng.com%20weekly%20situation%20ongoing%20health%20emergency"
+      }
+     ]
+    }
+   ]
+  },
+  "b8b35c069c": {
+   "bodies": [],
+   "id": "b8b35c069c",
+   "headline": "(2nd LD) S. Korea, Czech Republic pledge to keep Dukovany nuclear project on track",
+   "countries": [
+    "IND",
+    "CZE",
+    "KOR"
+   ],
+   "score": 9.76,
+   "outlets": 2,
+   "camps": 2,
+   "updated": "2026-12-11T01:51:51+00:00",
+   "sources": [
+    {
+     "outlet": "The Hindu",
+     "camp": "india",
+     "camp_label": "Indian",
+     "ownership": "Indian private",
+     "title": "India, Czech Republic elevate ties to strategic partnership, set five-year goal to triple bilateral trade",
+     "url": "https://www.thehindu.com/news/national/india-czech-republic-elevate-ties-to-strategic-partnership-set-five-year-goal-to-triple-bilateral-trade/article71802506.ece",
+     "date": "2026-12-11T01:51:51+00:00"
+    },
+    {
+     "outlet": "Yonhap",
+     "camp": "asia-pacific",
+     "camp_label": "Asia-Pacific",
+     "ownership": "South Korean state-funded agency",
+     "title": "(2nd LD) S. Korea, Czech Republic pledge to keep Dukovany nuclear project on track",
+     "url": "https://en.yna.co.kr/view/AEN20261210001252320",
+     "date": "2026-12-10T06:02:09+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "1d17bf18cf": {
+   "bodies": [],
+   "id": "1d17bf18cf",
+   "headline": "From Nvidia to Jacky Liang, bias needn’t cloud truthful reporting",
+   "countries": [
+    "GBR"
+   ],
+   "score": 4.73,
+   "outlets": 1,
+   "camps": 1,
+   "updated": "2026-12-11T01:30:07+00:00",
+   "sources": [
+    {
+     "outlet": "South China Morning Post",
+     "camp": "asia-pacific",
+     "camp_label": "Asia-Pacific",
+     "ownership": "Hong Kong private (Alibaba)",
+     "title": "From Nvidia to Jacky Liang, bias needn’t cloud truthful reporting",
+     "url": "https://www.scmp.com/opinion/world-opinion/article/3377454/nvidia-jacky-liang-bias-neednt-cloud-truthful-reporting",
+     "date": "2026-12-11T01:30:07+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "western",
+     "label": "Western",
+     "search": [
+      {
+       "outlet": "BBC News",
+       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20nvidia%20jacky%20liang%20bias%20needn"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20nvidia%20jacky%20liang%20bias%20needn"
+      }
+     ]
+    }
+   ]
+  },
+  "6a955102ca": {
+   "bodies": [],
+   "id": "6a955102ca",
+   "headline": "Canada imposes new sanctions on Iranian officials, entities over alleged human rights abuses",
+   "countries": [
+    "CAN",
+    "IRN"
+   ],
+   "score": 4.7,
+   "outlets": 1,
+   "camps": 1,
+   "updated": "2026-12-11T01:11:00+00:00",
+   "sources": [
+    {
+     "outlet": "Anadolu Agency",
+     "camp": "turkey-state",
+     "camp_label": "Turkish state",
+     "ownership": "Turkish state agency",
+     "title": "Canada imposes new sanctions on Iranian officials, entities over alleged human rights abuses",
+     "url": "https://www.aa.com.tr/en/americas/canada-imposes-new-sanctions-on-iranian-officials-entities-over-alleged-human-rights-abuses/4155239",
+     "date": "2026-12-11T01:11:00+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "western",
+     "label": "Western",
+     "search": [
+      {
+       "outlet": "BBC News",
+       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20canada%20impose%20sanction%20iranian%20official"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20canada%20impose%20sanction%20iranian%20official"
+      }
+     ]
+    },
+    {
+     "camp": "iran-state",
+     "label": "Iranian state",
+     "search": [
+      {
+       "outlet": "Tehran Times",
+       "url": "https://duckduckgo.com/?q=site%3Atehrantimes.com%20canada%20impose%20sanction%20iranian%20official"
+      }
+     ]
+    }
+   ]
+  },
+  "3f3651cdc8": {
+   "bodies": [],
+   "id": "3f3651cdc8",
+   "headline": "Germany to launch satellites for suppressing spacecraft by 2028",
+   "countries": [
+    "DEU"
+   ],
+   "score": 4.7,
+   "outlets": 1,
+   "camps": 1,
+   "updated": "2026-12-11T01:07:00+00:00",
+   "sources": [
+    {
+     "outlet": "TASS",
+     "camp": "russia-state",
+     "camp_label": "Russian state",
+     "ownership": "Russian state agency",
+     "title": "Germany to launch satellites for suppressing spacecraft by 2028",
+     "url": "https://tass.com/science/2233347",
+     "date": "2026-12-11T01:07:00+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "western",
+     "label": "Western",
+     "search": [
+      {
+       "outlet": "BBC News",
+       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20germany%20launch%20satellite%20suppressing%20spacecraft"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20germany%20launch%20satellite%20suppressing%20spacecraft"
+      }
+     ]
+    }
+   ]
+  },
+  "c1314a79b6": {
+   "bodies": [],
+   "id": "c1314a79b6",
+   "headline": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+   "countries": [],
+   "score": 11.68,
+   "outlets": 3,
+   "camps": 2,
+   "updated": "2026-12-11T00:57:03+00:00",
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "camp": "western",
+     "camp_label": "Western",
+     "ownership": "UK public broadcaster",
+     "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+     "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-11T00:57:03+00:00"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "camp": "asia-pacific",
+     "camp_label": "Asia-Pacific",
+     "ownership": "Hong Kong private (Alibaba)",
+     "title": "Thomas Markle pleads not guilty in Los Angeles to child sexual abuse material charges",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377657/thomas-markle-pleads-not-guilty-los-angeles-child-sexual-abuse-material-charges",
+     "date": "2026-12-10T23:01:58+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "466dfd7fb5": {
+   "bodies": [],
+   "id": "466dfd7fb5",
+   "headline": "What can Germany's far-right AfD do with its new power in east?",
+   "countries": [
+    "DEU"
+   ],
+   "score": 9.68,
+   "outlets": 2,
+   "camps": 2,
+   "updated": "2026-12-11T00:55:37+00:00",
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "camp": "western",
+     "camp_label": "Western",
+     "ownership": "UK public broadcaster",
+     "title": "What can Germany's far-right AfD do with its new power in east?",
+     "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-10T16:12:12+00:00"
+    },
+    {
+     "outlet": "RT",
+     "camp": "russia-state",
+     "camp_label": "Russian state",
+     "ownership": "Russian state-funded",
+     "title": "Germany’s AfD plans to challenge Merz’s budget ‘trick’ – Bild (VIDEO)",
+     "url": "https://rt-english.com/news/649943-germany-afd-challenge-merz-budget/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+     "date": "2026-12-11T00:55:37+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "6be20b7159": {
+   "bodies": [],
+   "id": "6be20b7159",
+   "headline": "Iran war live: Tehran closes some schools to save energy as shortages hit",
+   "countries": [
+    "IRN",
+    "USA",
+    "IRQ"
+   ],
+   "score": 24.67,
+   "outlets": 5,
+   "camps": 5,
+   "updated": "2026-12-11T00:50:41+00:00",
+   "sources": [
+    {
+     "outlet": "Tehran Times",
+     "camp": "iran-state",
+     "camp_label": "Iranian state",
+     "ownership": "Iranian state-aligned",
+     "title": "Araghchi: Insecurity along Iran’s borders is a red line, dialogue only way forward",
+     "url": "https://www.tehrantimes.com/news/533020/Araghchi-Insecurity-along-Iran-s-borders-is-a-red-line-dialogue",
+     "date": "2026-12-10T19:49:19+00:00"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "camp": "arab",
+     "camp_label": "Arab / Gulf",
+     "ownership": "Qatari state-funded",
+     "title": "Iran war live: Tehran closes some schools to save energy as shortages hit",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss",
+     "date": "2026-12-11T00:00:00+00:00"
+    },
+    {
+     "outlet": "Dawn",
+     "camp": "pakistan",
+     "camp_label": "Pakistani",
+     "ownership": "Pakistani private",
+     "title": "Iranian provinces close schools, universities to save energy",
+     "url": "https://www.dawn.com/news/2050468/iranian-provinces-close-schools-universities-to-save-energy",
+     "date": "2026-12-11T00:50:41+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "western",
+     "label": "Western",
+     "search": [
+      {
+       "outlet": "BBC News",
+       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20close%20school%20save%20energy%20iran"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20close%20school%20save%20energy%20iran"
+      }
+     ]
+    }
+   ]
+  },
+  "c0e32e1db0": {
+   "bodies": [],
+   "id": "c0e32e1db0",
+   "headline": "Kenya's capital risks running out of water by April 2027 if rains fail",
+   "countries": [
+    "KEN"
+   ],
+   "score": 9.61,
+   "outlets": 2,
+   "camps": 2,
+   "updated": "2026-12-11T00:05:14+00:00",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "camp": "arab",
+     "camp_label": "Arab / Gulf",
+     "ownership": "Qatari state-funded",
+     "title": "Kenya’s femicide crisis: When home is no longer safe",
+     "url": "https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss",
+     "date": "2026-12-11T00:05:14+00:00"
+    },
+    {
+     "outlet": "BBC News",
+     "camp": "western",
+     "camp_label": "Western",
+     "ownership": "UK public broadcaster",
+     "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
+     "url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-10T11:18:16+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "africa",
+     "label": "African",
+     "search": [
+      {
+       "outlet": "Africanews",
+       "url": "https://duckduckgo.com/?q=site%3Aafricanews.com%20kenya%20femicide%20crisi%20when%20home"
+      },
+      {
+       "outlet": "Premium Times",
+       "url": "https://duckduckgo.com/?q=site%3Apremiumtimesng.com%20kenya%20femicide%20crisi%20when%20home"
+      }
+     ]
+    }
+   ]
+  },
+  "ce8b9d1722": {
+   "bodies": [],
+   "id": "ce8b9d1722",
+   "headline": "Update 379 – IAEA Director General Statement on Situation in Ukraine",
+   "countries": [
+    "UKR"
+   ],
+   "score": 9.61,
+   "outlets": 2,
+   "camps": 2,
+   "updated": "2026-12-11T00:04:48+00:00",
+   "sources": [
+    {
+     "outlet": "Kyiv Independent",
+     "camp": "ukraine",
+     "camp_label": "Ukrainian",
+     "ownership": "Ukrainian independent",
+     "title": "Zaporizhzhia Nuclear Power Plant loses external power again, four days after repairs completed",
+     "url": "https://kyivindependent.com/zaporizhzhia-nuclear-power-plant-loses-external-power-again-four-days-after-repairs-completed/",
+     "date": "2026-12-11T00:04:48+00:00"
+    },
+    {
+     "outlet": "ReliefWeb",
+     "camp": "multilateral",
+     "camp_label": "UN / multilateral",
+     "ownership": "UN OCHA",
+     "title": "Update 379 – IAEA Director General Statement on Situation in Ukraine",
+     "url": "https://reliefweb.int/report/ukraine/update-379-iaea-director-general-statement-situation-ukraine",
+     "date": "2026-12-10T20:03:04+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "f9a2f975f9": {
+   "bodies": [],
+   "id": "f9a2f975f9",
+   "headline": "Iran says oil tanker caught fire after hitting mine east of Strait of Hormuz",
+   "countries": [
+    "USA",
+    "IRN"
+   ],
+   "score": 14.61,
+   "outlets": 3,
+   "camps": 3,
+   "updated": "2026-12-11T00:04:34+00:00",
+   "sources": [
+    {
+     "outlet": "Tehran Times",
+     "camp": "iran-state",
+     "camp_label": "Iranian state",
+     "ownership": "Iranian state-aligned",
+     "title": "What Is the Pentagon Hiding About the Iran War?",
+     "url": "https://www.tehrantimes.com/news/533019/What-Is-the-Pentagon-Hiding-About-the-Iran-War",
+     "date": "2026-12-09T23:13:50+00:00"
+    },
+    {
+     "outlet": "Anadolu Agency",
+     "camp": "turkey-state",
+     "camp_label": "Turkish state",
+     "ownership": "Turkish state agency",
+     "title": "Iran says oil tanker caught fire after hitting mine east of Strait of Hormuz",
+     "url": "https://www.aa.com.tr/en/middle-east/iran-says-oil-tanker-caught-fire-after-hitting-mine-east-of-strait-of-hormuz/4155231",
+     "date": "2026-12-11T00:04:34+00:00"
+    },
+    {
+     "outlet": "RT",
+     "camp": "russia-state",
+     "camp_label": "Russian state",
+     "ownership": "Russian state-funded",
+     "title": "US spent over $46 billion on Iran war – Pentagon",
+     "url": "https://rt-english.com/news/649878-pentagon-iran-war-costs/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+     "date": "2026-12-09T21:03:56+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "western",
+     "label": "Western",
+     "search": [
+      {
+       "outlet": "BBC News",
+       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20iran%20strait%20hormuz%20pentagon%20war"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20iran%20strait%20hormuz%20pentagon%20war"
+      }
+     ]
+    }
+   ]
+  },
+  "1c1e50ae85": {
+   "bodies": [],
+   "id": "1c1e50ae85",
+   "headline": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+   "countries": [
+    "UKR",
+    "RUS",
+    "USA"
+   ],
+   "score": 24.57,
+   "outlets": 5,
+   "camps": 5,
+   "updated": "2026-12-10T23:36:24+00:00",
+   "sources": [
+    {
+     "outlet": "TASS",
+     "camp": "russia-state",
+     "camp_label": "Russian state",
+     "ownership": "Russian state agency",
+     "title": "Number of people injured in Ukraine's attack on residential building in Bryansk up to five",
+     "url": "https://tass.com/politics/2233333",
+     "date": "2026-12-10T22:27:01+00:00"
+    },
+    {
+     "outlet": "BBC News",
+     "camp": "western",
+     "camp_label": "Western",
+     "ownership": "UK public broadcaster",
+     "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+     "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-10T19:23:11+00:00"
+    },
+    {
+     "outlet": "Meduza",
+     "camp": "russia-independent",
+     "camp_label": "Russian independent (exile)",
+     "ownership": "Russian independent, in exile",
+     "title": "Ukrainian drone hits apartment building in central Bryansk, a Russian border city, injuring five, governor says",
+     "url": "https://meduza.io/en/news/2026/12/11/ukrainian-drone-hits-apartment-building-in-central-bryansk-a-russian-border-city-injuring-five-governor-says",
+     "date": "2026-12-10T23:36:24+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "ukraine",
+     "label": "Ukrainian",
+     "search": [
+      {
+       "outlet": "Kyiv Independent",
+       "url": "https://duckduckgo.com/?q=site%3Akyivindependent.com%20ukrainian%20taganrog%20russian%20city%20ukraine"
+      },
+      {
+       "outlet": "Ukrainska Pravda",
+       "url": "https://duckduckgo.com/?q=site%3Apravda.com.ua%20ukrainian%20taganrog%20russian%20city%20ukraine"
+      }
+     ]
+    }
+   ]
+  },
+  "cf928e830b": {
+   "bodies": [],
+   "id": "cf928e830b",
+   "headline": "Hamas vows Palestinians will continue resistance under new Israeli government",
+   "countries": [
+    "PSE",
+    "ISR"
+   ],
+   "score": 19.52,
+   "outlets": 4,
+   "camps": 4,
+   "updated": "2026-12-10T23:02:00+00:00",
+   "sources": [
+    {
+     "outlet": "The Hindu",
+     "camp": "india",
+     "camp_label": "Indian",
+     "ownership": "Indian private",
+     "title": "Hamas vows Palestinians will continue resistance under new Israeli government",
+     "url": "https://www.thehindu.com/news/international/hamas-vows-palestinians-will-continue-resistance-under-new-israeli-government/article71801671.ece",
+     "date": "2026-12-10T23:02:00+00:00"
+    },
+    {
+     "outlet": "Anadolu Agency",
+     "camp": "turkey-state",
+     "camp_label": "Turkish state",
+     "ownership": "Turkish state agency",
+     "title": "Hamas calls for pressure on Israel’s new government to implement Gaza ceasefire",
+     "url": "https://www.aa.com.tr/en/middle-east/hamas-calls-for-pressure-on-israel-s-new-government-to-implement-gaza-ceasefire/4155210",
+     "date": "2026-12-10T22:36:14+00:00"
+    },
+    {
+     "outlet": "Africanews",
+     "camp": "africa",
+     "camp_label": "African",
+     "ownership": "Pan-African (Euronews group)",
+     "title": "Gaza: Winter floods devastate camps as strawberry cultivation resumes",
+     "url": "http://www.africanews.com/2026/12/10/gaza-winter-floods-devastate-camps-as-strawberry-cultivation-resumes/",
+     "date": "2026-12-10T08:35:47+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "arab",
+     "label": "Arab / Gulf",
+     "search": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://duckduckgo.com/?q=site%3Aaljazeera.com%20gaza%20hama%20palestinian%20government%20israel"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "url": "https://duckduckgo.com/?q=site%3Amiddleeasteye.net%20gaza%20hama%20palestinian%20government%20israel"
+      }
+     ]
+    },
+    {
+     "camp": "israel",
+     "label": "Israeli",
+     "search": [
+      {
+       "outlet": "Times of Israel",
+       "url": "https://duckduckgo.com/?q=site%3Atimesofisrael.com%20gaza%20hama%20palestinian%20government%20israel"
+      }
+     ]
+    }
+   ]
+  },
+  "9e22144b09": {
+   "bodies": [],
+   "id": "9e22144b09",
+   "headline": "International Human Rights Day: France, Germany honour Nigerian lawyer for justice advocacy",
+   "countries": [
+    "NGA",
+    "FRA",
+    "DEU"
+   ],
+   "score": 4.47,
+   "outlets": 1,
+   "camps": 1,
+   "updated": "2026-12-10T22:22:47+00:00",
+   "sources": [
+    {
+     "outlet": "Premium Times",
+     "camp": "africa",
+     "camp_label": "African",
+     "ownership": "Nigerian private",
+     "title": "International Human Rights Day: France, Germany honour Nigerian lawyer for justice advocacy",
+     "url": "https://www.premiumtimesng.com/news/more-news/931648-international-human-rights-day-france-germany-honour-nigerian-lawyer-for-justice-advocacy.html",
+     "date": "2026-12-10T22:22:47+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "western",
+     "label": "Western",
+     "search": [
+      {
+       "outlet": "BBC News",
+       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20international%20human%20right%20france%20germany"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20international%20human%20right%20france%20germany"
+      }
+     ]
+    }
+   ]
+  },
+  "ae1b2cee06": {
+   "bodies": [],
+   "id": "ae1b2cee06",
+   "headline": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+   "countries": [
+    "GBR",
+    "ERI"
+   ],
+   "score": 14.46,
+   "outlets": 3,
+   "camps": 3,
+   "updated": "2026-12-10T22:19:37+00:00",
+   "sources": [
+    {
+     "outlet": "The Guardian",
+     "camp": "western",
+     "camp_label": "Western",
+     "ownership": "UK private (trust-owned)",
+     "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+     "date": "2026-12-10T17:42:51+00:00"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "camp": "arab",
+     "camp_label": "Arab / Gulf",
+     "ownership": "Qatari state-funded",
+     "title": "Why is the UK blocking visitor visas for Eritreans?",
+     "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss",
+     "date": "2026-12-10T22:19:37+00:00"
+    },
+    {
+     "outlet": "The Hindu",
+     "camp": "india",
+     "camp_label": "Indian",
+     "ownership": "Indian private",
+     "title": "U.K. bars Eritrean nationals, citing refusal to accept deportations",
+     "url": "https://www.thehindu.com/news/international/uk-bars-eritrean-nationals-citing-refusal-to-accept-deportations/article71799501.ece",
+     "date": "2026-12-10T12:45:20+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "a5d2200dc1": {
+   "bodies": [],
+   "id": "a5d2200dc1",
+   "headline": "U.S. senators question Pentagon's posture against Canada",
+   "countries": [
+    "USA",
+    "CAN"
+   ],
+   "score": 4.45,
+   "outlets": 1,
+   "camps": 1,
+   "updated": "2026-12-10T22:10:00+00:00",
+   "sources": [
+    {
+     "outlet": "CBC News",
+     "camp": "western",
+     "camp_label": "Western",
+     "ownership": "Canadian public broadcaster",
+     "title": "U.S. senators question Pentagon's posture against Canada",
+     "url": "https://www.cbc.ca/news/world/hegseth-trump-canada-defence-senate-hearing-9.7456266?cmp=rss",
+     "date": "2026-12-10T22:10:00+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "6f9f81e6b9": {
+   "bodies": [],
+   "id": "6f9f81e6b9",
+   "headline": "France’s Marine Le Pen says she will not speak English if she wins presidency",
+   "countries": [
+    "FRA",
+    "DZA"
+   ],
+   "score": 14.39,
+   "outlets": 3,
+   "camps": 3,
+   "updated": "2026-12-10T21:24:15+00:00",
+   "sources": [
+    {
+     "outlet": "South China Morning Post",
+     "camp": "asia-pacific",
+     "camp_label": "Asia-Pacific",
+     "ownership": "Hong Kong private (Alibaba)",
+     "title": "France’s Marine Le Pen says she will not speak English if she wins presidency",
+     "url": "https://www.scmp.com/news/world/europe/article/3377654/frances-marine-le-pen-says-she-will-not-speak-english-if-she-wins-presidency",
+     "date": "2026-12-10T21:24:15+00:00"
+    },
+    {
+     "outlet": "Africanews",
+     "camp": "africa",
+     "camp_label": "African",
+     "ownership": "Pan-African (Euronews group)",
+     "title": "French presidential candidate Le Pen wants to resume dialogue with Algeria",
+     "url": "http://www.africanews.com/2026/12/10/french-presidential-candidate-le-pen-wants-to-resume-dialogue-with-algeria/",
+     "date": "2026-12-10T11:49:54+00:00"
+    },
+    {
+     "outlet": "The Hindu",
+     "camp": "india",
+     "camp_label": "Indian",
+     "ownership": "Indian private",
+     "title": "French parties to discuss change to presidential election dates",
+     "url": "https://www.thehindu.com/news/international/french-parties-to-discuss-change-to-presidential-election-dates/article71796997.ece",
+     "date": "2026-12-09T17:36:19+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "western",
+     "label": "Western",
+     "search": [
+      {
+       "outlet": "BBC News",
+       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20pen%20french%20presidential%20france%20marine"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20pen%20french%20presidential%20france%20marine"
+      }
+     ]
+    }
+   ]
+  },
+  "0a67169776": {
+   "bodies": [],
+   "id": "0a67169776",
+   "headline": "Head of National Bank of Ukraine resigns — paper",
+   "countries": [
+    "UKR"
+   ],
+   "score": 9.39,
+   "outlets": 2,
+   "camps": 2,
+   "updated": "2026-12-10T21:23:27+00:00",
+   "sources": [
+    {
+     "outlet": "Kyiv Independent",
+     "camp": "ukraine",
+     "camp_label": "Ukrainian",
+     "ownership": "Ukrainian independent",
+     "title": "Ukraine National Bank governor resigns, citing strained relationship with Zelensky",
+     "url": "https://kyivindependent.com/ukraine-national-bank-governor-resigns-citing-strained-relationship-with-zelensky/",
+     "date": "2026-12-10T21:23:27+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "camp": "russia-state",
+     "camp_label": "Russian state",
+     "ownership": "Russian state agency",
+     "title": "Head of National Bank of Ukraine resigns — paper",
+     "url": "https://tass.com/world/2233267",
+     "date": "2026-12-10T20:11:01+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "508ab1d971": {
+   "bodies": [],
+   "id": "508ab1d971",
+   "headline": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+   "countries": [
+    "FRA"
+   ],
+   "score": 11.36,
+   "outlets": 3,
+   "camps": 2,
+   "updated": "2026-12-10T21:05:53+00:00",
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "camp": "western",
+     "camp_label": "Western",
+     "ownership": "UK public broadcaster",
+     "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+     "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-10T21:05:53+00:00"
+    },
+    {
+     "outlet": "The Hindu",
+     "camp": "india",
+     "camp_label": "Indian",
+     "ownership": "Indian private",
+     "title": "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million",
+     "url": "https://www.thehindu.com/news/international/princess-dianas-iconic-black-revenge-dress-sells-at-auction-for-72-million/article71797039.ece",
+     "date": "2026-12-09T17:47:54+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "fe1641cea9": {
+   "bodies": [],
+   "id": "fe1641cea9",
+   "headline": "Nigeria plans 500 CNG refuelling units for communities without gas pipelines",
+   "countries": [
+    "NGA"
+   ],
+   "score": 4.34,
+   "outlets": 1,
+   "camps": 1,
+   "updated": "2026-12-10T20:52:52+00:00",
+   "sources": [
+    {
+     "outlet": "Premium Times",
+     "camp": "africa",
+     "camp_label": "African",
+     "ownership": "Nigerian private",
+     "title": "Nigeria plans 500 CNG refuelling units for communities without gas pipelines",
+     "url": "https://www.premiumtimesng.com/news/more-news/931619-nigeria-plans-500-cng-refuelling-units-for-communities-without-gas-pipelines.html",
+     "date": "2026-12-10T20:52:52+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "d36eeac018": {
+   "bodies": [],
+   "id": "d36eeac018",
+   "headline": "HAITI : Violence and displacement in Port-au-Prince and Carrefour communes Flash Update No. 1",
+   "countries": [
+    "HTI"
+   ],
+   "score": 11.31,
+   "outlets": 3,
+   "camps": 2,
+   "updated": "2026-12-10T20:31:42+00:00",
+   "sources": [
+    {
+     "outlet": "ReliefWeb",
+     "camp": "multilateral",
+     "camp_label": "UN / multilateral",
+     "ownership": "UN OCHA",
+     "title": "HAITI : Violence and displacement in Port-au-Prince and Carrefour communes Flash Update No. 1",
+     "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-port-au-prince-and-carrefour-communes-flash-update-no-1",
+     "date": "2026-12-10T20:31:42+00:00"
+    },
+    {
+     "outlet": "The Guardian",
+     "camp": "western",
+     "camp_label": "Western",
+     "ownership": "UK private (trust-owned)",
+     "title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
+     "url": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
+     "date": "2026-12-09T22:21:04+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "0b430355b8": {
+   "bodies": [],
+   "id": "0b430355b8",
+   "headline": "Countries who violate Russian athletes’ rights can't be allowed to host events",
+   "countries": [
+    "RUS",
+    "GBR",
+    "UKR"
+   ],
+   "score": 6.3,
+   "outlets": 2,
+   "camps": 1,
+   "updated": "2026-12-10T20:23:00+00:00",
+   "sources": [
+    {
+     "outlet": "TASS",
+     "camp": "russia-state",
+     "camp_label": "Russian state",
+     "ownership": "Russian state agency",
+     "title": "Countries who violate Russian athletes’ rights can't be allowed to host events",
+     "url": "https://tass.com/sports/2233285",
+     "date": "2026-12-10T20:23:00+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "western",
+     "label": "Western",
+     "search": [
+      {
+       "outlet": "BBC News",
+       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20russian%20athlete%20countrie%20violate%20right"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20russian%20athlete%20countrie%20violate%20right"
+      }
+     ]
+    }
+   ]
+  },
+  "52d91806a3": {
+   "bodies": [],
+   "id": "52d91806a3",
+   "headline": "Gunmen kill teacher and abduct students in Nigeria school raid",
+   "countries": [
+    "NGA"
+   ],
+   "score": 9.3,
+   "outlets": 2,
+   "camps": 2,
+   "updated": "2026-12-10T20:21:05+00:00",
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "camp": "western",
+     "camp_label": "Western",
+     "ownership": "UK public broadcaster",
+     "title": "Gunmen kill teacher and abduct students in Nigeria school raid",
+     "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-10T20:21:05+00:00"
+    },
+    {
+     "outlet": "CGTN",
+     "camp": "china-state",
+     "camp_label": "Chinese state",
+     "ownership": "Chinese state broadcaster",
+     "title": "Teacher killed in latest Nigeria school attack",
+     "url": "https://newsaf.cgtn.com/news/2026-12-10/Teacher-killed-in-latest-Nigeria-school-attack-1SLll4iSVsA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "date": "2026-12-10T11:06:49+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "africa",
+     "label": "African",
+     "search": [
+      {
+       "outlet": "Africanews",
+       "url": "https://duckduckgo.com/?q=site%3Aafricanews.com%20teacher%20nigeria%20school%20gunmen%20kill"
+      },
+      {
+       "outlet": "Premium Times",
+       "url": "https://duckduckgo.com/?q=site%3Apremiumtimesng.com%20teacher%20nigeria%20school%20gunmen%20kill"
+      }
+     ]
+    }
+   ]
+  },
+  "2b0033b5d1": {
+   "bodies": [],
+   "id": "2b0033b5d1",
+   "headline": "Salman Rushdie attacker sentenced to additional 10 years in federal prison",
+   "countries": [],
+   "score": 9.3,
+   "outlets": 2,
+   "camps": 2,
+   "updated": "2026-12-10T20:19:56+00:00",
+   "sources": [
+    {
+     "outlet": "CBC News",
+     "camp": "western",
+     "camp_label": "Western",
+     "ownership": "Canadian public broadcaster",
+     "title": "Salman Rushdie attacker sentenced to additional 10 years in federal prison",
+     "url": "https://www.cbc.ca/news/world/salman-rushdie-hadi-matar-sentence-federal-prison-9.7456279?cmp=rss",
+     "date": "2026-12-10T20:19:56+00:00"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "camp": "asia-pacific",
+     "camp_label": "Asia-Pacific",
+     "ownership": "Hong Kong private (Alibaba)",
+     "title": "Salman Rushdie’s attacker sentenced to 10 years in federal prison over author’s stabbing",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377651/salman-rushdies-attacker-sentenced-10-years-federal-prison-over-authors-stabbing",
+     "date": "2026-12-10T19:53:36+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "d938a16323": {
+   "bodies": [],
+   "id": "d938a16323",
+   "headline": "Spain increases LNG imports from Russia in January-November — Enagas",
+   "countries": [
+    "RUS",
+    "ESP"
+   ],
+   "score": 4.29,
+   "outlets": 1,
+   "camps": 1,
+   "updated": "2026-12-10T20:14:01+00:00",
+   "sources": [
+    {
+     "outlet": "TASS",
+     "camp": "russia-state",
+     "camp_label": "Russian state",
+     "ownership": "Russian state agency",
+     "title": "Spain increases LNG imports from Russia in January-November — Enagas",
+     "url": "https://tass.com/economy/2233271",
+     "date": "2026-12-10T20:14:01+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "western",
+     "label": "Western",
+     "search": [
+      {
+       "outlet": "BBC News",
+       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20spain%20increase%20lng%20import%20russia"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20spain%20increase%20lng%20import%20russia"
+      }
+     ]
+    }
+   ]
+  },
+  "f0dcb06fdf": {
+   "bodies": [],
+   "id": "f0dcb06fdf",
+   "headline": "Putin doubles down on Ukraine war aims as Russians ask when it will end",
+   "countries": [
+    "RUS",
+    "UKR"
+   ],
+   "score": 28.29,
+   "outlets": 7,
+   "camps": 5,
+   "updated": "2026-12-10T20:13:00+00:00",
+   "sources": [
+    {
+     "outlet": "TASS",
+     "camp": "russia-state",
+     "camp_label": "Russian state",
+     "ownership": "Russian state agency",
+     "title": "Russia has fully accumulated winter diesel fuel stocks",
+     "url": "https://tass.com/politics/2233269",
+     "date": "2026-12-10T20:13:00+00:00"
+    },
+    {
+     "outlet": "Meduza",
+     "camp": "russia-independent",
+     "camp_label": "Russian independent (exile)",
+     "ownership": "Russian independent, in exile",
+     "title": "Putin says about 70,000 people officially ‘unfit for military service’ are serving in Russia’s army. Is that legal?",
+     "url": "https://meduza.io/en/cards/putin-says-about-70-000-people-officially-unfit-for-military-service-are-serving-in-russia-s-army-is-that-legal",
+     "date": "2026-12-10T19:01:38+00:00"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "camp": "asia-pacific",
+     "camp_label": "Asia-Pacific",
+     "ownership": "Hong Kong private (Alibaba)",
+     "title": "Putin doubles down on Ukraine war aims as Russians ask when it will end",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377637/putin-doubles-down-ukraine-war-aims-russians-ask-when-it-will-end",
+     "date": "2026-12-10T14:54:07+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "ukraine",
+     "label": "Ukrainian",
+     "search": [
+      {
+       "outlet": "Kyiv Independent",
+       "url": "https://duckduckgo.com/?q=site%3Akyivindependent.com%20putin%20ukraine%20russia%20war%20when"
+      },
+      {
+       "outlet": "Ukrainska Pravda",
+       "url": "https://duckduckgo.com/?q=site%3Apravda.com.ua%20putin%20ukraine%20russia%20war%20when"
+      }
+     ]
+    }
+   ]
+  },
+  "c04b075839": {
+   "bodies": [
+    "EU"
+   ],
+   "id": "c04b075839",
+   "headline": "Ukraine, EU enlargement and Russian assets: Lithuania sets out presidency priorities",
+   "countries": [
+    "UKR",
+    "LTU",
+    "RUS"
+   ],
+   "score": 6.23,
+   "outlets": 2,
+   "camps": 1,
+   "updated": "2026-12-10T19:29:23+00:00",
+   "sources": [
+    {
+     "outlet": "Kyiv Independent",
+     "camp": "ukraine",
+     "camp_label": "Ukrainian",
+     "ownership": "Ukrainian independent",
+     "title": "Ukraine, EU enlargement and Russian assets: Lithuania sets out presidency priorities",
+     "url": "https://kyivindependent.com/defense-collaboration-eu-integration-and-russian-assets-lithuania-reveals-plans-to-help-ukraine-during-its-2027-eu-presidency/",
+     "date": "2026-12-10T19:29:23+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "ba4be09411": {
+   "bodies": [],
+   "id": "ba4be09411",
+   "headline": "AI firms want Australia to change copyright laws - artists are crying foul",
+   "countries": [
+    "AUS"
+   ],
+   "score": 4.23,
+   "outlets": 1,
+   "camps": 1,
+   "updated": "2026-12-10T19:28:58+00:00",
+   "sources": [
+    {
+     "outlet": "BBC News",
+     "camp": "western",
+     "camp_label": "Western",
+     "ownership": "UK public broadcaster",
+     "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+     "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-10T19:28:58+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "2d3699a965": {
+   "bodies": [],
+   "id": "2d3699a965",
+   "headline": "Spain seeks 28 years for man accused of letting stranger rape unconscious partner",
+   "countries": [
+    "ESP",
+    "FRA"
+   ],
+   "score": 4.16,
+   "outlets": 1,
+   "camps": 1,
+   "updated": "2026-12-10T18:37:17+00:00",
+   "sources": [
+    {
+     "outlet": "South China Morning Post",
+     "camp": "asia-pacific",
+     "camp_label": "Asia-Pacific",
+     "ownership": "Hong Kong private (Alibaba)",
+     "title": "Spain seeks 28 years for man accused of letting stranger rape unconscious partner",
+     "url": "https://www.scmp.com/news/world/europe/article/3377648/spain-seeks-28-years-man-accused-letting-stranger-rape-unconscious-partner",
+     "date": "2026-12-10T18:37:17+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "western",
+     "label": "Western",
+     "search": [
+      {
+       "outlet": "BBC News",
+       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20spain%20seek%20man%20accused%20letting"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20spain%20seek%20man%20accused%20letting"
+      }
+     ]
+    },
+    {
+     "camp": "western",
+     "label": "Western",
+     "search": [
+      {
+       "outlet": "BBC News",
+       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20spain%20seek%20man%20accused%20letting"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20spain%20seek%20man%20accused%20letting"
+      }
+     ]
+    }
+   ]
+  },
+  "7dd3dd0f8d": {
+   "bodies": [
+    "EU",
+    "NATO"
+   ],
+   "id": "7dd3dd0f8d",
+   "headline": "EU strikes ‘NATO Schengen’ deal",
+   "countries": [
+    "UKR",
+    "MDA"
+   ],
+   "score": 9.15,
+   "outlets": 2,
+   "camps": 2,
+   "updated": "2026-12-10T18:35:14+00:00",
+   "sources": [
+    {
+     "outlet": "Kyiv Independent",
+     "camp": "ukraine",
+     "camp_label": "Ukrainian",
+     "ownership": "Ukrainian independent",
+     "title": "EU agrees on inclusion of Ukraine and Moldova in military mobility plans",
+     "url": "https://kyivindependent.com/eu-agrees-on-inclusion-of-ukraine-and-moldova-in-military-mobility-plans/",
+     "date": "2026-12-10T18:35:14+00:00"
+    },
+    {
+     "outlet": "RT",
+     "camp": "russia-state",
+     "camp_label": "Russian state",
+     "ownership": "Russian state-funded",
+     "title": "EU strikes ‘NATO Schengen’ deal",
+     "url": "https://rt-english.com/news/649930-nato-schengen-deal-eu/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+     "date": "2026-12-10T10:51:47+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "d86d52fca3": {
+   "bodies": [],
+   "id": "d86d52fca3",
+   "headline": "Poland not surprised by Putin's troop plans in Kaliningrad Oblast: \"We are building East Shield\"",
+   "countries": [
+    "UKR",
+    "RUS",
+    "USA"
+   ],
+   "score": 28.15,
+   "outlets": 7,
+   "camps": 5,
+   "updated": "2026-12-10T18:30:00+00:00",
+   "sources": [
+    {
+     "outlet": "Ukrainska Pravda",
+     "camp": "ukraine",
+     "camp_label": "Ukrainian",
+     "ownership": "Ukrainian private",
+     "title": "Poland not surprised by Putin's troop plans in Kaliningrad Oblast: \"We are building East Shield\"",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/10/8067176/",
+     "date": "2026-12-10T18:30:00+00:00"
+    },
+    {
+     "outlet": "RT",
+     "camp": "russia-state",
+     "camp_label": "Russian state",
+     "ownership": "Russian state-funded",
+     "title": "Rubio blasts Zelensky",
+     "url": "https://rt-english.com/news/649938-rubio-blasts-zelensky-ungrateful-us-aid/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+     "date": "2026-12-10T11:25:27+00:00"
+    },
+    {
+     "outlet": "Meduza",
+     "camp": "russia-independent",
+     "camp_label": "Russian independent (exile)",
+     "ownership": "Russian independent, in exile",
+     "title": "Politico ranks Ukrainian President Volodymyr Zelensky the ‘most powerful’ person in Europe. Russian President Vladimir Putin is No. 6, labeled ‘The Aggressor.’",
+     "url": "https://meduza.io/en/feature/2026/12/10/politico-ranks-ukrainian-president-volodymyr-zelensky-the-most-powerful-person-in-europe-russian-president-vladimir-putin-is-no-6-labeled-the-aggressor",
+     "date": "2026-12-10T17:47:09+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "1b3b1e451d": {
+   "bodies": [
+    "EU"
+   ],
+   "id": "1b3b1e451d",
+   "headline": "EU postpones talks on its 2028–2034 budget, including money for Ukraine, until January. Spain’s prime minister requested the delay after losing the election.",
+   "countries": [
+    "UKR",
+    "ESP"
+   ],
+   "score": 9.1,
+   "outlets": 2,
+   "camps": 2,
+   "updated": "2026-12-10T17:57:59+00:00",
+   "sources": [
+    {
+     "outlet": "Ukrainska Pravda",
+     "camp": "ukraine",
+     "camp_label": "Ukrainian",
+     "ownership": "Ukrainian private",
+     "title": "No consensus among over half of EU states on opening accession clusters for Ukraine – European Pravda",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/10/8067150/",
+     "date": "2026-12-10T16:02:00+00:00"
+    },
+    {
+     "outlet": "Meduza",
+     "camp": "russia-independent",
+     "camp_label": "Russian independent (exile)",
+     "ownership": "Russian independent, in exile",
+     "title": "EU postpones talks on its 2028–2034 budget, including money for Ukraine, until January. Spain’s prime minister requested the delay after losing the election.",
+     "url": "https://meduza.io/en/news/2026/12/10/eu-postpones-talks-on-its-2028-2034-budget-including-money-for-ukraine-until-late-january-spain-s-prime-minister-requested-the-delay-after-losing-the-election",
+     "date": "2026-12-10T17:57:59+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "western",
+     "label": "Western",
+     "search": [
+      {
+       "outlet": "BBC News",
+       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20ukraine%20until%20january%20postpone%20talk"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20ukraine%20until%20january%20postpone%20talk"
+      }
+     ]
+    }
+   ]
+  },
+  "513c11545d": {
+   "bodies": [],
+   "id": "513c11545d",
+   "headline": "Time names Anthropic CEO Dario Amodei as Person of the Year",
+   "countries": [],
+   "score": 9.09,
+   "outlets": 2,
+   "camps": 2,
+   "updated": "2026-12-10T17:46:44+00:00",
+   "sources": [
+    {
+     "outlet": "The Hindu",
+     "camp": "india",
+     "camp_label": "Indian",
+     "ownership": "Indian private",
+     "title": "Time names Anthropic CEO Dario Amodei as Person of the Year",
+     "url": "https://www.thehindu.com/news/international/time-names-anthropic-ceo-dario-amodei-as-person-of-the-year/article71801291.ece",
+     "date": "2026-12-10T17:46:44+00:00"
+    },
+    {
+     "outlet": "Dawn",
+     "camp": "pakistan",
+     "camp_label": "Pakistani",
+     "ownership": "Pakistani private",
+     "title": "TIME magazine names Anthropic CEO Dario Amodei as Person of the Year",
+     "url": "https://www.dawn.com/news/2050340/time-magazine-names-anthropic-ceo-dario-amodei-as-person-of-the-year",
+     "date": "2026-12-10T14:23:02+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "27c05a89de": {
+   "bodies": [],
+   "id": "27c05a89de",
+   "headline": "Six fact-checking journalists face terrorism trial in Egypt",
+   "countries": [
+    "EGY"
+   ],
+   "score": 4.09,
+   "outlets": 1,
+   "camps": 1,
+   "updated": "2026-12-10T17:46:37+00:00",
+   "sources": [
+    {
+     "outlet": "Africanews",
+     "camp": "africa",
+     "camp_label": "African",
+     "ownership": "Pan-African (Euronews group)",
+     "title": "Six fact-checking journalists face terrorism trial in Egypt",
+     "url": "http://www.africanews.com/2026/12/10/six-fact-checking-journalists-face-terrorism-trial-in-egypt/",
+     "date": "2026-12-10T17:46:37+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "arab",
+     "label": "Arab / Gulf",
+     "search": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://duckduckgo.com/?q=site%3Aaljazeera.com%20six%20fact-checking%20journalist%20face%20terrorism"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "url": "https://duckduckgo.com/?q=site%3Amiddleeasteye.net%20six%20fact-checking%20journalist%20face%20terrorism"
+      }
+     ]
+    }
+   ]
+  },
+  "67a9396db3": {
+   "bodies": [],
+   "id": "67a9396db3",
+   "headline": "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible",
+   "countries": [
+    "ZAF",
+    "NOR",
+    "IND"
+   ],
+   "score": 19.07,
+   "outlets": 4,
+   "camps": 4,
+   "updated": "2026-12-10T17:36:34+00:00",
+   "sources": [
+    {
+     "outlet": "Africanews",
+     "camp": "africa",
+     "camp_label": "African",
+     "ownership": "Pan-African (Euronews group)",
+     "title": "South Africa's Navi Pillay receives 2026 Nobel Peace Prize in Oslo",
+     "url": "http://www.africanews.com/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo/",
+     "date": "2026-12-10T17:36:34+00:00"
+    },
+    {
+     "outlet": "France 24",
+     "camp": "western",
+     "camp_label": "Western",
+     "ownership": "French public broadcaster",
+     "title": "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible",
+     "url": "https://www.france24.com/en/video/20261210-nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-change-is-possible",
+     "date": "2026-12-10T16:05:48+00:00"
+    },
+    {
+     "outlet": "The Hindu",
+     "camp": "india",
+     "camp_label": "Indian",
+     "ownership": "Indian private",
+     "title": "Living through apartheid in South Africa taught me change is possible, says Navi Pillay, as she receives Nobel Peace Prize",
+     "url": "https://www.thehindu.com/news/international/navi-pillay-receives-nobel-peace-prize-in-norway-says-living-through-apartheid-taught-her-change-is-possible/article71800003.ece",
+     "date": "2026-12-10T15:46:38+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "1cb1e7e403": {
+   "bodies": [
+    "NATO"
+   ],
+   "id": "1cb1e7e403",
+   "headline": "Russian envoy says Finland joined NATO amid revanchist plans to reclaim Karelia",
+   "countries": [
+    "FIN",
+    "KOR",
+    "RUS"
+   ],
+   "score": 9.06,
+   "outlets": 2,
+   "camps": 2,
+   "updated": "2026-12-10T17:28:02+00:00",
+   "sources": [
+    {
+     "outlet": "Yonhap",
+     "camp": "asia-pacific",
+     "camp_label": "Asia-Pacific",
+     "ownership": "South Korean state-funded agency",
+     "title": "S. Korea, Finland sign deal paving way for Seoul's use of NATO artillery software",
+     "url": "https://en.yna.co.kr/view/AEN20261210007500315",
+     "date": "2026-12-10T05:30:01+00:00"
+    },
+    {
+     "outlet": "TASS",
+     "camp": "russia-state",
+     "camp_label": "Russian state",
+     "ownership": "Russian state agency",
+     "title": "Russian envoy says Finland joined NATO amid revanchist plans to reclaim Karelia",
+     "url": "https://tass.com/politics/2233217",
+     "date": "2026-12-10T17:28:02+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "84d5ed2c8a": {
+   "bodies": [],
+   "id": "84d5ed2c8a",
+   "headline": "Ukraine's frontline situation hopeless, and Kiev knows it — Russian envoy",
+   "countries": [
+    "UKR",
+    "RUS",
+    "DEU"
+   ],
+   "score": 5.97,
+   "outlets": 2,
+   "camps": 1,
+   "updated": "2026-12-10T16:23:01+00:00",
+   "sources": [
+    {
+     "outlet": "TASS",
+     "camp": "russia-state",
+     "camp_label": "Russian state",
+     "ownership": "Russian state agency",
+     "title": "Ukraine's frontline situation hopeless, and Kiev knows it — Russian envoy",
+     "url": "https://tass.com/politics/2233189",
+     "date": "2026-12-10T16:23:01+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "ukraine",
+     "label": "Ukrainian",
+     "search": [
+      {
+       "outlet": "Kyiv Independent",
+       "url": "https://duckduckgo.com/?q=site%3Akyivindependent.com%20ukraine%20envoy%20frontline%20situation%20hopeless"
+      },
+      {
+       "outlet": "Ukrainska Pravda",
+       "url": "https://duckduckgo.com/?q=site%3Apravda.com.ua%20ukraine%20envoy%20frontline%20situation%20hopeless"
+      }
+     ]
+    }
+   ]
+  },
+  "cfa72a1cb8": {
+   "bodies": [],
+   "id": "cfa72a1cb8",
+   "headline": "Iraq emerges as potential buyer of Turkey's S-400 systems — Trump",
+   "countries": [
+    "USA",
+    "TUR",
+    "IRQ"
+   ],
+   "score": 3.97,
+   "outlets": 1,
+   "camps": 1,
+   "updated": "2026-12-10T16:19:48+00:00",
+   "sources": [
+    {
+     "outlet": "TASS",
+     "camp": "russia-state",
+     "camp_label": "Russian state",
+     "ownership": "Russian state agency",
+     "title": "Iraq emerges as potential buyer of Turkey's S-400 systems — Trump",
+     "url": "https://tass.com/world/2233185",
+     "date": "2026-12-10T16:19:48+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "western",
+     "label": "Western",
+     "search": [
+      {
+       "outlet": "BBC News",
+       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20iraq%20emerge%20potential%20buyer%20turkey"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20iraq%20emerge%20potential%20buyer%20turkey"
+      }
+     ]
+    },
+    {
+     "camp": "turkey-state",
+     "label": "Turkish state",
+     "search": [
+      {
+       "outlet": "Anadolu Agency",
+       "url": "https://duckduckgo.com/?q=site%3Aaa.com.tr%20iraq%20emerge%20potential%20buyer%20turkey"
+      }
+     ]
+    }
+   ]
+  },
+  "655083600a": {
+   "bodies": [
+    "EU"
+   ],
+   "id": "655083600a",
+   "headline": "Europe weighs renewed cooperation with Niger, Mali and Burkina Faso",
+   "countries": [
+    "NER",
+    "MLI",
+    "BFA"
+   ],
+   "score": 8.94,
+   "outlets": 2,
+   "camps": 2,
+   "updated": "2026-12-10T16:01:41+00:00",
+   "sources": [
+    {
+     "outlet": "Africanews",
+     "camp": "africa",
+     "camp_label": "African",
+     "ownership": "Pan-African (Euronews group)",
+     "title": "EU urged to prioritise human rights in any dealings with Sahel bloc",
+     "url": "http://www.africanews.com/2026/12/10/eu-urged-to-prioritise-human-rights-in-any-dealings-with-sahel-bloc/",
+     "date": "2026-12-10T14:56:01+00:00"
+    },
+    {
+     "outlet": "France 24",
+     "camp": "western",
+     "camp_label": "Western",
+     "ownership": "French public broadcaster",
+     "title": "Europe weighs renewed cooperation with Niger, Mali and Burkina Faso",
+     "url": "https://www.france24.com/en/video/20261210-europe-weighs-renewed-cooperation-with-niger-mali-and-burkina-faso",
+     "date": "2026-12-10T16:01:41+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "e2fb7a0d0c": {
+   "bodies": [],
+   "id": "e2fb7a0d0c",
+   "headline": "What to know for the Women's World Cup draw",
+   "countries": [
+    "BRA",
+    "CAN"
+   ],
+   "score": 8.88,
+   "outlets": 2,
+   "camps": 2,
+   "updated": "2026-12-10T15:20:55+00:00",
+   "sources": [
+    {
+     "outlet": "CBC News",
+     "camp": "western",
+     "camp_label": "Western",
+     "ownership": "Canadian public broadcaster",
+     "title": "What to know for the Women's World Cup draw",
+     "url": "https://www.cbc.ca/sports/soccer/the-buzzer-newsletter-womens-world-cup-draw-preview-9.7454836?cmp=rss",
+     "date": "2026-12-09T21:32:31+00:00"
+    },
+    {
+     "outlet": "Africanews",
+     "camp": "africa",
+     "camp_label": "African",
+     "ownership": "Pan-African (Euronews group)",
+     "title": "Brazil’s football-loving girls dream big as Women’s World Cup approaches",
+     "url": "http://www.africanews.com/2026/12/10/brazils-football-loving-girls-dream-big-as-womens-world-cup-approaches/",
+     "date": "2026-12-10T15:20:55+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "latam",
+     "label": "Latin American",
+     "search": [
+      {
+       "outlet": "MercoPress",
+       "url": "https://duckduckgo.com/?q=site%3Amercopress.com%20women%20world%20cup%20brazil%20football-loving"
+      }
+     ]
+    }
+   ]
+  },
+  "901110a890": {
+   "bodies": [
+    "WTO"
+   ],
+   "id": "901110a890",
+   "headline": "How China's WTO membership changed global trade forever",
+   "countries": [
+    "CHN"
+   ],
+   "score": 8.72,
+   "outlets": 2,
+   "camps": 2,
+   "updated": "2026-12-10T13:22:47+00:00",
+   "sources": [
+    {
+     "outlet": "CGTN",
+     "camp": "china-state",
+     "camp_label": "Chinese state",
+     "ownership": "Chinese state broadcaster",
+     "title": "Yi Xiaozhun: The key to China's successful WTO accession",
+     "url": "https://news.cgtn.com/news/2026-12-10/Yi-Xiaozhun-The-key-to-China-s-successful-WTO-accession-1SLuNpgKzjG/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "date": "2026-12-10T13:22:47+00:00"
+    },
+    {
+     "outlet": "DW",
+     "camp": "western",
+     "camp_label": "Western",
+     "ownership": "German public broadcaster",
+     "title": "How China's WTO membership changed global trade forever",
+     "url": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-world-4025-rdf",
+     "date": "2026-12-10T10:25:00+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "983a773cfe": {
+   "bodies": [],
+   "id": "983a773cfe",
+   "headline": "DPM Dar calls for sustained engagement to strengthen Pakistan-US partnership: FO",
+   "countries": [
+    "USA",
+    "PAK"
+   ],
+   "score": 3.7,
+   "outlets": 1,
+   "camps": 1,
+   "updated": "2026-12-10T13:06:19+00:00",
+   "sources": [
+    {
+     "outlet": "Dawn",
+     "camp": "pakistan",
+     "camp_label": "Pakistani",
+     "ownership": "Pakistani private",
+     "title": "DPM Dar calls for sustained engagement to strengthen Pakistan-US partnership: FO",
+     "url": "https://www.dawn.com/news/2050330/dpm-dar-calls-for-sustained-engagement-to-strengthen-pakistan-us-partnership-fo",
+     "date": "2026-12-10T13:06:19+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "western",
+     "label": "Western",
+     "search": [
+      {
+       "outlet": "BBC News",
+       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20dpm%20dar%20call%20sustained%20engagement"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20dpm%20dar%20call%20sustained%20engagement"
+      }
+     ]
+    }
+   ]
+  },
+  "876403c069": {
+   "bodies": [],
+   "id": "876403c069",
+   "headline": "Mayor from Rio de Janeiro region gunned down on morning walk",
+   "countries": [
+    "BRA"
+   ],
+   "score": 3.59,
+   "outlets": 1,
+   "camps": 1,
+   "updated": "2026-12-10T11:52:07+00:00",
+   "sources": [
+    {
+     "outlet": "The Hindu",
+     "camp": "india",
+     "camp_label": "Indian",
+     "ownership": "Indian private",
+     "title": "Mayor from Rio de Janeiro region gunned down on morning walk",
+     "url": "https://www.thehindu.com/news/international/mayor-from-rio-de-janeiro-region-gunned-down-on-morning-walk/article71799444.ece",
+     "date": "2026-12-10T11:52:07+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "latam",
+     "label": "Latin American",
+     "search": [
+      {
+       "outlet": "MercoPress",
+       "url": "https://duckduckgo.com/?q=site%3Amercopress.com%20mayor%20rio%20janeiro%20region%20gunned"
+      }
+     ]
+    }
+   ]
+  },
+  "ab40d6e950": {
+   "bodies": [],
+   "id": "ab40d6e950",
+   "headline": "Egypt raises fuel prices by up to 19% in second hike of 2026",
+   "countries": [
+    "EGY"
+   ],
+   "score": 3.43,
+   "outlets": 1,
+   "camps": 1,
+   "updated": "2026-12-10T09:58:06+00:00",
+   "sources": [
+    {
+     "outlet": "CGTN",
+     "camp": "china-state",
+     "camp_label": "Chinese state",
+     "ownership": "Chinese state broadcaster",
+     "title": "Egypt raises fuel prices by up to 19% in second hike of 2026",
+     "url": "https://newsaf.cgtn.com/news/2026-12-10/Egypt-raises-fuel-prices-by-up-to-19-in-second-hike-of-2026-1SLeSABpJ16/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "date": "2026-12-10T09:58:06+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "arab",
+     "label": "Arab / Gulf",
+     "search": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://duckduckgo.com/?q=site%3Aaljazeera.com%20egypt%20raise%20fuel%20price%20second"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "url": "https://duckduckgo.com/?q=site%3Amiddleeasteye.net%20egypt%20raise%20fuel%20price%20second"
+      }
+     ]
+    }
+   ]
+  },
+  "ebc583e1f8": {
+   "bodies": [],
+   "id": "ebc583e1f8",
+   "headline": "Japan's nuclear policy shift sparks concern over security overhaul",
+   "countries": [
+    "JPN"
+   ],
+   "score": 8.41,
+   "outlets": 2,
+   "camps": 2,
+   "updated": "2026-12-10T09:37:00+00:00",
+   "sources": [
+    {
+     "outlet": "Japan Times",
+     "camp": "asia-pacific",
+     "camp_label": "Asia-Pacific",
+     "ownership": "Japanese private",
+     "title": "Japan to raise crime victim benefits amid inflation",
+     "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/victim-crime-benefits-inflation/",
+     "date": "2026-12-10T09:37:00+00:00"
+    },
+    {
+     "outlet": "CGTN",
+     "camp": "china-state",
+     "camp_label": "Chinese state",
+     "ownership": "Chinese state broadcaster",
+     "title": "Japan's nuclear policy shift sparks concern over security overhaul",
+     "url": "https://news.cgtn.com/news/2026-12-10/Japan-s-nuclear-policy-shift-sparks-concern-over-security-overhaul-1SL839os0nK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "date": "2026-12-10T08:40:10+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "0d7bb7771c": {
+   "bodies": [],
+   "id": "0d7bb7771c",
+   "headline": "Egypt and Germany reject military solutions to Middle East conflicts",
+   "countries": [
+    "EGY",
+    "DEU",
+    "SAU"
+   ],
+   "score": 3.34,
+   "outlets": 1,
+   "camps": 1,
+   "updated": "2026-12-10T08:47:13+00:00",
+   "sources": [
+    {
+     "outlet": "Africanews",
+     "camp": "africa",
+     "camp_label": "African",
+     "ownership": "Pan-African (Euronews group)",
+     "title": "Egypt and Germany reject military solutions to Middle East conflicts",
+     "url": "http://www.africanews.com/2026/12/10/egypt-and-germany-reject-military-solutions-to-middle-east-conflicts/",
+     "date": "2026-12-10T08:47:13+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "arab",
+     "label": "Arab / Gulf",
+     "search": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://duckduckgo.com/?q=site%3Aaljazeera.com%20egypt%20germany%20reject%20military%20solution"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "url": "https://duckduckgo.com/?q=site%3Amiddleeasteye.net%20egypt%20germany%20reject%20military%20solution"
+      }
+     ]
+    },
+    {
+     "camp": "western",
+     "label": "Western",
+     "search": [
+      {
+       "outlet": "BBC News",
+       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20egypt%20germany%20reject%20military%20solution"
+      },
+      {
+       "outlet": "The Guardian",
+       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20egypt%20germany%20reject%20military%20solution"
+      }
+     ]
+    }
+   ]
+  },
+  "4ac882cc2d": {
+   "bodies": [],
+   "id": "4ac882cc2d",
+   "headline": "Bangladesh urges India to begin talks on Ganga Water Treaty",
+   "countries": [
+    "BGD",
+    "IND"
+   ],
+   "score": 3.12,
+   "outlets": 1,
+   "camps": 1,
+   "updated": "2026-12-10T06:09:23+00:00",
+   "sources": [
+    {
+     "outlet": "The Hindu",
+     "camp": "india",
+     "camp_label": "Indian",
+     "ownership": "Indian private",
+     "title": "Bangladesh urges India to begin talks on Ganga Water Treaty",
+     "url": "https://www.thehindu.com/news/international/bangladesh-urges-india-to-begin-talks-on-ganga-water-treaty/article71774783.ece",
+     "date": "2026-12-10T06:09:23+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "fb099744b0": {
+   "bodies": [],
+   "id": "fb099744b0",
+   "headline": "India-Bangladesh Joint River Commission | Explained",
+   "countries": [
+    "IND",
+    "BGD"
+   ],
+   "score": 3.11,
+   "outlets": 1,
+   "camps": 1,
+   "updated": "2026-12-10T06:03:19+00:00",
+   "sources": [
+    {
+     "outlet": "The Hindu",
+     "camp": "india",
+     "camp_label": "Indian",
+     "ownership": "Indian private",
+     "title": "India-Bangladesh Joint River Commission | Explained",
+     "url": "https://www.thehindu.com/news/national/india-bangladesh-joint-river-commission-explained/article71664680.ece",
+     "date": "2026-12-10T06:03:19+00:00"
+    }
+   ],
+   "missing": []
+  },
+  "d3d08879ef": {
+   "bodies": [],
+   "id": "d3d08879ef",
+   "headline": "Special exhibition explores both life, afterlife in ancient Egypt",
+   "countries": [
+    "EGY"
+   ],
+   "score": 3.05,
+   "outlets": 1,
+   "camps": 1,
+   "updated": "2026-12-10T05:19:48+00:00",
+   "sources": [
+    {
+     "outlet": "Yonhap",
+     "camp": "asia-pacific",
+     "camp_label": "Asia-Pacific",
+     "ownership": "South Korean state-funded agency",
+     "title": "Special exhibition explores both life, afterlife in ancient Egypt",
+     "url": "https://en.yna.co.kr/view/AEN20261210007400315",
+     "date": "2026-12-10T05:19:48+00:00"
+    }
+   ],
+   "missing": [
+    {
+     "camp": "arab",
+     "label": "Arab / Gulf",
+     "search": [
+      {
+       "outlet": "Al Jazeera",
+       "url": "https://duckduckgo.com/?q=site%3Aaljazeera.com%20special%20exhibition%20explore%20both%20life"
+      },
+      {
+       "outlet": "Middle East Eye",
+       "url": "https://duckduckgo.com/?q=site%3Amiddleeasteye.net%20special%20exhibition%20explore%20both%20life"
+      }
+     ]
+    }
+   ]
+  },
+  "bf103fad8d": {
+   "bodies": [],
+   "id": "bf103fad8d",
+   "headline": "Brazil's lower house approves tax on big tech and higher levy on banks",
+   "countries": [
+    "BRA"
+   ],
+   "score": 2.96,
+   "outlets": 1,
+   "camps": 1,
+   "updated": "2026-12-10T04:14:00+00:00",
+   "sources": [
+    {
+     "outlet": "MercoPress",
+     "camp": "latam",
+     "camp_label": "Latin American",
+     "ownership": "Uruguay-based private",
+     "title": "Brazil's lower house approves tax on big tech and higher levy on banks",
+     "url": "https://en.mercopress.com/2026/12/10/brazil-s-lower-house-approves-tax-on-big-tech-and-higher-levy-on-banks?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "date": "2026-12-10T04:14:00+00:00"
+    }
+   ],
+   "missing": []
   },
   "35aa81f35f": {
    "bodies": [],
@@ -2319,7 +3481,7 @@ window.CC_STORIES = {
     "FRA",
     "PHL"
    ],
-   "score": 4.36,
+   "score": 2.11,
    "outlets": 1,
    "camps": 1,
    "updated": "2026-12-09T18:05:12+00:00",
@@ -2365,117 +3527,6 @@ window.CC_STORIES = {
     }
    ]
   },
-  "b8a11cf2f5": {
-   "bodies": [],
-   "id": "b8a11cf2f5",
-   "headline": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-   "countries": [
-    "FRA"
-   ],
-   "score": 9.32,
-   "outlets": 2,
-   "camps": 2,
-   "updated": "2026-12-09T17:36:19+00:00",
-   "sources": [
-    {
-     "outlet": "BBC News",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "UK public broadcaster",
-     "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-     "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-08T15:16:32+00:00"
-    },
-    {
-     "outlet": "The Hindu",
-     "camp": "india",
-     "camp_label": "Indian",
-     "ownership": "Indian private",
-     "title": "French parties to discuss change to presidential election dates",
-     "url": "https://www.thehindu.com/news/international/french-parties-to-discuss-change-to-presidential-election-dates/article71796997.ece",
-     "date": "2026-12-09T17:36:19+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "23e3c6b970": {
-   "bodies": [
-    "NATO"
-   ],
-   "id": "23e3c6b970",
-   "headline": "Greece to halt contribution to NATO initiative buying arms for Ukraine",
-   "countries": [
-    "GRC",
-    "UKR",
-    "USA"
-   ],
-   "score": 6.32,
-   "outlets": 2,
-   "camps": 1,
-   "updated": "2026-12-09T17:36:14+00:00",
-   "sources": [
-    {
-     "outlet": "Kyiv Independent",
-     "camp": "ukraine",
-     "camp_label": "Ukrainian",
-     "ownership": "Ukrainian independent",
-     "title": "Greece to halt contribution to NATO initiative buying arms for Ukraine",
-     "url": "https://kyivindependent.com/greece-to-halt-contribution-to-nato-initiative-buying-arms-for-ukraine/",
-     "date": "2026-12-09T17:36:14+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "2e6d8a7544": {
-   "bodies": [],
-   "id": "2e6d8a7544",
-   "headline": "Russia warns Japan against deploying hypersonic missiles in Hokkaido",
-   "countries": [
-    "RUS",
-    "JPN",
-    "SYR"
-   ],
-   "score": 9.32,
-   "outlets": 2,
-   "camps": 2,
-   "updated": "2026-12-09T17:31:56+00:00",
-   "sources": [
-    {
-     "outlet": "TASS",
-     "camp": "russia-state",
-     "camp_label": "Russian state",
-     "ownership": "Russian state agency",
-     "title": "Russia hopes to ink deals on its bases’ deployment in Syria by yearend — diplomat",
-     "url": "https://tass.com/politics/2232121",
-     "date": "2026-12-09T17:31:56+00:00"
-    },
-    {
-     "outlet": "CGTN",
-     "camp": "china-state",
-     "camp_label": "Chinese state",
-     "ownership": "Chinese state broadcaster",
-     "title": "Russia warns Japan against deploying hypersonic missiles in Hokkaido",
-     "url": "https://news.cgtn.com/news/2026-12-09/Russia-warns-Japan-against-deploying-hypersonic-missiles-in-Hokkaido-1SJ0PQWvlIs/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-     "date": "2026-12-09T00:26:42+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "asia-pacific",
-     "label": "Asia-Pacific",
-     "search": [
-      {
-       "outlet": "South China Morning Post",
-       "url": "https://duckduckgo.com/?q=site%3Ascmp.com%20russia%20diplomat%20missile%20deployment%20japan"
-      },
-      {
-       "outlet": "Japan Times",
-       "url": "https://duckduckgo.com/?q=site%3Ajapantimes.co.jp%20russia%20diplomat%20missile%20deployment%20japan"
-      }
-     ]
-    }
-   ]
-  },
   "36d42259dc": {
    "bodies": [],
    "id": "36d42259dc",
@@ -2483,7 +3534,7 @@ window.CC_STORIES = {
    "countries": [
     "IDN"
    ],
-   "score": 4.32,
+   "score": 2.06,
    "outlets": 1,
    "camps": 1,
    "updated": "2026-12-09T17:31:41+00:00",
@@ -2499,1306 +3550,23 @@ window.CC_STORIES = {
     }
    ],
    "missing": []
-  },
-  "c8417c7161": {
-   "bodies": [
-    "NATO",
-    "EU"
-   ],
-   "id": "c8417c7161",
-   "headline": "Russia-NATO conflict to produce unacceptable outcomes for alliance within days — expert",
-   "countries": [
-    "RUS",
-    "UKR",
-    "EST"
-   ],
-   "score": 28.28,
-   "outlets": 7,
-   "camps": 5,
-   "updated": "2026-12-09T17:04:06+00:00",
-   "sources": [
-    {
-     "outlet": "TASS",
-     "camp": "russia-state",
-     "camp_label": "Russian state",
-     "ownership": "Russian state agency",
-     "title": "Russia-NATO conflict to produce unacceptable outcomes for alliance within days — expert",
-     "url": "https://tass.com/politics/2232009",
-     "date": "2026-12-09T14:16:36+00:00"
-    },
-    {
-     "outlet": "Kyiv Independent",
-     "camp": "ukraine",
-     "camp_label": "Ukrainian",
-     "ownership": "Ukrainian independent",
-     "title": "France delivers new Mirage fighter jets, Defense Ministry says",
-     "url": "https://kyivindependent.com/france-delivers-new-mirage-fighter-jets-defense-ministry-says-2/",
-     "date": "2026-12-09T17:04:06+00:00"
-    },
-    {
-     "outlet": "Meduza",
-     "camp": "russia-independent",
-     "camp_label": "Russian independent (exile)",
-     "ownership": "Russian independent, in exile",
-     "title": "Estonian defense minister warns no European country could withstand Russian drone and missile strikes for more than a week",
-     "url": "https://meduza.io/en/feature/2026/12/09/estonian-defense-minister-warns-no-european-country-could-withstand-russian-drone-and-missile-strikes-for-more-than-a-week",
-     "date": "2026-12-09T15:52:25+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "be223603e7": {
-   "bodies": [],
-   "id": "be223603e7",
-   "headline": "South Africa's Mamelodi Sundowns arrive in Qatar for Intercontinental Cup",
-   "countries": [
-    "ZAF",
-    "QAT",
-    "PAK"
-   ],
-   "score": 4.27,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T17:00:49+00:00",
-   "sources": [
-    {
-     "outlet": "Africanews",
-     "camp": "africa",
-     "camp_label": "African",
-     "ownership": "Pan-African (Euronews group)",
-     "title": "South Africa's Mamelodi Sundowns arrive in Qatar for Intercontinental Cup",
-     "url": "http://www.africanews.com/2026/12/09/south-africas-mamelodi-sundowns-arrive-in-qatar-for-intercontinental-cup/",
-     "date": "2026-12-09T17:00:49+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "arab",
-     "label": "Arab / Gulf",
-     "search": [
-      {
-       "outlet": "Al Jazeera",
-       "url": "https://duckduckgo.com/?q=site%3Aaljazeera.com%20south%20africa%20mamelodi%20sundown%20arrive"
-      },
-      {
-       "outlet": "Middle East Eye",
-       "url": "https://duckduckgo.com/?q=site%3Amiddleeasteye.net%20south%20africa%20mamelodi%20sundown%20arrive"
-      }
-     ]
-    }
-   ]
-  },
-  "0cef2f396a": {
-   "bodies": [],
-   "id": "0cef2f396a",
-   "headline": "Berlin Senate suspects Moscow of influence campaign in recent state elections",
-   "countries": [
-    "DEU",
-    "RUS",
-    "UKR"
-   ],
-   "score": 9.24,
-   "outlets": 2,
-   "camps": 2,
-   "updated": "2026-12-09T16:40:00+00:00",
-   "sources": [
-    {
-     "outlet": "TASS",
-     "camp": "russia-state",
-     "camp_label": "Russian state",
-     "ownership": "Russian state agency",
-     "title": "Berlin wants seat at Ukraine table, but keeps escalating with Russia — diplomat",
-     "url": "https://tass.com/politics/2231995",
-     "date": "2026-12-09T13:45:13+00:00"
-    },
-    {
-     "outlet": "Ukrainska Pravda",
-     "camp": "ukraine",
-     "camp_label": "Ukrainian",
-     "ownership": "Ukrainian private",
-     "title": "Berlin Senate suspects Moscow of influence campaign in recent state elections",
-     "url": "https://www.pravda.com.ua/eng/news/2026/12/09/8066955/",
-     "date": "2026-12-09T16:40:00+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "western",
-     "label": "Western",
-     "search": [
-      {
-       "outlet": "BBC News",
-       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20berlin%20senate%20suspect%20moscow%20influence"
-      },
-      {
-       "outlet": "The Guardian",
-       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20berlin%20senate%20suspect%20moscow%20influence"
-      }
-     ]
-    }
-   ]
-  },
-  "ee743a35c4": {
-   "bodies": [],
-   "id": "ee743a35c4",
-   "headline": "Pakistan province says no injuries after Afghanistan claims strikes",
-   "countries": [
-    "AFG",
-    "PAK"
-   ],
-   "score": 9.21,
-   "outlets": 2,
-   "camps": 2,
-   "updated": "2026-12-09T16:16:41+00:00",
-   "sources": [
-    {
-     "outlet": "The Hindu",
-     "camp": "india",
-     "camp_label": "Indian",
-     "ownership": "Indian private",
-     "title": "Pakistan province says no injuries after Afghanistan claims strikes",
-     "url": "https://www.thehindu.com/news/international/afghanistan-strikes-pakistans-balochistan-in-retaliation-for-airstrikes/article71793274.ece",
-     "date": "2026-12-09T10:13:30+00:00"
-    },
-    {
-     "outlet": "RT",
-     "camp": "russia-state",
-     "camp_label": "Russian state",
-     "ownership": "Russian state-funded",
-     "title": "Afghanistan launches airstrikes on Pakistan as conflict intensifies",
-     "url": "https://rt-english.com/news/649875-afghanistan-airstrikes-pakistan/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-     "date": "2026-12-09T16:16:41+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "pakistan",
-     "label": "Pakistani",
-     "search": [
-      {
-       "outlet": "Dawn",
-       "url": "https://duckduckgo.com/?q=site%3Adawn.com%20afghanistan%20pakistan%20strike%20launche%20airstrike"
-      }
-     ]
-    }
-   ]
-  },
-  "6fe858ca29": {
-   "bodies": [],
-   "id": "6fe858ca29",
-   "headline": "Here's how human forerunners butchered an elephant 2.6 million years ago",
-   "countries": [
-    "ETH"
-   ],
-   "score": 4.21,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T16:14:36+00:00",
-   "sources": [
-    {
-     "outlet": "Dawn",
-     "camp": "pakistan",
-     "camp_label": "Pakistani",
-     "ownership": "Pakistani private",
-     "title": "Here's how human forerunners butchered an elephant 2.6 million years ago",
-     "url": "https://www.dawn.com/news/2050127/heres-how-human-forerunners-butchered-an-elephant-26-million-years-ago",
-     "date": "2026-12-09T16:14:36+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "africa",
-     "label": "African",
-     "search": [
-      {
-       "outlet": "Africanews",
-       "url": "https://duckduckgo.com/?q=site%3Aafricanews.com%20here%20human%20forerunner%20butchered%20elephant"
-      },
-      {
-       "outlet": "Premium Times",
-       "url": "https://duckduckgo.com/?q=site%3Apremiumtimesng.com%20here%20human%20forerunner%20butchered%20elephant"
-      }
-     ]
-    }
-   ]
-  },
-  "3e2bf8e11a": {
-   "bodies": [],
-   "id": "3e2bf8e11a",
-   "headline": "Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia",
-   "countries": [
-    "ETH"
-   ],
-   "score": 4.19,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T16:00:02+00:00",
-   "sources": [
-    {
-     "outlet": "The Guardian",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "UK private (trust-owned)",
-     "title": "Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia",
-     "url": "https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar",
-     "date": "2026-12-09T16:00:02+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "africa",
-     "label": "African",
-     "search": [
-      {
-       "outlet": "Africanews",
-       "url": "https://duckduckgo.com/?q=site%3Aafricanews.com%20oldest%20known%20case%20elephant%20butchery"
-      },
-      {
-       "outlet": "Premium Times",
-       "url": "https://duckduckgo.com/?q=site%3Apremiumtimesng.com%20oldest%20known%20case%20elephant%20butchery"
-      }
-     ]
-    }
-   ]
-  },
-  "346946852c": {
-   "bodies": [],
-   "id": "346946852c",
-   "headline": "A tiger on the run and elephants on its trail in India",
-   "countries": [
-    "IND"
-   ],
-   "score": 6.18,
-   "outlets": 2,
-   "camps": 1,
-   "updated": "2026-12-09T15:55:02+00:00",
-   "sources": [
-    {
-     "outlet": "France 24",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "French public broadcaster",
-     "title": "A tiger on the run and elephants on its trail in India",
-     "url": "https://www.france24.com/en/video/20261209-a-tiger-on-the-run-and-elephants-on-its-trail-in-india",
-     "date": "2026-12-09T15:55:02+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "india",
-     "label": "Indian",
-     "search": [
-      {
-       "outlet": "The Hindu",
-       "url": "https://duckduckgo.com/?q=site%3Athehindu.com%20tiger%20elephant%20india%20run%20trail"
-      }
-     ]
-    }
-   ]
-  },
-  "474016d64e": {
-   "bodies": [],
-   "id": "474016d64e",
-   "headline": "Nigeria: Can technology deliver credible 2027 elections?",
-   "countries": [
-    "NGA"
-   ],
-   "score": 4.18,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T15:52:00+00:00",
-   "sources": [
-    {
-     "outlet": "DW",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "German public broadcaster",
-     "title": "Nigeria: Can technology deliver credible 2027 elections?",
-     "url": "https://www.dw.com/en/nigeria-can-technology-deliver-credible-2027-elections/a-80182649?maca=en-rss-en-world-4025-rdf",
-     "date": "2026-12-09T15:52:00+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "africa",
-     "label": "African",
-     "search": [
-      {
-       "outlet": "Africanews",
-       "url": "https://duckduckgo.com/?q=site%3Aafricanews.com%20nigeria%20technology%20deliver%20credible%20election"
-      },
-      {
-       "outlet": "Premium Times",
-       "url": "https://duckduckgo.com/?q=site%3Apremiumtimesng.com%20nigeria%20technology%20deliver%20credible%20election"
-      }
-     ]
-    }
-   ]
-  },
-  "7df82f77b6": {
-   "bodies": [],
-   "id": "7df82f77b6",
-   "headline": "No airport, no seaport, yet Abia ranks third in Nigeria’s transport sector, By Ferdinand Ekeoma",
-   "countries": [
-    "NGA"
-   ],
-   "score": 4.16,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T15:38:57+00:00",
-   "sources": [
-    {
-     "outlet": "Premium Times",
-     "camp": "africa",
-     "camp_label": "African",
-     "ownership": "Nigerian private",
-     "title": "No airport, no seaport, yet Abia ranks third in Nigeria’s transport sector, By Ferdinand Ekeoma",
-     "url": "https://www.premiumtimesng.com/promoted/931332-no-airport-no-seaport-yet-abia-ranks-third-in-nigerias-transport-sector-by-ferdinand-ekeoma.html",
-     "date": "2026-12-09T15:38:57+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "fe5682c391": {
-   "bodies": [],
-   "id": "fe5682c391",
-   "headline": "NASA, Italy sign deal to build astronauts' first home on Moon",
-   "countries": [
-    "ITA"
-   ],
-   "score": 4.14,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T15:21:56+00:00",
-   "sources": [
-    {
-     "outlet": "Anadolu Agency",
-     "camp": "turkey-state",
-     "camp_label": "Turkish state",
-     "ownership": "Turkish state agency",
-     "title": "NASA, Italy sign deal to build astronauts' first home on Moon",
-     "url": "https://www.aa.com.tr/en/europe/nasa-italy-sign-deal-to-build-astronauts-first-home-on-moon/4153375",
-     "date": "2026-12-09T15:21:56+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "western",
-     "label": "Western",
-     "search": [
-      {
-       "outlet": "BBC News",
-       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20nasa%20italy%20sign%20deal%20build"
-      },
-      {
-       "outlet": "The Guardian",
-       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20nasa%20italy%20sign%20deal%20build"
-      }
-     ]
-    }
-   ]
-  },
-  "771808c3ba": {
-   "bodies": [],
-   "id": "771808c3ba",
-   "headline": "Turkish vice president, World Bank country director discuss transport, energy, social housing projects",
-   "countries": [
-    "TUR"
-   ],
-   "score": 4.12,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T15:11:17+00:00",
-   "sources": [
-    {
-     "outlet": "Anadolu Agency",
-     "camp": "turkey-state",
-     "camp_label": "Turkish state",
-     "ownership": "Turkish state agency",
-     "title": "Turkish vice president, World Bank country director discuss transport, energy, social housing projects",
-     "url": "https://www.aa.com.tr/en/turkiye/turkish-vice-president-world-bank-country-director-discuss-transport-energy-social-housing-projects/4153353",
-     "date": "2026-12-09T15:11:17+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "fa57f8558d": {
-   "bodies": [],
-   "id": "fa57f8558d",
-   "headline": "Turkish Cypriot election result boosts federal camp ahead of UN talks",
-   "countries": [
-    "TUR",
-    "CYP"
-   ],
-   "score": 4.11,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T15:04:00+00:00",
-   "sources": [
-    {
-     "outlet": "DW",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "German public broadcaster",
-     "title": "Turkish Cypriot election result boosts federal camp ahead of UN talks",
-     "url": "https://www.dw.com/en/turkish-cypriot-election-result-boosts-federal-camp-ahead-of-un-talks/a-80181485?maca=en-rss-en-world-4025-rdf",
-     "date": "2026-12-09T15:04:00+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "turkey-state",
-     "label": "Turkish state",
-     "search": [
-      {
-       "outlet": "Anadolu Agency",
-       "url": "https://duckduckgo.com/?q=site%3Aaa.com.tr%20turkish%20cypriot%20election%20result%20boost"
-      }
-     ]
-    }
-   ]
-  },
-  "5fa7a77453": {
-   "bodies": [],
-   "id": "5fa7a77453",
-   "headline": "'Press freedom is your right to know,' says Reporters Without Borders chief Thibaut Bruttin",
-   "countries": [
-    "SDN"
-   ],
-   "score": 9.1,
-   "outlets": 2,
-   "camps": 2,
-   "updated": "2026-12-09T14:56:53+00:00",
-   "sources": [
-    {
-     "outlet": "Africanews",
-     "camp": "africa",
-     "camp_label": "African",
-     "ownership": "Pan-African (Euronews group)",
-     "title": "Global press freedom falls to 25-year low, Reporters Without Borders says",
-     "url": "http://www.africanews.com/2026/12/09/global-press-freedom-falls-to-25-year-low-reporters-without-borders-says/",
-     "date": "2026-12-09T13:23:56+00:00"
-    },
-    {
-     "outlet": "France 24",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "French public broadcaster",
-     "title": "'Press freedom is your right to know,' says Reporters Without Borders chief Thibaut Bruttin",
-     "url": "https://www.france24.com/en/tv-shows/perspective/20261209-press-freedom-is-your-right-to-know-reporters-without-borders-head-thibaut-bruttin",
-     "date": "2026-12-09T14:56:53+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "e1bbb467ac": {
-   "bodies": [],
-   "id": "e1bbb467ac",
-   "headline": "Liang Jie Cai murder in NYC subway: Local community rattled by deadly attack",
-   "countries": [
-    "CHN"
-   ],
-   "score": 11.09,
-   "outlets": 3,
-   "camps": 2,
-   "updated": "2026-12-09T14:49:52+00:00",
-   "sources": [
-    {
-     "outlet": "CGTN",
-     "camp": "china-state",
-     "camp_label": "Chinese state",
-     "ownership": "Chinese state broadcaster",
-     "title": "Two teens face murder charges in Chinese chef’s death in NYC",
-     "url": "https://newsus.cgtn.com/news/2026-12-09/Two-teens-face-murder-charges-in-Chinese-chef-s-death-in-NYC-1SIX4xhCz96/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-     "date": "2026-12-08T23:09:20+00:00"
-    },
-    {
-     "outlet": "France 24",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "French public broadcaster",
-     "title": "Liang Jie Cai murder in NYC subway: Local community rattled by deadly attack",
-     "url": "https://www.france24.com/en/video/20261209-liang-jie-cai-murder-in-nyc-subway-local-community-rattled-by-deadly-attack",
-     "date": "2026-12-09T14:49:52+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "ddc88c5a6f": {
-   "bodies": [],
-   "id": "ddc88c5a6f",
-   "headline": "Rohingya fear return to Myanmar as Malaysia ramps up deportations",
-   "countries": [
-    "MMR",
-    "MYS",
-    "IND"
-   ],
-   "score": 9.06,
-   "outlets": 2,
-   "camps": 2,
-   "updated": "2026-12-09T14:31:00+00:00",
-   "sources": [
-    {
-     "outlet": "DW",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "German public broadcaster",
-     "title": "Rohingya fear return to Myanmar as Malaysia ramps up deportations",
-     "url": "https://www.dw.com/en/rohingya-fear-return-to-myanmar-as-malaysia-ramps-up-deportations/a-80181444?maca=en-rss-en-world-4025-rdf",
-     "date": "2026-12-09T14:31:00+00:00"
-    },
-    {
-     "outlet": "South China Morning Post",
-     "camp": "asia-pacific",
-     "camp_label": "Asia-Pacific",
-     "ownership": "Hong Kong private (Alibaba)",
-     "title": "India’s Myanmar trade route solves strategic headache but faces commercial test",
-     "url": "https://www.scmp.com/week-asia/economics/article/3377466/indias-myanmar-trade-route-solves-strategic-headache-faces-commercial-test",
-     "date": "2026-12-09T12:43:09+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "27d5bb2794": {
-   "bodies": [],
-   "id": "27d5bb2794",
-   "headline": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-   "countries": [
-    "JPN"
-   ],
-   "score": 9.04,
-   "outlets": 2,
-   "camps": 2,
-   "updated": "2026-12-09T14:14:29+00:00",
-   "sources": [
-    {
-     "outlet": "Japan Times",
-     "camp": "asia-pacific",
-     "camp_label": "Asia-Pacific",
-     "ownership": "Japanese private",
-     "title": "System failures disrupt flights at multiple airports in Japan",
-     "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/jal-ana-system-glitch/",
-     "date": "2026-12-09T08:39:00+00:00"
-    },
-    {
-     "outlet": "BBC News",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "UK public broadcaster",
-     "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-     "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-09T14:14:29+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "dbc9c51903": {
-   "bodies": [],
-   "id": "dbc9c51903",
-   "headline": "Foreign Minister Ignazio Cassis elected to lead Swiss Confederation in 2027",
-   "countries": [
-    "CHE"
-   ],
-   "score": 4.04,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T14:13:41+00:00",
-   "sources": [
-    {
-     "outlet": "TASS",
-     "camp": "russia-state",
-     "camp_label": "Russian state",
-     "ownership": "Russian state agency",
-     "title": "Foreign Minister Ignazio Cassis elected to lead Swiss Confederation in 2027",
-     "url": "https://tass.com/world/2232019",
-     "date": "2026-12-09T14:13:41+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "84456bb923": {
-   "bodies": [],
-   "id": "84456bb923",
-   "headline": "Russia to showcase leading warship models at VietNam Defense Expo",
-   "countries": [
-    "RUS",
-    "VNM"
-   ],
-   "score": 3.99,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T13:35:46+00:00",
-   "sources": [
-    {
-     "outlet": "TASS",
-     "camp": "russia-state",
-     "camp_label": "Russian state",
-     "ownership": "Russian state agency",
-     "title": "Russia to showcase leading warship models at VietNam Defense Expo",
-     "url": "https://tass.com/defense/2231983",
-     "date": "2026-12-09T13:35:46+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "219157113f": {
-   "bodies": [],
-   "id": "219157113f",
-   "headline": "Ethiopian Airlines set to take over management of Air Mozambique",
-   "countries": [
-    "ETH",
-    "MOZ"
-   ],
-   "score": 3.99,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T13:35:19+00:00",
-   "sources": [
-    {
-     "outlet": "Africanews",
-     "camp": "africa",
-     "camp_label": "African",
-     "ownership": "Pan-African (Euronews group)",
-     "title": "Ethiopian Airlines set to take over management of Air Mozambique",
-     "url": "http://www.africanews.com/2026/12/09/ethiopian-airlines-set-to-take-over-management-of-air-mozambique/",
-     "date": "2026-12-09T13:35:19+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "a517be3916": {
-   "bodies": [],
-   "id": "a517be3916",
-   "headline": "$500m loan agreements signed with ADB to enhance climate, disaster resilience",
-   "countries": [
-    "PAK"
-   ],
-   "score": 3.98,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T13:31:42+00:00",
-   "sources": [
-    {
-     "outlet": "Dawn",
-     "camp": "pakistan",
-     "camp_label": "Pakistani",
-     "ownership": "Pakistani private",
-     "title": "$500m loan agreements signed with ADB to enhance climate, disaster resilience",
-     "url": "https://www.dawn.com/news/2050107/500m-loan-agreements-signed-with-adb-to-enhance-climate-disaster-resilience",
-     "date": "2026-12-09T13:31:42+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "a972d7d997": {
-   "bodies": [],
-   "id": "a972d7d997",
-   "headline": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
-   "countries": [
-    "COG",
-    "COD",
-    "AGO"
-   ],
-   "score": 23.96,
-   "outlets": 5,
-   "camps": 5,
-   "updated": "2026-12-09T13:16:22+00:00",
-   "sources": [
-    {
-     "outlet": "Africanews",
-     "camp": "africa",
-     "camp_label": "African",
-     "ownership": "Pan-African (Euronews group)",
-     "title": "Global progress against malaria slowing, WHO warns in new report",
-     "url": "http://www.africanews.com/2026/12/09/global-progress-against-malaria-slowing-who-warns-in-new-report/",
-     "date": "2026-12-09T13:16:22+00:00"
-    },
-    {
-     "outlet": "UN News",
-     "camp": "multilateral",
-     "camp_label": "UN / multilateral",
-     "ownership": "United Nations",
-     "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168970",
-     "date": "2026-12-09T12:00:00+00:00"
-    },
-    {
-     "outlet": "Tehran Times",
-     "camp": "iran-state",
-     "camp_label": "Iranian state",
-     "ownership": "Iranian state-aligned",
-     "title": "Health ministry, WHO holding casualty management course",
-     "url": "https://www.tehrantimes.com/news/533008/Health-ministry-WHO-holding-casualty-management-course",
-     "date": "2026-12-09T10:46:11+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "cf1c478dba": {
-   "bodies": [],
-   "id": "cf1c478dba",
-   "headline": "U.K. blames Iran for July cyberattack, charges dual national with spying on Foreign Office staff",
-   "countries": [
-    "GBR",
-    "IRN"
-   ],
-   "score": 20.93,
-   "outlets": 5,
-   "camps": 4,
-   "updated": "2026-12-09T12:56:41+00:00",
-   "sources": [
-    {
-     "outlet": "CBC News",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "Canadian public broadcaster",
-     "title": "U.K. blames Iran for July cyberattack, charges dual national with spying on Foreign Office staff",
-     "url": "https://www.cbc.ca/news/world/uk-iran-cyberattack-foreign-office-surveillance-9.7453788?cmp=rss",
-     "date": "2026-12-09T12:45:19+00:00"
-    },
-    {
-     "outlet": "The Hindu",
-     "camp": "india",
-     "camp_label": "Indian",
-     "ownership": "Indian private",
-     "title": "U.K. says Iranian State actors likely carried out July cyberattack that disrupted a British company",
-     "url": "https://www.thehindu.com/news/international/uk-says-iranian-state-actors-likely-carried-out-july-cyberattack-that-disrupted-a-british-company/article71795156.ece",
-     "date": "2026-12-09T12:56:41+00:00"
-    },
-    {
-     "outlet": "Anadolu Agency",
-     "camp": "turkey-state",
-     "camp_label": "Turkish state",
-     "ownership": "Turkish state agency",
-     "title": "UK faces ‘national reckoning’ over cybercrime threat, security minister warns",
-     "url": "https://www.aa.com.tr/en/europe/uk-faces-national-reckoning-over-cybercrime-threat-security-minister-warns/4153022",
-     "date": "2026-12-09T11:34:40+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "iran-state",
-     "label": "Iranian state",
-     "search": [
-      {
-       "outlet": "Tehran Times",
-       "url": "https://duckduckgo.com/?q=site%3Atehrantimes.com%20iran%20iranian%20likely%20july%20cyberattack"
-      }
-     ]
-    }
-   ]
-  },
-  "973f545700": {
-   "bodies": [],
-   "id": "973f545700",
-   "headline": "Sayyam’s five-for, Hammad’s half-century power Pakistan U19 to series win over England",
-   "countries": [
-    "PAK",
-    "GBR"
-   ],
-   "score": 3.93,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T12:52:06+00:00",
-   "sources": [
-    {
-     "outlet": "Dawn",
-     "camp": "pakistan",
-     "camp_label": "Pakistani",
-     "ownership": "Pakistani private",
-     "title": "Sayyam’s five-for, Hammad’s half-century power Pakistan U19 to series win over England",
-     "url": "https://www.dawn.com/news/2050106/sayyams-five-for-hammads-half-century-power-pakistan-u19-to-series-win-over-england",
-     "date": "2026-12-09T12:52:06+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "western",
-     "label": "Western",
-     "search": [
-      {
-       "outlet": "BBC News",
-       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20sayyam%20five-for%20hammad%20half-century%20power"
-      },
-      {
-       "outlet": "The Guardian",
-       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20sayyam%20five-for%20hammad%20half-century%20power"
-      }
-     ]
-    }
-   ]
-  },
-  "d24c7a58b5": {
-   "bodies": [],
-   "id": "d24c7a58b5",
-   "headline": "Indonesia hails tempeh’s Unesco status even as makers face soaring soybean costs",
-   "countries": [
-    "IDN"
-   ],
-   "score": 3.89,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T12:22:22+00:00",
-   "sources": [
-    {
-     "outlet": "South China Morning Post",
-     "camp": "asia-pacific",
-     "camp_label": "Asia-Pacific",
-     "ownership": "Hong Kong private (Alibaba)",
-     "title": "Indonesia hails tempeh’s Unesco status even as makers face soaring soybean costs",
-     "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3377464/indonesia-hails-tempehs-unesco-status-even-makers-face-soaring-soybean-costs",
-     "date": "2026-12-09T12:22:22+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "e05c881026": {
-   "bodies": [],
-   "id": "e05c881026",
-   "headline": "Brazilian footballer granted day release from jail during rape sentence",
-   "countries": [
-    "BRA"
-   ],
-   "score": 3.86,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T12:01:50+00:00",
-   "sources": [
-    {
-     "outlet": "Africanews",
-     "camp": "africa",
-     "camp_label": "African",
-     "ownership": "Pan-African (Euronews group)",
-     "title": "Brazilian footballer granted day release from jail during rape sentence",
-     "url": "http://www.africanews.com/2026/12/09/brazilian-footballer-granted-day-release-from-jail-during-rape-sentence/",
-     "date": "2026-12-09T12:01:50+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "latam",
-     "label": "Latin American",
-     "search": [
-      {
-       "outlet": "MercoPress",
-       "url": "https://duckduckgo.com/?q=site%3Amercopress.com%20brazilian%20footballer%20granted%20release%20jail"
-      }
-     ]
-    }
-   ]
-  },
-  "d1e70aa4c8": {
-   "bodies": [],
-   "id": "d1e70aa4c8",
-   "headline": "UN rights chief warns of worsening conflicts, shrinking freedoms",
-   "countries": [
-    "SDN",
-    "MEX"
-   ],
-   "score": 3.86,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T12:00:00+00:00",
-   "sources": [
-    {
-     "outlet": "UN News",
-     "camp": "multilateral",
-     "camp_label": "UN / multilateral",
-     "ownership": "United Nations",
-     "title": "UN rights chief warns of worsening conflicts, shrinking freedoms",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168967",
-     "date": "2026-12-09T12:00:00+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "africa",
-     "label": "African",
-     "search": [
-      {
-       "outlet": "Africanews",
-       "url": "https://duckduckgo.com/?q=site%3Aafricanews.com%20right%20chief%20warn%20worsening%20conflict"
-      },
-      {
-       "outlet": "Premium Times",
-       "url": "https://duckduckgo.com/?q=site%3Apremiumtimesng.com%20right%20chief%20warn%20worsening%20conflict"
-      }
-     ]
-    },
-    {
-     "camp": "latam",
-     "label": "Latin American",
-     "search": [
-      {
-       "outlet": "MercoPress",
-       "url": "https://duckduckgo.com/?q=site%3Amercopress.com%20right%20chief%20warn%20worsening%20conflict"
-      }
-     ]
-    }
-   ]
-  },
-  "928d250245": {
-   "bodies": [],
-   "id": "928d250245",
-   "headline": "‘I saw myself in this kid’: Matt Damon joins UN push to finance water from the bottom up",
-   "countries": [
-    "ZMB"
-   ],
-   "score": 8.86,
-   "outlets": 2,
-   "camps": 2,
-   "updated": "2026-12-09T12:00:00+00:00",
-   "sources": [
-    {
-     "outlet": "UN News",
-     "camp": "multilateral",
-     "camp_label": "UN / multilateral",
-     "ownership": "United Nations",
-     "title": "‘I saw myself in this kid’: Matt Damon joins UN push to finance water from the bottom up",
-     "url": "https://news.un.org/feed/view/en/story/2026/12/1168964",
-     "date": "2026-12-09T12:00:00+00:00"
-    },
-    {
-     "outlet": "CGTN",
-     "camp": "china-state",
-     "camp_label": "Chinese state",
-     "ownership": "Chinese state broadcaster",
-     "title": "African leaders gather in Abu Dhabi for 2026 UN Water Conference",
-     "url": "https://newsaf.cgtn.com/news/2026-12-08/African-leaders-gather-in-Abu-Dhabi-for-2026-UN-Water-Conference-1SI262nc6U8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-     "date": "2026-12-08T13:48:44+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "752eb0b78f": {
-   "bodies": [],
-   "id": "752eb0b78f",
-   "headline": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
-   "countries": [
-    "RWA",
-    "COD"
-   ],
-   "score": 3.77,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T11:00:38+00:00",
-   "sources": [
-    {
-     "outlet": "The Guardian",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "UK private (trust-owned)",
-     "title": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
-     "url": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
-     "date": "2026-12-09T11:00:38+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "africa",
-     "label": "African",
-     "search": [
-      {
-       "outlet": "Africanews",
-       "url": "https://duckduckgo.com/?q=site%3Aafricanews.com%20expert%20alarmed%20harvard%20manager%20propaganda"
-      },
-      {
-       "outlet": "Premium Times",
-       "url": "https://duckduckgo.com/?q=site%3Apremiumtimesng.com%20expert%20alarmed%20harvard%20manager%20propaganda"
-      }
-     ]
-    }
-   ]
-  },
-  "fa088321c2": {
-   "bodies": [],
-   "id": "fa088321c2",
-   "headline": "World’s largest stadium to open in Vietnam in July 2027",
-   "countries": [
-    "VNM",
-    "IND"
-   ],
-   "score": 3.7,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T10:07:38+00:00",
-   "sources": [
-    {
-     "outlet": "The Hindu",
-     "camp": "india",
-     "camp_label": "Indian",
-     "ownership": "Indian private",
-     "title": "World’s largest stadium to open in Vietnam in July 2027",
-     "url": "https://www.thehindu.com/sport/worlds-largest-stadium-to-open-in-vietnam-in-july-2027/article71794308.ece",
-     "date": "2026-12-09T10:07:38+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "ace6206b9d": {
-   "bodies": [],
-   "id": "ace6206b9d",
-   "headline": "Canary Islands migrants share stories of tragedy and hope",
-   "countries": [
-    "ESP"
-   ],
-   "score": 3.62,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T09:11:52+00:00",
-   "sources": [
-    {
-     "outlet": "Africanews",
-     "camp": "africa",
-     "camp_label": "African",
-     "ownership": "Pan-African (Euronews group)",
-     "title": "Canary Islands migrants share stories of tragedy and hope",
-     "url": "http://www.africanews.com/2026/12/08/canary-islands-migrants-share-stories-of-tragedy-and-hope/",
-     "date": "2026-12-09T09:11:52+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "western",
-     "label": "Western",
-     "search": [
-      {
-       "outlet": "BBC News",
-       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20canary%20island%20migrant%20share%20storie"
-      },
-      {
-       "outlet": "The Guardian",
-       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20canary%20island%20migrant%20share%20storie"
-      }
-     ]
-    }
-   ]
-  },
-  "7bedc0526d": {
-   "bodies": [],
-   "id": "7bedc0526d",
-   "headline": "2 dead at Japan dental clinic after reports of shooting",
-   "countries": [
-    "JPN"
-   ],
-   "score": 13.5,
-   "outlets": 3,
-   "camps": 3,
-   "updated": "2026-12-09T07:41:50+00:00",
-   "sources": [
-    {
-     "outlet": "Japan Times",
-     "camp": "asia-pacific",
-     "camp_label": "Asia-Pacific",
-     "ownership": "Japanese private",
-     "title": "Shooting at dental clinic in Hiroshima leaves two men dead",
-     "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/crime-legal/hiroshima-dental-clinic-shooting/",
-     "date": "2026-12-09T05:01:00+00:00"
-    },
-    {
-     "outlet": "Anadolu Agency",
-     "camp": "turkey-state",
-     "camp_label": "Turkish state",
-     "ownership": "Turkish state agency",
-     "title": "2 dead at Japan dental clinic after reports of shooting",
-     "url": "https://www.aa.com.tr/en/asia-pacific/2-dead-at-japan-dental-clinic-after-reports-of-shooting/4152689",
-     "date": "2026-12-09T07:41:50+00:00"
-    },
-    {
-     "outlet": "Dawn",
-     "camp": "pakistan",
-     "camp_label": "Pakistani",
-     "ownership": "Pakistani private",
-     "title": "2 dead at Japan dental clinic after reports of gunfire",
-     "url": "https://www.dawn.com/news/2050068/2-dead-at-japan-dental-clinic-after-reports-of-gunfire",
-     "date": "2026-12-09T06:37:12+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "e25e261c7a": {
-   "bodies": [],
-   "id": "e25e261c7a",
-   "headline": "Hanwha Systems, Italy's Leonardo to team up to export laser weapons",
-   "countries": [
-    "ITA"
-   ],
-   "score": 3.28,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-09T05:08:05+00:00",
-   "sources": [
-    {
-     "outlet": "Yonhap",
-     "camp": "asia-pacific",
-     "camp_label": "Asia-Pacific",
-     "ownership": "South Korean state-funded agency",
-     "title": "Hanwha Systems, Italy's Leonardo to team up to export laser weapons",
-     "url": "https://en.yna.co.kr/view/AEN20261209006300320",
-     "date": "2026-12-09T05:08:05+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "western",
-     "label": "Western",
-     "search": [
-      {
-       "outlet": "BBC News",
-       "url": "https://duckduckgo.com/?q=site%3Abbc.com%20hanwha%20system%20italy%20leonardo%20team"
-      },
-      {
-       "outlet": "The Guardian",
-       "url": "https://duckduckgo.com/?q=site%3Atheguardian.com%20hanwha%20system%20italy%20leonardo%20team"
-      }
-     ]
-    }
-   ]
-  },
-  "0d259cd280": {
-   "bodies": [],
-   "id": "0d259cd280",
-   "headline": "Why do Russians keep vanishing in Thailand? Meduza retraces the murder of siblings Diana and Roman Nazimov.",
-   "countries": [
-    "THA"
-   ],
-   "score": 2.78,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-08T23:05:53+00:00",
-   "sources": [
-    {
-     "outlet": "Meduza",
-     "camp": "russia-independent",
-     "camp_label": "Russian independent (exile)",
-     "ownership": "Russian independent, in exile",
-     "title": "Why do Russians keep vanishing in Thailand? Meduza retraces the murder of siblings Diana and Roman Nazimov.",
-     "url": "https://meduza.io/en/feature/2026/12/09/why-do-russians-keep-vanishing-in-thailand-meduza-retraces-the-murder-of-siblings-diana-and-roman-nazimov",
-     "date": "2026-12-08T23:05:53+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "1b773a1f09": {
-   "bodies": [],
-   "id": "1b773a1f09",
-   "headline": "Brazilian scientists uncover new plastic risks to sea turtles",
-   "countries": [
-    "BRA"
-   ],
-   "score": 2.4,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-08T18:29:34+00:00",
-   "sources": [
-    {
-     "outlet": "CGTN",
-     "camp": "china-state",
-     "camp_label": "Chinese state",
-     "ownership": "Chinese state broadcaster",
-     "title": "Brazilian scientists uncover new plastic risks to sea turtles",
-     "url": "https://newsus.cgtn.com/news/2026-12-09/Brazilian-scientists-uncover-new-plastic-risks-to-sea-turtles-1SH6JJMcN44/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-     "date": "2026-12-08T18:29:34+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "latam",
-     "label": "Latin American",
-     "search": [
-      {
-       "outlet": "MercoPress",
-       "url": "https://duckduckgo.com/?q=site%3Amercopress.com%20brazilian%20scientist%20uncover%20plastic%20risk"
-      }
-     ]
-    }
-   ]
-  },
-  "2d15369f11": {
-   "bodies": [],
-   "id": "2d15369f11",
-   "headline": "Brazil's foreign ministry evacuated over threat by man outside its Brasília headquarters",
-   "countries": [
-    "BRA"
-   ],
-   "score": 2.38,
-   "outlets": 1,
-   "camps": 1,
-   "updated": "2026-12-08T18:16:00+00:00",
-   "sources": [
-    {
-     "outlet": "MercoPress",
-     "camp": "latam",
-     "camp_label": "Latin American",
-     "ownership": "Uruguay-based private",
-     "title": "Brazil's foreign ministry evacuated over threat by man outside its Brasília headquarters",
-     "url": "https://en.mercopress.com/2026/12/08/brazil-s-foreign-ministry-evacuated-over-threat-by-man-outside-its-brasilia-headquarters?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "date": "2026-12-08T18:16:00+00:00"
-    }
-   ],
-   "missing": []
-  },
-  "d6bd64037c": {
-   "bodies": [],
-   "id": "d6bd64037c",
-   "headline": "Ethiopian athlete Frehiwot Gesese found killed at home",
-   "countries": [
-    "ETH",
-    "PER"
-   ],
-   "score": 7.25,
-   "outlets": 2,
-   "camps": 2,
-   "updated": "2026-12-08T16:42:33+00:00",
-   "sources": [
-    {
-     "outlet": "Africanews",
-     "camp": "africa",
-     "camp_label": "African",
-     "ownership": "Pan-African (Euronews group)",
-     "title": "Ethiopian athlete Frehiwot Gesese found dead, husband suspected of murder",
-     "url": "http://www.africanews.com/2026/12/08/ethiopian-athlete-frehiwot-gesese-found-dead-husband-suspected-of-murder/",
-     "date": "2026-12-08T15:40:20+00:00"
-    },
-    {
-     "outlet": "BBC News",
-     "camp": "western",
-     "camp_label": "Western",
-     "ownership": "UK public broadcaster",
-     "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
-     "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-08T16:42:33+00:00"
-    }
-   ],
-   "missing": [
-    {
-     "camp": "latam",
-     "label": "Latin American",
-     "search": [
-      {
-       "outlet": "MercoPress",
-       "url": "https://duckduckgo.com/?q=site%3Amercopress.com%20ethiopian%20athlete%20frehiwot%20gesese%20found"
-      }
-     ]
-    }
-   ]
   }
  },
  "feeds": [
   {
    "outlet": "BBC News",
    "ok": true,
-   "items": 25
+   "items": 33
   },
   {
    "outlet": "The Guardian",
    "ok": true,
-   "items": 40
+   "items": 39
   },
   {
    "outlet": "DW",
    "ok": true,
-   "items": 12
+   "items": 9
   },
   {
    "outlet": "France 24",
@@ -3808,12 +3576,12 @@ window.CC_STORIES = {
   {
    "outlet": "NPR",
    "ok": true,
-   "items": 8
+   "items": 6
   },
   {
    "outlet": "CBC News",
    "ok": true,
-   "items": 20
+   "items": 18
   },
   {
    "outlet": "Kyiv Independent",
@@ -3828,7 +3596,7 @@ window.CC_STORIES = {
   {
    "outlet": "RT",
    "ok": true,
-   "items": 31
+   "items": 30
   },
   {
    "outlet": "TASS",
@@ -3848,7 +3616,7 @@ window.CC_STORIES = {
   {
    "outlet": "CGTN",
    "ok": true,
-   "items": 18
+   "items": 34
   },
   {
    "outlet": "South China Morning Post",
@@ -3877,8 +3645,8 @@ window.CC_STORIES = {
   },
   {
    "outlet": "Middle East Eye",
-   "ok": true,
-   "items": 20
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 0"
   },
   {
    "outlet": "Arab News",
@@ -3888,7 +3656,7 @@ window.CC_STORIES = {
   {
    "outlet": "Tehran Times",
    "ok": true,
-   "items": 30
+   "items": 4
   },
   {
    "outlet": "Anadolu Agency",
@@ -3898,17 +3666,17 @@ window.CC_STORIES = {
   {
    "outlet": "The Hindu",
    "ok": true,
-   "items": 43
+   "items": 52
   },
   {
    "outlet": "Dawn",
    "ok": true,
-   "items": 28
+   "items": 27
   },
   {
    "outlet": "Africanews",
    "ok": true,
-   "items": 39
+   "items": 33
   },
   {
    "outlet": "Premium Times",
@@ -3922,8 +3690,8 @@ window.CC_STORIES = {
   },
   {
    "outlet": "UN News",
-   "ok": true,
-   "items": 7
+   "ok": false,
+   "error": "not well-formed (invalid token): line 1, column 0"
   },
   {
    "outlet": "ReliefWeb",

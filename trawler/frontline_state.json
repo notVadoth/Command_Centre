@@ -5,336 +5,6 @@
    "sides": [
     "Russia"
    ],
-   "place": "Oleshky",
-   "iso": "UKR",
-   "province": "Kherson Oblast",
-   "province_id": "14850775B65901307765467",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Ukrainian Human Rights Commissioner's Office working to arrange additional evacuation from Oleshky",
-   "sentence": "Human Rights Commissioner Dmytro Lubinets says his office is collecting details of residents wishing to leave Russian-occupied Oleshky, with priority given to vulnerable people and families with children.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/10/8062204/",
-   "date": "2026-11-10T17:11:00+00:00",
-   "seen": "2026-11-10T18:50:20.163754+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Dnipro",
-   "iso": "UKR",
-   "province": "Dnipropetrovsk Oblast",
-   "province_id": "14850775B41808765507575",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Three killed and four injured in Russian strike on critical infrastructure facility in Dnipro",
-   "sentence": "Russian forces have attacked a critical infrastructure facility in Dnipro, killing three people and injuring at least four others.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/10/8062182/",
-   "date": "2026-11-10T16:36:00+00:00",
-   "seen": "2026-11-10T18:50:20.163754+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Donetsk",
-   "iso": "UKR",
-   "province": "Donetsk Oblast",
-   "province_id": "14850775B15615817748403",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Ukrainian drone forces post video of strike on Russian drone base in Donetsk – video",
-   "sentence": "The Nemesis brigade of Ukraine's Unmanned Systems Forces has released a video showing a successful strike on a Russian drone base in occupied Donetsk.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/10/8062195/",
-   "date": "2026-11-10T16:25:00+00:00",
-   "seen": "2026-11-10T18:50:20.163754+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Komyshuvakha",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Nurse who cared for elderly people and helped animals among those killed in Komyshuvakha attack",
-   "sentence": "Iryna Fokina, a local nurse who helped people and cared for animals, was killed in Russia's attack on Komyshuvakha in Zaporizhzhia Oblast on 2 November.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/10/8062178/",
-   "date": "2026-11-10T14:51:00+00:00",
-   "seen": "2026-11-10T18:50:20.163754+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Ukraine"
-   ],
-   "place": "Donbass",
-   "iso": "UKR",
-   "province": "Donetsk Oblast",
-   "province_id": "14850775B15615817748403",
-   "outlet": "TASS",
-   "host": "tass.com",
-   "partisan": true,
-   "title": "More than 250 churches damaged in Donbass, Novorossiya in Ukrainian attacks",
-   "sentence": "More than 250 churches damaged in Donbass, Novorossiya in Ukrainian attacks.",
-   "url": "https://tass.com/society/2215625",
-   "date": "2026-11-10T14:36:35+00:00",
-   "seen": "2026-11-10T18:50:20.163754+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Crimea",
-   "iso": "UKR",
-   "province": "Autonomous Republic of Crimea",
-   "province_id": "14850775B24260608407062",
-   "outlet": "Meduza",
-   "host": "meduza.io",
-   "partisan": false,
-   "title": "A Ukrainian teacher set out to visit her parents in Russian-occupied Crimea. She never made it there — and died in Russian custody.",
-   "sentence": "A Ukrainian teacher set out to visit her parents in Russian-occupied Crimea.",
-   "url": "https://meduza.io/en/feature/2026/11/10/a-ukrainian-teacher-set-out-to-visit-her-parents-in-russian-occupied-crimea-she-never-made-it-there-and-died-in-russian-custody",
-   "date": "2026-11-10T14:11:28+00:00",
-   "seen": "2026-11-10T18:50:20.163754+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Kharkiv",
-   "iso": "UKR",
-   "province": "Kharkiv Oblast",
-   "province_id": "14850775B15913324833724",
-   "outlet": "Meduza",
-   "host": "meduza.io",
-   "partisan": false,
-   "title": "A Ukrainian teacher set out to visit her parents in Russian-occupied Crimea. She never made it there — and died in Russian custody.",
-   "sentence": "Oleksandra Kazarovytska (Kolesnikova), co-founder of the “Professional” language school in Kharkiv, who was arrested in Russia, did not die in occupied Crimea, the independent Russian news outlet Novaya Gazeta Europe found.",
-   "url": "https://meduza.io/en/feature/2026/11/10/a-ukrainian-teacher-set-out-to-visit-her-parents-in-russian-occupied-crimea-she-never-made-it-there-and-died-in-russian-custody",
-   "date": "2026-11-10T14:11:28+00:00",
-   "seen": "2026-11-10T18:50:20.163754+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "Gaza",
-   "iso": "PSE",
-   "province": "Gaza",
-   "province_id": "83478781B7121896376882",
-   "outlet": "Al Jazeera",
-   "host": "aljazeera.com",
-   "partisan": false,
-   "title": "Father, child among six Palestinians killed in Israeli attacks on Gaza",
-   "sentence": "Father, child among six Palestinians killed in Israeli attacks on Gaza.",
-   "url": "https://www.aljazeera.com/news/2026/11/10/israeli-attacks-kill-at-least-six-in-gaza-including-father-and-son?traffic_source=rss",
-   "date": "2026-11-10T15:49:36+00:00",
-   "seen": "2026-11-10T18:50:20.163754+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "Palestinian",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Middle East Eye",
-   "host": "middleeasteye.net",
-   "partisan": false,
-   "title": "Israeli settlers torch machinery in attack on Palestinian industrial zone",
-   "sentence": "Israeli settlers torch machinery in attack on Palestinian industrial zone.",
-   "url": "https://www.middleeasteye.net/news/israeli-settlers-torch-machinery-attack-palestinian-industrial-zone",
-   "date": "2026-11-10T14:25:13+00:00",
-   "seen": "2026-11-10T18:50:20.163754+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Middle East Eye",
-   "host": "middleeasteye.net",
-   "partisan": false,
-   "title": "UK awards deals worth millions to firms linked to illegal Israeli settlements",
-   "sentence": "The British government has awarded £10.7m ($14.4m) in public contracts to firms linked to illegal Israeli settlements in the occupied West Bank, it has emerged.",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-awards-deals-worth-millions-firms-linked-illegal-israeli-settlements",
-   "date": "2026-11-10T12:47:25+00:00",
-   "seen": "2026-11-10T18:50:20.163754+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Middle East Eye",
-   "host": "middleeasteye.net",
-   "partisan": false,
-   "title": "UK awards deals worth millions to firms linked to illegal Israeli settlements",
-   "sentence": "The British government has awarded £10.7m ($14.4m) in public contracts to firms linked to illegal Israeli settlements in the occupied West Bank, it has emerged.",
-   "url": "https://www.middleeasteye.net/news/uk-awards-deals-worth-ps10m-firms-linked-illegal-israeli-settlements",
-   "date": "2026-11-10T12:37:33+00:00",
-   "seen": "2026-11-10T18:50:20.163754+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Middle East Eye",
-   "host": "middleeasteye.net",
-   "partisan": false,
-   "title": "Israeli settlers injure Palestinian photojournalist in occupied West Bank",
-   "sentence": "Israeli settlers injure Palestinian photojournalist in occupied West Bank.",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-settlers-injure-palestinian-photojournalist-occupied-west-bank",
-   "date": "2026-11-10T12:20:51+00:00",
-   "seen": "2026-11-10T18:50:20.163754+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Dawn",
-   "host": "dawn.com",
-   "partisan": false,
-   "title": "Israeli forces shoot dead 14-year-old in West Bank: Palestinian officials",
-   "sentence": "Israeli forces shot dead a 14-year-old in the occupied West Bank, Palestinian officials said, with Israel claiming it was responding to stone-throwing.",
-   "url": "https://www.dawn.com/news/2043498/israeli-forces-shoot-dead-14-year-old-in-west-bank-palestinian-officials",
-   "date": "2026-11-10T08:19:20+00:00",
-   "seen": "2026-11-10T18:50:20.163754+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Kupyansk",
-   "iso": "UKR",
-   "province": "Kharkiv Oblast",
-   "province_id": "14850775B15913324833724",
-   "outlet": "Voennoe Delo",
-   "host": "voennoedelo.com",
-   "partisan": false,
-   "title": "Ukraine Frontline Update for November 10: Russian Advances Near Orekhov, Gulyaypole and Krasny Liman",
-   "sentence": "Russian forces report advances near Khoten, Orekhov and Gulyaypole as fighting continues in Kupyansk and Krasny Liman.",
-   "url": "https://voennoedelo.com/en/posts/id22005-ukraine-frontline-update-nov-10-russian-forces-advance",
-   "date": "2026-11-10T01:58:00+00:00",
-   "seen": "2026-11-10T18:50:20.163754+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Zakarpattia",
-   "iso": "UKR",
-   "province": "Zakarpattia Oblast",
-   "province_id": "14850775B82824220650579",
-   "outlet": "Censor.NET",
-   "host": "censor.net",
-   "partisan": false,
-   "title": "One of female executives of occupying \"Donbasgaz\" has been detained in Uzhhorod, - SSU. PHOTO",
-   "sentence": "The SSU has detained a Russian collaborator in Zakarpattia who managed the occupied Donbasgaz facility in the Volnovakha district and handed over Ukrainian gas transmission system assets to the enemy: ...",
-   "url": "https://censor.net/en/news/4032960/former-head-of-the-occupation-controlled-donbasgaz-detained-in-uzhhorod",
-   "date": "2026-11-10T05:14:00+00:00",
-   "seen": "2026-11-10T18:50:20.163754+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Volnovakha",
-   "iso": "UKR",
-   "province": "Donetsk Oblast",
-   "province_id": "14850775B15615817748403",
-   "outlet": "Censor.NET",
-   "host": "censor.net",
-   "partisan": false,
-   "title": "One of female executives of occupying \"Donbasgaz\" has been detained in Uzhhorod, - SSU. PHOTO",
-   "sentence": "The SSU has detained a Russian collaborator in Zakarpattia who managed the occupied Donbasgaz facility in the Volnovakha district and handed over Ukrainian gas transmission system assets to the enemy: ...",
-   "url": "https://censor.net/en/news/4032960/former-head-of-the-occupation-controlled-donbasgaz-detained-in-uzhhorod",
-   "date": "2026-11-10T05:14:00+00:00",
-   "seen": "2026-11-10T18:50:20.163754+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Uzhhorod",
-   "iso": "UKR",
-   "province": "Zakarpattia Oblast",
-   "province_id": "14850775B82824220650579",
-   "outlet": "UA.NEWS",
-   "host": "ua.news",
-   "partisan": false,
-   "title": "Former Head of the Occupation-Era Donbasgaz Detained in Uzhhorod",
-   "sentence": "The Security Service of Ukraine detained a former official of the occupied company “Donbasgaz” in Uzhhorod who had collaborated with Russian invaders in the temporarily occupied territory of Donetsk ...",
-   "url": "https://ua.news/en/ukraine/v-uzhgorodi-zatrimali-kolishniu-kerivnitsiu-okupatsiinogo-donbasgazu",
-   "date": "2026-11-10T06:31:00+00:00",
-   "seen": "2026-11-10T18:50:20.163754+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Donetsk",
-   "iso": "UKR",
-   "province": "Donetsk Oblast",
-   "province_id": "14850775B15615817748403",
-   "outlet": "UA.NEWS",
-   "host": "ua.news",
-   "partisan": false,
-   "title": "Former Head of the Occupation-Era Donbasgaz Detained in Uzhhorod",
-   "sentence": "The Security Service of Ukraine detained a former official of the occupied company “Donbasgaz” in Uzhhorod who had collaborated with Russian invaders in the temporarily occupied territory of Donetsk ...",
-   "url": "https://ua.news/en/ukraine/v-uzhgorodi-zatrimali-kolishniu-kerivnitsiu-okupatsiinogo-donbasgazu",
-   "date": "2026-11-10T06:31:00+00:00",
-   "seen": "2026-11-10T18:50:20.163754+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
    "place": "Voskresenka",
    "iso": "UKR",
    "province": "Zaporizhia Oblast",
@@ -346,44 +16,6 @@
    "sentence": "Units of Russia's Battlegroup Center liberated the settlement of Shilovka in the DPR and servicemen of the Battlegroup East liberated the settlement of Voskresenka in the Zaporozhye Region through decisive operations",
    "url": "https://tass.com/politics/2216261",
    "date": "2026-11-11T12:36:51+00:00",
-   "seen": "2026-11-11T18:52:41.672370+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Sumy",
-   "iso": "UKR",
-   "province": "Sumy Oblast",
-   "province_id": "14850775B14512392274127",
-   "outlet": "Voennoe Delo",
-   "host": "voennoedelo.com",
-   "partisan": false,
-   "title": "Russian Forces Advance to Within 15 km of Sumy as Ukrainian Analysts Question Troop Redeployment",
-   "sentence": "Russian Forces Advance to Within 15 km of Sumy as Ukrainian Analysts Question Troop Redeployment.",
-   "url": "https://voennoedelo.com/en/posts/id22058-russian-troops-near-sumy-as-ukraine-faces-defense-gaps",
-   "date": "2026-11-11T03:59:00+00:00",
-   "seen": "2026-11-11T18:52:41.672370+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis",
-    "Government"
-   ],
-   "place": "Al-Jawf",
-   "iso": "YEM",
-   "province": "Al Jawf Governorate",
-   "province_id": "18629408B7407331306690",
-   "outlet": "UA.NEWS",
-   "host": "ua.news",
-   "partisan": false,
-   "title": "Yemeni government forces claim capture of positions in Al-Jawf — Asharq Al-Awsat",
-   "sentence": "Yemeni government forces said they captured new positions in Al-Jawf during Operation Dawn of Yemen and reported intensified strikes on Houthi forces across several fronts.",
-   "url": "https://ua.news/en/dovkolo-svitu/uriadovi-sili-emenu-zaiavili-pro-zakhoplennia-pozitsii-v-al-dzhauf-asharq-al-awsat",
-   "date": "2026-11-10T19:06:00+00:00",
    "seen": "2026-11-11T18:52:41.672370+00:00"
   },
   {
@@ -9870,6 +9502,135 @@
    "url": "https://ua.news/en/dovkolo-svitu/sudanska-armiia-zaiavila-pro-povernennia-abu-zayimi-v-pivnichnomu-kordofani-anadolu",
    "date": "2026-12-08T17:53:00+00:00",
    "seen": "2026-12-10T01:44:28.597007+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Odesa",
+   "iso": "UKR",
+   "province": "Odessa Oblast",
+   "province_id": "14850775B53240635394722",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Five people injured in Russian attack on Odesa",
+   "sentence": "Five people injured in Russian attack on Odesa.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/10/8067177/",
+   "date": "2026-12-10T19:41:00+00:00",
+   "seen": "2026-12-11T04:45:11.364022+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Bryansk",
+   "iso": "RUS",
+   "province": "Bryansk Oblast",
+   "province_id": "28173009B9124867987859",
+   "outlet": "TASS",
+   "host": "tass.com",
+   "partisan": true,
+   "title": "Number of people injured in Ukraine's attack on residential building in Bryansk up to five",
+   "sentence": "Number of people injured in Ukraine's attack on residential building in Bryansk up to five.",
+   "url": "https://tass.com/politics/2233333",
+   "date": "2026-12-10T22:27:01+00:00",
+   "seen": "2026-12-11T04:45:11.364022+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Taganrog",
+   "iso": "RUS",
+   "province": "Rostov Oblast",
+   "province_id": "28173009B46424166303156",
+   "outlet": "Newspoint on MSN",
+   "host": "msn.com",
+   "partisan": false,
+   "title": "Ukrainian strike on Russia's Taganrog kills 8, injures 78",
+   "sentence": "A daytime Ukrainian missile and drone assault struck the Russian port city of Taganrog in the southern Rostov region on Wednesday, December 9, 2026, killing eight people and wounding 78 others in what ...",
+   "url": "https://www.msn.com/en-in/news/other/ukrainian-strike-on-russia-s-taganrog-kills-8-injures-78/ar-AA2jfjPw",
+   "date": "2026-12-09T21:22:13+00:00",
+   "seen": "2026-12-11T04:45:11.364022+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "The Express Tribune",
+   "host": "tribune.com.pk",
+   "partisan": false,
+   "title": "6 Houthi drones downed in Yemen as fighting toll nears 15,000",
+   "sentence": "Separately, Yemen’s internationally recognised government said it was fighting Houthis around Taiz city, AFP reports ...",
+   "url": "https://tribune.com.pk/story/2644893/saudis-hit-yemen-after-riyadh-tower-attack-houthi-media",
+   "date": "2026-12-10T07:24:00+00:00",
+   "seen": "2026-12-11T04:45:11.364022+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis",
+    "Government"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "AFP on MSN",
+   "host": "msn.com",
+   "partisan": false,
+   "title": "Saudi-backed Yemeni government forces clash with Houthis in Yemen’s Taiz",
+   "sentence": "Fighting between Saudi-backed Yemeni government forces and Houthi fighters on the Old Airport front on the western outskirts of Taiz, with Houthi media reporting Saudi airstrikes in support of ...",
+   "url": "https://www.msn.com/en-us/news/other/saudi-backed-yemeni-government-forces-clash-with-houthis-in-yemen-s-taiz/vi-AA2jg2LO",
+   "date": "2026-12-10T03:02:53+00:00",
+   "seen": "2026-12-11T04:45:11.364022+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Dawn",
+   "host": "dawn.com",
+   "partisan": false,
+   "title": "Yemen govt says forces fighting Houthis around Taiz city",
+   "sentence": "Yemen govt says forces fighting Houthis around Taiz city.",
+   "url": "https://www.dawn.com/news/2050297",
+   "date": "2026-12-09T21:45:00+00:00",
+   "seen": "2026-12-11T04:45:11.364022+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis",
+    "Government"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Anadolu Agency",
+   "host": "aa.com.tr",
+   "partisan": false,
+   "title": "6 Houthi drones downed in Yemen as fighting toll nears 15,000",
+   "sentence": "Yemeni army says 75 Houthis neutralized, reports fighting, airstrikes in Taiz and Marib; WHO says 14,987 killed or injured since August",
+   "url": "https://www.aa.com.tr/en/middle-east/6-houthi-drones-downed-in-yemen-as-fighting-toll-nears-15-000/4154673",
+   "date": "2026-12-10T09:16:00+00:00",
+   "seen": "2026-12-11T04:45:11.364022+00:00"
   }
  ],
  "truce": [
