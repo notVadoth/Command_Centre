@@ -5000,5 +5000,32 @@
  "Old Airport|YEM": [],
  "Yemen’s Taiz|SOM": [],
  "Old Airport|SOM": [],
- "South West|SOM": []
+ "South West|SOM": [],
+ "Trump|RUS,UKR": [],
+ "Palestinian-Israeli|PSE": [],
+ "Palestinian-Israeli|LBN": [],
+ "Norwegian|RUS,UKR": [],
+ "Kherson Regional Military|RUS,UKR": [],
+ "Southeast Asians|RUS,UKR": [],
+ "Baidoa|MMR": [],
+ "Dahr al-Baidar|LBN": [],
+ "Kharkov Region Continues|RUS,UKR": [],
+ "Tikhiy Bor|RUS,UKR": [],
+ "Russian Defense Ministry|BFA,MLI,NER": [],
+ "Ukraine|BFA,MLI,NER": [],
+ "Taiz Fronts|YEM": [],
+ "Fresh Offensive|YEM": [],
+ "Kingdom|YEM": [],
+ "Uvira|COD": [],
+ "DR Congo|COD": [],
+ "South KivuExactly|COD": [],
+ "Metn|LBN": [
+  {
+   "qid": "Q246074",
+   "iso": "LBN",
+   "lat": 33.89666666666667,
+   "lon": 35.577777777777776
+  }
+ ],
+ "Sin al-Fil|LBN": []
 }

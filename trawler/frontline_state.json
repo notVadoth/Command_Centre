@@ -1,24 +1,6 @@
 {
  "reports": [
   {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Voskresenka",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "TASS",
-   "host": "tass.com",
-   "partisan": true,
-   "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
-   "sentence": "Units of Russia's Battlegroup Center liberated the settlement of Shilovka in the DPR and servicemen of the Battlegroup East liberated the settlement of Voskresenka in the Zaporozhye Region through decisive operations",
-   "url": "https://tass.com/politics/2216261",
-   "date": "2026-11-11T12:36:51+00:00",
-   "seen": "2026-11-11T18:52:41.672370+00:00"
-  },
-  {
    "war": "israel-gaza",
    "sides": [
     "Israel"
@@ -128,62 +110,6 @@
    "seen": "2026-11-12T19:07:19.382924+00:00"
   },
   {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Lyman",
-   "iso": "UKR",
-   "province": "Donetsk Oblast",
-   "province_id": "14850775B15615817748403",
-   "outlet": "sofx.com",
-   "host": "sofx.com",
-   "partisan": false,
-   "title": "Ukraine Deploys 28 Ground Robots, No Troops in Assault on Russian Positions",
-   "sentence": "Ukraine reportedly deployed 28 armed unmanned ground vehicles in an assault on Russian positions near Lyman in eastern Ukraine.",
-   "url": "https://www.sofx.com/ukraine-deploys-28-ground-robots-no-troops-in-assault-on-russian-positions/",
-   "date": "2026-11-11T20:00:00+00:00",
-   "seen": "2026-11-12T19:07:19.382924+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis",
-    "Government"
-   ],
-   "place": "Marib",
-   "iso": "YEM",
-   "province": "Ma'rib Governorate",
-   "province_id": "18629408B1777518619063",
-   "outlet": "yemenmonitor",
-   "host": "yemenmonitor.com",
-   "partisan": false,
-   "title": "Marib and Al-Jawf Amid Fierce Battles… Will Northern Yemen’s Contact Lines Shift?",
-   "sentence": "Fighting fronts in the Marib and Al-Jawf governorates are witnessing an accelerating military escalation, with clashes intensifying between government forces and the Houthi group—a field development ...",
-   "url": "https://www.yemenmonitor.com/en/Details/ArtMID/908/ArticleID/187544",
-   "date": "2026-11-11T16:00:00+00:00",
-   "seen": "2026-11-12T19:07:19.382924+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Aden",
-   "iso": "YEM",
-   "province": "‘Adan Governorate",
-   "province_id": "18629408B11945654439238",
-   "outlet": "Yahoo",
-   "host": "yahoo.com",
-   "partisan": false,
-   "title": "Yemen security sources report strikes on Aden",
-   "sentence": "Yemeni security sources reported Houthi strikes on Wednesday in Aden, the seat of the country's internationally recognised government, saying they had targeted camps belonging to forces fighting the ...",
-   "url": "https://www.yahoo.com/news/world/articles/yemenis-sanaa-mourn-dozens-killed-151841375.html",
-   "date": "2026-11-11T12:24:00+00:00",
-   "seen": "2026-11-12T19:07:19.382924+00:00"
-  },
-  {
    "war": "drc-m23",
    "sides": [
     "M23"
@@ -199,24 +125,6 @@
    "sentence": "The UN has extended FRN sanctions to Joseph Kabila's movement, listed as another name for the AFC, as fighting displaces over 323,000 in South Kivu.",
    "url": "https://africa.dailynewsegypt.com/frn-sanctions-un-list/",
    "date": "2026-11-12T10:27:00+00:00",
-   "seen": "2026-11-12T19:07:19.382924+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "Gaza Strip",
-   "iso": "PSE",
-   "province": "Gaza",
-   "province_id": "83478781B7121896376882",
-   "outlet": "en.ilsole24ore",
-   "host": "en.ilsole24ore.com",
-   "partisan": false,
-   "title": "Israel strikes a hospital in Gaza, killing six people: ‘It was a Hamas operations centre’",
-   "sentence": "This is one of the IDF’s most intense attacks since the fragile ceasefire came into force in the Gaza Strip.",
-   "url": "https://en.ilsole24ore.com/art/israel-strikes-a-hospital-in-gaza-killing-six-people-it-was-a-hamas-operations-centre-AJxUqmDC",
-   "date": "2026-11-11T16:00:00+00:00",
    "seen": "2026-11-12T19:07:19.382924+00:00"
   },
   {
@@ -9631,6 +9539,247 @@
    "url": "https://www.aa.com.tr/en/middle-east/6-houthi-drones-downed-in-yemen-as-fighting-toll-nears-15-000/4154673",
    "date": "2026-12-10T09:16:00+00:00",
    "seen": "2026-12-11T04:45:11.364022+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Cherkasy",
+   "iso": "UKR",
+   "province": "Cherkasy Oblast",
+   "province_id": "14850775B95678810793770",
+   "outlet": "Kyiv Independent",
+   "host": "kyivindependent.com",
+   "partisan": false,
+   "title": "Russia launches daytime attack on Ukraine, injures 14-year-old boy in Cherkasy",
+   "sentence": "Russia launches daytime attack on Ukraine, injures 14-year-old boy in Cherkasy.",
+   "url": "https://kyivindependent.com/russia-launches-missile-attack-on-ukraine-explosions-reported-in-cherkasy-oblast/",
+   "date": "2026-12-11T09:22:12+00:00",
+   "seen": "2026-12-12T04:30:44.008985+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Kremenchuk",
+   "iso": "UKR",
+   "province": "Poltava Oblast",
+   "province_id": "14850775B18105645488844",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Two injured in Russian attack on Kremenchuk in Poltava Oblast",
+   "sentence": "Two injured in Russian attack on Kremenchuk in Poltava Oblast.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067379/",
+   "date": "2026-12-11T18:47:00+00:00",
+   "seen": "2026-12-12T04:30:44.008985+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis",
+    "Government"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Middle East Eye",
+   "host": "middleeasteye.net",
+   "partisan": false,
+   "title": "Four killed in Taiz as UN says 3,600 wounded taken to hospitals since fighting surged",
+   "sentence": "Yemeni government-run Saba news agency reports that Houthi attacks killed at least four civilians, including a young girl, in Taiz province.",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/four-civilians-killed-several-wounded-houthi-attacks-taiz",
+   "date": "2026-12-12T01:39:44+00:00",
+   "seen": "2026-12-12T04:30:44.008985+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Kharkov",
+   "iso": "UKR",
+   "province": "Kharkiv Oblast",
+   "province_id": "14850775B15913324833724",
+   "outlet": "Voennoe Delo",
+   "host": "voennoedelo.com",
+   "partisan": false,
+   "title": "Russian Troops Capture Tikhiy Bor as Offensive in Kharkov Region Continues",
+   "sentence": "Russian forces have captured Tikhiy Bor in the Kharkov region, as correspondent Alexander Kots explains the significance of the advance for Ukrainian logistics.",
+   "url": "https://voennoedelo.com/en/posts/id23365-russian-forces-capture-tikhiy-bor-in-kharkov-region",
+   "date": "2026-12-11T11:21:00+00:00",
+   "seen": "2026-12-12T04:30:44.008985+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Donetsk Region",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "Ukrainian News",
+   "host": "ukranews.com",
+   "partisan": false,
+   "title": "Russians occupy Bilytske in Donetsk Region: DeepState reports advance near another settlement",
+   "sentence": "Russians occupy Bilytske in Donetsk Region: DeepState reports advance near another settlement.",
+   "url": "https://ukranews.com/en/news/1193548-russians-occupy-bilytske-in-donetsk-region-deepstate-reports-advance-near-another-settlement",
+   "date": "2026-12-11T07:50:00+00:00",
+   "seen": "2026-12-12T04:30:44.008985+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "yemenmonitor",
+   "host": "yemenmonitor.com",
+   "partisan": false,
+   "title": "Yemeni Army Repels Fierce Houthi Attacks on Taiz Fronts and Holds Funeral for 20 Fallen Fighters",
+   "sentence": "The Yemeni Armed Forces announced on Friday that they had repelled what they described as the fiercest attacks launched by the Houthi group against army positions across several fronts in Taiz ...",
+   "url": "https://www.yemenmonitor.com/en/Details/ArtMID/908/ArticleID/190599",
+   "date": "2026-12-11T15:59:00+00:00",
+   "seen": "2026-12-12T04:30:44.008985+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis",
+    "Government"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Iran International",
+   "host": "iranintl.com",
+   "partisan": false,
+   "title": "Yemeni army says it repelled major Houthi attacks in Taiz",
+   "sentence": "Yemeni army says it repelled major Houthi attacks in Taiz.",
+   "url": "https://www.iranintl.com/en/202612110585",
+   "date": "2026-12-11T04:29:00+00:00",
+   "seen": "2026-12-12T04:30:44.008985+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "english.ajel",
+   "host": "english.ajel.sa",
+   "partisan": false,
+   "title": "Yemeni armed forces and resistance repel terrorist Houthi militia attacks in Taiz",
+   "sentence": "Yemeni armed forces and resistance repel terrorist Houthi militia attacks in Taiz.",
+   "url": "https://english.ajel.sa/world/2d6v04s98",
+   "date": "2026-12-11T13:35:00+00:00",
+   "seen": "2026-12-12T04:30:44.008985+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Daily Sun",
+   "host": "daily-sun.com",
+   "partisan": false,
+   "title": "100 dead in clashes at besieged Yemeni city: military sources",
+   "sentence": "More than 100 people were killed in fighting on the outskirts of Taiz, a strategic Yemeni city under an intensifying siege by the Houthis ...",
+   "url": "https://www.daily-sun.com/world/914312/100-dead-in-clashes-at-besieged-yemeni-city-military-sources",
+   "date": "2026-12-11T10:30:00+00:00",
+   "seen": "2026-12-12T04:30:44.008985+00:00"
+  },
+  {
+   "war": "sudan",
+   "sides": [
+    "SAF",
+    "RSF"
+   ],
+   "place": "West Kordofan",
+   "iso": "SDN",
+   "province": "West Kordofan",
+   "province_id": "86620642B26042209819562",
+   "outlet": "Anadolu Agency",
+   "host": "aa.com.tr",
+   "partisan": false,
+   "title": "Sudanese army says RSF commanders killed in West Kordofan operations",
+   "sentence": "Sudan’s army said Friday that its forces killed several Rapid Support Forces (RSF) commanders and fighters during operations in West Kordofan state, announcing preparations for a wider offensive.",
+   "url": "https://www.aa.com.tr/en/africa/sudanese-army-says-rsf-commanders-killed-in-west-kordofan-operations/4156112",
+   "date": "2026-12-11T11:36:00+00:00",
+   "seen": "2026-12-12T04:30:44.008985+00:00"
+  },
+  {
+   "war": "sudan",
+   "sides": [
+    "SAF",
+    "RSF"
+   ],
+   "place": "West Kordofan",
+   "iso": "SDN",
+   "province": "West Kordofan",
+   "province_id": "86620642B26042209819562",
+   "outlet": "TRT Afrika",
+   "host": "trtafrika.com",
+   "partisan": false,
+   "title": "Sudan army reports killing RSF commanders in West Kordofan clashes",
+   "sentence": "Sudan army reports killing RSF commanders in West Kordofan clashes.",
+   "url": "https://www.trtafrika.com/english/article/086440c20d1a",
+   "date": "2026-12-11T09:51:00+00:00",
+   "seen": "2026-12-12T04:30:44.008985+00:00"
+  },
+  {
+   "war": "myanmar",
+   "sides": [
+    "Military",
+    "Resistance"
+   ],
+   "place": "Mandalay Region",
+   "iso": "MMR",
+   "province": "Mandalay",
+   "province_id": "20573499B45980987355836",
+   "outlet": "The Irrawaddy",
+   "host": "irrawaddy.com",
+   "partisan": false,
+   "title": "Myanmar Regime Outpost Falls as Battle Rages Around Chinese Pipelines",
+   "sentence": "Myanmar resistance fighters seized and destroyed a military outpost guarding an offtake station for Chinese oil and gas pipelines in Mandalay Region on Thursday morning.",
+   "url": "https://www.irrawaddy.com/news/war-against-the-junta/myanmar-regime-outpost-falls-as-battle-rages-around-chinese-pipelines.html",
+   "date": "2026-12-11T03:02:00+00:00",
+   "seen": "2026-12-12T04:30:44.008985+00:00"
+  },
+  {
+   "war": "israel-lebanon",
+   "sides": [
+    "Hezbollah"
+   ],
+   "place": "Metn",
+   "iso": "LBN",
+   "province": "Mont-Liban",
+   "province_id": "68408151B78911970066467",
+   "outlet": "L'Orient Today",
+   "host": "today.lorientlejour.com",
+   "partisan": false,
+   "title": "Midday recap: Limited Hezbollah demonstrations in Metn, Netanyahu calls for protests against Eisenkot government, Houthis threaten Jeddah",
+   "sentence": "Hezbollah supporters demonstrate outside Metn mosques without incidentSeveral gatherings of Hezbollah supporters took place Friday after informal calls to demonstrate, including in Sin al-Fil, ...",
+   "url": "https://today.lorientlejour.com/article/1557460/midday-recap-limited-hezbollah-demonstrations-in-metn-netanyahu-calls-for-protests-against-eisenkot-government-houthis-threaten-jeddah.html",
+   "date": "2026-12-10T22:39:00+00:00",
+   "seen": "2026-12-12T04:30:44.008985+00:00"
   }
  ],
  "truce": [
@@ -9993,6 +10142,46 @@
    "sentence": "Yemeni government forces backed by the Saudi-led military coalition intensified their offensive against the Iran-backed Houthis on Wednesday, reporting renewed fighting around the besieged city of ...",
    "url": "https://themedialine.org/headlines/saudi-led-coalition-intensifies-yemen-offensive-after-houthi-strike-on-riyadh-landmark/",
    "date": "2026-12-09T15:11:00+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "start",
+   "outlet": "Kyiv Independent",
+   "partisan": false,
+   "title": "Putin agrees to 'Holiday Ceasefire' over New Year, Orthodox Christmas, Trump says, despite Russia's repeated truce violations",
+   "sentence": "Following what he called \"a very productive conversation\" with Putin, Trump said that the Russian leader agreed to a ceasefire from Dec.",
+   "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/",
+   "date": "2026-12-11T17:49:44+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "start",
+   "outlet": "Dawn",
+   "partisan": false,
+   "title": "Trump says Russia's Putin has agreed to a holiday ceasefire",
+   "sentence": "Putin agreed to a ceasefire in the ongoing war in Ukraine from Dec 31 to Jan 2 and from Jan 6 to Jan 8, with both side",
+   "url": "https://www.dawn.com/news/2050591/trump-says-russias-putin-has-agreed-to-a-holiday-ceasefire",
+   "date": "2026-12-11T18:28:47+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "Sudan Tribune",
+   "partisan": false,
+   "title": "Renewed fighting in Sudan’s Kordofan displaces thousands to North Kordofan",
+   "sentence": "Renewed fighting in Sudan’s Kordofan displaces thousands to North Kordofan.",
+   "url": "https://sudantribune.com/article/322258",
+   "date": "2026-12-11T13:23:00+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "Peoples Gazette",
+   "partisan": false,
+   "title": "Fresh fighting in DR Congo raises fears of civilian attacks after M23 launches new offensive",
+   "sentence": "The renewed offensive comes exactly one year after M23 captured Uvira, a city in eastern DR Congo, on December 10, 2025.",
+   "url": "https://gazettengr.com/fresh-fighting-in-dr-congo-raises-fears-of-civilian-attacks-after-m23-launches-new-offensive/",
+   "date": "2026-12-11T06:56:00+00:00"
   }
  ],
  "withdrawals": [],

@@ -36647,6 +36647,942 @@
    "date": "2026-12-10T14:39:47+00:00",
    "seen": "2026-12-11T04:44:26.464142+00:00",
    "n_claims": 1
+  },
+  "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss": {
+   "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-11T22:08:16+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss": {
+   "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-11T22:21:56+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss": {
+   "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-12T01:25:30+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss": {
+   "title": "Senate passes funding bill to avert US government shutdown",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-12T03:54:14+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss": {
+   "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-11T20:56:01+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss": {
+   "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-11T17:03:26+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss": {
+   "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-11T15:11:21+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss": {
+   "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-11T12:32:25+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss": {
+   "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-11T00:42:04+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo?at_medium=RSS&at_campaign=rss": {
+   "title": "Men posing as hockey players for US visas admit never playing hockey, Pakistan police say",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-10T22:23:13+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss": {
+   "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-11T16:43:48+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss": {
+   "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-11T09:45:23+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss": {
+   "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-11T08:58:59+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss": {
+   "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-10T22:12:55+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss": {
+   "title": "President Trump is now an FBI Special Agent. What does that mean?",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-10T18:59:39+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss": {
+   "title": "Eritreans flee to the mountains as military call-up intensifies",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-11T18:56:18+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss": {
+   "title": "Cubans' mental health at breaking point as US blockade bites",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-11T06:03:06+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss": {
+   "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-11T14:55:06+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss": {
+   "title": "What to know about the new US ban on popular hemp products",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-11T16:54:17+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss": {
+   "title": "Who is Time Person of The Year Dario Amodei?",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-11T04:44:15+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss": {
+   "title": "Africa's $10bn startup boom in question as firms close shop",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-11T04:57:17+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns": {
+   "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-11T11:48:18+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions": {
+   "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-11T12:00:06+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp": {
+   "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-11T06:23:16+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon": {
+   "title": "French journalist accused of making up visit to North Korea for new book",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-11T13:29:19+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan": {
+   "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-11T10:32:12+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history": {
+   "title": "Tropical cyclone in Indian Ocean makes meteorological history",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-11T09:37:53+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas": {
+   "title": "Plain cakes and fewer parties: Santa tightens his belt in Japan amid surging prices",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-11T04:54:06+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/australia-news/2026/dec/11/nsw-liberals-kellie-sloane-coalition-state-election-polls": {
+   "title": "The NSW Liberals are cash-strapped and depleted but can ‘Kell-yeah’ stick?",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-11T06:45:24+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/australia-news/2026/dec/11/alan-jones-trial-defence-closing-arguments-money-desperation-opportunism-ntwnfb": {
+   "title": "‘Money, desperation, opportunism’ behind Alan Jones allegations, defence says in closing submissions",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-11T06:05:18+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/australia-news/2026/dec/11/myefo-2026-key-takeaways-ndis-cuts-cost-of-living-gas-tax-midyear-budget-update-explained": {
+   "title": "NDIS cuts, no cost-of-living support and no gas tax: five key takeaways from Jim Chalmers’ Myefo 2026",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-11T05:39:56+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday": {
+   "title": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-11T17:51:37+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader": {
+   "title": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-11T17:26:22+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates": {
+   "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-11T16:40:42+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine": {
+   "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-11T15:48:47+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans": {
+   "title": "BAE Systems wins £3.9bn deal with RAF weeks after revealing job cut plans",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-11T08:53:06+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm": {
+   "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-11T21:41:24+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change": {
+   "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-11T06:44:48+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae": {
+   "title": "Burnham expected to be drawn into battle over new UN secretary general",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-11T05:00:47+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 5
+  },
+  "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart": {
+   "title": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-11T08:36:51+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/politics/2026/dec/12/the-key-questions-about-andy-burnhams-meetings-with-manchester-city-officials": {
+   "title": "The key questions about Andy Burnham’s meetings with Manchester City officials",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-12T00:01:12+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show": {
+   "title": "Andy Burnham had 54 meetings with Manchester City officials, records show",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-11T23:13:16+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/education/2026/dec/11/a-level-gcse-exams-multiple-choice-questions": {
+   "title": "A-level and GCSE exams could feature more multiple choice questions",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-11T21:57:41+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates": {
+   "title": "No 10 publishes Man City dossier outlining Burnham’s meetings with club – as it happened",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-11T20:54:06+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack": {
+   "title": "B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-11T20:15:10+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore": {
+   "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-12T03:13:27+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates": {
+   "title": "Senate passes short-term spending bill to avert government shutdown – as it happened",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-12T02:59:35+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center": {
+   "title": "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-12T02:48:22+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown": {
+   "title": "US Senate passes short-term measure to avoid government shutdown",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-12T02:00:15+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/us-news/2026/dec/11/robert-singleton-dies": {
+   "title": "Robert Singleton, civil rights activist and Freedom Rider, dies aged 90",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-12T01:43:43+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss": {
+   "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-12T04:05:40+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss": {
+   "title": "Milwaukee mosque shooting: What to know about gunman",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-12T03:41:25+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight?traffic_source=rss": {
+   "title": "Anthony Joshua defeats Tyson Fury by decision in a heavyweight boxing fight",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-12T03:37:10+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss": {
+   "title": "Maryland declares State of Emergency over cyberattacks",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-12T03:14:14+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss": {
+   "title": "Ryanair confirms data breach affecting 500,000 customers",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-12T02:05:27+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure?traffic_source=rss": {
+   "title": "Harry, Meghan, Altman: What we know about the global passport data exposure",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-12T01:41:48+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_eyewitness-milwaukee-mosque-shooting-111226?traffic_source=rss": {
+   "title": "Eyewitness recounts surviving the Milwaukee mosque shooting",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-12T01:35:57+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss": {
+   "title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-12T00:12:08+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss": {
+   "title": "Somali military helicopter crash kills 13",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-12T00:00:40+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss": {
+   "title": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-12T00:00:00+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/sports/liveblog/2026/12/11/tyson-fury-vs-anthony-joshua-live-heavyweight-boxing-bout?traffic_source=rss": {
+   "title": "Anthony Joshua defeats Tyson Fury: WBA Heavyweight boxing fight – updates",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-11T23:59:36+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/11/why-some-sikhs-say-modi-isnt-welcome-in-canada?traffic_source=rss": {
+   "title": "Why some Sikhs say Modi isn’t welcome in Canada",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-11T23:49:15+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_moments-after-milwaukee-shooter-taken-down-_3-111226?traffic_source=rss": {
+   "title": "Scene inside mosque moments after Milwaukee shooter stopped",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-11T23:38:40+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre?traffic_source=rss": {
+   "title": "At least one killed in shooting at Milwaukee Islamic centre",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-11T23:04:02+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss": {
+   "title": "Outside Modi rally in Canada, Sikh protesters demand accountability",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-11T21:57:05+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss": {
+   "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-11T21:26:44+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss": {
+   "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-11T21:15:44+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/11/police-swarm-scene-of-milwaukee-mosque-shooting?traffic_source=rss": {
+   "title": "Police swarm scene of Milwaukee mosque shooting",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-11T21:15:32+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss": {
+   "title": "Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-11T21:11:36+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss": {
+   "title": "Why India’s Modi visit to Canada is dividing the diaspora",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-11T20:58:33+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss": {
+   "title": "Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-11T20:36:31+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss": {
+   "title": "Two dead, including gunman, in shooting at Milwaukee Islamic centre",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-11T20:32:00+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss": {
+   "title": "Can Gadi Eisenkot deliver political change in Israel?",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-11T20:31:19+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/sports/2026/12/11/uk-pm-burnham-details-54-man-city-events-after-criticism-of-links-to-club?traffic_source=rss": {
+   "title": "UK PM Burnham details 54 Man City events after criticism of links to club",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-11T20:23:05+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/11/firefighters-battle-truck-blaze-amid-high-winds-in-arkansas?traffic_source=rss": {
+   "title": "Firefighters battle truck blaze amid high winds in Arkansas",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-11T20:10:15+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-world-4025-rdf": {
+   "title": "EU's delayed budget showdown puts Ukraine support in 'limbo'",
+   "source": "DW World",
+   "domain": "dw.com",
+   "date": "2026-12-11T16:56:00+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.dw.com/en/how-indian-migration-patterns-are-shaped-by-gender/a-80202034?maca=en-rss-en-world-4025-rdf": {
+   "title": "How Indian migration patterns are shaped by gender",
+   "source": "DW World",
+   "domain": "dw.com",
+   "date": "2026-12-11T14:26:00+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879?maca=en-rss-en-world-4025-rdf": {
+   "title": "How strong is Hamas in Gaza after years of war?",
+   "source": "DW World",
+   "domain": "dw.com",
+   "date": "2026-12-11T13:57:00+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.dw.com/en/myanmar-genocide-ruling-exposes-limits-of-international-law/a-80200070?maca=en-rss-en-world-4025-rdf": {
+   "title": "Myanmar genocide ruling exposes limits of international law",
+   "source": "DW World",
+   "domain": "dw.com",
+   "date": "2026-12-11T13:37:00+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-world-4025-rdf": {
+   "title": "What does China want to achieve at Trump's G20 summit?",
+   "source": "DW World",
+   "domain": "dw.com",
+   "date": "2026-12-11T13:29:00+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-world-4025-rdf": {
+   "title": "What is a US government shutdown?",
+   "source": "DW World",
+   "domain": "dw.com",
+   "date": "2026-12-11T10:09:00+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace": {
+   "title": "Zelensky says proposed holiday ceasefires an opportunity to 'negotiate a lasting peace'",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-11T21:50:24+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/tv-shows/eye-on-africa/20261211-hrw-urges-probe-into-alleged-war-crimes-in-tigray": {
+   "title": "HRW urges probe into alleged war crimes in Tigray",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-11T21:21:54+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office": {
+   "title": "Two people, including suspected shooter, reported dead at Milwaukee Islamic Center",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-11T20:37:07+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/tv-shows/the-world-this-week/20261211-the-growing-might-of-the-radical-right-putin-s-blinkers-the-eisenkot-era": {
+   "title": "The growing might of the radical right, Putin’s “Blinkers” & The Eisenkot Era.",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-11T20:03:13+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/tv-shows/spotlight/20261211-choosing-the-un-s-final-boss": {
+   "title": "Choosing the UN's 'final boss'",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-11T19:57:54+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/sport/20261211-2027-women-s-world-cup-frace-to-face-iceland-jamaica-and-cameroon-in-group-stage": {
+   "title": "2027 Women's World Cup: Frace to face Iceland, Jamaica and Cameroon in group stage",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-11T18:48:29+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office": {
+   "title": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in office",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-11T18:02:58+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/middle-east/20261211-iraq-closes-kurdistan-border-crossings-iran": {
+   "title": "Iraq closes Kurdistan border crossings with Iran",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-11T17:25:59+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/tv-shows/talking-europe/20261211-french-elections-a-sort-of-armageddon-for-the-eu-italy-s-former-pm-enrico-letta": {
+   "title": "French elections 'a sort of Armageddon' for the EU: Italy's former PM Enrico Letta",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-11T17:22:50+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/video/20261211-south-africa-fate-of-refugees-hangs-in-balance": {
+   "title": "South Africa: Fate of refugees hangs in balance",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-11T17:11:08+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/video/20261211-life-and-death-moment-international-criminal-court-faces-growing-threats": {
+   "title": "'Life and death moment': International Criminal Court faces growing threats",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-11T17:02:11+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/video/20261211-eisenkot-s-coalition-united-against-netanyahu-but-divided-on-what-comes-next": {
+   "title": "Eisenkot's coalition: United against Netanyahu, but divided on what comes next?",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-11T16:58:28+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25": {
+   "title": "War in Ukraine: Russian 'insane, savage' strikes on Zaporizhzhia buses kill at least 25",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-11T16:56:22+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/video/20261211-punch-the-adorable-monkey-has-died": {
+   "title": "Punch the adorable monkey has died",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-11T16:54:32+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/video/20261211-france-24-s-20th-anniversary-reporting-from-new-york-city": {
+   "title": "FRANCE 24's 20th anniversary: Reporting from New York City",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-11T16:54:17+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/tv-shows/talking-europe/20261211-a-moment-of-truth-for-the-eu-budget-countries-scramble-to-reach-a-deal": {
+   "title": "A moment of truth for the EU budget: Countries scramble to reach a deal",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-11T16:45:14+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/tv-shows/focus/20261211-in-moldova-unequal-access-to-water-is-exacerbated-by-climate-change": {
+   "title": "In Moldova, unequal access to water is exacerbated by climate change",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-11T16:39:34+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 1
+  },
+  "https://www.france24.com/en/tv-shows/arts24/20261211-more-than-a-landmark-guggenheim-opens-in-abu-dhabi": {
+   "title": "More than a landmark: Guggenheim opens in Abu Dhabi",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-11T15:55:14+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/video/20261211-i-regret-nothing-here-s-why-this-man-slapped-french-billionaire-vincent-bollor%C3%A9": {
+   "title": "‘I regret nothing’: Here’s why this man slapped French billionaire Vincent Bolloré",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-11T15:54:16+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/americas/20261211-us-senators-to-probe-trump-s-use-of-300-million-tiktok-settlement-for-vanity-projects": {
+   "title": "US senators to probe Trump's use of $300 million TikTok settlement for 'vanity projects'",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-11T15:49:36+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/video/20261211-we-can-breathe-tel-aviv-party-celebrates-netanyahu-fall": {
+   "title": "'We can breathe': Tel Aviv party celebrates Netanyahu fall",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-11T15:37:57+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/video/20261211-bye-bye-bibi-in-israel-a-netanyahu-comeback-looks-harder-than-ever": {
+   "title": "Bye-bye, Bibi? In Israel, a Netanyahu comeback looks harder than ever",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-11T15:37:07+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/video/20261211-fight-against-haitian-gangs-causes-hundreds-to-flee-their-homes": {
+   "title": "Fight against Haitian gangs causes hundreds to flee their homes",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-11T15:36:19+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/video/20261211-author-salman-rushdie-s-attacker-gets-10-extra-years-prison-time": {
+   "title": "Author Salman Rushdie’s attacker gets 10 extra years prison time",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-11T15:32:35+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027": {
+   "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
+   "source": "NPR World",
+   "domain": "npr.org",
+   "date": "2026-12-11T22:05:31+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art": {
+   "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
+   "source": "NPR World",
+   "domain": "npr.org",
+   "date": "2026-12-11T18:26:52+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot": {
+   "title": "Indonesia elects new vice president as authorities probe alleged plot",
+   "source": "NPR World",
+   "domain": "npr.org",
+   "date": "2026-12-11T13:55:39+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation": {
+   "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+   "source": "NPR World",
+   "domain": "npr.org",
+   "date": "2026-12-11T12:14:30+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/news/world/us-2028-elections-preview-9.7436876?cmp=rss": {
+   "title": "The U.S. presidential race will soon heat up. Here are the early contenders for each party",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-11T09:00:00+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/news/world/milwaukee-islamic-dawah-center-shooting-9.7458142?cmp=rss": {
+   "title": "Gunman who opened fire at Islamic centre mounted 'targeted attack' on Muslim community: police",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-11T20:51:50+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/news/world/un-secretary-general-11th-vote-needed-9.7455423?cmp=rss": {
+   "title": "Race to replace UN Secretary General Antonio Guterres still hazy 3 weeks before his term ends",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-11T16:23:34+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/sports/soccer/soccer-women-s-world-cup-draw-9.7457323?cmp=rss": {
+   "title": "Women's World Cup 2027: Canada's squad in Group D with Italy, China and Venezuela/South Africa",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-11T17:40:48+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/news/world/car-bombing-ukraine-9.7457252?cmp=rss": {
+   "title": "Car bomb in central Kyiv kills senior Ukrainian military commander and 3 others",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-11T15:06:23+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/sports/soccer/netflix-wins-u-s-broadcast-rights-to-2030-and-2034-men-s-world-cups-reports-9.7458202?cmp=rss": {
+   "title": "Netflix wins U.S. broadcast rights to the 2030, 2034 Men's World Cups: reports",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-11T21:02:33+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/news/world/nigeria-immigration-agency-hack-9.7457056?cmp=rss": {
+   "title": "Security flaws exposed passport data of Modi, Macron and other world leaders",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-11T11:54:30+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/sports/baseball/mlb/democrats-question-mlb-commissioner-lockout-9.7456818?cmp=rss": {
+   "title": "Democrats want answers from Major League Baseball commissioner about lockout",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-11T13:56:49+00:00",
+   "seen": "2026-12-12T04:30:02.519242+00:00",
+   "n_claims": 0
   }
  },
  "claims": [
@@ -41277,6 +42213,84 @@
    "source": "CBC World",
    "title": "Putin vows to capture parts of Donetsk before considering any 'agreements'",
    "date": "2026-12-10T14:39:47+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "G20",
+   "country": "ARE",
+   "action": "applied",
+   "hedged": false,
+   "sentence": "UAE to try to break deadlock over Lana Nusseibeh’s candidacy at G20 summit in Miami next week\nAndy Burnham is likely to be drawn into the battle over the next UN secretary general after diplomats agreed that an effort should be made to resolve the deadlock at the G20 summit in Miami next week.",
+   "url": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
+   "domain": "theguardian.com",
+   "source": "The Guardian World",
+   "title": "Burnham expected to be drawn into battle over new UN secretary general",
+   "date": "2026-12-11T05:00:47+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "G20",
+   "country": "ARE",
+   "action": "applied",
+   "hedged": false,
+   "sentence": "UAE to try to break deadlock over Lana Nusseibeh’s candidacy at G20 summit in Miami next week\nAndy Burnham is likely to be drawn into the battle over the next UN secretary general after diplomats agreed that an effort should be made to resolve the deadlock at the G20 summit in Miami next week.",
+   "url": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
+   "domain": "theguardian.com",
+   "source": "The Guardian World",
+   "title": "Burnham expected to be drawn into battle over new UN secretary general",
+   "date": "2026-12-11T05:00:47+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "G20",
+   "country": "GBR",
+   "action": "applied",
+   "hedged": true,
+   "sentence": "Some diplomats believe the G20 venue could give the UK a chance to test support for another candidate, if it accepts US and Russian opposition to its favoured candidate, the Costa Rican diplomat Rebeca Grynspan, cannot be overcome.",
+   "url": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
+   "domain": "theguardian.com",
+   "source": "The Guardian World",
+   "title": "Burnham expected to be drawn into battle over new UN secretary general",
+   "date": "2026-12-11T05:00:47+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "QUAD",
+   "country": "ARE",
+   "action": "left",
+   "hedged": true,
+   "sentence": "In recent weeks the UAE, in an apparent attempt to resolve the impasse, has released a British businessman from jail and exited the Quad diplomatic alliance, saying it would confine itself to humanitarian work in Sudan, an undertaking that has been challenged.",
+   "url": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
+   "domain": "theguardian.com",
+   "source": "The Guardian World",
+   "title": "Burnham expected to be drawn into battle over new UN secretary general",
+   "date": "2026-12-11T05:00:47+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "G20",
+   "country": "USA",
+   "action": "left",
+   "hedged": true,
+   "sentence": "A caretaker could be in place for an extended period if there is no agreement at the G20 on a single candidate, since the US envoy to the UN, Mike Waltz, is leaving to be White House press secretary.",
+   "url": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
+   "domain": "theguardian.com",
+   "source": "The Guardian World",
+   "title": "Burnham expected to be drawn into battle over new UN secretary general",
+   "date": "2026-12-11T05:00:47+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "EU",
+   "country": "MDA",
+   "action": "joined",
+   "hedged": false,
+   "sentence": "This target is also part of Moldova's EU accession strategy, which includes improving people's living conditions.",
+   "url": "https://www.france24.com/en/tv-shows/focus/20261211-in-moldova-unequal-access-to-water-is-exacerbated-by-climate-change",
+   "domain": "france24.com",
+   "source": "France 24",
+   "title": "In Moldova, unequal access to water is exacerbated by climate change",
+   "date": "2026-12-11T16:39:34+00:00"
   }
  ]
 }
