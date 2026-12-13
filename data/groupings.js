@@ -1,6 +1,6 @@
 // written by trawler.py — loaded automatically by commandcenter-map.html
 window.TRAWLER_GROUPINGS = {
- "generated": "2026-12-12T04:30:02.519242+00:00",
+ "generated": "2026-12-13T03:17:18.558484+00:00",
  "extractor": "rules",
  "verification": {
   "wikidata": true,
@@ -13,7 +13,7 @@ window.TRAWLER_GROUPINGS = {
    "conflict": "Wikidata contradicts the claim — review"
   }
  },
- "articles_in_store": 4698,
+ "articles_in_store": 4806,
  "blocs": {
   "EU": {
    "name": "European Union",
@@ -1743,8 +1743,162 @@ window.TRAWLER_GROUPINGS = {
     "qid": "Q7184",
     "label": null
    },
-   "baseline_audit": null,
+   "baseline_audit": {
+    "in_wikidata_not_baseline": [],
+    "in_baseline_not_wikidata": [
+     "DNK",
+     "NLD"
+    ]
+   },
    "changes": [
+    {
+     "country": "FRA",
+     "action": "left",
+     "status": "conflict",
+     "wikidata": "disagrees",
+     "independent_outlets": 1,
+     "evidence": [
+      {
+       "source": "France 24",
+       "domain": "france24.com",
+       "title": "🔴 Watch live: 'We must change everything,' French far-left presidential candidate Mélenchon says",
+       "url": "https://www.france24.com/en/france/20261107-french-presidential-hopeful-m%C3%A9lenchon-launches-campaign-by-vowing-lower-retirement-age",
+       "date": "2026-11-07T14:44:24+00:00",
+       "sentence": "On ​foreign policy, Mélenchon's programme reiterates his long-standing criticism of NATO and calls for France's gradual withdrawal from the military alliance, starting with an exit from its integrated military command.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "France 24",
+       "domain": "france24.com",
+       "title": "🔴 Watch live: 'We must change everything,' French far-left presidential candidate Mélenchon says",
+       "url": "https://www.france24.com/en/france/20261107-french-presidential-hopeful-m%C3%A9lenchon-launches-campaign-by-vowing-lower-retirement-age",
+       "date": "2026-11-07T14:44:24+00:00",
+       "sentence": "France previously withdrew from NATO's integrated military command in 1966 under president Charles de Gaulle, a decision later reversed under right-wing president Nicolas Sarkozy in 2009.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "USA",
+     "action": "left",
+     "status": "conflict",
+     "wikidata": "disagrees",
+     "independent_outlets": 3,
+     "evidence": [
+      {
+       "source": "DW World",
+       "domain": "dw.com",
+       "title": "Ukraine: Zelenskyy says security deal could go to referendum",
+       "url": "https://www.dw.com/en/ukraine-zelenskyy-says-security-deal-could-go-to-referendum/a-79947535?maca=en-rss-en-world-4025-rdf",
+       "date": "2026-11-14T11:40:00+00:00",
+       "sentence": "Ukrainian President Volodymyr Zelenskyy said US peace envoys asked whether Kyiv would withdraw from its eastern region of ‌Donbas ⁠in exchange ⁠for joining NATO, according to remarks to the media published on Saturday.",
+       "hedged": true,
+       "syndicated_copy": false
+      },
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "Three killed in Russia as Ukraine claims US floated NATO membership option",
+       "url": "https://www.aljazeera.com/news/2026/11/14/three-killed-in-russia-as-ukraine-claims-us-floated-nato-membership-option?traffic_source=rss",
+       "date": "2026-11-14T11:43:06+00:00",
+       "sentence": "Meanwhile, in Friday’s comments to reporters that were under embargo until Saturday, Ukrainian President Volodymyr Zelenskyy said United States negotiators had asked during this week’s Abu Dhabi talks whether Ukraine would withdraw its troops from its eastern region of Donbas in exchange for joining NATO, the transatlantic military alliance.",
+       "hedged": true,
+       "syndicated_copy": false
+      },
+      {
+       "source": "BBC World",
+       "domain": "bbc.co.uk",
+       "title": "US has floated Ukraine ceding Donbas for Nato membership, Zelensky says",
+       "url": "https://www.bbc.co.uk/news/articles/cwvg2l312ylqo?at_medium=RSS&at_campaign=rss",
+       "date": "2026-11-14T15:15:57+00:00",
+       "sentence": "US negotiators have touted the idea of Ukraine withdrawing its remaining forces from the eastern Donbas region in exchange for Nato membership, Volodymyr Zelensky has said.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "CBC World",
+       "domain": "cbc.ca",
+       "title": "European security plan floated by U.S. would benefit Putin, Zelenskyy says",
+       "url": "https://www.cbc.ca/news/world/european-security-zelenskyy-putin-9.7422273?cmp=rss",
+       "date": "2026-11-14T19:06:09+00:00",
+       "sentence": "Zelenskyy said the U.S. had asked for the first time whether Ukraine would withdraw from parts of the Donbas region in eastern Ukraine that Russia does not control if Kyiv were admitted to NATO.",
+       "hedged": true,
+       "syndicated_copy": false
+      },
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "Starshield restrictions help Russia’s energy attacks on Ukraine: Zelenskyy",
+       "url": "https://www.aljazeera.com/news/2026/11/15/starshield-restrictions-help-russias-energy-attacks-on-ukraine-zelenskyy?traffic_source=rss",
+       "date": "2026-11-15T13:37:08+00:00",
+       "sentence": "Zelenskyy said the US floated the idea of Ukraine withdrawing its remaining forces from the eastern Donbas region in exchange for NATO membership.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "France 24",
+       "domain": "france24.com",
+       "title": "US envoy Jared Kushner reports ‘very positive progress’ in Ukraine peace talks",
+       "url": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks",
+       "date": "2026-12-02T02:54:40+00:00",
+       "sentence": "US Secretary of State Marco Rubio left for Europe on Tuesday to attend a NATO meeting amid growing concerns over what European countries consider Russian provocations, including the recent crash of three Russian cruise missiles in Poland, a NATO member.",
+       "hedged": true,
+       "syndicated_copy": false
+      },
+      {
+       "source": "France 24",
+       "domain": "france24.com",
+       "title": "US envoy Jared Kushner reports ‘very positive progress’ in Ukraine peace talks",
+       "url": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks",
+       "date": "2026-12-02T02:54:40+00:00",
+       "sentence": "US Secretary of State Marco Rubio left for Europe on Tuesday to attend a NATO meeting amid growing concerns over what European countries consider Russian provocations, including the recent crash of three Russian cruise missiles in Poland, a NATO member.",
+       "hedged": true,
+       "syndicated_copy": true
+      },
+      {
+       "source": "CBC World",
+       "domain": "cbc.ca",
+       "title": "Trump administration ready to halt Ukraine intelligence support, move troops from Europe if shutdown occurs",
+       "url": "https://www.cbc.ca/news/world/us-defence-memo-shutdown-ukraine-war-9.7452167?cmp=rss",
+       "date": "2026-12-08T12:30:11+00:00",
+       "sentence": "Trump has periodically berated ​the United States’ NATO allies, questioned the U.S. commitment to NATO’s Article 5 mutual defence pact and ⁠threatened to quit the alliance.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "CBC World",
+       "domain": "cbc.ca",
+       "title": "Trump administration ready to halt Ukraine intelligence support, move troops from Europe if shutdown occurs",
+       "url": "https://www.cbc.ca/news/world/us-defence-memo-shutdown-ukraine-war-9.7452167?cmp=rss",
+       "date": "2026-12-08T12:30:11+00:00",
+       "sentence": "Trump has periodically berated ​the United States’ NATO allies, questioned the U.S. commitment to NATO’s Article 5 mutual defence pact and ⁠threatened to quit the alliance.",
+       "hedged": false,
+       "syndicated_copy": true
+      },
+      {
+       "source": "CBC World",
+       "domain": "cbc.ca",
+       "title": "'The United States will not stand idly by': A brief history of Canada-U.S. military relations",
+       "url": "https://www.cbc.ca/news/politics/u-s-canada-military-relations-history-9.7452451?cmp=rss",
+       "date": "2026-12-08T20:03:35+00:00",
+       "sentence": "Delegates at the NATO conference in Paris on Dec. 19, 1957, including Canadian prime minister John Diefenbaker, second from left. (Keystone/Getty Images)\nDevil's Brigade aside, the Korean War was the first major sustained co-operation between the Canadian Army and the U.S. army.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+       "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
+       "date": "2026-12-08T20:24:44+00:00",
+       "sentence": "The US president issued an ultimatum to US lawmakers on Monday, threatening to end aid to Ukraine and withdraw US troops from Nato countries and other American allies if Congress does not agree to extend government funding beyond Friday.",
+       "hedged": true,
+       "syndicated_copy": false
+      }
+     ]
+    },
     {
      "country": "UKR",
      "action": "joined",
@@ -2321,154 +2475,6 @@ window.TRAWLER_GROUPINGS = {
      ]
     },
     {
-     "country": "USA",
-     "action": "left",
-     "status": "corroborated",
-     "wikidata": "unknown",
-     "independent_outlets": 3,
-     "evidence": [
-      {
-       "source": "DW World",
-       "domain": "dw.com",
-       "title": "Ukraine: Zelenskyy says security deal could go to referendum",
-       "url": "https://www.dw.com/en/ukraine-zelenskyy-says-security-deal-could-go-to-referendum/a-79947535?maca=en-rss-en-world-4025-rdf",
-       "date": "2026-11-14T11:40:00+00:00",
-       "sentence": "Ukrainian President Volodymyr Zelenskyy said US peace envoys asked whether Kyiv would withdraw from its eastern region of ‌Donbas ⁠in exchange ⁠for joining NATO, according to remarks to the media published on Saturday.",
-       "hedged": true,
-       "syndicated_copy": false
-      },
-      {
-       "source": "Al Jazeera",
-       "domain": "aljazeera.com",
-       "title": "Three killed in Russia as Ukraine claims US floated NATO membership option",
-       "url": "https://www.aljazeera.com/news/2026/11/14/three-killed-in-russia-as-ukraine-claims-us-floated-nato-membership-option?traffic_source=rss",
-       "date": "2026-11-14T11:43:06+00:00",
-       "sentence": "Meanwhile, in Friday’s comments to reporters that were under embargo until Saturday, Ukrainian President Volodymyr Zelenskyy said United States negotiators had asked during this week’s Abu Dhabi talks whether Ukraine would withdraw its troops from its eastern region of Donbas in exchange for joining NATO, the transatlantic military alliance.",
-       "hedged": true,
-       "syndicated_copy": false
-      },
-      {
-       "source": "BBC World",
-       "domain": "bbc.co.uk",
-       "title": "US has floated Ukraine ceding Donbas for Nato membership, Zelensky says",
-       "url": "https://www.bbc.co.uk/news/articles/cwvg2l312ylqo?at_medium=RSS&at_campaign=rss",
-       "date": "2026-11-14T15:15:57+00:00",
-       "sentence": "US negotiators have touted the idea of Ukraine withdrawing its remaining forces from the eastern Donbas region in exchange for Nato membership, Volodymyr Zelensky has said.",
-       "hedged": false,
-       "syndicated_copy": false
-      },
-      {
-       "source": "CBC World",
-       "domain": "cbc.ca",
-       "title": "European security plan floated by U.S. would benefit Putin, Zelenskyy says",
-       "url": "https://www.cbc.ca/news/world/european-security-zelenskyy-putin-9.7422273?cmp=rss",
-       "date": "2026-11-14T19:06:09+00:00",
-       "sentence": "Zelenskyy said the U.S. had asked for the first time whether Ukraine would withdraw from parts of the Donbas region in eastern Ukraine that Russia does not control if Kyiv were admitted to NATO.",
-       "hedged": true,
-       "syndicated_copy": false
-      },
-      {
-       "source": "Al Jazeera",
-       "domain": "aljazeera.com",
-       "title": "Starshield restrictions help Russia’s energy attacks on Ukraine: Zelenskyy",
-       "url": "https://www.aljazeera.com/news/2026/11/15/starshield-restrictions-help-russias-energy-attacks-on-ukraine-zelenskyy?traffic_source=rss",
-       "date": "2026-11-15T13:37:08+00:00",
-       "sentence": "Zelenskyy said the US floated the idea of Ukraine withdrawing its remaining forces from the eastern Donbas region in exchange for NATO membership.",
-       "hedged": false,
-       "syndicated_copy": false
-      },
-      {
-       "source": "France 24",
-       "domain": "france24.com",
-       "title": "US envoy Jared Kushner reports ‘very positive progress’ in Ukraine peace talks",
-       "url": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks",
-       "date": "2026-12-02T02:54:40+00:00",
-       "sentence": "US Secretary of State Marco Rubio left for Europe on Tuesday to attend a NATO meeting amid growing concerns over what European countries consider Russian provocations, including the recent crash of three Russian cruise missiles in Poland, a NATO member.",
-       "hedged": true,
-       "syndicated_copy": false
-      },
-      {
-       "source": "France 24",
-       "domain": "france24.com",
-       "title": "US envoy Jared Kushner reports ‘very positive progress’ in Ukraine peace talks",
-       "url": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks",
-       "date": "2026-12-02T02:54:40+00:00",
-       "sentence": "US Secretary of State Marco Rubio left for Europe on Tuesday to attend a NATO meeting amid growing concerns over what European countries consider Russian provocations, including the recent crash of three Russian cruise missiles in Poland, a NATO member.",
-       "hedged": true,
-       "syndicated_copy": true
-      },
-      {
-       "source": "CBC World",
-       "domain": "cbc.ca",
-       "title": "Trump administration ready to halt Ukraine intelligence support, move troops from Europe if shutdown occurs",
-       "url": "https://www.cbc.ca/news/world/us-defence-memo-shutdown-ukraine-war-9.7452167?cmp=rss",
-       "date": "2026-12-08T12:30:11+00:00",
-       "sentence": "Trump has periodically berated ​the United States’ NATO allies, questioned the U.S. commitment to NATO’s Article 5 mutual defence pact and ⁠threatened to quit the alliance.",
-       "hedged": false,
-       "syndicated_copy": false
-      },
-      {
-       "source": "CBC World",
-       "domain": "cbc.ca",
-       "title": "Trump administration ready to halt Ukraine intelligence support, move troops from Europe if shutdown occurs",
-       "url": "https://www.cbc.ca/news/world/us-defence-memo-shutdown-ukraine-war-9.7452167?cmp=rss",
-       "date": "2026-12-08T12:30:11+00:00",
-       "sentence": "Trump has periodically berated ​the United States’ NATO allies, questioned the U.S. commitment to NATO’s Article 5 mutual defence pact and ⁠threatened to quit the alliance.",
-       "hedged": false,
-       "syndicated_copy": true
-      },
-      {
-       "source": "CBC World",
-       "domain": "cbc.ca",
-       "title": "'The United States will not stand idly by': A brief history of Canada-U.S. military relations",
-       "url": "https://www.cbc.ca/news/politics/u-s-canada-military-relations-history-9.7452451?cmp=rss",
-       "date": "2026-12-08T20:03:35+00:00",
-       "sentence": "Delegates at the NATO conference in Paris on Dec. 19, 1957, including Canadian prime minister John Diefenbaker, second from left. (Keystone/Getty Images)\nDevil's Brigade aside, the Korean War was the first major sustained co-operation between the Canadian Army and the U.S. army.",
-       "hedged": false,
-       "syndicated_copy": false
-      },
-      {
-       "source": "The Guardian World",
-       "domain": "theguardian.com",
-       "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
-       "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
-       "date": "2026-12-08T20:24:44+00:00",
-       "sentence": "The US president issued an ultimatum to US lawmakers on Monday, threatening to end aid to Ukraine and withdraw US troops from Nato countries and other American allies if Congress does not agree to extend government funding beyond Friday.",
-       "hedged": true,
-       "syndicated_copy": false
-      }
-     ]
-    },
-    {
-     "country": "FRA",
-     "action": "left",
-     "status": "single-source",
-     "wikidata": "unknown",
-     "independent_outlets": 1,
-     "evidence": [
-      {
-       "source": "France 24",
-       "domain": "france24.com",
-       "title": "🔴 Watch live: 'We must change everything,' French far-left presidential candidate Mélenchon says",
-       "url": "https://www.france24.com/en/france/20261107-french-presidential-hopeful-m%C3%A9lenchon-launches-campaign-by-vowing-lower-retirement-age",
-       "date": "2026-11-07T14:44:24+00:00",
-       "sentence": "On ​foreign policy, Mélenchon's programme reiterates his long-standing criticism of NATO and calls for France's gradual withdrawal from the military alliance, starting with an exit from its integrated military command.",
-       "hedged": false,
-       "syndicated_copy": false
-      },
-      {
-       "source": "France 24",
-       "domain": "france24.com",
-       "title": "🔴 Watch live: 'We must change everything,' French far-left presidential candidate Mélenchon says",
-       "url": "https://www.france24.com/en/france/20261107-french-presidential-hopeful-m%C3%A9lenchon-launches-campaign-by-vowing-lower-retirement-age",
-       "date": "2026-11-07T14:44:24+00:00",
-       "sentence": "France previously withdrew from NATO's integrated military command in 1966 under president Charles de Gaulle, a decision later reversed under right-wing president Nicolas Sarkozy in 2009.",
-       "hedged": false,
-       "syndicated_copy": false
-      }
-     ]
-    },
-    {
      "country": "AUS",
      "action": "joined",
      "status": "single-source",
@@ -2695,6 +2701,16 @@ window.TRAWLER_GROUPINGS = {
        "url": "https://www.theguardian.com/world/live/2026/nov/11/europe-ukraine-russia-us-talks-abu-dhabi-zelenskyy-latest-news-updates",
        "date": "2026-11-11T16:08:20+00:00",
        "sentence": "The G7 top diplomats stressed the need to secure long-term financial aid for Ukraine, as Kyiv’s allies sought ways to cover its budget beyond 2026, AFP reported.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
+       "url": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
+       "date": "2026-12-12T17:00:40+00:00",
+       "sentence": "In recent years, host leaders have often invited Ukraine’s president, Volodymyr Zelenskyy, though mostly his attendance has been at the G7 meetings.",
        "hedged": false,
        "syndicated_copy": false
       }
@@ -3856,6 +3872,98 @@ window.TRAWLER_GROUPINGS = {
    ]
   },
   {
+   "name": "Abraham Accords",
+   "status": "corroborated",
+   "wikidata": {
+    "qid": "Q135641904",
+    "label": "Abraham Accords Peace Institute",
+    "description": "U.S. nonprofit organization"
+   },
+   "color": "#46095d",
+   "members": [
+    {
+     "country": "ARE",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "action": "joined",
+     "independent_outlets": 1,
+     "hedged_only": false,
+     "evidence": [
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
+       "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss",
+       "date": "2026-12-11T00:38:41+00:00",
+       "sentence": "Relations between the UAE and Israel – established under the 2020 Abraham Accords – have included regional security coordination linked to Iran.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "ISR",
+     "status": "corroborated",
+     "wikidata": "unknown",
+     "action": "joined",
+     "independent_outlets": 2,
+     "hedged_only": false,
+     "evidence": [
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "Why is Jared Kushner suing over a book about his Middle East dealings?",
+       "url": "https://www.aljazeera.com/news/2026/12/4/why-is-jared-kushner-suing-over-a-book-about-his-middle-east-dealings?traffic_source=rss",
+       "date": "2026-12-04T19:28:06+00:00",
+       "sentence": "As a senior White House adviser during Trump’s first term, Kushner helped negotiate the 2020 Abraham Accords, under which Israel established diplomatic ties with Arab states including the UAE and Bahrain.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
+       "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss",
+       "date": "2026-12-11T00:38:41+00:00",
+       "sentence": "Relations between the UAE and Israel – established under the 2020 Abraham Accords – have included regional security coordination linked to Iran.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "DW World",
+       "domain": "dw.com",
+       "title": "In Gaza, Morocco balances ties with Israel and aid for Palestinians",
+       "url": "https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-world-4025-rdf",
+       "date": "2026-12-12T20:46:00+00:00",
+       "sentence": "Morocco and Israel established diplomatic relations in 2020 as part of the Abraham Accords, spearheaded by US President Donald Trump.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "MAR",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "action": "joined",
+     "independent_outlets": 1,
+     "hedged_only": false,
+     "evidence": [
+      {
+       "source": "DW World",
+       "domain": "dw.com",
+       "title": "In Gaza, Morocco balances ties with Israel and aid for Palestinians",
+       "url": "https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-world-4025-rdf",
+       "date": "2026-12-12T20:46:00+00:00",
+       "sentence": "Morocco and Israel established diplomatic relations in 2020 as part of the Abraham Accords, spearheaded by US President Donald Trump.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    }
+   ]
+  },
+  {
    "name": "Coalition",
    "status": "single-source",
    "wikidata": {
@@ -4147,68 +4255,6 @@ window.TRAWLER_GROUPINGS = {
        "date": "2026-12-08T20:03:35+00:00",
        "sentence": "Roosevelt, who wanted a closer relationship with Canada in the face of an expansionist Nazi Germany, said, \"I give to you assurance that the people of the United States will not stand idly by if domination of Canadian soil is threatened by any other empire.\"Two years later, in Ogdensburg, N.Y., Roosevelt and prime minister William Lyon Mackenzie King reached the Ogdensburg Agreement, which created",
        "hedged": true,
-       "syndicated_copy": false
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Abraham Accords",
-   "status": "single-source",
-   "wikidata": {
-    "qid": "Q135641904",
-    "label": "Abraham Accords Peace Institute",
-    "description": "U.S. nonprofit organization"
-   },
-   "color": "#46095d",
-   "members": [
-    {
-     "country": "ARE",
-     "status": "single-source",
-     "wikidata": "unknown",
-     "action": "joined",
-     "independent_outlets": 1,
-     "hedged_only": false,
-     "evidence": [
-      {
-       "source": "Al Jazeera",
-       "domain": "aljazeera.com",
-       "title": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
-       "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss",
-       "date": "2026-12-11T00:38:41+00:00",
-       "sentence": "Relations between the UAE and Israel – established under the 2020 Abraham Accords – have included regional security coordination linked to Iran.",
-       "hedged": false,
-       "syndicated_copy": false
-      }
-     ]
-    },
-    {
-     "country": "ISR",
-     "status": "single-source",
-     "wikidata": "unknown",
-     "action": "joined",
-     "independent_outlets": 1,
-     "hedged_only": false,
-     "evidence": [
-      {
-       "source": "Al Jazeera",
-       "domain": "aljazeera.com",
-       "title": "Why is Jared Kushner suing over a book about his Middle East dealings?",
-       "url": "https://www.aljazeera.com/news/2026/12/4/why-is-jared-kushner-suing-over-a-book-about-his-middle-east-dealings?traffic_source=rss",
-       "date": "2026-12-04T19:28:06+00:00",
-       "sentence": "As a senior White House adviser during Trump’s first term, Kushner helped negotiate the 2020 Abraham Accords, under which Israel established diplomatic ties with Arab states including the UAE and Bahrain.",
-       "hedged": false,
-       "syndicated_copy": false
-      },
-      {
-       "source": "Al Jazeera",
-       "domain": "aljazeera.com",
-       "title": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
-       "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss",
-       "date": "2026-12-11T00:38:41+00:00",
-       "sentence": "Relations between the UAE and Israel – established under the 2020 Abraham Accords – have included regional security coordination linked to Iran.",
-       "hedged": false,
        "syndicated_copy": false
       }
      ]
@@ -6031,8 +6077,8 @@ window.TRAWLER_GROUPINGS = {
    "group": "NATO",
    "country": "FRA",
    "action": "left",
-   "status": "single-source",
-   "wikidata": "unknown",
+   "status": "conflict",
+   "wikidata": "disagrees",
    "independent_outlets": 1,
    "evidence": [
     {
@@ -6461,8 +6507,8 @@ window.TRAWLER_GROUPINGS = {
    "group": "NATO",
    "country": "USA",
    "action": "left",
-   "status": "corroborated",
-   "wikidata": "unknown",
+   "status": "conflict",
+   "wikidata": "disagrees",
    "independent_outlets": 3,
    "evidence": [
     {
@@ -6592,6 +6638,16 @@ window.TRAWLER_GROUPINGS = {
      "url": "https://www.theguardian.com/world/live/2026/nov/11/europe-ukraine-russia-us-talks-abu-dhabi-zelenskyy-latest-news-updates",
      "date": "2026-11-11T16:08:20+00:00",
      "sentence": "The G7 top diplomats stressed the need to secure long-term financial aid for Ukraine, as Kyiv’s allies sought ways to cover its budget beyond 2026, AFP reported.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
+     "url": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
+     "date": "2026-12-12T17:00:40+00:00",
+     "sentence": "In recent years, host leaders have often invited Ukraine’s president, Volodymyr Zelenskyy, though mostly his attendance has been at the G7 meetings.",
      "hedged": false,
      "syndicated_copy": false
     }
@@ -7441,9 +7497,9 @@ window.TRAWLER_GROUPINGS = {
   },
   {
    "group": "Abraham Accords",
-   "country": "ISR,ARE",
+   "country": "ISR,ARE,MAR",
    "action": "new grouping",
-   "status": "single-source",
+   "status": "corroborated",
    "evidence": [
     {
      "source": "Al Jazeera",
@@ -7466,12 +7522,12 @@ window.TRAWLER_GROUPINGS = {
      "syndicated_copy": false
     },
     {
-     "source": "Al Jazeera",
-     "domain": "aljazeera.com",
-     "title": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
-     "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss",
-     "date": "2026-12-11T00:38:41+00:00",
-     "sentence": "Relations between the UAE and Israel – established under the 2020 Abraham Accords – have included regional security coordination linked to Iran.",
+     "source": "DW World",
+     "domain": "dw.com",
+     "title": "In Gaza, Morocco balances ties with Israel and aid for Palestinians",
+     "url": "https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-world-4025-rdf",
+     "date": "2026-12-12T20:46:00+00:00",
+     "sentence": "Morocco and Israel established diplomatic relations in 2020 as part of the Abraham Accords, spearheaded by US President Donald Trump.",
      "hedged": false,
      "syndicated_copy": false
     }

@@ -5027,5 +5027,87 @@
    "lon": 35.577777777777776
   }
  ],
- "Sin al-Fil|LBN": []
+ "Sin al-Fil|LBN": [],
+ "Benjamin Netanyahu|MMR": [],
+ "Mariupol|RUS,UKR": [
+  {
+   "qid": "Q37133",
+   "iso": "UKR",
+   "lat": 47.130555555556,
+   "lon": 37.563888888889
+  },
+  {
+   "qid": "Q949628",
+   "iso": "UKR",
+   "lat": 47.085277777778,
+   "lon": 37.555
+  },
+  {
+   "qid": "Q107295404",
+   "iso": "UKR",
+   "lat": 47.130555555556,
+   "lon": 37.563888888889
+  },
+  {
+   "qid": "Q97482653",
+   "iso": "UKR",
+   "lat": 47.168377,
+   "lon": 37.369557
+  },
+  {
+   "qid": "Q4281566",
+   "iso": "UKR",
+   "lat": 47.890833333333,
+   "lon": 31.888333333333
+  },
+  {
+   "qid": "Q4281580",
+   "iso": "UKR",
+   "lat": 50.42589961111111,
+   "lon": 30.47034918888889
+  },
+  {
+   "qid": "Q111269621",
+   "iso": "UKR",
+   "lat": 47.096111111111114,
+   "lon": 37.548611111111114
+  }
+ ],
+ "Russia’s Belgorod Region|RUS,UKR": [],
+ "Tel Aviv|MMR": [],
+ "Prime Minister Gadi|MMR": [],
+ "Tel Aviv|PSE": [],
+ "Prime Minister Gadi|PSE": [],
+ "Tel Aviv|LBN": [],
+ "Prime Minister Gadi|LBN": [],
+ "UNICEF|MMR": [],
+ "Shajareh Tayyebeh|MMR": [],
+ "Minab|MMR": [],
+ "Riyadh SANAA|YEM": [],
+ "Saudi-led|YEM": [],
+ "Saber Al-Mawadim District|YEM": [],
+ "Saber Al-Mawadim District|SDN": [],
+ "Coast Guard|YEM": [],
+ "Bureij|PSE": [
+  {
+   "qid": "Q2928440",
+   "iso": "PSE",
+   "lat": 31.439530555556,
+   "lon": 34.402938888889
+  },
+  {
+   "qid": "Q126389805",
+   "iso": "PSE",
+   "lat": 31.4329,
+   "lon": 34.4036
+  }
+ ],
+ "Bureij|LBN": [],
+ "Al-Arish|YEM": [],
+ "Al-Arish|MMR": [],
+ "Leading Baidoa Offensive|SOM": [],
+ "Staff Lt|PSE": [],
+ "Gaza City|LBN": [],
+ "Staff Lt|LBN": [],
+ "Arab|LBN": []
 }
