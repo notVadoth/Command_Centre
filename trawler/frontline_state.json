@@ -1,226 +1,6 @@
 {
  "reports": [
   {
-   "war": "myanmar",
-   "sides": [
-    "Military"
-   ],
-   "place": "Rakhine State",
-   "iso": "MMR",
-   "province": "Rakhine",
-   "province_id": "20573499B29373908448635",
-   "outlet": "France 24",
-   "host": "france24.com",
-   "partisan": false,
-   "title": "Myanmar: Junta carries out double-tap airstrikes targeting civilians",
-   "sentence": "Numerous civilian casualties have been documented in Rakhine State amid a renewed military offensive by the junta to regain control of the area.",
-   "url": "https://www.france24.com/en/tv-shows/the-observers/20261113-myanmar-junta-airstrikes-civilians",
-   "date": "2026-11-13T16:41:45+00:00",
-   "seen": "2026-11-13T18:46:18.329694+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "Palestinian",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "France 24",
-   "host": "france24.com",
-   "partisan": false,
-   "title": "West Bank: ‘Without international trade and financial support, large settlements would not exist’",
-   "sentence": "France is considering legislation to restrict trade with Israeli settlements in the occupied Palestinian territories, namely the West Bank.",
-   "url": "https://www.france24.com/en/video/20261113-west-bank-without-international-trade-and-financial-support-large-settlements-would-not-exist-1",
-   "date": "2026-11-13T16:15:44+00:00",
-   "seen": "2026-11-13T18:46:18.329694+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Oleshky",
-   "iso": "UKR",
-   "province": "Kherson Oblast",
-   "province_id": "14850775B65901307765467",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "\"Literally fighting for their lives\": Human Rights Commissioner's Office shares stories of evacuees from Russian-occupied Oleshky",
-   "sentence": "\"Literally fighting for their lives\": Human Rights Commissioner's Office shares stories of evacuees from Russian-occupied Oleshky.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/13/8062791/",
-   "date": "2026-11-13T17:22:00+00:00",
-   "seen": "2026-11-13T18:46:18.329694+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Zaporizhzhia",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Russian attack on Zaporizhzhia on 13 November: number injured rises to 50, including 8 children – photos",
-   "sentence": "Russian attack on Zaporizhzhia on 13 November: number injured rises to 50, including 8 children",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/13/8062775/",
-   "date": "2026-11-13T16:31:00+00:00",
-   "seen": "2026-11-13T18:46:18.329694+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Institute",
-   "iso": "RUS",
-   "province": "Moscow Oblast",
-   "province_id": "28173009B74836580104791",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Russian attack on Institute of Traumatology and Orthopaedics in Kyiv injures three patients – photos",
-   "sentence": "Russian attack on Institute of Traumatology and Orthopaedics in Kyiv injures three patients",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/13/8062737/",
-   "date": "2026-11-13T13:21:00+00:00",
-   "seen": "2026-11-13T18:46:18.329694+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Traumatology",
-   "iso": "RUS",
-   "province": "Kemerovo Oblast",
-   "province_id": "28173009B4400867918714",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Russian attack on Institute of Traumatology and Orthopaedics in Kyiv injures three patients – photos",
-   "sentence": "Russian attack on Institute of Traumatology and Orthopaedics in Kyiv injures three patients",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/13/8062737/",
-   "date": "2026-11-13T13:21:00+00:00",
-   "seen": "2026-11-13T18:46:18.329694+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Ukraine"
-   ],
-   "place": "Kherson Region",
-   "iso": "UKR",
-   "province": "Kherson Oblast",
-   "province_id": "14850775B65901307765467",
-   "outlet": "TASS",
-   "host": "tass.com",
-   "partisan": true,
-   "title": "Ukrainian attacks kill four civilians, injure 25 in Kherson Region in past week",
-   "sentence": "Ukrainian attacks kill four civilians, injure 25 in Kherson Region in past week.",
-   "url": "https://tass.com/politics/2217879",
-   "date": "2026-11-13T13:11:35+00:00",
-   "seen": "2026-11-13T18:46:18.329694+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Aden Province",
-   "iso": "YEM",
-   "province": "‘Adan Governorate",
-   "province_id": "18629408B11945654439238",
-   "outlet": "Tehran Times",
-   "host": "tehrantimes.com",
-   "partisan": false,
-   "title": "Yemeni forces complete Aden encirclement",
-   "sentence": "Forces loyal to Yemen’s Ansarallah movement have managed to make major advances against Saudi-backed militants south of the Bab el-Mandeb Strait, officially completing the encirclement of Aden Province.",
-   "url": "https://www.tehrantimes.com/news/532098/Yemeni-forces-complete-Aden-encirclement",
-   "date": "2026-11-13T16:03:45+00:00",
-   "seen": "2026-11-13T18:46:18.329694+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Odesa",
-   "iso": "UKR",
-   "province": "Odessa Oblast",
-   "province_id": "14850775B53240635394722",
-   "outlet": "Africanews",
-   "host": "africanews.com",
-   "partisan": false,
-   "title": "Ukraine: Russian drone attacks hit Kyiv hospital, leave two dead in Odesa",
-   "sentence": "Russian overnight attacks on Ukraine killed at least two person in Odesa and injured another at a hospital in Kyiv.",
-   "url": "http://www.africanews.com/2026/11/13/ukraine-russian-drone-attacks-hit-kyiv-hospital-leave-one-dead-in-odesa/",
-   "date": "2026-11-13T11:00:16+00:00",
-   "seen": "2026-11-13T18:46:18.329694+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Kharkov",
-   "iso": "UKR",
-   "province": "Kharkiv Oblast",
-   "province_id": "14850775B15913324833724",
-   "outlet": "Voennoe Delo",
-   "host": "voennoedelo.com",
-   "partisan": false,
-   "title": "Russian Forces Liberate Kotovka in Kharkov Region After Month of Fighting",
-   "sentence": "Russia's Defense Ministry says troops captured Kotovka in the Kharkov region after more than a month of fighting, increasing pressure on a key regional road.",
-   "url": "https://voennoedelo.com/en/posts/id22159-russian-troops-take-kotovka-after-month-long-kharkov-battle",
-   "date": "2026-11-13T07:01:00+00:00",
-   "seen": "2026-11-13T18:46:18.329694+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis",
-    "Government"
-   ],
-   "place": "Taiz",
-   "iso": "YEM",
-   "province": "Ta'izz Governorate",
-   "province_id": "18629408B66245584752084",
-   "outlet": "Middle East Eye",
-   "host": "middleeasteye.net",
-   "partisan": false,
-   "title": "Yemeni forces say they repelled large-scale Houthi attack in Taiz",
-   "sentence": "Yemeni forces say they repelled large-scale Houthi attack in Taiz.",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-forces-say-they-repelled-large-scale-houthi-attack-taiz",
-   "date": "2026-11-13T03:59:00+00:00",
-   "seen": "2026-11-13T18:46:18.329694+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Aden",
-   "iso": "YEM",
-   "province": "‘Adan Governorate",
-   "province_id": "18629408B11945654439238",
-   "outlet": "T&#252;rkiye Today",
-   "host": "turkiyetoday.com",
-   "partisan": false,
-   "title": "Yemen's government braces for Houthi assault as fighters advance toward Aden",
-   "sentence": "Yemen's government braces for Houthi assault as fighters advance toward Aden.",
-   "url": "https://www.turkiyetoday.com/region/yemens-government-braces-for-houthi-assault-as-fighters-advance-toward-aden-3232326",
-   "date": "2026-11-13T08:28:00+00:00",
-   "seen": "2026-11-13T18:46:18.329694+00:00"
-  },
-  {
    "war": "russia-ukraine",
    "sides": [
     "Russia"
@@ -454,60 +234,6 @@
    "sentence": "The SAF successes in Kordofan are seeing the battle against the RSF turn in favour of the Sudanese government.",
    "url": "https://www.msn.com/en-us/news/other/how-saf-successes-in-sudan-s-kordofan-could-turn-tide-against-the-rsf/ar-AA2hq2oP",
    "date": "2026-11-14T04:49:17+00:00",
-   "seen": "2026-11-14T17:17:43.968937+00:00"
-  },
-  {
-   "war": "sudan",
-   "sides": [
-    "SAF"
-   ],
-   "place": "West Kordofan",
-   "iso": "SDN",
-   "province": "West Kordofan",
-   "province_id": "86620642B26042209819562",
-   "outlet": "The Rio Times",
-   "host": "riotimesonline.com",
-   "partisan": false,
-   "title": "Sudan Army Says It Has Taken Khuwei Town",
-   "sentence": "Sudan's army and Joint Force say they took Khuwei in West Kordofan on 13 November.",
-   "url": "https://www.riotimesonline.com/sudan-army-says-it-has-taken-khuwei-town/",
-   "date": "2026-11-14T01:33:00+00:00",
-   "seen": "2026-11-14T17:17:43.968937+00:00"
-  },
-  {
-   "war": "sudan",
-   "sides": [
-    "SAF"
-   ],
-   "place": "West Kordofan",
-   "iso": "SDN",
-   "province": "West Kordofan",
-   "province_id": "86620642B26042209819562",
-   "outlet": "Anadolu Agency",
-   "host": "aa.com.tr",
-   "partisan": false,
-   "title": "Sudanese army advances in West Kordofan, says it downed drone from Ethiopia",
-   "sentence": "The Sudanese army advanced into several areas near Al-Khuway in West Kordofan state Friday, while separately announcing that it had shot down a drone that crossed into Blue Nile state from Ethiopia.",
-   "url": "https://www.aa.com.tr/en/middle-east/sudanese-army-advances-in-west-kordofan-says-it-downed-drone-from-ethiopia/4124681",
-   "date": "2026-11-13T13:45:00+00:00",
-   "seen": "2026-11-14T17:17:43.968937+00:00"
-  },
-  {
-   "war": "sudan",
-   "sides": [
-    "SAF"
-   ],
-   "place": "Blue Nile",
-   "iso": "SDN",
-   "province": "Blue Nile",
-   "province_id": "86620642B86272532082738",
-   "outlet": "Anadolu Agency",
-   "host": "aa.com.tr",
-   "partisan": false,
-   "title": "Sudanese army advances in West Kordofan, says it downed drone from Ethiopia",
-   "sentence": "The Sudanese army advanced into several areas near Al-Khuway in West Kordofan state Friday, while separately announcing that it had shot down a drone that crossed into Blue Nile state from Ethiopia.",
-   "url": "https://www.aa.com.tr/en/middle-east/sudanese-army-advances-in-west-kordofan-says-it-downed-drone-from-ethiopia/4124681",
-   "date": "2026-11-13T13:45:00+00:00",
    "seen": "2026-11-14T17:17:43.968937+00:00"
   },
   {
@@ -9965,6 +9691,207 @@
    "url": "https://themedialine.org/life-lines/technology/israels-revolutionary-technologies-in-defense-and-health/",
    "date": "2026-12-12T14:48:00+00:00",
    "seen": "2026-12-13T03:17:53.547624+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Dnipropetrovsk Oblast",
+   "iso": "UKR",
+   "province": "Dnipropetrovsk Oblast",
+   "province_id": "14850775B41808765507575",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Two injured and energy facility damaged in Russian attacks on Dnipropetrovsk Oblast",
+   "sentence": "Two injured and energy facility damaged in Russian attacks on Dnipropetrovsk Oblast.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/13/8067578/",
+   "date": "2026-12-13T17:40:00+00:00",
+   "seen": "2026-12-14T02:39:18.655586+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Zaporizhzhia",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Six injured in Russian attack on medical facility in Zaporizhzhia – photos",
+   "sentence": "Six injured in Russian attack on medical facility in Zaporizhzhia",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/13/8067566/",
+   "date": "2026-12-13T15:41:00+00:00",
+   "seen": "2026-12-14T02:39:18.655586+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Crimea",
+   "iso": "UKR",
+   "province": "Autonomous Republic of Crimea",
+   "province_id": "14850775B24260608407062",
+   "outlet": "Japan Times",
+   "host": "japantimes.co.jp",
+   "partisan": false,
+   "title": "Putin set out to capture Ukraine. Now he’s trying to destroy it.",
+   "sentence": "Kyiv's forces have largely halted Russian advances, stopped over half of Moscow's oil refining capacity and weakened Putin's prestige by damaging a bridge to occupied Crimea.",
+   "url": "https://www.japantimes.co.jp/news/2026/12/13/world/putin-capture-destroy-ukraine/",
+   "date": "2026-12-13T08:47:00+00:00",
+   "seen": "2026-12-14T02:39:18.655586+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Gaza",
+   "iso": "PSE",
+   "province": "Gaza",
+   "province_id": "83478781B7121896376882",
+   "outlet": "Al Jazeera",
+   "host": "aljazeera.com",
+   "partisan": false,
+   "title": "Iran war live: Trump says US ‘may go offensive’ and ‘finish it all off’",
+   "sentence": "Iran's FM says 'there is no military solution' to disputes as fighting rages in Yemen and Israel kills nine in Gaza.",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+   "date": "2026-12-14T00:00:00+00:00",
+   "seen": "2026-12-14T02:39:18.655586+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Gaza",
+   "iso": "PSE",
+   "province": "Gaza",
+   "province_id": "83478781B7121896376882",
+   "outlet": "Dawn",
+   "host": "dawn.com",
+   "partisan": false,
+   "title": "New Israeli PM",
+   "sentence": "Around 75,000 Palestinians in occupied Gaza have been slaughtered by Israeli forces in the span of a little over three years",
+   "url": "https://www.dawn.com/news/2050870/new-israeli-pm",
+   "date": "2026-12-13T13:31:02+00:00",
+   "seen": "2026-12-14T02:39:18.655586+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis",
+    "Government"
+   ],
+   "place": "Taiz Governorate",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "yemenmonitor",
+   "host": "yemenmonitor.com",
+   "partisan": false,
+   "title": "Fierce Clashes Continue in Taiz for Fourth Consecutive Day: What Are the Details?",
+   "sentence": "Fighting fronts in Taiz Governorate, southwestern Yemen, have witnessed fierce clashes for the fourth consecutive day between Yemeni army forces, backed by the Popular Resistance, and Houthi fighters.",
+   "url": "https://www.yemenmonitor.com/en/Details/ArtMID/908/ArticleID/190816",
+   "date": "2026-12-13T16:00:00+00:00",
+   "seen": "2026-12-14T02:39:18.655586+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Garowe Online",
+   "host": "garoweonline.com",
+   "partisan": false,
+   "title": "Yemen Forces Battle Houthis in Taiz",
+   "sentence": "Yemen Forces Battle Houthis in Taiz.",
+   "url": "https://www.garoweonline.com/en/live/live-yemen-government-forces-clash-with-houthis-south-of-taiz",
+   "date": "2026-12-13T07:58:00+00:00",
+   "seen": "2026-12-14T02:39:18.655586+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Outlook India",
+   "host": "outlookindia.com",
+   "partisan": false,
+   "title": "Yemen's Taiz Under Siege: Why Houthis Have Cut Communications In The Besieged City",
+   "sentence": "Houthi forces have cut phone and internet services in Yemen's besieged city of Taiz and closed its last access road, according to the government, as fighting intensifies and aid groups warn of a worse ...",
+   "url": "https://www.outlookindia.com/international/houthis-cut-taiz-communications-yemen-besieged-city-siege-explained-internet-blackout",
+   "date": "2026-12-13T12:06:00+00:00",
+   "seen": "2026-12-14T02:39:18.655586+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Yahoo",
+   "host": "yahoo.com",
+   "partisan": false,
+   "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
+   "sentence": "Yemen’s armed forces claim 68 attacks on Houthi positions in Taiz, on fourth day of fighting for control of city.",
+   "url": "https://www.yahoo.com/news/world/articles/houthi-drone-downed-near-riyadh-135456397.html",
+   "date": "2026-12-13T05:54:00+00:00",
+   "seen": "2026-12-14T02:39:18.655586+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis",
+    "Government"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Asharq Al-Awsat on MSN",
+   "host": "msn.com",
+   "partisan": false,
+   "title": "Taiz battles wear down Houthis for third straight day despite siege",
+   "sentence": "Aden: Yemeni government forces, backed by the Popular Resistance, continued to wear down Houthi forces around Taiz for a third straight day, thwarting repeated attempts to advance toward the city as ...",
+   "url": "https://www.msn.com/en-ae/news/other/taiz-battles-wear-down-houthis-for-third-straight-day-despite-siege/ar-AA2jrVm1",
+   "date": "2026-12-12T23:02:21+00:00",
+   "seen": "2026-12-14T02:39:18.655586+00:00"
+  },
+  {
+   "war": "sudan",
+   "sides": [
+    "RSF"
+   ],
+   "place": "El-Fasher",
+   "iso": "SDN",
+   "province": "North Darfur",
+   "province_id": "86620642B32784125865646",
+   "outlet": "Eurasia Review",
+   "host": "eurasiareview.com",
+   "partisan": false,
+   "title": "Could Perpetrators Of Sudan’s El-Fasher Massacre Escape Justice? – Analysis",
+   "sentence": "More than a year after the RSF seized El-Fasher in October 2025, witnesses and UN investigators report thousands of killings in the first days o ...",
+   "url": "https://www.eurasiareview.com/14122026-could-perpetrators-of-sudans-el-fasher-massacre-escape-justice-analysis/",
+   "date": "2026-12-13T16:00:00+00:00",
+   "seen": "2026-12-14T02:39:18.655586+00:00"
   }
  ],
  "truce": [

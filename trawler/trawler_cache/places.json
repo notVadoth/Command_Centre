@@ -5109,5 +5109,37 @@
  "Staff Lt|PSE": [],
  "Gaza City|LBN": [],
  "Staff Lt|LBN": [],
- "Arab|LBN": []
+ "Arab|LBN": [],
+ "Israelis|PSE": [],
+ "Israelis|LBN": [],
+ "Beirut|PSE": [],
+ "Central Asia|RUS,UKR": [],
+ "Central Asia|MMR": [],
+ "Destinus|RUS,UKR": [],
+ "Belgorod Region's Valuyki|RUS,UKR": [],
+ "Chinese-made|MMR": [],
+ "West African|MMR": [],
+ "Türkiye|PSE": [],
+ "Türkiye|LBN": [],
+ "Taiz Governorate|SDN": [],
+ "Dec|YEM": [],
+ "El-Fasher|SDN": [
+  {
+   "qid": "Q311204",
+   "iso": "SDN",
+   "lat": 13.626983333333,
+   "lon": 25.349583333333
+  },
+  {
+   "qid": "Q1433286",
+   "iso": "SDN",
+   "lat": 13.614722222222,
+   "lon": 25.324444444444
+  }
+ ],
+ "Youssouf Toloba|MMR": [],
+ "Somalia|SDN": [],
+ "Uganda|SDN": [],
+ "Misyar|BFA,MLI,NER": [],
+ "Aleppo|BFA,MLI,NER": []
 }
