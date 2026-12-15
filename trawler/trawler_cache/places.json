@@ -5141,5 +5141,22 @@
  "Somalia|SDN": [],
  "Uganda|SDN": [],
  "Misyar|BFA,MLI,NER": [],
- "Aleppo|BFA,MLI,NER": []
+ "Aleppo|BFA,MLI,NER": [],
+ "Hamas-led|PSE": [],
+ "Hamas-led|LBN": [],
+ "West Bank Read|RUS,UKR": [],
+ "Tel Aviv Read|PSE": [],
+ "Tel Aviv Read|LBN": [],
+ "Kucheriv Yar|RUS,UKR": [
+  {
+   "qid": "Q4249973",
+   "iso": "UKR",
+   "lat": 48.506388888889,
+   "lon": 37.274444444444
+  }
+ ],
+ "Donetsk Oblast's Pokrovsk|RUS,UKR": [],
+ "Fighting|YEM": [],
+ "Houthis|BFA,MLI,NER": [],
+ "Burkina Faso|MMR": []
 }

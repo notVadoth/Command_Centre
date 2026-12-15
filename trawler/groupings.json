@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T02:38:50.505629+00:00",
+ "generated": "2026-12-15T08:55:38.691159+00:00",
  "extractor": "rules",
  "verification": {
   "wikidata": true,
@@ -12,7 +12,7 @@
    "conflict": "Wikidata contradicts the claim — review"
   }
  },
- "articles_in_store": 4909,
+ "articles_in_store": 5038,
  "blocs": {
   "EU": {
    "name": "European Union",
@@ -52,6 +52,7 @@
     "CHN",
     "GBR",
     "RUS",
+    "SRB",
     "UKR",
     "USA"
    ],
@@ -62,6 +63,45 @@
    },
    "baseline_audit": null,
    "changes": [
+    {
+     "country": "SRB",
+     "action": "applied",
+     "status": "corroborated",
+     "wikidata": "unknown",
+     "independent_outlets": 2,
+     "evidence": [
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "Serbia detains police officers over alleged use of force against protesters",
+       "url": "https://www.theguardian.com/world/2026/nov/04/serbia-officers-protesters",
+       "date": "2026-11-04T20:42:14+00:00",
+       "sentence": "Anti-corruption protests swept ⁠across Serbia, ​a candidate for European Union membership, in 2025 and 2026 after 16 people died when a concrete canopy ⁠on a renovated railway station in the city of Novi Sad collapsed on 1 November 2024.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
+       "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
+       "date": "2026-12-13T17:15:15+00:00",
+       "sentence": "Under its former leader Aleksandar Vučić, Serbia maintained close ties to the Kremlin and declined to follow western sanctions against Russia, while also aspiring to join the EU.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "CBC World",
+       "domain": "cbc.ca",
+       "title": "Sabotage not ruled out in deadly Serbian explosives factory blast",
+       "url": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-investigation-9.7460939?cmp=rss",
+       "date": "2026-12-14T18:11:00+00:00",
+       "sentence": "Volunteers prepare aid for residents affected by deadly explosions at the area housing an explosives plant run by Prva Iskra-Namenska Proizvodnja, a state-owned defence and chemical manufacturing company in Baric, at a hangar in the Dorcol neigbourhood of Belgrade, Serbia, on Monday. (Zorana Jevtic/Reuters)\nRussia, China and Western nations have all sent condolence messages to Serbia, a candidate ",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
     {
      "country": "GBR",
      "action": "applied",
@@ -506,6 +546,16 @@
        "sentence": "Under its former leader Aleksandar Vučić, Serbia maintained close ties to the Kremlin and declined to follow western sanctions against Russia, while also aspiring to join the EU.",
        "hedged": false,
        "syndicated_copy": false
+      },
+      {
+       "source": "CBC World",
+       "domain": "cbc.ca",
+       "title": "Sabotage not ruled out in deadly Serbian explosives factory blast",
+       "url": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-investigation-9.7460939?cmp=rss",
+       "date": "2026-12-14T18:11:00+00:00",
+       "sentence": "Volunteers prepare aid for residents affected by deadly explosions at the area housing an explosives plant run by Prva Iskra-Namenska Proizvodnja, a state-owned defence and chemical manufacturing company in Baric, at a hangar in the Dorcol neigbourhood of Belgrade, Serbia, on Monday. (Zorana Jevtic/Reuters)\nRussia, China and Western nations have all sent condolence messages to Serbia, a candidate ",
+       "hedged": false,
+       "syndicated_copy": false
       }
      ]
     },
@@ -750,7 +800,7 @@
      "action": "applied",
      "status": "corroborated",
      "wikidata": "unknown",
-     "independent_outlets": 2,
+     "independent_outlets": 3,
      "evidence": [
       {
        "source": "The Guardian World",
@@ -769,6 +819,16 @@
        "url": "https://www.dw.com/en/germany-china-diplomacy-stuck-on-trade-tensions-russia-support/a-80158989?maca=en-rss-en-world-4025-rdf",
        "date": "2026-12-07T13:09:00+00:00",
        "sentence": "The EU says the pause also applies to European companies, although Brussels was not party to the US-China agreement.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "CBC World",
+       "domain": "cbc.ca",
+       "title": "Sabotage not ruled out in deadly Serbian explosives factory blast",
+       "url": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-investigation-9.7460939?cmp=rss",
+       "date": "2026-12-14T18:11:00+00:00",
+       "sentence": "Volunteers prepare aid for residents affected by deadly explosions at the area housing an explosives plant run by Prva Iskra-Namenska Proizvodnja, a state-owned defence and chemical manufacturing company in Baric, at a hangar in the Dorcol neigbourhood of Belgrade, Serbia, on Monday. (Zorana Jevtic/Reuters)\nRussia, China and Western nations have all sent condolence messages to Serbia, a candidate ",
        "hedged": false,
        "syndicated_copy": false
       }
@@ -818,35 +878,6 @@
        "url": "https://www.dw.com/en/peter-magyar-meets-volodymyr-zelenskyy-hungary-and-ukraine-make-a-fresh-start-after-the-icy-relations-of-the-viktor-orban-era/a-80054175?maca=en-rss-en-world-4025-rdf",
        "date": "2026-11-25T18:52:00+00:00",
        "sentence": "Hungary subsequently dropped its obstruction of the opening of negotiating clusters for Ukraine's EU accession.",
-       "hedged": false,
-       "syndicated_copy": false
-      }
-     ]
-    },
-    {
-     "country": "SRB",
-     "action": "applied",
-     "status": "single-source",
-     "wikidata": "unknown",
-     "independent_outlets": 1,
-     "evidence": [
-      {
-       "source": "The Guardian World",
-       "domain": "theguardian.com",
-       "title": "Serbia detains police officers over alleged use of force against protesters",
-       "url": "https://www.theguardian.com/world/2026/nov/04/serbia-officers-protesters",
-       "date": "2026-11-04T20:42:14+00:00",
-       "sentence": "Anti-corruption protests swept ⁠across Serbia, ​a candidate for European Union membership, in 2025 and 2026 after 16 people died when a concrete canopy ⁠on a renovated railway station in the city of Novi Sad collapsed on 1 November 2024.",
-       "hedged": false,
-       "syndicated_copy": false
-      },
-      {
-       "source": "The Guardian World",
-       "domain": "theguardian.com",
-       "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
-       "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
-       "date": "2026-12-13T17:15:15+00:00",
-       "sentence": "Under its former leader Aleksandar Vučić, Serbia maintained close ties to the Kremlin and declined to follow western sanctions against Russia, while also aspiring to join the EU.",
        "hedged": false,
        "syndicated_copy": false
       }
@@ -1030,6 +1061,26 @@
        "url": "https://www.cbc.ca/news/politics/carney-charlemagne-prize-europe-eu-canada-unity-9.7449508?cmp=rss",
        "date": "2026-12-05T15:30:43+00:00",
        "sentence": "Carney says, unequivocally, Canada seeking to become the EU's 1st associate member\nThe prime minister also said he, European Commission President Ursula von der Leyen and European Council President António Costa will convene the EU's College of Commissioners and Canada's federal cabinet in March.",
+       "hedged": false,
+       "syndicated_copy": true
+      },
+      {
+       "source": "CBC World",
+       "domain": "cbc.ca",
+       "title": "Carney tells Trump about all the trade deals he's signed with other partners",
+       "url": "https://www.cbc.ca/news/politics/carney-trump-trade-deals-9.7461619?cmp=rss",
+       "date": "2026-12-14T23:59:08+00:00",
+       "sentence": "Carney says, unequivocally, Canada seeking to become the EU's 1st associate member\nCarney and EU leaders will meet again in March to start to finalize some of the details of drawing closer together through this new membership structure that will take the current free-trading relationship to another level.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "CBC World",
+       "domain": "cbc.ca",
+       "title": "Carney tells Trump about all the trade deals he's signed with other partners",
+       "url": "https://www.cbc.ca/news/politics/carney-trump-trade-deals-9.7461619?cmp=rss",
+       "date": "2026-12-14T23:59:08+00:00",
+       "sentence": "Carney says, unequivocally, Canada seeking to become the EU's 1st associate member\nCarney and EU leaders will meet again in March to start to finalize some of the details of drawing closer together through this new membership structure that will take the current free-trading relationship to another level.",
        "hedged": false,
        "syndicated_copy": true
       }
@@ -1565,6 +1616,25 @@
      ]
     },
     {
+     "country": "ISR",
+     "action": "applied",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "independent_outlets": 1,
+     "evidence": [
+      {
+       "source": "France 24",
+       "domain": "france24.com",
+       "title": "EU top chief visits Israel as new government seeks to mend ties with West",
+       "url": "https://www.france24.com/en/middle-east/20261215-eu-top-chief-visits-israel-as-new-government-seeks-to-mend-ties-with-west",
+       "date": "2026-12-15T07:01:28+00:00",
+       "sentence": "EU top chief visits Israel as new government seeks to mend ties with West.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
      "country": "MNE",
      "action": "joined",
      "status": "speculative",
@@ -1767,162 +1837,8 @@
     "qid": "Q7184",
     "label": null
    },
-   "baseline_audit": {
-    "in_wikidata_not_baseline": [],
-    "in_baseline_not_wikidata": [
-     "DNK",
-     "NLD"
-    ]
-   },
+   "baseline_audit": null,
    "changes": [
-    {
-     "country": "FRA",
-     "action": "left",
-     "status": "conflict",
-     "wikidata": "disagrees",
-     "independent_outlets": 1,
-     "evidence": [
-      {
-       "source": "France 24",
-       "domain": "france24.com",
-       "title": "🔴 Watch live: 'We must change everything,' French far-left presidential candidate Mélenchon says",
-       "url": "https://www.france24.com/en/france/20261107-french-presidential-hopeful-m%C3%A9lenchon-launches-campaign-by-vowing-lower-retirement-age",
-       "date": "2026-11-07T14:44:24+00:00",
-       "sentence": "On ​foreign policy, Mélenchon's programme reiterates his long-standing criticism of NATO and calls for France's gradual withdrawal from the military alliance, starting with an exit from its integrated military command.",
-       "hedged": false,
-       "syndicated_copy": false
-      },
-      {
-       "source": "France 24",
-       "domain": "france24.com",
-       "title": "🔴 Watch live: 'We must change everything,' French far-left presidential candidate Mélenchon says",
-       "url": "https://www.france24.com/en/france/20261107-french-presidential-hopeful-m%C3%A9lenchon-launches-campaign-by-vowing-lower-retirement-age",
-       "date": "2026-11-07T14:44:24+00:00",
-       "sentence": "France previously withdrew from NATO's integrated military command in 1966 under president Charles de Gaulle, a decision later reversed under right-wing president Nicolas Sarkozy in 2009.",
-       "hedged": false,
-       "syndicated_copy": false
-      }
-     ]
-    },
-    {
-     "country": "USA",
-     "action": "left",
-     "status": "conflict",
-     "wikidata": "disagrees",
-     "independent_outlets": 3,
-     "evidence": [
-      {
-       "source": "DW World",
-       "domain": "dw.com",
-       "title": "Ukraine: Zelenskyy says security deal could go to referendum",
-       "url": "https://www.dw.com/en/ukraine-zelenskyy-says-security-deal-could-go-to-referendum/a-79947535?maca=en-rss-en-world-4025-rdf",
-       "date": "2026-11-14T11:40:00+00:00",
-       "sentence": "Ukrainian President Volodymyr Zelenskyy said US peace envoys asked whether Kyiv would withdraw from its eastern region of ‌Donbas ⁠in exchange ⁠for joining NATO, according to remarks to the media published on Saturday.",
-       "hedged": true,
-       "syndicated_copy": false
-      },
-      {
-       "source": "Al Jazeera",
-       "domain": "aljazeera.com",
-       "title": "Three killed in Russia as Ukraine claims US floated NATO membership option",
-       "url": "https://www.aljazeera.com/news/2026/11/14/three-killed-in-russia-as-ukraine-claims-us-floated-nato-membership-option?traffic_source=rss",
-       "date": "2026-11-14T11:43:06+00:00",
-       "sentence": "Meanwhile, in Friday’s comments to reporters that were under embargo until Saturday, Ukrainian President Volodymyr Zelenskyy said United States negotiators had asked during this week’s Abu Dhabi talks whether Ukraine would withdraw its troops from its eastern region of Donbas in exchange for joining NATO, the transatlantic military alliance.",
-       "hedged": true,
-       "syndicated_copy": false
-      },
-      {
-       "source": "BBC World",
-       "domain": "bbc.co.uk",
-       "title": "US has floated Ukraine ceding Donbas for Nato membership, Zelensky says",
-       "url": "https://www.bbc.co.uk/news/articles/cwvg2l312ylqo?at_medium=RSS&at_campaign=rss",
-       "date": "2026-11-14T15:15:57+00:00",
-       "sentence": "US negotiators have touted the idea of Ukraine withdrawing its remaining forces from the eastern Donbas region in exchange for Nato membership, Volodymyr Zelensky has said.",
-       "hedged": false,
-       "syndicated_copy": false
-      },
-      {
-       "source": "CBC World",
-       "domain": "cbc.ca",
-       "title": "European security plan floated by U.S. would benefit Putin, Zelenskyy says",
-       "url": "https://www.cbc.ca/news/world/european-security-zelenskyy-putin-9.7422273?cmp=rss",
-       "date": "2026-11-14T19:06:09+00:00",
-       "sentence": "Zelenskyy said the U.S. had asked for the first time whether Ukraine would withdraw from parts of the Donbas region in eastern Ukraine that Russia does not control if Kyiv were admitted to NATO.",
-       "hedged": true,
-       "syndicated_copy": false
-      },
-      {
-       "source": "Al Jazeera",
-       "domain": "aljazeera.com",
-       "title": "Starshield restrictions help Russia’s energy attacks on Ukraine: Zelenskyy",
-       "url": "https://www.aljazeera.com/news/2026/11/15/starshield-restrictions-help-russias-energy-attacks-on-ukraine-zelenskyy?traffic_source=rss",
-       "date": "2026-11-15T13:37:08+00:00",
-       "sentence": "Zelenskyy said the US floated the idea of Ukraine withdrawing its remaining forces from the eastern Donbas region in exchange for NATO membership.",
-       "hedged": false,
-       "syndicated_copy": false
-      },
-      {
-       "source": "France 24",
-       "domain": "france24.com",
-       "title": "US envoy Jared Kushner reports ‘very positive progress’ in Ukraine peace talks",
-       "url": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks",
-       "date": "2026-12-02T02:54:40+00:00",
-       "sentence": "US Secretary of State Marco Rubio left for Europe on Tuesday to attend a NATO meeting amid growing concerns over what European countries consider Russian provocations, including the recent crash of three Russian cruise missiles in Poland, a NATO member.",
-       "hedged": true,
-       "syndicated_copy": false
-      },
-      {
-       "source": "France 24",
-       "domain": "france24.com",
-       "title": "US envoy Jared Kushner reports ‘very positive progress’ in Ukraine peace talks",
-       "url": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks",
-       "date": "2026-12-02T02:54:40+00:00",
-       "sentence": "US Secretary of State Marco Rubio left for Europe on Tuesday to attend a NATO meeting amid growing concerns over what European countries consider Russian provocations, including the recent crash of three Russian cruise missiles in Poland, a NATO member.",
-       "hedged": true,
-       "syndicated_copy": true
-      },
-      {
-       "source": "CBC World",
-       "domain": "cbc.ca",
-       "title": "Trump administration ready to halt Ukraine intelligence support, move troops from Europe if shutdown occurs",
-       "url": "https://www.cbc.ca/news/world/us-defence-memo-shutdown-ukraine-war-9.7452167?cmp=rss",
-       "date": "2026-12-08T12:30:11+00:00",
-       "sentence": "Trump has periodically berated ​the United States’ NATO allies, questioned the U.S. commitment to NATO’s Article 5 mutual defence pact and ⁠threatened to quit the alliance.",
-       "hedged": false,
-       "syndicated_copy": false
-      },
-      {
-       "source": "CBC World",
-       "domain": "cbc.ca",
-       "title": "Trump administration ready to halt Ukraine intelligence support, move troops from Europe if shutdown occurs",
-       "url": "https://www.cbc.ca/news/world/us-defence-memo-shutdown-ukraine-war-9.7452167?cmp=rss",
-       "date": "2026-12-08T12:30:11+00:00",
-       "sentence": "Trump has periodically berated ​the United States’ NATO allies, questioned the U.S. commitment to NATO’s Article 5 mutual defence pact and ⁠threatened to quit the alliance.",
-       "hedged": false,
-       "syndicated_copy": true
-      },
-      {
-       "source": "CBC World",
-       "domain": "cbc.ca",
-       "title": "'The United States will not stand idly by': A brief history of Canada-U.S. military relations",
-       "url": "https://www.cbc.ca/news/politics/u-s-canada-military-relations-history-9.7452451?cmp=rss",
-       "date": "2026-12-08T20:03:35+00:00",
-       "sentence": "Delegates at the NATO conference in Paris on Dec. 19, 1957, including Canadian prime minister John Diefenbaker, second from left. (Keystone/Getty Images)\nDevil's Brigade aside, the Korean War was the first major sustained co-operation between the Canadian Army and the U.S. army.",
-       "hedged": false,
-       "syndicated_copy": false
-      },
-      {
-       "source": "The Guardian World",
-       "domain": "theguardian.com",
-       "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
-       "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
-       "date": "2026-12-08T20:24:44+00:00",
-       "sentence": "The US president issued an ultimatum to US lawmakers on Monday, threatening to end aid to Ukraine and withdraw US troops from Nato countries and other American allies if Congress does not agree to extend government funding beyond Friday.",
-       "hedged": true,
-       "syndicated_copy": false
-      }
-     ]
-    },
     {
      "country": "UKR",
      "action": "joined",
@@ -2127,7 +2043,7 @@
      "action": "applied",
      "status": "corroborated",
      "wikidata": "unknown",
-     "independent_outlets": 4,
+     "independent_outlets": 5,
      "evidence": [
       {
        "source": "France 24",
@@ -2198,6 +2114,16 @@
        "sentence": "Putin has long insisted any agreement to end the fighting must include Ukraine pulling its troops back from Donetsk, abandoning its bid to join NATO, accepting strict limits on its military, and dropping restrictions within the country on both the Russian language and the Moscow-affiliated Orthodox Church.",
        "hedged": false,
        "syndicated_copy": true
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "UK prepares new war plan in event of Russian attack",
+       "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
+       "date": "2026-12-14T19:46:47+00:00",
+       "sentence": "He quoted a formal assessment from the UK’s joint intelligence committee that said “in 2027 Putin will highly likely intensify his pressure on Ukraine and probably undertake increasingly assertive ‘sub-threshold’ activity against Nato states as he seeks to weaken and divide us”.",
+       "hedged": false,
+       "syndicated_copy": false
       }
      ]
     },
@@ -2499,6 +2425,154 @@
      ]
     },
     {
+     "country": "USA",
+     "action": "left",
+     "status": "corroborated",
+     "wikidata": "unknown",
+     "independent_outlets": 3,
+     "evidence": [
+      {
+       "source": "DW World",
+       "domain": "dw.com",
+       "title": "Ukraine: Zelenskyy says security deal could go to referendum",
+       "url": "https://www.dw.com/en/ukraine-zelenskyy-says-security-deal-could-go-to-referendum/a-79947535?maca=en-rss-en-world-4025-rdf",
+       "date": "2026-11-14T11:40:00+00:00",
+       "sentence": "Ukrainian President Volodymyr Zelenskyy said US peace envoys asked whether Kyiv would withdraw from its eastern region of ‌Donbas ⁠in exchange ⁠for joining NATO, according to remarks to the media published on Saturday.",
+       "hedged": true,
+       "syndicated_copy": false
+      },
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "Three killed in Russia as Ukraine claims US floated NATO membership option",
+       "url": "https://www.aljazeera.com/news/2026/11/14/three-killed-in-russia-as-ukraine-claims-us-floated-nato-membership-option?traffic_source=rss",
+       "date": "2026-11-14T11:43:06+00:00",
+       "sentence": "Meanwhile, in Friday’s comments to reporters that were under embargo until Saturday, Ukrainian President Volodymyr Zelenskyy said United States negotiators had asked during this week’s Abu Dhabi talks whether Ukraine would withdraw its troops from its eastern region of Donbas in exchange for joining NATO, the transatlantic military alliance.",
+       "hedged": true,
+       "syndicated_copy": false
+      },
+      {
+       "source": "BBC World",
+       "domain": "bbc.co.uk",
+       "title": "US has floated Ukraine ceding Donbas for Nato membership, Zelensky says",
+       "url": "https://www.bbc.co.uk/news/articles/cwvg2l312ylqo?at_medium=RSS&at_campaign=rss",
+       "date": "2026-11-14T15:15:57+00:00",
+       "sentence": "US negotiators have touted the idea of Ukraine withdrawing its remaining forces from the eastern Donbas region in exchange for Nato membership, Volodymyr Zelensky has said.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "CBC World",
+       "domain": "cbc.ca",
+       "title": "European security plan floated by U.S. would benefit Putin, Zelenskyy says",
+       "url": "https://www.cbc.ca/news/world/european-security-zelenskyy-putin-9.7422273?cmp=rss",
+       "date": "2026-11-14T19:06:09+00:00",
+       "sentence": "Zelenskyy said the U.S. had asked for the first time whether Ukraine would withdraw from parts of the Donbas region in eastern Ukraine that Russia does not control if Kyiv were admitted to NATO.",
+       "hedged": true,
+       "syndicated_copy": false
+      },
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "Starshield restrictions help Russia’s energy attacks on Ukraine: Zelenskyy",
+       "url": "https://www.aljazeera.com/news/2026/11/15/starshield-restrictions-help-russias-energy-attacks-on-ukraine-zelenskyy?traffic_source=rss",
+       "date": "2026-11-15T13:37:08+00:00",
+       "sentence": "Zelenskyy said the US floated the idea of Ukraine withdrawing its remaining forces from the eastern Donbas region in exchange for NATO membership.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "France 24",
+       "domain": "france24.com",
+       "title": "US envoy Jared Kushner reports ‘very positive progress’ in Ukraine peace talks",
+       "url": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks",
+       "date": "2026-12-02T02:54:40+00:00",
+       "sentence": "US Secretary of State Marco Rubio left for Europe on Tuesday to attend a NATO meeting amid growing concerns over what European countries consider Russian provocations, including the recent crash of three Russian cruise missiles in Poland, a NATO member.",
+       "hedged": true,
+       "syndicated_copy": false
+      },
+      {
+       "source": "France 24",
+       "domain": "france24.com",
+       "title": "US envoy Jared Kushner reports ‘very positive progress’ in Ukraine peace talks",
+       "url": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks",
+       "date": "2026-12-02T02:54:40+00:00",
+       "sentence": "US Secretary of State Marco Rubio left for Europe on Tuesday to attend a NATO meeting amid growing concerns over what European countries consider Russian provocations, including the recent crash of three Russian cruise missiles in Poland, a NATO member.",
+       "hedged": true,
+       "syndicated_copy": true
+      },
+      {
+       "source": "CBC World",
+       "domain": "cbc.ca",
+       "title": "Trump administration ready to halt Ukraine intelligence support, move troops from Europe if shutdown occurs",
+       "url": "https://www.cbc.ca/news/world/us-defence-memo-shutdown-ukraine-war-9.7452167?cmp=rss",
+       "date": "2026-12-08T12:30:11+00:00",
+       "sentence": "Trump has periodically berated ​the United States’ NATO allies, questioned the U.S. commitment to NATO’s Article 5 mutual defence pact and ⁠threatened to quit the alliance.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "CBC World",
+       "domain": "cbc.ca",
+       "title": "Trump administration ready to halt Ukraine intelligence support, move troops from Europe if shutdown occurs",
+       "url": "https://www.cbc.ca/news/world/us-defence-memo-shutdown-ukraine-war-9.7452167?cmp=rss",
+       "date": "2026-12-08T12:30:11+00:00",
+       "sentence": "Trump has periodically berated ​the United States’ NATO allies, questioned the U.S. commitment to NATO’s Article 5 mutual defence pact and ⁠threatened to quit the alliance.",
+       "hedged": false,
+       "syndicated_copy": true
+      },
+      {
+       "source": "CBC World",
+       "domain": "cbc.ca",
+       "title": "'The United States will not stand idly by': A brief history of Canada-U.S. military relations",
+       "url": "https://www.cbc.ca/news/politics/u-s-canada-military-relations-history-9.7452451?cmp=rss",
+       "date": "2026-12-08T20:03:35+00:00",
+       "sentence": "Delegates at the NATO conference in Paris on Dec. 19, 1957, including Canadian prime minister John Diefenbaker, second from left. (Keystone/Getty Images)\nDevil's Brigade aside, the Korean War was the first major sustained co-operation between the Canadian Army and the U.S. army.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+       "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
+       "date": "2026-12-08T20:24:44+00:00",
+       "sentence": "The US president issued an ultimatum to US lawmakers on Monday, threatening to end aid to Ukraine and withdraw US troops from Nato countries and other American allies if Congress does not agree to extend government funding beyond Friday.",
+       "hedged": true,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "FRA",
+     "action": "left",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "independent_outlets": 1,
+     "evidence": [
+      {
+       "source": "France 24",
+       "domain": "france24.com",
+       "title": "🔴 Watch live: 'We must change everything,' French far-left presidential candidate Mélenchon says",
+       "url": "https://www.france24.com/en/france/20261107-french-presidential-hopeful-m%C3%A9lenchon-launches-campaign-by-vowing-lower-retirement-age",
+       "date": "2026-11-07T14:44:24+00:00",
+       "sentence": "On ​foreign policy, Mélenchon's programme reiterates his long-standing criticism of NATO and calls for France's gradual withdrawal from the military alliance, starting with an exit from its integrated military command.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "France 24",
+       "domain": "france24.com",
+       "title": "🔴 Watch live: 'We must change everything,' French far-left presidential candidate Mélenchon says",
+       "url": "https://www.france24.com/en/france/20261107-french-presidential-hopeful-m%C3%A9lenchon-launches-campaign-by-vowing-lower-retirement-age",
+       "date": "2026-11-07T14:44:24+00:00",
+       "sentence": "France previously withdrew from NATO's integrated military command in 1966 under president Charles de Gaulle, a decision later reversed under right-wing president Nicolas Sarkozy in 2009.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
      "country": "AUS",
      "action": "joined",
      "status": "single-source",
@@ -2786,7 +2860,9 @@
     "USA"
    ],
    "partners": [],
-   "applicants": [],
+   "applicants": [
+    "UKR"
+   ],
    "note": "The EU and African Union are also G20 members.",
    "wikidata": {
     "qid": "Q19771",
@@ -2798,9 +2874,9 @@
     {
      "country": "UKR",
      "action": "applied",
-     "status": "single-source",
+     "status": "corroborated",
      "wikidata": "unknown",
-     "independent_outlets": 1,
+     "independent_outlets": 3,
      "evidence": [
       {
        "source": "The Guardian World",
@@ -2841,6 +2917,65 @@
        "sentence": "Ukraine's President Volodymyr Zelensky has not been invited to Miami, and told Sky News that \"what it means for me is that if they don't invite Ukraine, then Ukraine is not in the centre of their agenda, of the world agenda.\"\nTrump, despite having invited several non-G20 countries to the summit, explained Ukraine's absence by saying: \"Russia is a member of the G20, Zelensky is not.\"\nBurnham said h",
        "hedged": true,
        "syndicated_copy": true
+      },
+      {
+       "source": "NPR World",
+       "domain": "npr.org",
+       "title": "Trump's Florida G20 summit begins Monday with some notable absences",
+       "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
+       "date": "2026-12-14T09:03:21+00:00",
+       "sentence": "Leaders from 15 non-G20 countries have also been invited to participate in the summit – but Ukraine is notably not on that list.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "BBC World",
+       "domain": "bbc.co.uk",
+       "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+       "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+       "date": "2026-12-14T16:23:19+00:00",
+       "sentence": "He has not been invited to Miami, but earlier on Monday urged his G20 allies to push the US for faster deliveries of anti-ballistic missiles to protect Ukraine's skies as Russia ramps up its aerial attacks on the country.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "USA",
+     "action": "left",
+     "status": "corroborated",
+     "wikidata": "unknown",
+     "independent_outlets": 2,
+     "evidence": [
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "Burnham expected to be drawn into battle over new UN secretary general",
+       "url": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
+       "date": "2026-12-11T05:00:47+00:00",
+       "sentence": "A caretaker could be in place for an extended period if there is no agreement at the G20 on a single candidate, since the US envoy to the UN, Mike Waltz, is leaving to be White House press secretary.",
+       "hedged": true,
+       "syndicated_copy": false
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – as it happened",
+       "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
+       "date": "2026-12-15T00:35:00+00:00",
+       "sentence": "Still, he left open the possibility of an indictment against Comey: “Today’s ruling does not bar a grand jury from investigating Comey or a timely indictment against him.”\nDuring the Group of 20 summit at his golf club in Miami, the president was asked about the Comey decision and said: “It’s impossible for us to win in Washington.”\nNextGen America, a national group created by former Democratic pr",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "France 24",
+       "domain": "france24.com",
+       "title": "G20 leaders to tackle AI risks ahead of Trump-Xi dinner",
+       "url": "https://www.france24.com/en/americas/20261215-g20-leaders-to-tackle-ai-risks-ahead-of-trump-xi-dinner",
+       "date": "2026-12-15T04:09:29+00:00",
+       "sentence": "The US leader, who favours a light-touch approach to AI, is expected to urge the Group of 20 major economies and more than 15 other invited countries to adopt policies that boost the take-up of what he now calls \"superintelligence.\"\nHis administration largely leaves AI companies to police themselves, vetting only the most advanced models that firms voluntarily submit for scrutiny.",
+       "hedged": false,
+       "syndicated_copy": false
       }
      ]
     },
@@ -2870,24 +3005,82 @@
        "sentence": "UAE to try to break deadlock over Lana Nusseibeh’s candidacy at G20 summit in Miami next week\nAndy Burnham is likely to be drawn into the battle over the next UN secretary general after diplomats agreed that an effort should be made to resolve the deadlock at the G20 summit in Miami next week.",
        "hedged": false,
        "syndicated_copy": true
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "UK to oppose candidacy of UAE’s Lana Nusseibeh for UN secretary general",
+       "url": "https://www.theguardian.com/world/2026/dec/14/uk-burnham-lana-nusseibeh-uae-united-nations-secretary-general",
+       "date": "2026-12-14T14:00:53+00:00",
+       "sentence": "Andy Burnham under pressure over issue as leaders try to reach deal on a candidate during G20 summit in Miami\nThe UK will oppose the appointment of Lana Nusseibeh as UN secretary general, Andy Burnham has said, with a battle looming at the G20 summit over the United Arab Emirates-backed candidate.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "UK to oppose candidacy of UAE’s Lana Nusseibeh for UN secretary general",
+       "url": "https://www.theguardian.com/world/2026/dec/14/uk-burnham-lana-nusseibeh-uae-united-nations-secretary-general",
+       "date": "2026-12-14T14:00:53+00:00",
+       "sentence": "Andy Burnham under pressure over issue as leaders try to reach deal on a candidate during G20 summit in Miami\nThe UK will oppose the appointment of Lana Nusseibeh as UN secretary general, Andy Burnham has said, with a battle looming at the G20 summit over the United Arab Emirates-backed candidate.",
+       "hedged": false,
+       "syndicated_copy": true
       }
      ]
     },
     {
-     "country": "USA",
-     "action": "left",
-     "status": "speculative",
+     "country": "QAT",
+     "action": "applied",
+     "status": "single-source",
      "wikidata": "unknown",
-     "independent_outlets": 0,
+     "independent_outlets": 1,
      "evidence": [
       {
-       "source": "The Guardian World",
-       "domain": "theguardian.com",
-       "title": "Burnham expected to be drawn into battle over new UN secretary general",
-       "url": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
-       "date": "2026-12-11T05:00:47+00:00",
-       "sentence": "A caretaker could be in place for an extended period if there is no agreement at the G20 on a single candidate, since the US envoy to the UN, Mike Waltz, is leaving to be White House press secretary.",
-       "hedged": true,
+       "source": "CBC World",
+       "domain": "cbc.ca",
+       "title": "Putin tells G20 his war against Ukraine is not an invasion",
+       "url": "https://www.cbc.ca/news/world/g20-summit-trump-putin-russia-ukraine-war-invasion-9.7461020?cmp=rss",
+       "date": "2026-12-14T19:12:28+00:00",
+       "sentence": "We'll be discussing that as a group of people that understand both countries.\"\nAlthough Trump invited 16 non-G20 nations to attend the summit — including Qatar, Kazakhstan and Nigeria — he did not invite Ukrainian President Volodymyr Zelenskyy.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "KAZ",
+     "action": "applied",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "independent_outlets": 1,
+     "evidence": [
+      {
+       "source": "CBC World",
+       "domain": "cbc.ca",
+       "title": "Putin tells G20 his war against Ukraine is not an invasion",
+       "url": "https://www.cbc.ca/news/world/g20-summit-trump-putin-russia-ukraine-war-invasion-9.7461020?cmp=rss",
+       "date": "2026-12-14T19:12:28+00:00",
+       "sentence": "We'll be discussing that as a group of people that understand both countries.\"\nAlthough Trump invited 16 non-G20 nations to attend the summit — including Qatar, Kazakhstan and Nigeria — he did not invite Ukrainian President Volodymyr Zelenskyy.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "NGA",
+     "action": "applied",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "independent_outlets": 1,
+     "evidence": [
+      {
+       "source": "CBC World",
+       "domain": "cbc.ca",
+       "title": "Putin tells G20 his war against Ukraine is not an invasion",
+       "url": "https://www.cbc.ca/news/world/g20-summit-trump-putin-russia-ukraine-war-invasion-9.7461020?cmp=rss",
+       "date": "2026-12-14T19:12:28+00:00",
+       "sentence": "We'll be discussing that as a group of people that understand both countries.\"\nAlthough Trump invited 16 non-G20 nations to attend the summit — including Qatar, Kazakhstan and Nigeria — he did not invite Ukrainian President Volodymyr Zelenskyy.",
+       "hedged": false,
        "syndicated_copy": false
       }
      ]
@@ -4549,6 +4742,54 @@
    ]
   },
   {
+   "name": "US-brokered Abraham Accords",
+   "status": "single-source",
+   "wikidata": null,
+   "color": "#1a971c",
+   "members": [
+    {
+     "country": "ISR",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "action": "joined",
+     "independent_outlets": 1,
+     "hedged_only": false,
+     "evidence": [
+      {
+       "source": "France 24",
+       "domain": "france24.com",
+       "title": "🔴 Morocco appoints Zineb Bentahila as first ever ambassador to Israel",
+       "url": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel",
+       "date": "2026-12-14T20:14:38+00:00",
+       "sentence": "\"Relations between Israel and Morocco are founded on a shared history, a rich heritage and values of cooperation and fraternity, which constitute a central pillar of stability and prosperity in the Middle East.\"\nUS envoy Steve Witkoff and presidential adviser Jared Kushner also welcomed the move, hailing on X the US-brokered Abraham Accords that saw Israel establish ties with a number of Arab coun",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "MAR",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "action": "joined",
+     "independent_outlets": 1,
+     "hedged_only": false,
+     "evidence": [
+      {
+       "source": "France 24",
+       "domain": "france24.com",
+       "title": "🔴 Morocco appoints Zineb Bentahila as first ever ambassador to Israel",
+       "url": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel",
+       "date": "2026-12-14T20:14:38+00:00",
+       "sentence": "\"Relations between Israel and Morocco are founded on a shared history, a rich heritage and values of cooperation and fraternity, which constitute a central pillar of stability and prosperity in the Middle East.\"\nUS envoy Steve Witkoff and presidential adviser Jared Kushner also welcomed the move, hailing on X the US-brokered Abraham Accords that saw Israel establish ties with a number of Arab coun",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    }
+   ]
+  },
+  {
    "name": "When the Congo River Alliance",
    "status": "single-source",
    "wikidata": null,
@@ -4700,9 +4941,9 @@
    "group": "European Union",
    "country": "SRB",
    "action": "applied",
-   "status": "single-source",
+   "status": "corroborated",
    "wikidata": "unknown",
-   "independent_outlets": 1,
+   "independent_outlets": 2,
    "evidence": [
     {
      "source": "The Guardian World",
@@ -4721,6 +4962,16 @@
      "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
      "date": "2026-12-13T17:15:15+00:00",
      "sentence": "Under its former leader Aleksandar Vučić, Serbia maintained close ties to the Kremlin and declined to follow western sanctions against Russia, while also aspiring to join the EU.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "CBC World",
+     "domain": "cbc.ca",
+     "title": "Sabotage not ruled out in deadly Serbian explosives factory blast",
+     "url": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-investigation-9.7460939?cmp=rss",
+     "date": "2026-12-14T18:11:00+00:00",
+     "sentence": "Volunteers prepare aid for residents affected by deadly explosions at the area housing an explosives plant run by Prva Iskra-Namenska Proizvodnja, a state-owned defence and chemical manufacturing company in Baric, at a hangar in the Dorcol neigbourhood of Belgrade, Serbia, on Monday. (Zorana Jevtic/Reuters)\nRussia, China and Western nations have all sent condolence messages to Serbia, a candidate ",
      "hedged": false,
      "syndicated_copy": false
     }
@@ -5223,6 +5474,16 @@
      "sentence": "Under its former leader Aleksandar Vučić, Serbia maintained close ties to the Kremlin and declined to follow western sanctions against Russia, while also aspiring to join the EU.",
      "hedged": false,
      "syndicated_copy": false
+    },
+    {
+     "source": "CBC World",
+     "domain": "cbc.ca",
+     "title": "Sabotage not ruled out in deadly Serbian explosives factory blast",
+     "url": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-investigation-9.7460939?cmp=rss",
+     "date": "2026-12-14T18:11:00+00:00",
+     "sentence": "Volunteers prepare aid for residents affected by deadly explosions at the area housing an explosives plant run by Prva Iskra-Namenska Proizvodnja, a state-owned defence and chemical manufacturing company in Baric, at a hangar in the Dorcol neigbourhood of Belgrade, Serbia, on Monday. (Zorana Jevtic/Reuters)\nRussia, China and Western nations have all sent condolence messages to Serbia, a candidate ",
+     "hedged": false,
+     "syndicated_copy": false
     }
    ]
   },
@@ -5481,6 +5742,26 @@
      "url": "https://www.cbc.ca/news/politics/carney-charlemagne-prize-europe-eu-canada-unity-9.7449508?cmp=rss",
      "date": "2026-12-05T15:30:43+00:00",
      "sentence": "Carney says, unequivocally, Canada seeking to become the EU's 1st associate member\nThe prime minister also said he, European Commission President Ursula von der Leyen and European Council President António Costa will convene the EU's College of Commissioners and Canada's federal cabinet in March.",
+     "hedged": false,
+     "syndicated_copy": true
+    },
+    {
+     "source": "CBC World",
+     "domain": "cbc.ca",
+     "title": "Carney tells Trump about all the trade deals he's signed with other partners",
+     "url": "https://www.cbc.ca/news/politics/carney-trump-trade-deals-9.7461619?cmp=rss",
+     "date": "2026-12-14T23:59:08+00:00",
+     "sentence": "Carney says, unequivocally, Canada seeking to become the EU's 1st associate member\nCarney and EU leaders will meet again in March to start to finalize some of the details of drawing closer together through this new membership structure that will take the current free-trading relationship to another level.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "CBC World",
+     "domain": "cbc.ca",
+     "title": "Carney tells Trump about all the trade deals he's signed with other partners",
+     "url": "https://www.cbc.ca/news/politics/carney-trump-trade-deals-9.7461619?cmp=rss",
+     "date": "2026-12-14T23:59:08+00:00",
+     "sentence": "Carney says, unequivocally, Canada seeking to become the EU's 1st associate member\nCarney and EU leaders will meet again in March to start to finalize some of the details of drawing closer together through this new membership structure that will take the current free-trading relationship to another level.",
      "hedged": false,
      "syndicated_copy": true
     }
@@ -6042,7 +6323,7 @@
    "action": "applied",
    "status": "corroborated",
    "wikidata": "unknown",
-   "independent_outlets": 2,
+   "independent_outlets": 3,
    "evidence": [
     {
      "source": "The Guardian World",
@@ -6061,6 +6342,16 @@
      "url": "https://www.dw.com/en/germany-china-diplomacy-stuck-on-trade-tensions-russia-support/a-80158989?maca=en-rss-en-world-4025-rdf",
      "date": "2026-12-07T13:09:00+00:00",
      "sentence": "The EU says the pause also applies to European companies, although Brussels was not party to the US-China agreement.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "CBC World",
+     "domain": "cbc.ca",
+     "title": "Sabotage not ruled out in deadly Serbian explosives factory blast",
+     "url": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-investigation-9.7460939?cmp=rss",
+     "date": "2026-12-14T18:11:00+00:00",
+     "sentence": "Volunteers prepare aid for residents affected by deadly explosions at the area housing an explosives plant run by Prva Iskra-Namenska Proizvodnja, a state-owned defence and chemical manufacturing company in Baric, at a hangar in the Dorcol neigbourhood of Belgrade, Serbia, on Monday. (Zorana Jevtic/Reuters)\nRussia, China and Western nations have all sent condolence messages to Serbia, a candidate ",
      "hedged": false,
      "syndicated_copy": false
     }
@@ -6181,6 +6472,26 @@
      "url": "https://www.france24.com/en/tv-shows/focus/20261211-in-moldova-unequal-access-to-water-is-exacerbated-by-climate-change",
      "date": "2026-12-11T16:39:34+00:00",
      "sentence": "This target is also part of Moldova's EU accession strategy, which includes improving people's living conditions.",
+     "hedged": false,
+     "syndicated_copy": false
+    }
+   ]
+  },
+  {
+   "group": "European Union",
+   "country": "ISR",
+   "action": "applied",
+   "status": "single-source",
+   "wikidata": "unknown",
+   "independent_outlets": 1,
+   "evidence": [
+    {
+     "source": "France 24",
+     "domain": "france24.com",
+     "title": "EU top chief visits Israel as new government seeks to mend ties with West",
+     "url": "https://www.france24.com/en/middle-east/20261215-eu-top-chief-visits-israel-as-new-government-seeks-to-mend-ties-with-west",
+     "date": "2026-12-15T07:01:28+00:00",
+     "sentence": "EU top chief visits Israel as new government seeks to mend ties with West.",
      "hedged": false,
      "syndicated_copy": false
     }
@@ -6390,8 +6701,8 @@
    "group": "NATO",
    "country": "FRA",
    "action": "left",
-   "status": "conflict",
-   "wikidata": "disagrees",
+   "status": "single-source",
+   "wikidata": "unknown",
    "independent_outlets": 1,
    "evidence": [
     {
@@ -6422,7 +6733,7 @@
    "action": "applied",
    "status": "corroborated",
    "wikidata": "unknown",
-   "independent_outlets": 4,
+   "independent_outlets": 5,
    "evidence": [
     {
      "source": "France 24",
@@ -6493,6 +6804,16 @@
      "sentence": "Putin has long insisted any agreement to end the fighting must include Ukraine pulling its troops back from Donetsk, abandoning its bid to join NATO, accepting strict limits on its military, and dropping restrictions within the country on both the Russian language and the Moscow-affiliated Orthodox Church.",
      "hedged": false,
      "syndicated_copy": true
+    },
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "UK prepares new war plan in event of Russian attack",
+     "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
+     "date": "2026-12-14T19:46:47+00:00",
+     "sentence": "He quoted a formal assessment from the UK’s joint intelligence committee that said “in 2027 Putin will highly likely intensify his pressure on Ukraine and probably undertake increasingly assertive ‘sub-threshold’ activity against Nato states as he seeks to weaken and divide us”.",
+     "hedged": false,
+     "syndicated_copy": false
     }
    ]
   },
@@ -6820,8 +7141,8 @@
    "group": "NATO",
    "country": "USA",
    "action": "left",
-   "status": "conflict",
-   "wikidata": "disagrees",
+   "status": "corroborated",
+   "wikidata": "unknown",
    "independent_outlets": 3,
    "evidence": [
     {
@@ -6970,9 +7291,9 @@
    "group": "G20 (countries)",
    "country": "UKR",
    "action": "applied",
-   "status": "single-source",
+   "status": "corroborated",
    "wikidata": "unknown",
-   "independent_outlets": 1,
+   "independent_outlets": 3,
    "evidence": [
     {
      "source": "The Guardian World",
@@ -7013,6 +7334,26 @@
      "sentence": "Ukraine's President Volodymyr Zelensky has not been invited to Miami, and told Sky News that \"what it means for me is that if they don't invite Ukraine, then Ukraine is not in the centre of their agenda, of the world agenda.\"\nTrump, despite having invited several non-G20 countries to the summit, explained Ukraine's absence by saying: \"Russia is a member of the G20, Zelensky is not.\"\nBurnham said h",
      "hedged": true,
      "syndicated_copy": true
+    },
+    {
+     "source": "NPR World",
+     "domain": "npr.org",
+     "title": "Trump's Florida G20 summit begins Monday with some notable absences",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
+     "date": "2026-12-14T09:03:21+00:00",
+     "sentence": "Leaders from 15 non-G20 countries have also been invited to participate in the summit – but Ukraine is notably not on that list.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "BBC World",
+     "domain": "bbc.co.uk",
+     "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+     "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-14T16:23:19+00:00",
+     "sentence": "He has not been invited to Miami, but earlier on Monday urged his G20 allies to push the US for faster deliveries of anti-ballistic missiles to protect Ukraine's skies as Russia ramps up its aerial attacks on the country.",
+     "hedged": false,
+     "syndicated_copy": false
     }
    ]
   },
@@ -7043,6 +7384,126 @@
      "sentence": "UAE to try to break deadlock over Lana Nusseibeh’s candidacy at G20 summit in Miami next week\nAndy Burnham is likely to be drawn into the battle over the next UN secretary general after diplomats agreed that an effort should be made to resolve the deadlock at the G20 summit in Miami next week.",
      "hedged": false,
      "syndicated_copy": true
+    },
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "UK to oppose candidacy of UAE’s Lana Nusseibeh for UN secretary general",
+     "url": "https://www.theguardian.com/world/2026/dec/14/uk-burnham-lana-nusseibeh-uae-united-nations-secretary-general",
+     "date": "2026-12-14T14:00:53+00:00",
+     "sentence": "Andy Burnham under pressure over issue as leaders try to reach deal on a candidate during G20 summit in Miami\nThe UK will oppose the appointment of Lana Nusseibeh as UN secretary general, Andy Burnham has said, with a battle looming at the G20 summit over the United Arab Emirates-backed candidate.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "UK to oppose candidacy of UAE’s Lana Nusseibeh for UN secretary general",
+     "url": "https://www.theguardian.com/world/2026/dec/14/uk-burnham-lana-nusseibeh-uae-united-nations-secretary-general",
+     "date": "2026-12-14T14:00:53+00:00",
+     "sentence": "Andy Burnham under pressure over issue as leaders try to reach deal on a candidate during G20 summit in Miami\nThe UK will oppose the appointment of Lana Nusseibeh as UN secretary general, Andy Burnham has said, with a battle looming at the G20 summit over the United Arab Emirates-backed candidate.",
+     "hedged": false,
+     "syndicated_copy": true
+    }
+   ]
+  },
+  {
+   "group": "G20 (countries)",
+   "country": "USA",
+   "action": "left",
+   "status": "corroborated",
+   "wikidata": "unknown",
+   "independent_outlets": 2,
+   "evidence": [
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "Burnham expected to be drawn into battle over new UN secretary general",
+     "url": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
+     "date": "2026-12-11T05:00:47+00:00",
+     "sentence": "A caretaker could be in place for an extended period if there is no agreement at the G20 on a single candidate, since the US envoy to the UN, Mike Waltz, is leaving to be White House press secretary.",
+     "hedged": true,
+     "syndicated_copy": false
+    },
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – as it happened",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
+     "date": "2026-12-15T00:35:00+00:00",
+     "sentence": "Still, he left open the possibility of an indictment against Comey: “Today’s ruling does not bar a grand jury from investigating Comey or a timely indictment against him.”\nDuring the Group of 20 summit at his golf club in Miami, the president was asked about the Comey decision and said: “It’s impossible for us to win in Washington.”\nNextGen America, a national group created by former Democratic pr",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "France 24",
+     "domain": "france24.com",
+     "title": "G20 leaders to tackle AI risks ahead of Trump-Xi dinner",
+     "url": "https://www.france24.com/en/americas/20261215-g20-leaders-to-tackle-ai-risks-ahead-of-trump-xi-dinner",
+     "date": "2026-12-15T04:09:29+00:00",
+     "sentence": "The US leader, who favours a light-touch approach to AI, is expected to urge the Group of 20 major economies and more than 15 other invited countries to adopt policies that boost the take-up of what he now calls \"superintelligence.\"\nHis administration largely leaves AI companies to police themselves, vetting only the most advanced models that firms voluntarily submit for scrutiny.",
+     "hedged": false,
+     "syndicated_copy": false
+    }
+   ]
+  },
+  {
+   "group": "G20 (countries)",
+   "country": "QAT",
+   "action": "applied",
+   "status": "single-source",
+   "wikidata": "unknown",
+   "independent_outlets": 1,
+   "evidence": [
+    {
+     "source": "CBC World",
+     "domain": "cbc.ca",
+     "title": "Putin tells G20 his war against Ukraine is not an invasion",
+     "url": "https://www.cbc.ca/news/world/g20-summit-trump-putin-russia-ukraine-war-invasion-9.7461020?cmp=rss",
+     "date": "2026-12-14T19:12:28+00:00",
+     "sentence": "We'll be discussing that as a group of people that understand both countries.\"\nAlthough Trump invited 16 non-G20 nations to attend the summit — including Qatar, Kazakhstan and Nigeria — he did not invite Ukrainian President Volodymyr Zelenskyy.",
+     "hedged": false,
+     "syndicated_copy": false
+    }
+   ]
+  },
+  {
+   "group": "G20 (countries)",
+   "country": "KAZ",
+   "action": "applied",
+   "status": "single-source",
+   "wikidata": "unknown",
+   "independent_outlets": 1,
+   "evidence": [
+    {
+     "source": "CBC World",
+     "domain": "cbc.ca",
+     "title": "Putin tells G20 his war against Ukraine is not an invasion",
+     "url": "https://www.cbc.ca/news/world/g20-summit-trump-putin-russia-ukraine-war-invasion-9.7461020?cmp=rss",
+     "date": "2026-12-14T19:12:28+00:00",
+     "sentence": "We'll be discussing that as a group of people that understand both countries.\"\nAlthough Trump invited 16 non-G20 nations to attend the summit — including Qatar, Kazakhstan and Nigeria — he did not invite Ukrainian President Volodymyr Zelenskyy.",
+     "hedged": false,
+     "syndicated_copy": false
+    }
+   ]
+  },
+  {
+   "group": "G20 (countries)",
+   "country": "NGA",
+   "action": "applied",
+   "status": "single-source",
+   "wikidata": "unknown",
+   "independent_outlets": 1,
+   "evidence": [
+    {
+     "source": "CBC World",
+     "domain": "cbc.ca",
+     "title": "Putin tells G20 his war against Ukraine is not an invasion",
+     "url": "https://www.cbc.ca/news/world/g20-summit-trump-putin-russia-ukraine-war-invasion-9.7461020?cmp=rss",
+     "date": "2026-12-14T19:12:28+00:00",
+     "sentence": "We'll be discussing that as a group of people that understand both countries.\"\nAlthough Trump invited 16 non-G20 nations to attend the summit — including Qatar, Kazakhstan and Nigeria — he did not invite Ukrainian President Volodymyr Zelenskyy.",
+     "hedged": false,
+     "syndicated_copy": false
     }
    ]
   },
@@ -7937,6 +8398,34 @@
      "url": "https://www.aljazeera.com/features/2026/12/9/we-havent-lost-our-compass-yet-a-palestinian-remembers-the-first-intifada?traffic_source=rss",
      "date": "2026-12-09T19:40:20+00:00",
      "sentence": "But the Intifada largely came to an end following the signing of the Oslo Accords in 1993 between the Palestine Liberation Organization (PLO) and Israel.",
+     "hedged": false,
+     "syndicated_copy": false
+    }
+   ]
+  },
+  {
+   "group": "US-brokered Abraham Accords",
+   "country": "ISR,MAR",
+   "action": "new grouping",
+   "status": "single-source",
+   "evidence": [
+    {
+     "source": "France 24",
+     "domain": "france24.com",
+     "title": "🔴 Morocco appoints Zineb Bentahila as first ever ambassador to Israel",
+     "url": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel",
+     "date": "2026-12-14T20:14:38+00:00",
+     "sentence": "\"Relations between Israel and Morocco are founded on a shared history, a rich heritage and values of cooperation and fraternity, which constitute a central pillar of stability and prosperity in the Middle East.\"\nUS envoy Steve Witkoff and presidential adviser Jared Kushner also welcomed the move, hailing on X the US-brokered Abraham Accords that saw Israel establish ties with a number of Arab coun",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "France 24",
+     "domain": "france24.com",
+     "title": "🔴 Morocco appoints Zineb Bentahila as first ever ambassador to Israel",
+     "url": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel",
+     "date": "2026-12-14T20:14:38+00:00",
+     "sentence": "\"Relations between Israel and Morocco are founded on a shared history, a rich heritage and values of cooperation and fraternity, which constitute a central pillar of stability and prosperity in the Middle East.\"\nUS envoy Steve Witkoff and presidential adviser Jared Kushner also welcomed the move, hailing on X the US-brokered Abraham Accords that saw Israel establish ties with a number of Arab coun",
      "hedged": false,
      "syndicated_copy": false
     }
