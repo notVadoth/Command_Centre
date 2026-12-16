@@ -3,115 +3,6 @@
   {
    "war": "russia-ukraine",
    "sides": [
-    "Russia"
-   ],
-   "place": "Ust-Luga",
-   "iso": "RUS",
-   "province": "Leningrad oblast",
-   "province_id": "28173009B90810482533567",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Fuel storage tanks burned out in Russian port of Ust-Luga following attack – video",
-   "sentence": "Fuel storage tanks burned out in Russian port of Ust-Luga following attack",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/15/8062982/",
-   "date": "2026-11-15T16:53:00+00:00",
-   "seen": "2026-11-15T17:59:14.694615+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Dnipro",
-   "iso": "UKR",
-   "province": "Dnipropetrovsk Oblast",
-   "province_id": "14850775B41808765507575",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Part of Dnipro and Kamianske without power due to repeat Russian strike on energy facility",
-   "sentence": "Russian attacks damaged grid equipment, cutting power to parts of Dnipro and Kamianske.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/15/8062963/",
-   "date": "2026-11-15T13:54:00+00:00",
-   "seen": "2026-11-15T17:59:14.694615+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "ZNPP",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "TASS",
-   "host": "tass.com",
-   "partisan": true,
-   "title": "Russian diplomat calls on IAEA chief to tell Kiev that attacks on ZNPP are unacceptable",
-   "sentence": "Russian diplomat calls on IAEA chief to tell Kiev that attacks on ZNPP are unacceptable.",
-   "url": "https://tass.com/politics/2218369",
-   "date": "2026-11-15T16:54:18+00:00",
-   "seen": "2026-11-15T17:59:14.694615+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "Gaza",
-   "iso": "PSE",
-   "province": "Gaza",
-   "province_id": "83478781B7121896376882",
-   "outlet": "Tehran Times",
-   "host": "tehrantimes.com",
-   "partisan": false,
-   "title": "IHR Council condemns continued Israeli attacks on Gaza",
-   "sentence": "IHR Council condemns continued Israeli attacks on Gaza.",
-   "url": "https://www.tehrantimes.com/news/532190/IHR-Council-condemns-continued-Israeli-attacks-on-Gaza",
-   "date": "2026-11-15T17:56:59+00:00",
-   "seen": "2026-11-15T17:59:14.694615+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis",
-    "Government"
-   ],
-   "place": "Al-Jawf",
-   "iso": "YEM",
-   "province": "Al Jawf Governorate",
-   "province_id": "18629408B7407331306690",
-   "outlet": "Anadolu Agency",
-   "host": "aa.com.tr",
-   "partisan": false,
-   "title": "Yemeni government forces say senior commander killed in clashes with Houthis in Al-Jawf",
-   "sentence": "Yemeni government forces say senior commander killed in clashes with Houthis in Al-Jawf.",
-   "url": "https://www.aa.com.tr/en/middle-east/yemeni-government-forces-say-senior-commander-killed-in-clashes-with-houthis-in-al-jawf/4125693",
-   "date": "2026-11-15T10:16:52+00:00",
-   "seen": "2026-11-15T17:59:14.694615+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Taiz",
-   "iso": "YEM",
-   "province": "Ta'izz Governorate",
-   "province_id": "18629408B66245584752084",
-   "outlet": "Anadolu Agency",
-   "host": "aa.com.tr",
-   "partisan": false,
-   "title": "Yemeni government forces say senior commander killed in clashes with Houthis in Al-Jawf",
-   "sentence": "6 civilians injured in Houthi attacks in Taiz province, local media says",
-   "url": "https://www.aa.com.tr/en/middle-east/yemeni-government-forces-say-senior-commander-killed-in-clashes-with-houthis-in-al-jawf/4125693",
-   "date": "2026-11-15T10:16:52+00:00",
-   "seen": "2026-11-15T17:59:14.694615+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
     "Russia",
     "Ukraine"
    ],
@@ -162,25 +53,6 @@
    "sentence": "Two people have been killed and eight others injured in Russian attacks on Dnipro.",
    "url": "https://www.pravda.com.ua/eng/news/2026/11/16/8063149/",
    "date": "2026-11-16T17:18:00+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel",
-    "Hamas"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "RT",
-   "host": "rt-english.com",
-   "partisan": false,
-   "title": "Israel arrests AFP journalist",
-   "sentence": "Israeli forces have arrested AFP videographer in the occupied West Bank, accusing him of Hamas links without presenting evidence Read Full Article at RT.com",
-   "url": "https://rt-english.com/news/648878-israel-arrests-afp-journalist-over/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-   "date": "2026-11-16T04:03:27+00:00",
    "seen": "2026-11-16T21:14:45.462919+00:00"
   },
   {
@@ -350,100 +222,6 @@
    "seen": "2026-11-16T21:14:45.462919+00:00"
   },
   {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Sumy",
-   "iso": "UKR",
-   "province": "Sumy Oblast",
-   "province_id": "14850775B14512392274127",
-   "outlet": "Voennoe Delo",
-   "host": "voennoedelo.com",
-   "partisan": false,
-   "title": "Ukraine Frontline Update for November 16: Russian Advances and Fighting Across Seven Fronts",
-   "sentence": "Ukraine frontline update for November 16: fighting continues near Sumy, Kharkov, Krasny Liman and Konstantinovka as Russian forces advance in Zaporozhye.",
-   "url": "https://voennoedelo.com/en/posts/id22254-ukraine-frontline-update-november-16-russian-advances",
-   "date": "2026-11-16T01:59:00+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Zaporozhye",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "Voennoe Delo",
-   "host": "voennoedelo.com",
-   "partisan": false,
-   "title": "Ukraine Frontline Update for November 16: Russian Advances and Fighting Across Seven Fronts",
-   "sentence": "Ukraine frontline update for November 16: fighting continues near Sumy, Kharkov, Krasny Liman and Konstantinovka as Russian forces advance in Zaporozhye.",
-   "url": "https://voennoedelo.com/en/posts/id22254-ukraine-frontline-update-november-16-russian-advances",
-   "date": "2026-11-16T01:59:00+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Tersyanka",
-   "iso": "RUS",
-   "province": "Saratov Oblast",
-   "province_id": "28173009B21415173479872",
-   "outlet": "Voennoe Delo",
-   "host": "voennoedelo.com",
-   "partisan": false,
-   "title": "Russian Assault Soldier Reveals How Vostok Forces Caught Ukrainian Troops Off Guard in Tersyanka",
-   "sentence": "Russian Assault Soldier Reveals How Vostok Forces Caught Ukrainian Troops Off Guard in Tersyanka.",
-   "url": "https://voennoedelo.com/en/posts/id22259-russian-soldier-describes-surprise-assault-on-tersyanka",
-   "date": "2026-11-16T04:41:00+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Donetsk",
-   "iso": "UKR",
-   "province": "Donetsk Oblast",
-   "province_id": "14850775B15615817748403",
-   "outlet": "UA.NEWS",
-   "host": "ua.news",
-   "partisan": false,
-   "title": "DeepState has documented the advance of Russian troops in the Donetsk and Kharkiv regions",
-   "sentence": "DeepState has documented the advance of Russian troops in the Donetsk and Kharkiv regions.",
-   "url": "https://ua.news/en/war-vs-rf/deepstate-zafiksuvav-prosuvannia-rosiiskikh-viisk-u-donetskii-ta-kharkivskii-oblastiakh",
-   "date": "2026-11-16T02:06:00+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis",
-    "Government"
-   ],
-   "place": "Al-Jawf",
-   "iso": "YEM",
-   "province": "Al Jawf Governorate",
-   "province_id": "18629408B7407331306690",
-   "outlet": "Daily Times on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Yemeni forces commander killed in clashes with HouthisPublished on: November 16, 2026 10:35 AM",
-   "sentence": "16 -- Yemeni government forces said on Sunday that a senior military commander and several other personnel were killed in clashes with the Houthis in the northern province of Al-Jawf.",
-   "url": "https://www.msn.com/en-xl/asia/pakistan/yemeni-forces-commander-killed-in-clashes-with-houthispublished-on-november-16-2026-1035-am/ar-AA2hvEQH",
-   "date": "2026-11-16T03:05:00+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
    "war": "yemen",
    "sides": [
     "Houthis"
@@ -466,115 +244,6 @@
    "sides": [
     "Houthis"
    ],
-   "place": "Aden",
-   "iso": "YEM",
-   "province": "‘Adan Governorate",
-   "province_id": "18629408B11945654439238",
-   "outlet": "The Times of Israel",
-   "host": "timesofisrael.com",
-   "partisan": false,
-   "title": "Houthis advance toward Aden, closing to within 60 km as government bolsters defenses",
-   "sentence": "Houthis advance toward Aden, closing to within 60 km as government bolsters defenses.",
-   "url": "https://www.timesofisrael.com/houthis-advance-toward-aden-closing-to-within-60-km-as-government-bolsters-defenses/",
-   "date": "2026-11-15T16:00:00+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Aden",
-   "iso": "YEM",
-   "province": "‘Adan Governorate",
-   "province_id": "18629408B11945654439238",
-   "outlet": "International Business Times on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Houthis Advance to Within 60 Kilometers of Aden. Saudi-Backed Forces Pull Back From Strategic Red Sea Coast.",
-   "sentence": "Houthis Advance to Within 60 Kilometers of Aden.",
-   "url": "https://www.msn.com/en-us/news/other/houthis-advance-to-within-60-kilometers-of-aden-saudi-backed-forces-pull-back-from-strategic-red-sea-coast/ar-AA2hxceU",
-   "date": "2026-11-16T03:08:21+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Lahj",
-   "iso": "YEM",
-   "province": "Lahij Governorate",
-   "province_id": "18629408B46389326189415",
-   "outlet": "International Business Times on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Houthis Advance to Within 60 Kilometers of Aden. Saudi-Backed Forces Pull Back From Strategic Red Sea Coast.",
-   "sentence": "Military sources say Houthi fighters have gained territory in Lahj province, while the latest fighting has put additional pressure on Taiz.",
-   "url": "https://www.msn.com/en-us/news/other/houthis-advance-to-within-60-kilometers-of-aden-saudi-backed-forces-pull-back-from-strategic-red-sea-coast/ar-AA2hxceU",
-   "date": "2026-11-16T03:08:21+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Taiz",
-   "iso": "YEM",
-   "province": "Ta'izz Governorate",
-   "province_id": "18629408B66245584752084",
-   "outlet": "International Business Times on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Houthis Advance to Within 60 Kilometers of Aden. Saudi-Backed Forces Pull Back From Strategic Red Sea Coast.",
-   "sentence": "Military sources say Houthi fighters have gained territory in Lahj province, while the latest fighting has put additional pressure on Taiz.",
-   "url": "https://www.msn.com/en-us/news/other/houthis-advance-to-within-60-kilometers-of-aden-saudi-backed-forces-pull-back-from-strategic-red-sea-coast/ar-AA2hxceU",
-   "date": "2026-11-16T03:08:21+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis",
-    "Government"
-   ],
-   "place": "Aden",
-   "iso": "YEM",
-   "province": "‘Adan Governorate",
-   "province_id": "18629408B11945654439238",
-   "outlet": "BBC",
-   "host": "bbc.co.uk",
-   "partisan": false,
-   "title": "Yemen's government redeployes forces to protect Aden from Houthi advances",
-   "sentence": "Yemeni government sources told AFP that Iranian backed Houthis had advanced to within sixty kilometres of Aden.",
-   "url": "https://www.bbc.co.uk/sounds/play/w1730c1q3j8g28g",
-   "date": "2026-11-15T16:00:00+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Yemen",
-   "iso": "YEM",
-   "province": "‘Adan Governorate",
-   "province_id": "18629408B11945654439238",
-   "outlet": "South China Morning Post on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Houthis advance on Yemen government stronghold of Aden",
-   "sentence": "Houthis advance on Yemen government stronghold of Aden.",
-   "url": "https://www.msn.com/en-xl/news/other/houthis-advance-on-yemen-government-stronghold-of-aden/ar-AA2hwdkJ",
-   "date": "2026-11-15T20:48:31+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
    "place": "Yemen",
    "iso": "YEM",
    "province": "‘Adan Governorate",
@@ -586,24 +255,6 @@
    "sentence": "Houthis advance toward Yemen’s major city.",
    "url": "https://www.msn.com/en-ph/news/world/houthis-advance-toward-yemen-s-major-city/ar-AA2hy3du",
    "date": "2026-11-16T08:03:00+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Aden",
-   "iso": "YEM",
-   "province": "‘Adan Governorate",
-   "province_id": "18629408B11945654439238",
-   "outlet": "BBC",
-   "host": "bbc.co.uk",
-   "partisan": false,
-   "title": "Yemen’s Houthis advance on Aden",
-   "sentence": "Yemen’s Houthis advance on Aden.",
-   "url": "https://www.bbc.co.uk/sounds/play/w1730bncr1mxx0y",
-   "date": "2026-11-15T16:00:00+00:00",
    "seen": "2026-11-16T21:14:45.462919+00:00"
   },
   {
@@ -641,24 +292,6 @@
    "sentence": "Houthi fighters have seized territory on Yemen's southern coast after Saudi-backed government forces fell back to defend Aden, military sources said on Monday, ...",
    "url": "https://www.msn.com/en-us/news/other/houthis-seize-ground-on-yemens-southern-coast-edge-closer-to-aden/ar-AA2hyjoF",
    "date": "2026-11-16T05:59:34+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "myanmar",
-   "sides": [
-    "Military"
-   ],
-   "place": "Karen State",
-   "iso": "MMR",
-   "province": "Kayin",
-   "province_id": "20573499B82081528957960",
-   "outlet": "christianitydaily.com",
-   "host": "christianitydaily.com",
-   "partisan": false,
-   "title": "Myanmar Military Airstrike Kills 3 Students at Christian Bible School, Injures 6",
-   "sentence": "Three students were killed and six others injured when Myanmar's military launched an airstrike and drone assault on a Christian Bible school in Karen State.",
-   "url": "https://www.christianitydaily.com/news/myanmar-military-airstrike-kills-3-students-at-bible-school.html",
-   "date": "2026-11-15T16:00:00+00:00",
    "seen": "2026-11-16T21:14:45.462919+00:00"
   },
   {
@@ -9748,6 +9381,297 @@
    "url": "https://en.yenisafak.com/world/yemeni-army-says-263-houthi-members-neutralized-3726714",
    "date": "2026-12-14T11:18:00+00:00",
    "seen": "2026-12-15T08:56:09.384097+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Palestine",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "The Guardian",
+   "host": "theguardian.com",
+   "partisan": false,
+   "title": "New Israeli foreign minister promises to crack down on settler violence",
+   "sentence": "Yair Lapid hopes to rebuild EU relations even as new government backs settlement expansion across occupied Palestine Israel’s new foreign minister promised to crack down on militant Israeli extremists as he sought to rebuild relations with the EU, even as the new government continues to back settlem",
+   "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
+   "date": "2026-12-15T20:31:46+00:00",
+   "seen": "2026-12-16T05:14:07.189805+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Zaporizhzhia",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Russia attacks Zaporizhzhia again: public transport and city centre hit, several injured – photos",
+   "sentence": "Russia’s latest attacks on Zaporizhzhia have injured six people in the Shevchenkivskyi district, including an 11-year-old child, and damaged public transport vehicles.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/15/8067921/",
+   "date": "2026-12-15T17:53:00+00:00",
+   "seen": "2026-12-16T05:14:07.189805+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Dnipropetrovsk Oblast",
+   "iso": "UKR",
+   "province": "Dnipropetrovsk Oblast",
+   "province_id": "14850775B41808765507575",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Three injured in Russian attacks on Dnipropetrovsk Oblast",
+   "sentence": "Three injured in Russian attacks on Dnipropetrovsk Oblast.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/15/8067912/",
+   "date": "2026-12-15T17:26:00+00:00",
+   "seen": "2026-12-16T05:14:07.189805+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Chasiv Yar",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Russians launch first mechanised assault near Chasiv Yar this winter, lose three armoured vehicles – video",
+   "sentence": "Russians launch first mechanised assault near Chasiv Yar this winter, lose three armoured vehicles",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/15/8067881/",
+   "date": "2026-12-15T14:30:00+00:00",
+   "seen": "2026-12-16T05:14:07.189805+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "South China Morning Post",
+   "host": "scmp.com",
+   "partisan": false,
+   "title": "Israel’s new government softens tone, keeps old red lines",
+   "sentence": "Prime Minister Gadi Eisenkot’s administration has agreed to cooperate with the United States’ plan for Gaza and to rein in Israeli settler attacks in the occupied West Bank.",
+   "url": "https://www.scmp.com/week-asia/politics/article/3378251/israels-new-government-softens-tone-keeps-old-red-lines",
+   "date": "2026-12-16T05:00:19+00:00",
+   "seen": "2026-12-16T05:14:07.189805+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "The Hindu",
+   "host": "thehindu.com",
+   "partisan": false,
+   "title": "Israel seeks reset with EU top diplomat, vows action on settlers",
+   "sentence": "In a drastic shift in tone, Foreign Minister Yair Lapid acknowledged legitimate criticism over extremist Israeli settlers’ rampant violence against Palestinians in the occupied West Bank",
+   "url": "https://www.thehindu.com/news/international/israel-seeks-reset-with-eu-top-diplomat-vows-action-on-settlers/article71819585.ece",
+   "date": "2026-12-15T17:05:45+00:00",
+   "seen": "2026-12-16T05:14:07.189805+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Chasiv Yar",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "UNITED24 Media",
+   "host": "united24media.com",
+   "partisan": false,
+   "title": "Russia Switches From Motorcycles to Armored Vehicles—but Fails to Break Through Near Chasiv Yar, Video",
+   "sentence": "Ukrainian troops repelled a Russian mechanized assault near Chasiv Yar, destroying three armored vehicles and damaging a tank, according to official footage.",
+   "url": "https://united24media.com/war-in-ukraine/russia-switches-from-motorcycles-to-armored-vehicles-but-fails-to-break-through-near-chasiv-yar-video-25242",
+   "date": "2026-12-15T08:34:00+00:00",
+   "seen": "2026-12-16T05:14:07.189805+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Chasiv Yar",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "Ukrainska Pravda on MSN",
+   "host": "msn.com",
+   "partisan": false,
+   "title": "Russians launch first mechanised assault near Chasiv Yar this winter, lose three armoured vehicles – video",
+   "sentence": "Russians launch first mechanised assault near Chasiv Yar this winter, lose three armoured vehicles",
+   "url": "https://www.msn.com/en-us/news/other/russians-launch-first-mechanised-assault-near-chasiv-yar-this-winter-lose-three-armoured-vehicles-video/ar-AA2jC7f3",
+   "date": "2026-12-15T06:30:00+00:00",
+   "seen": "2026-12-16T05:14:07.189805+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Chasiv Yar",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "Censor.NET",
+   "host": "censor.net",
+   "partisan": false,
+   "title": "24th Brigade and neighboring units thwarted Russian armored breakthrough near Chasiv Yar. VIDEO",
+   "sentence": "Ukraine’s 24th Brigade and neighboring units destroyed three Russian armored vehicles and damaged a tank near Chasiv Yar in a battle lasting under two hours.",
+   "url": "https://censor.net/en/news/4038789/24th-brigade-and-neighboring-units-thwarted-russian-armored-breakthrough-near-chasiv-yar",
+   "date": "2026-12-15T07:13:00+00:00",
+   "seen": "2026-12-16T05:14:07.189805+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Arab News",
+   "host": "arabnews.com",
+   "partisan": false,
+   "title": "Yemen’s military says it repelled Houthis in Taiz, claims 695 attacks across fronts",
+   "sentence": "Yemen’s military says it repelled Houthis in Taiz, claims 695 attacks across fronts.",
+   "url": "https://www.arabnews.com/middle-east/yemens-military-says-it-repelled-houthis-in-taiz-claims-695-attacks-across-fronts-3016580",
+   "date": "2026-12-15T01:09:00+00:00",
+   "seen": "2026-12-16T05:14:07.189805+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "yemenmonitor",
+   "host": "yemenmonitor.com",
+   "partisan": false,
+   "title": "Intense Airstrikes and Fierce Fighting Leave Dozens of Houthis Dead in Taiz",
+   "sentence": "Intense Airstrikes and Fierce Fighting Leave Dozens of Houthis Dead in Taiz.",
+   "url": "https://www.yemenmonitor.com/en/Details/ArtMID/908/ArticleID/191069",
+   "date": "2026-12-15T12:30:00+00:00",
+   "seen": "2026-12-16T05:14:07.189805+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Hamas"
+   ],
+   "place": "Gaza",
+   "iso": "PSE",
+   "province": "Gaza",
+   "province_id": "83478781B7121896376882",
+   "outlet": "Asharq Al-Awsat",
+   "host": "english.aawsat.com",
+   "partisan": false,
+   "title": "Hamas Fighters Clash with Armed Groups in Gaza for Five Hours",
+   "sentence": "Hamas Fighters Clash with Armed Groups in Gaza for Five Hours.",
+   "url": "https://english.aawsat.com/arab-world/5353133-hamas-fighters-clash-armed-groups-gaza-five-hours",
+   "date": "2026-12-15T12:50:00+00:00",
+   "seen": "2026-12-16T05:14:07.189805+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Reuters on MSN",
+   "host": "msn.com",
+   "partisan": false,
+   "title": "In a besieged Yemeni city, a dental student fills in for shuttered schools",
+   "sentence": "In Yemen's besieged city of Taiz most schools have been closed for weeks, but even as fighting intensified over recent days with new Houthi assaults, one dental student ...",
+   "url": "https://www.msn.com/en-gb/news/world/in-a-besieged-yemeni-city-a-dental-student-fills-in-for-shuttered-schools/ar-AA2jClcW",
+   "date": "2026-12-15T09:41:30+00:00",
+   "seen": "2026-12-16T05:14:07.189805+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Asharq Al-Awsat on MSN",
+   "host": "msn.com",
+   "partisan": false,
+   "title": "Decisive battle against Houthis unfolds on Taiz fronts",
+   "sentence": "Decisive battle against Houthis unfolds on Taiz fronts.",
+   "url": "https://www.msn.com/en-ae/news/other/decisive-battle-against-houthis-unfolds-on-taiz-fronts/ar-AA2jD7FU",
+   "date": "2026-12-15T12:02:11+00:00",
+   "seen": "2026-12-16T05:14:07.189805+00:00"
+  },
+  {
+   "war": "myanmar",
+   "sides": [
+    "Military",
+    "Resistance"
+   ],
+   "place": "Mindat",
+   "iso": "MMR",
+   "province": "Chin",
+   "province_id": "20573499B58864057590207",
+   "outlet": "The Irrawaddy",
+   "host": "irrawaddy.com",
+   "partisan": false,
+   "title": "Myanmar Regime Retakes Kanpetlet After Seven-Month Offensive",
+   "sentence": "Chin resistance forces withdrew from the mountaintop town following the deployment of reinforcements by the regime, whose offensive remains stalled near Mindat.",
+   "url": "https://www.irrawaddy.com/news/burma/myanmar-regime-retakes-kanpetlet-after-seven-month-offensive.html",
+   "date": "2026-12-15T02:59:00+00:00",
+   "seen": "2026-12-16T05:14:07.189805+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Hamas"
+   ],
+   "place": "Gaza",
+   "iso": "PSE",
+   "province": "Gaza",
+   "province_id": "83478781B7121896376882",
+   "outlet": "allisraelnews",
+   "host": "allisraelnews.com",
+   "partisan": false,
+   "title": "Documents seized in Gaza show Hamas worked to rehabilitate despite ceasefire",
+   "sentence": "Documents seized in Gaza show Hamas worked to rehabilitate despite ceasefire.",
+   "url": "https://allisraelnews.com/documents-seized-in-gaza-show-hamas-worked-to-rehabilitate-despite-ceasefire",
+   "date": "2026-12-15T00:52:00+00:00",
+   "seen": "2026-12-16T05:14:07.189805+00:00"
   }
  ],
  "truce": [
@@ -10170,6 +10094,26 @@
    "sentence": "Saudi Arabia has reportedly urged Donald Trump to avoid renewed hostilities with Iran amid intensifying Houthi attacks on the kingdom Read Full Article at RT.com",
    "url": "https://rt-english.com/news/650099-saudi-lobbies-trump-de-escalation-iran/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
    "date": "2026-12-14T04:47:00+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "Dawn",
+   "partisan": false,
+   "title": "Fuel subsidy scheme provided direct relief to 20m people, PM told",
+   "sentence": "The fuel subsidy scheme was launched in September amid renewed hostilities in the Middle East, which disrupted major oil supply routes.",
+   "url": "https://www.dawn.com/news/2051434/fuel-subsidy-scheme-provided-direct-relief-to-20m-people-pm-told",
+   "date": "2026-12-15T15:53:04+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "Hindustan Times",
+   "partisan": false,
+   "title": "Houthis say launched six attacks on Saudi as Riyadh reports intercepting missile, drones",
+   "sentence": "The Houthis and Saudi Arabia have stepped up attacks against each other since a four-year truce broke down earlier this year.",
+   "url": "https://www.hindustantimes.com/world-news/yemen-houthis-say-launched-six-attacks-on-saudi-as-riyadh-reports-intercepting-missile-drones-101797360806558.html",
+   "date": "2026-12-15T11:36:00+00:00"
   }
  ],
  "withdrawals": [],
@@ -10199,20 +10143,6 @@
     }
    ],
    "last": "2026-12-15"
-  },
-  {
-   "iso": "SYR",
-   "outlets": [
-    "France 24"
-   ],
-   "examples": [
-    {
-     "outlet": "France 24",
-     "title": "Two years after Assad's fall: Inside Syria's political transition",
-     "url": "https://www.france24.com/en/video/20261208-two-years-after-assad-s-fall-inside-syria-s-political-transition"
-    }
-   ],
-   "last": "2026-12-08"
   }
  ]
 }

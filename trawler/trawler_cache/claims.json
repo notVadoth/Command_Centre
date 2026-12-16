@@ -40303,6 +40303,958 @@
    "date": "2026-12-14T02:37:33+00:00",
    "seen": "2026-12-15T08:55:38.691159+00:00",
    "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss": {
+   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-16T04:49:00+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 1
+  },
+  "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss": {
+   "title": "G20 exposes rifts between Trump and allies on Russia",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-16T01:44:27+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 2
+  },
+  "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss": {
+   "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-15T21:32:38+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss": {
+   "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-15T18:02:43+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss": {
+   "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-15T17:02:38+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss": {
+   "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-15T19:32:53+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss": {
+   "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-15T18:22:58+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss": {
+   "title": "Israel and EU's top diplomats promise to repair strained relations",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-15T14:46:47+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss": {
+   "title": "Oklahoma town reels after police force quits following violent traffic stop",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-15T11:00:17+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss": {
+   "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-15T16:49:01+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss": {
+   "title": "Belgium confirms raids on houses linked to DR Congo president",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-15T16:49:17+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss": {
+   "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-15T11:32:52+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss": {
+   "title": "Three people injured after planes clip tails at JFK airport in New York",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-15T12:51:18+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss": {
+   "title": "UN decries Haiti raids that killed nearly 300 people",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-15T17:32:27+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss": {
+   "title": "Top court asks for Air India crash report to be submitted confidentially",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-15T11:29:12+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss": {
+   "title": "Venezuela pardons more than 1,000 people detained over political protests",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-15T11:21:45+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss": {
+   "title": "US star Dionne Warwick, 86, announces retirement from performing",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-15T11:08:09+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss": {
+   "title": "South Africa's poet laureate Wally Serote dies aged 82",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-15T11:19:06+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss": {
+   "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-15T17:42:03+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss": {
+   "title": "Massive search operation after mine explosion in West Bengal",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-15T11:15:07+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss": {
+   "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-15T08:47:52+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss": {
+   "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-16T00:23:55+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss": {
+   "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-16T00:25:42+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird": {
+   "title": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-15T17:31:49+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour": {
+   "title": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-15T13:59:12+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon": {
+   "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-15T13:52:00+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks": {
+   "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-16T01:50:29+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman": {
+   "title": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-16T03:54:28+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/artanddesign/2026/dec/16/kunmanara-betty-muffler-renowned-indigenous-artist-healer-and-activist-dies-aged-82": {
+   "title": "Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-16T01:36:31+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects": {
+   "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-15T22:06:06+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/australia-news/2026/dec/16/australias-most-complained-about-commercials-revealed": {
+   "title": "Australia’s most complained about commercials revealed",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-15T21:44:15+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/australia-news/2026/dec/16/sydney-father-buried-in-unmarked-communal-grave-with-six-strangers": {
+   "title": "Sydney father buried with baby and five other strangers, in mistake cemetery says will be difficult to fix",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-15T14:00:05+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches": {
+   "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-15T21:00:08+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame": {
+   "title": "New Israeli foreign minister promises to crack down on settler violence",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-15T20:31:46+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 5
+  },
+  "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa": {
+   "title": "Europe takes €260m step towards becoming independent space power",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-15T18:24:28+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat": {
+   "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-15T17:42:51+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 1
+  },
+  "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates": {
+   "title": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – as it happened",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-15T16:13:42+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 1
+  },
+  "https://www.theguardian.com/uk-news/2026/dec/15/nhs-doctor-failed-by-uk-visa-rules-wife-stuck-gaza": {
+   "title": "NHS doctor ‘failed’ by UK visa rules as wife remains stuck in Gaza",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-15T12:00:07+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine": {
+   "title": "Teams race to rescue at least 50 trapped miners after India coalmine blast",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-15T14:29:54+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/media/2026/dec/15/bbc-further-cuts-under-andy-burnham-funding-plans-chair-warns": {
+   "title": "Andy Burnham prepares to cut licence fee in plan to secure BBC’s future",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-15T23:09:12+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/uk-news/2026/dec/15/tube-drivers-strike-called-off-last-minute-talks-tfl-london-uk": {
+   "title": "London tube drivers’ strike called off after last-minute talks",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-15T22:26:25+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/uk-news/2026/dec/15/mother-of-henry-nowaks-killer-faces-deportation-from-uk": {
+   "title": "Mother of Henry Nowak’s killer faces deportation from UK",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-15T21:31:58+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/society/2026/dec/15/privately-prescribed-cannabis-risk-illicit-drug-advisers-warn": {
+   "title": "Privately prescribed cannabis may be riskier than illicit drug, UK advisers warn",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-15T19:24:45+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets": {
+   "title": "SNP stands in way of Burnham’s plan to water down UK electric vehicle target",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-15T18:40:27+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/us-news/2026/dec/16/laguardia-airport-controllers-fired-leaving-work-early-deadly-air-canada-crash": {
+   "title": "Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-16T04:16:25+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates": {
+   "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – as it happened",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-16T02:59:30+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/us-news/2026/dec/15/california-drivers-christmas-lights-car-warning": {
+   "title": "‘Officer Grinch’: California drivers warned against decorating cars with Christmas lights",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-16T00:15:35+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran": {
+   "title": "$1.14tn defense bill fails to pass House after group of Republicans refuses to sign on",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-15T23:23:42+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda": {
+   "title": "Food and Drug Administration approves first blood-draw cancer-screening test",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-15T23:03:14+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/16/colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine?traffic_source=rss": {
+   "title": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-16T04:54:05+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss": {
+   "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-16T04:49:01+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss": {
+   "title": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-16T04:44:00+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss": {
+   "title": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-16T04:21:37+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/16/us-soldier-charged-over-polymarket-bets-on-maduro-raid-denies-wrongdoing?traffic_source=rss": {
+   "title": "US soldier charged over Polymarket bets on Maduro raid denies wrongdoing",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-16T03:48:34+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/sports/liveblog/2026/12/16/ipl-vs-psl-live-player-auctions-withdrawals-signings-salaries-teams?traffic_source=rss": {
+   "title": "IPL vs PSL live: Player auctions, withdrawals, signings, salaries, teams",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-16T03:45:00+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/sports/2026/12/16/algerias-olympic-champion-imane-khelif-wins-first-professional-boxing-bout?traffic_source=rss": {
+   "title": "Algeria’s Olympic champion Imane Khelif wins first professional boxing bout",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-16T03:24:06+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/16/after-mosque-attack-us-lawmakers-blast-colleagues-islamophobic-remarks?traffic_source=rss": {
+   "title": "After mosque attack, US lawmakers blast colleagues’ Islamophobic remarks",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-16T03:06:25+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss": {
+   "title": "US Border Patrol agent charged with murder of Alex Pretti",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-16T02:56:01+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/16/barcelona-team-bus-attacked-by-zaragoza-fans?traffic_source=rss": {
+   "title": "Barcelona team bus attacked by Zaragoza fans",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-16T02:37:15+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss": {
+   "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-16T02:09:22+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband?traffic_source=rss": {
+   "title": "Iraqi PM al-Zaidi orders three Kataib Hezbollah-linked brigades to disband",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-16T02:07:14+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss": {
+   "title": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-16T01:56:16+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss": {
+   "title": "Trump criticises Zelenskyy, talks China AI in final G20 address",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-16T01:35:40+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court?traffic_source=rss": {
+   "title": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-16T00:55:37+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case?traffic_source=rss": {
+   "title": "Former Spanish interior minister sentenced to 12 years in corruption case",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-16T00:32:03+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss": {
+   "title": "How is Sudan’s war testing regional alliances?",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-16T00:11:02+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss": {
+   "title": "Apartment evictions spark violent clashes in Berlin",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-16T00:02:33+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss": {
+   "title": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-16T00:00:00+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/15/protesters-target-british-company-with-links-to-israeli-arms-firm?traffic_source=rss": {
+   "title": "Protesters target British company with links to Israeli arms firm",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-15T23:38:09+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss": {
+   "title": "EU seeks ban on AI use to discipline, fire employees",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-15T23:29:56+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss": {
+   "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-15T23:24:19+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 6
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence?traffic_source=rss": {
+   "title": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-15T23:22:31+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss": {
+   "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-15T22:40:47+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 1
+  },
+  "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20?traffic_source=rss": {
+   "title": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-15T22:23:41+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 2
+  },
+  "https://www.dw.com/en/germany-success-of-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-world-4025-rdf": {
+   "title": "Germany: Success of AfD puts democracy to the test",
+   "source": "DW World",
+   "domain": "dw.com",
+   "date": "2026-12-15T22:06:00+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-world-4025-rdf": {
+   "title": "Israel's new PM Eisenkot stirs hopes, reservations across the region",
+   "source": "DW World",
+   "domain": "dw.com",
+   "date": "2026-12-15T19:52:00+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 4
+  },
+  "https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-world-4025-rdf": {
+   "title": "Will tougher EU trade rules change Southeast Asia?",
+   "source": "DW World",
+   "domain": "dw.com",
+   "date": "2026-12-15T14:35:00+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 1
+  },
+  "https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-world-4025-rdf": {
+   "title": "Serbia deals with aftermath of Baric disaster in a power vacuum",
+   "source": "DW World",
+   "domain": "dw.com",
+   "date": "2026-12-15T13:59:00+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-world-4025-rdf": {
+   "title": "India-EU trade deal: The real test begins for Indian firms",
+   "source": "DW World",
+   "domain": "dw.com",
+   "date": "2026-12-15T13:22:00+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.dw.com/en/international-criminal-court-receives-eu-s-sakharov-prize/a-80229812?maca=en-rss-en-world-4025-rdf": {
+   "title": "International Criminal Court receives EU's Sakharov Prize",
+   "source": "DW World",
+   "domain": "dw.com",
+   "date": "2026-12-15T13:14:00+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-world-4025-rdf": {
+   "title": "Can the US stop Nvidia's AI chips reaching China?",
+   "source": "DW World",
+   "domain": "dw.com",
+   "date": "2026-12-15T10:43:00+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/americas/20261216-cuba-pardons-more-than-700-prisoners-in-agreement-with-vatican": {
+   "title": "Cuba pardons more than 700 prisoners in agreement with Vatican",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-16T04:24:56+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti": {
+   "title": "Three Salvadoran soldiers killed in clashes with gangs in Haiti",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-16T03:18:17+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/technology/20261216-trump-totally-rejects-global-ai-rules-favours-us-china-approach": {
+   "title": "Trump ‘totally rejects’ global AI rules, favours US-China approach",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-16T00:54:53+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down": {
+   "title": "Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-15T23:02:39+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/tv-shows/business/20261215-tesla-s-self-driving-system-wins-eu-wide-approval": {
+   "title": "Tesla's self-driving system wins EU-wide approval",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-15T22:18:38+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus": {
+   "title": "🔴Live: President Trump give press conference to conclude G20 summit",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-15T21:59:02+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/tv-shows/truth-or-fake/20261215-dozy-don-trump-appears-to-fall-asleep-at-g20-summit-sparking-online-mockery": {
+   "title": "‘Dozy Don’: Trump appears to fall asleep at G20 summit, sparking online mockery",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-15T21:26:29+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war": {
+   "title": "Zelensky says he is ready to step down if Russia ends the war",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-15T21:25:25+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/south-africa-s-ambassador-to-us-fields-fallout-from-g20-mineral-deal-pitch": {
+   "title": "South Africa's ambassador to US fields fallout from G20 mineral deal pitch",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-15T21:22:07+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/americas/20261215-haiti-population-still-hostage-gangs-armed-intervention": {
+   "title": "Haiti’s population 'held hostage' by gangs, despite armed intervention",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-15T17:30:11+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/europe/20261215-tesla-surges-forward-in-ev-battle-as-its-assisted-driving-system-wins-eu-approval": {
+   "title": "Tesla surges forward in EV battle as its assisted driving system wins EU approval",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-15T15:59:43+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/france/20261215-the-man-who-won-t-run-vincent-bollor%C3%A9-s-tightening-grip-on-french-media-and-the-presidential-race": {
+   "title": "The man who won’t run: Vincent Bolloré’s tightening grip on French media and the presidential race",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-15T15:35:31+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says": {
+   "title": "Russia, Ukraine exchange 500 prisoners of war each in first leg of major swap",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-15T14:38:06+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/tv-shows/down-to-earth/20261215-this-french-town-has-been-crowned-europe-s-best-organic-city": {
+   "title": "This French town has been crowned Europe's 'Best Organic City'",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-15T13:26:37+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions": {
+   "title": "ICC urges EU to act 'now' and protect it from looming US sanctions",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-15T12:49:28+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office": {
+   "title": "Germany's first far-right premier since Nazi era to set up 'remigration' office",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-15T12:26:31+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/business/20261215-meta-fined-275-million-euros-french-watchdog-social-media-advertising-practices": {
+   "title": "Meta fined €275 million by French watchdog over online advertising practices",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-15T12:14:56+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/tv-shows/focus/20261215-indonesia-plagued-by-invisible-toxic-cocktail-of-microplastics": {
+   "title": "Indonesia plagued by invisible toxic cocktail of microplastics",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-15T10:49:42+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/europe/20261215-serbian-explosives-plant-blast-threatens-already-tight-european-tnt-supply": {
+   "title": "Serbian explosives factory blast threatens Europe's tight TNT supply",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-15T09:46:52+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro": {
+   "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
+   "source": "NPR World",
+   "domain": "npr.org",
+   "date": "2026-12-15T19:10:20+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways": {
+   "title": "Takeaways from the Trump-hosted G20 summit",
+   "source": "NPR World",
+   "domain": "npr.org",
+   "date": "2026-12-15T17:01:00+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast": {
+   "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+   "source": "NPR World",
+   "domain": "npr.org",
+   "date": "2026-12-15T13:58:16+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai": {
+   "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+   "source": "NPR World",
+   "domain": "npr.org",
+   "date": "2026-12-15T12:31:01+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny": {
+   "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+   "source": "NPR World",
+   "domain": "npr.org",
+   "date": "2026-12-15T11:11:00+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine": {
+   "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+   "source": "NPR World",
+   "domain": "npr.org",
+   "date": "2026-12-15T10:16:20+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store": {
+   "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+   "source": "NPR World",
+   "domain": "npr.org",
+   "date": "2026-12-15T09:30:15+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/news/world/serbia-munitions-explosion-baric-9.7463340?cmp=rss": {
+   "title": "What’s next? After a 'tsunami' of explosions, Serbian village still feels vulnerable",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-16T02:24:57+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/radio/thecurrent/sharlene-rochard-epstein-files-release-9.7462722?cmp=rss": {
+   "title": "Canadian Epstein survivor wants more files released to 'connect all of these dots' around powerful abusers",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-15T20:20:00+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/news/world/federal-officer-charged-death-alex-pretti-9.7462754?cmp=rss": {
+   "title": "U.S. federal officer charged in fatal shooting of Alex Pretti during ICE crackdown in Minneapolis",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-15T20:09:05+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/news/world/grand-jury-no-indictment-james-comey-9.7463137?cmp=rss": {
+   "title": "Grand jury refused to indict James Comey — another blow to Trump DOJ bid to prosecute ex-FBI chief",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-15T23:01:39+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/news/entertainment/timothy-busfield-charges-refiled-9.7463339?cmp=rss": {
+   "title": "Charges refiled against actor Timothy Busfield accusing him of sexual contact with a child",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-16T01:45:14+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/news/world/un-denounces-killings-anti-gang-haiti-9.7462832?cmp=rss": {
+   "title": "UN rights chief denounces killings in anti-gang offensive in Haiti",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-15T21:22:55+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/news/world/russia-ukraine-2-day-prisoner-exchange-9.7461961?cmp=rss": {
+   "title": "Russia, Ukraine begin what is expected to be largest POW exchange of the war",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-15T13:37:14+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/news/politics/carney-canada-brazil-mexico-g20-9.7462546?cmp=rss": {
+   "title": "Carney joins Brazil and Mexico to take on Trump's trade aggression",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-15T19:35:49+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/news/world/venezuela-rodriguez-pardon-prisoners-9.7462065?cmp=rss": {
+   "title": "Venezuela's acting president pardons about 1,000 political prisoners, leading to joyous scenes in Caracas",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-15T14:45:00+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/news/politics/modi-carney-trade-deal-details-9.7461395?cmp=rss": {
+   "title": "Much remains unclear about the Canada-India trade deal",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-15T09:00:00+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/news/health/u-s-fda-approves-multi-cancer-blood-test-liquid-biopsy-9.7462604?cmp=rss": {
+   "title": "U.S. FDA approves first multi-cancer blood test",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-15T18:55:00+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/news/world/multipail-viral-memes-9.7461658?cmp=rss": {
+   "title": "The MultiPail runneth over: How a blue bucket became an internet sensation",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-15T00:43:20+00:00",
+   "seen": "2026-12-16T05:13:13.835821+00:00",
+   "n_claims": 0
   }
  },
  "claims": [
@@ -45609,6 +46561,318 @@
    "source": "CBC World",
    "title": "Sabotage not ruled out in deadly Serbian explosives factory blast",
    "date": "2026-12-14T18:11:00+00:00"
+  },
+  {
+   "kind": "new",
+   "group": "Tripp Accords",
+   "country": "USA",
+   "action": "joined",
+   "hedged": false,
+   "sentence": "On Tuesday, the US president joined leaders from Armenia, Azerbaijan, Kazakhstan, Uzbekistan, and Turkey as they signed a trade deal and partnership called the \"Tripp Accords\", which stands for the Trump Route for International Peace and Prosperity.",
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+   "domain": "bbc.co.uk",
+   "source": "BBC World",
+   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "date": "2026-12-16T04:49:00+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "G20",
+   "country": "RUS",
+   "action": "applied",
+   "hedged": false,
+   "sentence": "This video can not be played\nThe Russia-Ukraine war dominated G20 talks as President Donald Trump invited Vladimir Putin to participate in the summit.",
+   "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+   "domain": "bbc.co.uk",
+   "source": "BBC World",
+   "title": "G20 exposes rifts between Trump and allies on Russia",
+   "date": "2026-12-16T01:44:27+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "G20",
+   "country": "UKR",
+   "action": "applied",
+   "hedged": false,
+   "sentence": "This video can not be played\nThe Russia-Ukraine war dominated G20 talks as President Donald Trump invited Vladimir Putin to participate in the summit.",
+   "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+   "domain": "bbc.co.uk",
+   "source": "BBC World",
+   "title": "G20 exposes rifts between Trump and allies on Russia",
+   "date": "2026-12-16T01:44:27+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "EU",
+   "country": "PSE",
+   "action": "applied",
+   "hedged": false,
+   "sentence": "Yair Lapid hopes to rebuild EU relations even as new government backs settlement expansion across occupied Palestine\nIsrael’s new foreign minister promised to crack down on militant Israeli extremists as he sought to rebuild relations with the EU, even as the new government continues to back settlement expansion across occupied Palestine.",
+   "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
+   "domain": "theguardian.com",
+   "source": "The Guardian World",
+   "title": "New Israeli foreign minister promises to crack down on settler violence",
+   "date": "2026-12-15T20:31:46+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "EU",
+   "country": "ISR",
+   "action": "applied",
+   "hedged": false,
+   "sentence": "Yair Lapid hopes to rebuild EU relations even as new government backs settlement expansion across occupied Palestine\nIsrael’s new foreign minister promised to crack down on militant Israeli extremists as he sought to rebuild relations with the EU, even as the new government continues to back settlement expansion across occupied Palestine.",
+   "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
+   "domain": "theguardian.com",
+   "source": "The Guardian World",
+   "title": "New Israeli foreign minister promises to crack down on settler violence",
+   "date": "2026-12-15T20:31:46+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "EU",
+   "country": "PSE",
+   "action": "applied",
+   "hedged": false,
+   "sentence": "Yair Lapid hopes to rebuild EU relations even as new government backs settlement expansion across occupied Palestine\nIsrael’s new foreign minister promised to crack down on militant Israeli extremists as he sought to rebuild relations with the EU, even as the new government continues to back settlement expansion across occupied Palestine.",
+   "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
+   "domain": "theguardian.com",
+   "source": "The Guardian World",
+   "title": "New Israeli foreign minister promises to crack down on settler violence",
+   "date": "2026-12-15T20:31:46+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "EU",
+   "country": "ISR",
+   "action": "applied",
+   "hedged": false,
+   "sentence": "Yair Lapid hopes to rebuild EU relations even as new government backs settlement expansion across occupied Palestine\nIsrael’s new foreign minister promised to crack down on militant Israeli extremists as he sought to rebuild relations with the EU, even as the new government continues to back settlement expansion across occupied Palestine.",
+   "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
+   "domain": "theguardian.com",
+   "source": "The Guardian World",
+   "title": "New Israeli foreign minister promises to crack down on settler violence",
+   "date": "2026-12-15T20:31:46+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "EU",
+   "country": "ISR",
+   "action": "suspended",
+   "hedged": false,
+   "sentence": "The EU proposed a part suspension of Israel’s participation in the Horizon Europe research programme and the freezing of preferential trade terms.",
+   "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
+   "domain": "theguardian.com",
+   "source": "The Guardian World",
+   "title": "New Israeli foreign minister promises to crack down on settler violence",
+   "date": "2026-12-15T20:31:46+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "NATO",
+   "country": "RUS",
+   "action": "applied",
+   "hedged": false,
+   "sentence": "“The fact is that the language that Boris Johnson and Conservatives who should know better have jumped on is what the head of MI6, the chief of defence staff, the supreme allied commander Europe from Nato have all said, which is, we do not seek the strategic defeat of Russia,” he told the BBC.",
+   "url": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat",
+   "domain": "theguardian.com",
+   "source": "The Guardian World",
+   "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
+   "date": "2026-12-15T17:42:51+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "G20",
+   "country": "USA",
+   "action": "left",
+   "hedged": false,
+   "sentence": "President Emmanuel Macron will welcome Volodymyr Zelenskyy to the Élysée Palace after the Ukrainian leader was left out of the Group of 20 summit that US president Donald Trump is hosting in Florida.",
+   "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
+   "domain": "theguardian.com",
+   "source": "The Guardian World",
+   "title": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – as it happened",
+   "date": "2026-12-15T16:13:42+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "G20",
+   "country": "ZAF",
+   "action": "applied",
+   "hedged": false,
+   "sentence": "G20 member South Africa, a frequent critic of US policy, was not invited to the gathering.",
+   "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
+   "domain": "aljazeera.com",
+   "source": "Al Jazeera",
+   "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
+   "date": "2026-12-15T23:24:19+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "G20",
+   "country": "USA",
+   "action": "applied",
+   "hedged": false,
+   "sentence": "G20 member South Africa, a frequent critic of US policy, was not invited to the gathering.",
+   "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
+   "domain": "aljazeera.com",
+   "source": "Al Jazeera",
+   "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
+   "date": "2026-12-15T23:24:19+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "G20",
+   "country": "UKR",
+   "action": "applied",
+   "hedged": false,
+   "sentence": "Ukraine, though not invited to the G20, continued to be a major point of contention during the final day of the summit.",
+   "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
+   "domain": "aljazeera.com",
+   "source": "Al Jazeera",
+   "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
+   "date": "2026-12-15T23:24:19+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "G20",
+   "country": "TUR",
+   "action": "joined",
+   "hedged": false,
+   "sentence": "At a signing ceremony on the sidelines of the G20 summit, Trump said Turkiye, Uzbekistan and Kazakhstan were formally joining the initiative.",
+   "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
+   "domain": "aljazeera.com",
+   "source": "Al Jazeera",
+   "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
+   "date": "2026-12-15T23:24:19+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "G20",
+   "country": "UZB",
+   "action": "joined",
+   "hedged": false,
+   "sentence": "At a signing ceremony on the sidelines of the G20 summit, Trump said Turkiye, Uzbekistan and Kazakhstan were formally joining the initiative.",
+   "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
+   "domain": "aljazeera.com",
+   "source": "Al Jazeera",
+   "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
+   "date": "2026-12-15T23:24:19+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "G20",
+   "country": "KAZ",
+   "action": "joined",
+   "hedged": false,
+   "sentence": "At a signing ceremony on the sidelines of the G20 summit, Trump said Turkiye, Uzbekistan and Kazakhstan were formally joining the initiative.",
+   "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
+   "domain": "aljazeera.com",
+   "source": "Al Jazeera",
+   "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
+   "date": "2026-12-15T23:24:19+00:00"
+  },
+  {
+   "kind": "new",
+   "group": "Abraham Accords",
+   "country": "KAZ",
+   "action": "joined",
+   "hedged": false,
+   "sentence": "At a Washington summit in November 2025, the parties committed to integrating the Trans-Caspian route with TRIPP, and Kazakhstan, a major uranium producer, joined the Abraham Accords.",
+   "url": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
+   "domain": "aljazeera.com",
+   "source": "Al Jazeera",
+   "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
+   "date": "2026-12-15T22:40:47+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "NATO",
+   "country": "USA",
+   "action": "applied",
+   "hedged": true,
+   "sentence": "Athens has reportedly sought assurances that any advanced US weapons sold to Turkiye would not be used against another NATO member.",
+   "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20?traffic_source=rss",
+   "domain": "aljazeera.com",
+   "source": "Al Jazeera",
+   "title": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
+   "date": "2026-12-15T22:23:41+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "NATO",
+   "country": "TUR",
+   "action": "applied",
+   "hedged": true,
+   "sentence": "Athens has reportedly sought assurances that any advanced US weapons sold to Turkiye would not be used against another NATO member.",
+   "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20?traffic_source=rss",
+   "domain": "aljazeera.com",
+   "source": "Al Jazeera",
+   "title": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
+   "date": "2026-12-15T22:23:41+00:00"
+  },
+  {
+   "kind": "new",
+   "group": "Abraham Accords",
+   "country": "MAR",
+   "action": "joined",
+   "hedged": false,
+   "sentence": "Morocco and Israel established diplomatic relations in 2020 as part of the Abraham Accords spearheaded by US President Donald Trump.",
+   "url": "https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-world-4025-rdf",
+   "domain": "dw.com",
+   "source": "DW World",
+   "title": "Israel's new PM Eisenkot stirs hopes, reservations across the region",
+   "date": "2026-12-15T19:52:00+00:00"
+  },
+  {
+   "kind": "new",
+   "group": "Abraham Accords",
+   "country": "ISR",
+   "action": "joined",
+   "hedged": false,
+   "sentence": "Morocco and Israel established diplomatic relations in 2020 as part of the Abraham Accords spearheaded by US President Donald Trump.",
+   "url": "https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-world-4025-rdf",
+   "domain": "dw.com",
+   "source": "DW World",
+   "title": "Israel's new PM Eisenkot stirs hopes, reservations across the region",
+   "date": "2026-12-15T19:52:00+00:00"
+  },
+  {
+   "kind": "new",
+   "group": "Abraham Accords",
+   "country": "USA",
+   "action": "joined",
+   "hedged": true,
+   "sentence": "However, Reuters reported on December 12 that a senior US official said the final exchange of diplomatic notes would not take place until Saudi Arabia joined the Abraham Accords.",
+   "url": "https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-world-4025-rdf",
+   "domain": "dw.com",
+   "source": "DW World",
+   "title": "Israel's new PM Eisenkot stirs hopes, reservations across the region",
+   "date": "2026-12-15T19:52:00+00:00"
+  },
+  {
+   "kind": "new",
+   "group": "Abraham Accords",
+   "country": "SAU",
+   "action": "joined",
+   "hedged": true,
+   "sentence": "However, Reuters reported on December 12 that a senior US official said the final exchange of diplomatic notes would not take place until Saudi Arabia joined the Abraham Accords.",
+   "url": "https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-world-4025-rdf",
+   "domain": "dw.com",
+   "source": "DW World",
+   "title": "Israel's new PM Eisenkot stirs hopes, reservations across the region",
+   "date": "2026-12-15T19:52:00+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "EU",
+   "country": "MMR",
+   "action": "left",
+   "hedged": true,
+   "sentence": "The EU has argued that withdrawing Myanmar's EBA privileges would disproportionately harm vulnerable civilians, notably women and internal migrants employed in the country's garment factories, many of whom have few other means of earning a living.",
+   "url": "https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-world-4025-rdf",
+   "domain": "dw.com",
+   "source": "DW World",
+   "title": "Will tougher EU trade rules change Southeast Asia?",
+   "date": "2026-12-15T14:35:00+00:00"
   }
  ]
 }

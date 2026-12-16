@@ -5158,5 +5158,97 @@
  "Donetsk Oblast's Pokrovsk|RUS,UKR": [],
  "Fighting|YEM": [],
  "Houthis|BFA,MLI,NER": [],
- "Burkina Faso|MMR": []
+ "Burkina Faso|MMR": [],
+ "Palestine Israel|PSE": [],
+ "Palestine Israel|LBN": [],
+ "G20|RUS,UKR": [],
+ "Group|RUS,UKR": [],
+ "European|RUS,UKR": [],
+ "Homel|RUS,UKR": [],
+ "Shevchenkivskyi|RUS,UKR": [
+  {
+   "qid": "Q1817299",
+   "iso": "UKR",
+   "lat": 50.462694444444445,
+   "lon": 30.461972222222222
+  },
+  {
+   "qid": "Q4160816",
+   "iso": "UKR",
+   "lat": 50.01666667,
+   "lon": 36.21666667
+  },
+  {
+   "qid": "Q12135495",
+   "iso": "UKR",
+   "lat": 49.58333,
+   "lon": 34.56667
+  },
+  {
+   "qid": "Q2070309",
+   "iso": "UKR",
+   "lat": 48.409061111111114,
+   "lon": 35.01286666666667
+  },
+  {
+   "qid": "Q4522268",
+   "iso": "UKR",
+   "lat": 49.84483337,
+   "lon": 24.06638908
+  },
+  {
+   "qid": "Q1584038",
+   "iso": "UKR",
+   "lat": 48.29,
+   "lon": 25.9
+  },
+  {
+   "qid": "Q4522274",
+   "iso": "UKR",
+   "lat": 47.8313889,
+   "lon": 35.19944445
+  }
+ ],
+ "Chasiv Yar|RUS,UKR": [
+  {
+   "qid": "Q2415330",
+   "iso": "UKR",
+   "lat": 48.566666666667,
+   "lon": 37.833333333333
+  },
+  {
+   "qid": "Q25445796",
+   "iso": "UKR",
+   "lat": 48.5925,
+   "lon": 37.815277777778
+  }
+ ],
+ "Netanyahu|PSE": [],
+ "Netanyahu|LBN": [],
+ "Anthropic|RUS,UKR": [],
+ "Al-Shaqab|YEM": [],
+ "Yemen's War|YEM": [],
+ "Mount Sabr|YEM": [],
+ "Mount Sabr|SOM": [],
+ "Arakan Army-controlled|MMR": [],
+ "Mindat|MMR": [
+  {
+   "qid": "Q6863711",
+   "iso": "MMR",
+   "lat": 21.366666666667,
+   "lon": 93.983333333333
+  },
+  {
+   "qid": "Q6863716",
+   "iso": "MMR",
+   "lat": 21.371944444444445,
+   "lon": 93.975
+  },
+  {
+   "qid": "Q6863719",
+   "iso": "MMR",
+   "lat": 21.333333333333,
+   "lon": 93.25
+  }
+ ]
 }
