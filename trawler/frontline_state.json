@@ -10,318 +10,6 @@
    "iso": "UKR",
    "province": "Autonomous Republic of Crimea",
    "province_id": "14850775B24260608407062",
-   "outlet": "The Guardian",
-   "host": "theguardian.com",
-   "partisan": false,
-   "title": "Ukraine hits Kerch bridge between Russia and occupied Crimea",
-   "sentence": "Ukraine hits Kerch bridge between Russia and occupied Crimea.",
-   "url": "https://www.theguardian.com/world/2026/nov/16/ukraine-drone-kerch-bridge-russia-occupied-crimea",
-   "date": "2026-11-16T12:45:09+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Yemen",
-   "iso": "YEM",
-   "province": "‘Adan Governorate",
-   "province_id": "18629408B11945654439238",
-   "outlet": "France 24",
-   "host": "france24.com",
-   "partisan": false,
-   "title": "Saudi Arabia dismisses commander of anti-Houthi coalition as rebels advance",
-   "sentence": "The shake up comes after Houthi forces took territory on Yemen's southern coast and Saudi-backed forces fell back to defend the capital.",
-   "url": "https://www.france24.com/en/yemen/20261116-saudi-arabia-dismisses-commander-of-anti-houthi-coalition-as-rebels-advance",
-   "date": "2026-11-16T14:42:44+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Dnipro",
-   "iso": "UKR",
-   "province": "Dnipropetrovsk Oblast",
-   "province_id": "14850775B41808765507575",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Sixth blackout in two weeks: Russia leaves almost half of Dnipro without power",
-   "sentence": "Two people have been killed and eight others injured in Russian attacks on Dnipro.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/16/8063149/",
-   "date": "2026-11-16T17:18:00+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Ukraine"
-   ],
-   "place": "Belgorod Region",
-   "iso": "RUS",
-   "province": "Belgorod Oblast",
-   "province_id": "28173009B21416061393121",
-   "outlet": "TASS",
-   "host": "tass.com",
-   "partisan": true,
-   "title": "One killed, four wounded in Ukrainian attacks on Belgorod Region",
-   "sentence": "One killed, four wounded in Ukrainian attacks on Belgorod Region.",
-   "url": "https://tass.com/politics/2218765",
-   "date": "2026-11-16T13:05:23+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Crimean Bridge",
-   "iso": "RUS",
-   "province": "Moscow",
-   "province_id": "28173009B19676032168465",
-   "outlet": "Meduza",
-   "host": "meduza.io",
-   "partisan": false,
-   "title": "After Ukraine’s latest attack, Moscow calls damage to the Crimean Bridge ‘insignificant,’ but OSINT analysts say its main road span is visibly deformed",
-   "sentence": "Vehicle traffic has partially resumed on the Crimean Bridge after it was halted following a Ukrainian attack, Russian Deputy Prime Minister Marat Khusnullin said.",
-   "url": "https://meduza.io/en/news/2026/11/16/after-ukraine-s-latest-attack-moscow-calls-damage-to-the-crimean-bridge-insignificant-but-osint-analysts-say-its-main-road-span-is-visibly-deformed",
-   "date": "2026-11-16T17:58:34+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Crimea",
-   "iso": "UKR",
-   "province": "Autonomous Republic of Crimea",
-   "province_id": "14850775B24260608407062",
-   "outlet": "Meduza",
-   "host": "meduza.io",
-   "partisan": false,
-   "title": "Ukrainian drone attack damages Crimea Bridge, shutting down road traffic for hours. Kremlin says damage is ‘minor.’",
-   "sentence": "Ukrainian drones struck the Crimean Bridge, which connects Russia’s Krasnodar Krai and the Crimean Peninsula, on the morning of November 16, Sergei Aksyonov, the Kremlin-installed head of occupied Crimea, announced.",
-   "url": "https://meduza.io/en/feature/2026/11/16/ukrainian-drone-attack-damages-crimea-bridge-shutting-down-road-traffic-for-hours-kremlin-says-damage-is-minor",
-   "date": "2026-11-16T14:58:14+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Ust-Luga",
-   "iso": "RUS",
-   "province": "Leningrad oblast",
-   "province_id": "28173009B90810482533567",
-   "outlet": "Meduza",
-   "host": "meduza.io",
-   "partisan": false,
-   "title": "Ukraine’s Ust-Luga strike destroyed five fuel tanks and may have hit a Russian warship and three helicopters. Now pro-war media are spreading claims of a plot to assassinate Zelensky.",
-   "sentence": "Ukraine’s attack on the port of Ust-Luga in Russia’s Leningrad region destroyed at least five fuel tanks, according to satellite images published on November 15 by RFE/RL’s Russian service.",
-   "url": "https://meduza.io/en/feature/2026/11/16/ukraine-s-ust-luga-strike-destroyed-five-fuel-tanks-and-may-have-hit-a-russian-warship-and-three-helicopters-now-pro-war-media-are-spreading-claims-of-a-plot-to-assassinate-zelensky",
-   "date": "2026-11-16T13:34:53+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Crimea",
-   "iso": "UKR",
-   "province": "Autonomous Republic of Crimea",
-   "province_id": "14850775B24260608407062",
-   "outlet": "Meduza",
-   "host": "meduza.io",
-   "partisan": false,
-   "title": "Ukraine strikes Crimea bridge, traffic suspended",
-   "sentence": "Sergey Aksyonov, the Russian-installed head of occupied Crimea, said Ukrainian forces attacked the bridge linking the peninsula to Russia.",
-   "url": "https://meduza.io/en/news/2026/11/16/ukraine-strikes-crimea-bridge-traffic-suspended",
-   "date": "2026-11-16T08:04:50+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "Tuqu",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Middle East Eye",
-   "host": "middleeasteye.net",
-   "partisan": false,
-   "title": "Israeli settler injures eight Palestinians in ramming incident, Al Jazeera reports",
-   "sentence": "An Israeli settler rammed his vehicle into a group of Palestinians in the town of Tuqu, south of Bethlehem in the occupied West Bank, injuring at least eight people, Al Jazeera reported.",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-settler-injures-eight-palestinians-ramming-incident-al-jazeera",
-   "date": "2026-11-16T17:17:17+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "Nablus",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Middle East Eye",
-   "host": "middleeasteye.net",
-   "partisan": false,
-   "title": "Two wounded in alleged car-ramming at West Bank checkpoint: Israeli report",
-   "sentence": "Two Israelis were wounded in an alleged ramming attack at a military checkpoint south of Nablus in the occupied West Bank on Monday, Israeli media reported.",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-wounded-alleged-car-ramming-military-checkpoint-occupied-west-bank",
-   "date": "2026-11-16T16:01:28+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Government"
-   ],
-   "place": "Dhub",
-   "iso": "YEM",
-   "province": "Ta'izz Governorate",
-   "province_id": "18629408B66245584752084",
-   "outlet": "Middle East Eye",
-   "host": "middleeasteye.net",
-   "partisan": false,
-   "title": "Saudi-backed forces retreat from Bab al-Mandab as Houthis gain ground",
-   "sentence": "The Southern Armed Forces, who are backed by Saudi Arabia and fighting alongside the internationally recognised Yemeni government, said on Sunday they had \"redeployed\" troops from Dhub",
-   "url": "https://www.middleeasteye.net/news/saudi-backed-forces-retreat-bab-al-mandab-houthis-gain-ground",
-   "date": "2026-11-16T14:44:34+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Yemen",
-   "iso": "YEM",
-   "province": "‘Adan Governorate",
-   "province_id": "18629408B11945654439238",
-   "outlet": "Tehran Times",
-   "host": "tehrantimes.com",
-   "partisan": false,
-   "title": "Ansarallah’s advances in Yemen throw Saudi Arabia into disarray",
-   "sentence": "Ansarallah’s advances in Yemen throw Saudi Arabia into disarray.",
-   "url": "https://www.tehrantimes.com/news/532220/Ansarallah-s-advances-in-Yemen-throw-Saudi-Arabia-into-disarray",
-   "date": "2026-11-16T17:51:55+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Aden",
-   "iso": "YEM",
-   "province": "‘Adan Governorate",
-   "province_id": "18629408B11945654439238",
-   "outlet": "The Avenue Mail",
-   "host": "avenuemail.in",
-   "partisan": false,
-   "title": "Houthis advance to positions 70 km from Yemen’s Aden",
-   "sentence": "Yemen’s Houthi forces have advanced to positions roughly 70 km from the southern port city of Aden, a government military source told Xinhua on Sunday.",
-   "url": "https://avenuemail.in/houthi-forces-advance-near-aden-bab-al-mandeb-retreat/",
-   "date": "2026-11-16T07:27:00+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Yemen",
-   "iso": "YEM",
-   "province": "‘Adan Governorate",
-   "province_id": "18629408B11945654439238",
-   "outlet": "The Manila Times on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Houthis advance toward Yemen’s major city",
-   "sentence": "Houthis advance toward Yemen’s major city.",
-   "url": "https://www.msn.com/en-ph/news/world/houthis-advance-toward-yemen-s-major-city/ar-AA2hy3du",
-   "date": "2026-11-16T08:03:00+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Taiz",
-   "iso": "YEM",
-   "province": "Ta'izz Governorate",
-   "province_id": "18629408B66245584752084",
-   "outlet": "Yemen Online",
-   "host": "yemenonline.info",
-   "partisan": false,
-   "title": "Yemeni Forces Repel Houthi Attack in Taiz as Rights Groups Report Civilian Casualties",
-   "sentence": "Yemeni Forces Repel Houthi Attack in Taiz as Rights Groups Report Civilian Casualties.",
-   "url": "https://yemenonline.info/special-reports/14483",
-   "date": "2026-11-16T08:05:00+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis",
-    "Government"
-   ],
-   "place": "Yemen",
-   "iso": "YEM",
-   "province": "‘Adan Governorate",
-   "province_id": "18629408B11945654439238",
-   "outlet": "Reuters on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Houthis seize ground on Yemen's southern coast, edge closer to Aden",
-   "sentence": "Houthi fighters have seized territory on Yemen's southern coast after Saudi-backed government forces fell back to defend Aden, military sources said on Monday, ...",
-   "url": "https://www.msn.com/en-us/news/other/houthis-seize-ground-on-yemens-southern-coast-edge-closer-to-aden/ar-AA2hyjoF",
-   "date": "2026-11-16T05:59:34+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Hamas"
-   ],
-   "place": "Gaza Strip",
-   "iso": "PSE",
-   "province": "Gaza",
-   "province_id": "83478781B7121896376882",
-   "outlet": "The Times of Israel",
-   "host": "timesofisrael.com",
-   "partisan": false,
-   "title": "IDF says 5 Hamas members who participated in Oct. 7 killed in recent Gaza strikes",
-   "sentence": "Five Hamas operatives, including a terrorist who took part in the October 7 onslaught, were killed in recent strikes in the Gaza Strip, the military announces.",
-   "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-5-hamas-members-who-participated-in-oct-7-killed-in-recent-gaza-strikes/",
-   "date": "2026-11-16T10:02:00+00:00",
-   "seen": "2026-11-16T21:14:45.462919+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Crimea",
-   "iso": "UKR",
-   "province": "Autonomous Republic of Crimea",
-   "province_id": "14850775B24260608407062",
    "outlet": "BBC News",
    "host": "bbc.co.uk",
    "partisan": false,
@@ -9672,6 +9360,207 @@
    "url": "https://allisraelnews.com/documents-seized-in-gaza-show-hamas-worked-to-rehabilitate-despite-ceasefire",
    "date": "2026-12-15T00:52:00+00:00",
    "seen": "2026-12-16T05:14:07.189805+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "The Guardian",
+   "host": "theguardian.com",
+   "partisan": false,
+   "title": "Israel approves new settlement expansion in occupied West Bank",
+   "sentence": "Israel approves new settlement expansion in occupied West Bank.",
+   "url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
+   "date": "2026-12-16T19:45:50+00:00",
+   "seen": "2026-12-16T20:25:46.444588+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Perm Krai",
+   "iso": "RUS",
+   "province": "Perm Krai",
+   "province_id": "28173009B90469334921421",
+   "outlet": "Kyiv Independent",
+   "host": "kyivindependent.com",
+   "partisan": false,
+   "title": "Ukraine strikes major gunpowder plant in Russia's Perm Krai, General Staff confirms",
+   "sentence": "One person was killed and seven others injured in a Ukrainian attack on an industrial facility in Perm Krai overnight on Dec.",
+   "url": "https://kyivindependent.com/5-injured-in-attack-on-russias-perm-gunpowder-factory-reportedly-on-fire/",
+   "date": "2026-12-16T03:59:42+00:00",
+   "seen": "2026-12-16T20:25:46.444588+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Donetsk Oblast",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Journalists compare maps from Russian Defence Ministry and DeepState: Russians have \"captured\" Lyman and Dobropillia",
+   "sentence": "Vilne Radio overlaid maps of Donetsk Oblast from the Russian Defence Ministry and DeepState, finding 20km gaps on Lyman and advances of Ukraine's forces during Operations Vivaldi and Kyt (Whale).",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/16/8068048/",
+   "date": "2026-12-16T14:13:00+00:00",
+   "seen": "2026-12-16T20:25:46.444588+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Al Jazeera",
+   "host": "aljazeera.com",
+   "partisan": false,
+   "title": "Israeli forces raid school, detain students in occupied West Bank",
+   "sentence": "Israeli forces raid school, detain students in occupied West Bank.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss",
+   "date": "2026-12-16T16:07:43+00:00",
+   "seen": "2026-12-16T20:25:46.444588+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Anadolu Agency",
+   "host": "aa.com.tr",
+   "partisan": false,
+   "title": "Israeli forces arrest at least 64 Palestinians in occupied West Bank",
+   "sentence": "Israeli forces arrest at least 64 Palestinians in occupied West Bank.",
+   "url": "https://www.aa.com.tr/en/middle-east/israeli-forces-arrest-at-least-64-palestinians-in-occupied-west-bank-/4161212",
+   "date": "2026-12-16T11:35:30+00:00",
+   "seen": "2026-12-16T20:25:46.444588+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Donetsk Oblast",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "Ukrainska Pravda on MSN",
+   "host": "msn.com",
+   "partisan": false,
+   "title": "Journalists compare Russian Defence Ministry's and DeepState's maps: Russians have \"captured\" Lyman and Dobropillia",
+   "sentence": "Vilne Radio overlaid maps of Donetsk Oblast from Russian Defence Ministry and DeepState, finding 20 km gaps on Lyman and advances of Ukraine's forces during operations Vivaldi and Kyt ...",
+   "url": "https://www.msn.com/en-us/news/other/journalists-compare-russian-defence-ministry-s-and-deepstate-s-maps-russians-have-captured-lyman-and-dobropillia/ar-AA2jH3fn",
+   "date": "2026-12-16T06:13:00+00:00",
+   "seen": "2026-12-16T20:25:46.444588+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Donetsk Oblast",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "Ukrainska Pravda on MSN",
+   "host": "msn.com",
+   "partisan": false,
+   "title": "Journalists compare Russian Defence Ministry's and DeepState's maps: Russians have \"captured\" Lyman and Dobropillia",
+   "sentence": "Vilne Radio overlaid maps of Donetsk Oblast from Russian Defence Ministry and DeepState, finding 20 km gaps on Lyman and advances of Ukraine's forces during operations Vivaldi and Kyt ...",
+   "url": "https://www.msn.com/en-us/news/other/journalists-compare-russian-defence-ministrys-and-deepstates-maps-russians-have-captured-lyman-and-dobropillia/ar-AA2jH3fn",
+   "date": "2026-12-16T06:13:00+00:00",
+   "seen": "2026-12-16T20:25:46.444588+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz Governorate",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Jordan News",
+   "host": "jordannews.jo",
+   "partisan": false,
+   "title": "Yemeni Forces Launch Counteroffensive in Taiz",
+   "sentence": "Yemen's armed forces have announced a counteroffensive in the Shuqab front in Taiz Governorate, forcing Houthi forces to retreat, amid ongoing clashes to repel a major offensive launched by the group ...",
+   "url": "https://www.jordannews.jo/Section-20/Middle-East/Yemeni-Forces-Launch-Counteroffensive-in-Taiz-60143",
+   "date": "2026-12-16T02:33:00+00:00",
+   "seen": "2026-12-16T20:25:46.444588+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Asharq Al-Awsat on MSN",
+   "host": "msn.com",
+   "partisan": false,
+   "title": "Fierce battles to break Houthi siege of mountain villages in Taiz",
+   "sentence": "Fierce battles to break Houthi siege of mountain villages in Taiz.",
+   "url": "https://www.msn.com/en-ae/news/other/fierce-battles-to-break-houthi-siege-of-mountain-villages-in-taiz/ar-AA2jGVRY",
+   "date": "2026-12-16T11:03:16+00:00",
+   "seen": "2026-12-16T20:25:46.444588+00:00"
+  },
+  {
+   "war": "myanmar",
+   "sides": [
+    "Resistance"
+   ],
+   "place": "Chin State",
+   "iso": "MMR",
+   "province": "Chin",
+   "province_id": "20573499B58864057590207",
+   "outlet": "The Star",
+   "host": "thestar.com.my",
+   "partisan": false,
+   "title": "Kanpetlet town fully recaptured by Myanmar military forces",
+   "sentence": "YANGON: Kanpetlet Town and its surrounding areas in Chin State, which had been temporarily controlled by joint forces of the Arakan Army (AA) and Chin Defence Force (CDF), have been fully recaptured ...",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/16/kanpetlet-town-fully-recaptured-by-myanmar-military-forces",
+   "date": "2026-12-16T00:19:00+00:00",
+   "seen": "2026-12-16T20:25:46.444588+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Hamas"
+   ],
+   "place": "Gaza",
+   "iso": "PSE",
+   "province": "Gaza",
+   "province_id": "83478781B7121896376882",
+   "outlet": "Asharq Al-Awsat on MSN",
+   "host": "msn.com",
+   "partisan": false,
+   "title": "Hamas fighters clash with armed groups in Gaza for five hours",
+   "sentence": "Hamas fighters clash with armed groups in Gaza for five hours.",
+   "url": "https://www.msn.com/en-ae/news/other/hamas-fighters-clash-with-armed-groups-in-gaza-for-five-hours/ar-AA2jDkBc",
+   "date": "2026-12-15T13:01:55+00:00",
+   "seen": "2026-12-16T20:25:46.444588+00:00"
   }
  ],
  "truce": [
@@ -10114,6 +10003,16 @@
    "sentence": "The Houthis and Saudi Arabia have stepped up attacks against each other since a four-year truce broke down earlier this year.",
    "url": "https://www.hindustantimes.com/world-news/yemen-houthis-say-launched-six-attacks-on-saudi-as-riyadh-reports-intercepting-missile-drones-101797360806558.html",
    "date": "2026-12-15T11:36:00+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "The Hindu",
+   "partisan": false,
+   "title": "Yemen’s Houthis say Saudi strike kills 15, mostly children",
+   "sentence": "The Iran-backed Houthis and Saudi Arabia, which supports Yemen’s government, have been exchanging increasingly frequent strikes since a four-year truce collapsed in July",
+   "url": "https://www.thehindu.com/news/international/yemens-houthis-say-saudi-strike-kills-15-mostly-children/article71824193.ece",
+   "date": "2026-12-16T17:20:19+00:00"
   }
  ],
  "withdrawals": [],
@@ -10128,21 +10027,21 @@
    "examples": [
     {
      "outlet": "Al Jazeera",
-     "title": "Israeli forces arrest Al Jazeera correspondent in occupied West Bank",
-     "url": "https://www.aljazeera.com/news/2026/12/15/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank?traffic_source=rss"
+     "title": "Israeli forces raid school, detain students in occupied West Bank",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss"
     },
     {
      "outlet": "Anadolu Agency",
-     "title": "Israeli forces arrest Al Jazeera correspondent in occupied West Bank",
-     "url": "https://www.aa.com.tr/en/middle-east/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank/4159294"
+     "title": "Israeli forces arrest at least 64 Palestinians in occupied West Bank",
+     "url": "https://www.aa.com.tr/en/middle-east/israeli-forces-arrest-at-least-64-palestinians-in-occupied-west-bank-/4161212"
     },
     {
-     "outlet": "Tehran Times",
-     "title": "Israeli raids, settler attacks, and land orders squeeze West Bank communities",
-     "url": "https://www.tehrantimes.com/news/532983/Israeli-raids-settler-attacks-and-land-orders-squeeze-West"
+     "outlet": "Al Jazeera",
+     "title": "Israeli forces arrest Al Jazeera correspondent in occupied West Bank",
+     "url": "https://www.aljazeera.com/news/2026/12/15/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank?traffic_source=rss"
     }
    ],
-   "last": "2026-12-15"
+   "last": "2026-12-16"
   }
  ]
 }

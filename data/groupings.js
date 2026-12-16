@@ -1,6 +1,6 @@
 // written by trawler.py — loaded automatically by commandcenter-map.html
 window.TRAWLER_GROUPINGS = {
- "generated": "2026-12-16T05:13:13.835821+00:00",
+ "generated": "2026-12-16T20:25:09.074763+00:00",
  "extractor": "rules",
  "verification": {
   "wikidata": true,
@@ -13,7 +13,7 @@ window.TRAWLER_GROUPINGS = {
    "conflict": "Wikidata contradicts the claim — review"
   }
  },
- "articles_in_store": 5157,
+ "articles_in_store": 5270,
  "blocs": {
   "EU": {
    "name": "European Union",

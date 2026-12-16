@@ -5250,5 +5250,34 @@
    "lat": 21.333333333333,
    "lon": 93.25
   }
- ]
+ ],
+ "Arabs|LBN": [
+  {
+   "qid": "Q143487",
+   "iso": "LBN",
+   "lat": 10.5,
+   "lon": 15.5
+  }
+ ],
+ "Israeli-occupied|MMR": [],
+ "Israeli-occupied|PSE": [],
+ "Israeli-occupied|LBN": [],
+ "France|RUS,UKR": [],
+ "Shuqab|YEM": [],
+ "Mount Sabr|MMR": [],
+ "Chin State|MMR": [
+  {
+   "qid": "Q46910",
+   "iso": "MMR",
+   "lat": 22,
+   "lon": 93.5
+  },
+  {
+   "qid": "Q5099502",
+   "iso": "MMR",
+   "lat": 22.64526900338562,
+   "lon": 93.59462175432455
+  }
+ ],
+ "Arab|PSE": []
 }
