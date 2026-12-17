@@ -5279,5 +5279,45 @@
    "lon": 93.59462175432455
   }
  ],
- "Arab|PSE": []
+ "Arab|PSE": [],
+ "Canadian Security Intelligence|RUS,UKR": [],
+ "UN Disengagement Observer|PSE": [],
+ "Israeli-occupied Golan Heights|PSE": [],
+ "Golan Heights|PSE": [],
+ "UN Disengagement Observer|LBN": [],
+ "Israeli-occupied Golan Heights|LBN": [],
+ "Golan Heights|LBN": [],
+ "Tersianka|RUS,UKR": [
+  {
+   "qid": "Q4456322",
+   "iso": "UKR",
+   "lat": 47.8825713248,
+   "lon": 35.894280502377
+  },
+  {
+   "qid": "Q6701356",
+   "iso": "UKR",
+   "lat": 48.084873198727,
+   "lon": 35.590125576816
+  }
+ ],
+ "Ukraine’s Air Assault|RUS,UKR": [],
+ "Orikhiv Sector|RUS,UKR": [],
+ "Energy Infrastructure Threaten|RUS,UKR": [],
+ "Jabal Sabir|YEM": [
+  {
+   "qid": "Q29875698",
+   "iso": "YEM",
+   "lat": 13.5174,
+   "lon": 44.0517
+  },
+  {
+   "qid": "Q29871810",
+   "iso": "YEM",
+   "lat": 14.9039,
+   "lon": 44.1489
+  }
+ ],
+ "Captured Ethnic Tigrayan|SDN": [],
+ "Tigrayan|SDN": []
 }
