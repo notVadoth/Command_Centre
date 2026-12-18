@@ -5319,5 +5319,66 @@
   }
  ],
  "Captured Ethnic Tigrayan|SDN": [],
- "Tigrayan|SDN": []
+ "Tigrayan|SDN": [],
+ "Bryansk Oblast|MMR": [],
+ "Donetsk Oblast|MMR": [],
+ "Crimea Bridge|RUS,UKR": [
+  {
+   "qid": "Q2652980",
+   "iso": "UKR",
+   "lat": 45.3086,
+   "lon": 36.5061
+  }
+ ],
+ "Spiridon|RUS,UKR": [],
+ "Novaya Guta|RUS,UKR": [],
+ "Israel-occupied|PSE": [],
+ "Israel-occupied|LBN": [],
+ "Hoptivka|RUS,UKR": [
+  {
+   "qid": "Q4143356",
+   "iso": "UKR",
+   "lat": 50.2845,
+   "lon": 36.27
+  },
+  {
+   "qid": "Q12096835",
+   "iso": "UKR",
+   "lat": 50.3332092,
+   "lon": 36.2794102
+  },
+  {
+   "qid": "Q140851063",
+   "iso": "RUS",
+   "lat": 50.336131,
+   "lon": 36.28321
+  }
+ ],
+ "Goptovka|RUS,UKR": [
+  {
+   "qid": "Q12096835",
+   "iso": "UKR",
+   "lat": 50.3332092,
+   "lon": 36.2794102
+  }
+ ],
+ "Kazachya Lopan|RUS,UKR": [],
+ "Yemen’s Taiz|MMR": [],
+ "Al-Bur|YEM": [
+  {
+   "qid": "Q1658716",
+   "iso": "YEM",
+   "lat": 12.803611111111,
+   "lon": 44.776111111111
+  }
+ ],
+ "Jabal Hilan|YEM": [],
+ "Al-Bur|SDN": [],
+ "Jabal Hilan|SDN": [],
+ "Kordofan|MMR": [],
+ "Nusrat al-Islam|MMR": [],
+ "Gao|MMR": [],
+ "Mali's Gao|RUS,UKR": [],
+ "Israeli-occupied|SDN": [],
+ "Lebanon Test Whether|LBN": []
 }

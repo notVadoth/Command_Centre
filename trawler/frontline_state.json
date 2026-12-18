@@ -3,24 +3,6 @@
   {
    "war": "russia-ukraine",
    "sides": [
-    "Russia"
-   ],
-   "place": "Dnipropetrovsk Oblast",
-   "iso": "UKR",
-   "province": "Dnipropetrovsk Oblast",
-   "province_id": "14850775B41808765507575",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Twenty injured, including two children, in Russian attacks on Dnipropetrovsk Oblast",
-   "sentence": "Twenty injured, including two children, in Russian attacks on Dnipropetrovsk Oblast.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/17/8063328/",
-   "date": "2026-11-17T17:31:00+00:00",
-   "seen": "2026-11-17T20:00:47.420787+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
     "Russia",
     "Ukraine"
    ],
@@ -35,99 +17,6 @@
    "sentence": "Ukrainian forces are fighting Russian troops in an old Soviet tunnel in the Kharkiv region.",
    "url": "https://www.bbc.co.uk/news/articles/c32l507ev4v4o?at_medium=RSS&at_campaign=rss",
    "date": "2026-11-18T17:00:04+00:00",
-   "seen": "2026-11-18T19:35:24.509889+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "The Guardian",
-   "host": "theguardian.com",
-   "partisan": false,
-   "title": "Palestinian woman shot dead by Israeli settlers near Jericho, witnesses say",
-   "sentence": "Bullet hit 72-year-old Fadha Wadha in head outside her home in al-Duyuk al-Tahta, in the West Bank, say residents A 72-year-old Palestinian woman has been shot dead in an overnight attack by Israeli settlers in a village near Jericho where settlers have recently moved in after taking over several Pa",
-   "url": "https://www.theguardian.com/world/2026/nov/17/palestinian-woman-shot-dead-israeli-settlers-near-jericho-witnesses-say",
-   "date": "2026-11-17T20:21:48+00:00",
-   "seen": "2026-11-18T19:35:24.509889+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis",
-    "Government"
-   ],
-   "place": "Aden",
-   "iso": "YEM",
-   "province": "‘Adan Governorate",
-   "province_id": "18629408B11945654439238",
-   "outlet": "France 24",
-   "host": "france24.com",
-   "partisan": false,
-   "title": "Yemen: Why the Houthis may besiege Aden rather than storm it",
-   "sentence": "Bolstered by their recent military successes, Houthi rebels this week advanced close to the southern port city of Aden, the interim capital of the internationally recognised Yemeni government.",
-   "url": "https://www.france24.com/en/middle-east/20261118-yemen-why-the-houthis-may-besiege-aden-rather-than-storm-it",
-   "date": "2026-11-18T15:55:41+00:00",
-   "seen": "2026-11-18T19:35:24.509889+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Luhansk Oblast",
-   "iso": "UKR",
-   "province": "Luhansk Oblast",
-   "province_id": "14850775B31033086218351",
-   "outlet": "Kyiv Independent",
-   "host": "kyivindependent.com",
-   "partisan": false,
-   "title": "Ukraine strikes Russian bridge in occupied Luhansk Oblast, damages 3 military aircraft, General Staff says",
-   "sentence": "Ukraine strikes Russian bridge in occupied Luhansk Oblast, damages 3 military aircraft, General Staff says.",
-   "url": "https://kyivindependent.com/ukraine-strikes-russian-bridge-in-occupied-luhansk-oblast-damages-3-military-aircraft-general-staff-says/",
-   "date": "2026-11-18T15:20:23+00:00",
-   "seen": "2026-11-18T19:35:24.509889+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Krasnodar Krai",
-   "iso": "RUS",
-   "province": "Krasnodar Krai",
-   "province_id": "28173009B83675725671802",
-   "outlet": "Kyiv Independent",
-   "host": "kyivindependent.com",
-   "partisan": false,
-   "title": "Ukrainian General Staff confirms overnight attack on 2 Russian oil refineries in Krasnodar Krai",
-   "sentence": "Ukrainian General Staff confirms overnight attack on 2 Russian oil refineries in Krasnodar Krai.",
-   "url": "https://kyivindependent.com/2-russian-oil-refineries-reportedly-targeted-in-overnight-drone-attack-on-krasnodar-krai/",
-   "date": "2026-11-18T04:56:50+00:00",
-   "seen": "2026-11-18T19:35:24.509889+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Kaliningrad",
-   "iso": "RUS",
-   "province": "Kaliningrad",
-   "province_id": "28173009B40138449315491",
-   "outlet": "Kyiv Independent",
-   "host": "kyivindependent.com",
-   "partisan": false,
-   "title": "'The goal was to halt aid to Ukraine' — Russia planned high casualty false-flag attack near Kaliningrad border, Rzeczpospolita reports",
-   "sentence": "Russia planned high casualty false-flag attack near Kaliningrad border, Rzeczpospolita reports.",
-   "url": "https://kyivindependent.com/the-goal-was-to-halt-aid-to-ukraine-russia-planned-high-casualty-false-flag-attack-near-kaliningrad-border-rzeczpospolita-reports/",
-   "date": "2026-11-18T11:49:53+00:00",
    "seen": "2026-11-18T19:35:24.509889+00:00"
   },
   {
@@ -146,263 +35,6 @@
    "sentence": "Russians launch evening attack on Kharkiv Oblast: apartment building hit, one injured.",
    "url": "https://www.pravda.com.ua/eng/news/2026/11/18/8063512/",
    "date": "2026-11-18T18:18:00+00:00",
-   "seen": "2026-11-18T19:35:24.509889+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Odesa",
-   "iso": "UKR",
-   "province": "Odessa Oblast",
-   "province_id": "14850775B53240635394722",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Russian attack damages Museum of Modern Art in Odesa – photo",
-   "sentence": "Russian attack damages Museum of Modern Art in Odesa",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/18/8063495/",
-   "date": "2026-11-18T16:54:00+00:00",
-   "seen": "2026-11-18T19:35:24.509889+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Crimea",
-   "iso": "UKR",
-   "province": "Autonomous Republic of Crimea",
-   "province_id": "14850775B24260608407062",
-   "outlet": "Meduza",
-   "host": "meduza.io",
-   "partisan": false,
-   "title": "Russia has closed one in six maternity hospitals in six years, BBC Russia finds. Officials blame falling birth rates and declining women’s health.",
-   "sentence": "The number of maternity hospitals and hospitals with maternity wards in Russia and occupied Crimea has fallen 18% since late 2020, according to calculations by BBC Russia based on data from the Federal Register of Medical Organizations (FRMO).",
-   "url": "https://meduza.io/en/feature/2026/11/18/russia-has-closed-one-in-six-maternity-hospitals-in-six-years-bbc-russia-finds-officials-blame-falling-birth-rates-and-declining-women-s-health",
-   "date": "2026-11-18T15:22:18+00:00",
-   "seen": "2026-11-18T19:35:24.509889+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "Jericho",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Al Jazeera",
-   "host": "aljazeera.com",
-   "partisan": false,
-   "title": "Jerusalem Daily: Chaos in the Knesset as new speaker elected",
-   "sentence": "Israel’s army beat a journalist covering a settler attack near Jericho.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/18/jerusalem-daily-chaos-in-the-knesset-as-new-speaker-elected?traffic_source=rss",
-   "date": "2026-11-18T16:28:54+00:00",
-   "seen": "2026-11-18T19:35:24.509889+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Kharkiv",
-   "iso": "UKR",
-   "province": "Kharkiv Oblast",
-   "province_id": "14850775B15913324833724",
-   "outlet": "BBC on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Inside the old gas pipeline where Ukraine is fighting an underground war",
-   "sentence": "Ukrainian forces are fighting Russian troops in an old Soviet tunnel in the Kharkiv region.",
-   "url": "https://www.msn.com/en-us/news/other/inside-the-old-gas-pipeline-where-ukraine-is-fighting-an-underground-war/ar-AA2hHHGY",
-   "date": "2026-11-18T09:00:04+00:00",
-   "seen": "2026-11-18T19:35:24.509889+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Kharkov",
-   "iso": "UKR",
-   "province": "Kharkiv Oblast",
-   "province_id": "14850775B15913324833724",
-   "outlet": "Voennoe Delo",
-   "host": "voennoedelo.com",
-   "partisan": false,
-   "title": "Ukraine Frontline Update for November 18: Russian Advances and Fighting Across Six Sectors",
-   "sentence": "Russian reports describe gains near Kharkov, fighting around Kupyansk and Orekhov, and the claimed capture of Zalivnoye.",
-   "url": "https://voennoedelo.com/en/posts/id22348-ukraine-frontline-update-russian-advances-november-18",
-   "date": "2026-11-18T01:59:00+00:00",
-   "seen": "2026-11-18T19:35:24.509889+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Zalivnoye",
-   "iso": "UKR",
-   "province": "Autonomous Republic of Crimea",
-   "province_id": "14850775B24260608407062",
-   "outlet": "Voennoe Delo",
-   "host": "voennoedelo.com",
-   "partisan": false,
-   "title": "Ukraine Frontline Update for November 18: Russian Advances and Fighting Across Six Sectors",
-   "sentence": "Russian reports describe gains near Kharkov, fighting around Kupyansk and Orekhov, and the claimed capture of Zalivnoye.",
-   "url": "https://voennoedelo.com/en/posts/id22348-ukraine-frontline-update-russian-advances-november-18",
-   "date": "2026-11-18T01:59:00+00:00",
-   "seen": "2026-11-18T19:35:24.509889+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Kramatorsk",
-   "iso": "UKR",
-   "province": "Donetsk Oblast",
-   "province_id": "14850775B15615817748403",
-   "outlet": "Voennoe Delo",
-   "host": "voennoedelo.com",
-   "partisan": false,
-   "title": "Russian Forces Advance Southwest of Kramatorsk as Fighting Intensifies Near Belozerskoye",
-   "sentence": "Russian Forces Advance Southwest of Kramatorsk as Fighting Intensifies Near Belozerskoye.",
-   "url": "https://voennoedelo.com/en/posts/id22357-russian-forces-push-toward-kramatorsk-from-southwest",
-   "date": "2026-11-18T05:40:00+00:00",
-   "seen": "2026-11-18T19:35:24.509889+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Aden",
-   "iso": "YEM",
-   "province": "‘Adan Governorate",
-   "province_id": "18629408B11945654439238",
-   "outlet": "UA.NEWS",
-   "host": "ua.news",
-   "partisan": false,
-   "title": "Houthis 100 km from Aden, assault considered unlikely — The National",
-   "sentence": "Houthis 100 km from Aden, assault considered unlikely",
-   "url": "https://ua.news/en/dovkolo-svitu/khusiti-za-100-km-vid-adena-shturm-vvazhaiut-maloimovirnim-the-national",
-   "date": "2026-11-18T05:03:00+00:00",
-   "seen": "2026-11-18T19:35:24.509889+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis",
-    "Government"
-   ],
-   "place": "Aden",
-   "iso": "YEM",
-   "province": "‘Adan Governorate",
-   "province_id": "18629408B11945654439238",
-   "outlet": "AOL.co.uk",
-   "host": "aol.co.uk",
-   "partisan": false,
-   "title": "Yemen: Why the Houthis may besiege Aden rather than storm it",
-   "sentence": "Bolstered by their recent military successes, Houthi rebels this week advanced close to the southern port city of Aden, the interim capital of the internationally recognised Yemeni government.",
-   "url": "https://www.aol.co.uk/articles/yemen-why-houthis-may-besiege-155541000.html",
-   "date": "2026-11-18T07:55:00+00:00",
-   "seen": "2026-11-18T19:35:24.509889+00:00"
-  },
-  {
-   "war": "sudan",
-   "sides": [
-    "SAF",
-    "RSF"
-   ],
-   "place": "West Kordofan",
-   "iso": "SDN",
-   "province": "West Kordofan",
-   "province_id": "86620642B26042209819562",
-   "outlet": "News.az",
-   "host": "news.az",
-   "partisan": false,
-   "title": "Sudan army advances in West Kordofan as RSF retreats",
-   "sentence": "Sudan army advances in West Kordofan as RSF retreats.",
-   "url": "https://news.az/news/sudan-army-advances-in-west-kordofan-as-rsf-retreats",
-   "date": "2026-11-18T01:36:00+00:00",
-   "seen": "2026-11-18T19:35:24.509889+00:00"
-  },
-  {
-   "war": "sudan",
-   "sides": [
-    "SAF",
-    "RSF"
-   ],
-   "place": "West Kordofan",
-   "iso": "SDN",
-   "province": "West Kordofan",
-   "province_id": "86620642B26042209819562",
-   "outlet": "UA.NEWS",
-   "host": "ua.news",
-   "partisan": false,
-   "title": "Military sources report Sudanese army advances in three areas — Anadolu Agency",
-   "sentence": "Sudanese military sources say the army and allied forces advanced in three areas of West Kordofan as the RSF retreated.",
-   "url": "https://ua.news/en/dovkolo-svitu/viiskovi-dzherela-zaiavili-pro-prosuvannia-armiyi-sudanu-u-trokh-raionakh-anadolu-agency",
-   "date": "2026-11-17T20:46:00+00:00",
-   "seen": "2026-11-18T19:35:24.509889+00:00"
-  },
-  {
-   "war": "drc-m23",
-   "sides": [
-    "M23",
-    "Government"
-   ],
-   "place": "South Kivu",
-   "iso": "COD",
-   "province": "South Kivu",
-   "province_id": "28894549B54646848790483",
-   "outlet": "Global South World on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "DR Congo captures six suspected M23 fighters as ex-rebels allege executions",
-   "sentence": "The Democratic Republic of the Congo's armed forces (FARDC) have captured six suspected FRN-M23 fighters in South Kivu, amid ongoing clashes in the country's east.",
-   "url": "https://www.msn.com/en-xl/news/other/dr-congo-captures-six-suspected-m23-fighters-as-ex-rebels-allege-executions/ar-AA2hIlWR",
-   "date": "2026-11-18T08:43:00+00:00",
-   "seen": "2026-11-18T19:35:24.509889+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "Gaza",
-   "iso": "PSE",
-   "province": "Gaza",
-   "province_id": "83478781B7121896376882",
-   "outlet": "DW on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Israel launches new ground operation in Gaza",
-   "sentence": "Israel launches new ground operation in Gaza.",
-   "url": "https://www.msn.com/en-xl/news/other/israel-launches-new-ground-operation-in-gaza/ar-AA2hIE7L",
-   "date": "2026-11-18T10:29:00+00:00",
-   "seen": "2026-11-18T19:35:24.509889+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "Gaza",
-   "iso": "PSE",
-   "province": "Gaza",
-   "province_id": "83478781B7121896376882",
-   "outlet": "Daily Sun",
-   "host": "daily-sun.com",
-   "partisan": false,
-   "title": "Israeli military begins new offensive in Gaza, kills seven people",
-   "sentence": "Israeli military begins new offensive in Gaza, kills seven people.",
-   "url": "https://www.daily-sun.com/world/909905/israeli-military-begins-new-offensive-in-gaza-kills-seven-people",
-   "date": "2026-11-17T22:10:00+00:00",
    "seen": "2026-11-18T19:35:24.509889+00:00"
   },
   {
@@ -621,24 +253,6 @@
    "sentence": "Darfur’s Joint Force says it repelled a Rapid Support Forces attack on Kernoi on 18 November and destroyed 31 vehicles.",
    "url": "https://www.riotimesonline.com/darfur-joint-force-says-it-repelled-kernoi-attack/",
    "date": "2026-11-19T03:16:00+00:00",
-   "seen": "2026-11-19T19:38:47.718956+00:00"
-  },
-  {
-   "war": "sudan",
-   "sides": [
-    "RSF"
-   ],
-   "place": "North Darfur",
-   "iso": "SDN",
-   "province": "North Darfur",
-   "province_id": "86620642B32784125865646",
-   "outlet": "Sudan Tribune",
-   "host": "sudantribune.com",
-   "partisan": false,
-   "title": "Sudan’s Joint Force says it repelled RSF attack in North Darfur",
-   "sentence": "Sudan’s Joint Force says it repelled RSF attack in North Darfur.",
-   "url": "https://sudantribune.com/article/321415",
-   "date": "2026-11-18T16:01:00+00:00",
    "seen": "2026-11-19T19:38:47.718956+00:00"
   },
   {
@@ -9265,6 +8879,573 @@
    "url": "https://english.aawsat.com/features/5353893-palestinians-expect-reprieve-no-deep-rooted-change-new-israel-govt",
    "date": "2026-12-17T08:41:00+00:00",
    "seen": "2026-12-17T17:20:32.542369+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Bryansk Oblast",
+   "iso": "RUS",
+   "province": "Bryansk Oblast",
+   "province_id": "28173009B9124867987859",
+   "outlet": "Kyiv Independent",
+   "host": "kyivindependent.com",
+   "partisan": false,
+   "title": "Ukraine strikes Russian military airfield in Bryansk Oblast, troop concentrations in occupied territories, General Staff says",
+   "sentence": "Ukraine strikes Russian military airfield in Bryansk Oblast, troop concentrations in occupied territories, General Staff says.",
+   "url": "https://kyivindependent.com/ukraine-strikes-russian-military-airfield-in-bryansk-oblast-troop-concentrations-in-occupied-territories-general-staff-says/",
+   "date": "2026-12-18T15:50:35+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Zaporizhzhia",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Kyiv Independent",
+   "host": "kyivindependent.com",
+   "partisan": false,
+   "title": "Russian attack on Zaporizhzhia kills ballerina Nataliia Korobochka",
+   "sentence": "Russian attack on Zaporizhzhia kills ballerina Nataliia Korobochka.",
+   "url": "https://kyivindependent.com/ballerina-nataliia-korobochka-killed-in-russian-attack-on-zaporizhzhia/",
+   "date": "2026-12-18T14:53:02+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Donetsk Oblast",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "Kyiv Independent",
+   "host": "kyivindependent.com",
+   "partisan": false,
+   "title": "Dobropillia in Donetsk Oblast cleared of Russian troops despite being outnumbered 4 to 1, Ukrainian military says",
+   "sentence": "Dobropillia in Donetsk Oblast cleared of Russian troops despite being outnumbered 4 to 1, Ukrainian military says.",
+   "url": "https://kyivindependent.com/dobropillia-in-donetsk-oblast-cleared-of-russian-troops-despite-being-outnumbered-4-to-1-ukrainian-military-says/",
+   "date": "2026-12-18T12:48:52+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Zaporizhzhia Oblast",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Kyiv Independent",
+   "host": "kyivindependent.com",
+   "partisan": false,
+   "title": "Russian attacks kill 5, injure at least 46 across Ukraine over past day as Zaporizhzhia Oblast reports 20 wounded, including children",
+   "sentence": "The attacks in Zaporizhzhia Oblast were part of a wider overnight drone assault, with Russian forces launching 192 drones, including 131 jet-powered ones, at Ukraine overnight on Dec.",
+   "url": "https://kyivindependent.com/russian-attacks-kill-5-injure-at-least-46-across-ukraine-over-past-day-as-zaporizhzhia-oblast-reports-20-wounded-including-children/",
+   "date": "2026-12-18T10:38:54+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Vinnytsia Oblast",
+   "iso": "UKR",
+   "province": "Vinnytsia Oblast",
+   "province_id": "14850775B93300237551625",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Two injured in Russian attack on school in Vinnytsia Oblast – photo",
+   "sentence": "Two injured in Russian attack on school in Vinnytsia Oblast",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/18/8068398/",
+   "date": "2026-12-18T15:50:00+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Bryansk Oblast",
+   "iso": "RUS",
+   "province": "Bryansk Oblast",
+   "province_id": "28173009B9124867987859",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Ukrainian forces strike Russian airfield used to deploy soldiers and equipment to front",
+   "sentence": "Ukrainian forces have targeted Seshcha airfield in Bryansk Oblast and an area where Russian troops were concentrated in occupied Luhansk Oblast, aiming to disrupt logistics and strikes.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/18/8068378/",
+   "date": "2026-12-18T13:56:00+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Luhansk Oblast",
+   "iso": "UKR",
+   "province": "Luhansk Oblast",
+   "province_id": "14850775B31033086218351",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Ukrainian forces strike Russian airfield used to deploy soldiers and equipment to front",
+   "sentence": "Ukrainian forces have targeted Seshcha airfield in Bryansk Oblast and an area where Russian troops were concentrated in occupied Luhansk Oblast, aiming to disrupt logistics and strikes.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/18/8068378/",
+   "date": "2026-12-18T13:56:00+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Zaporizhzhia",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Ballet dancer Natalia Korobochka killed in Russian attack on Zaporizhzhia",
+   "sentence": "Ballet dancer Natalia Korobochka killed in Russian attack on Zaporizhzhia.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/18/8068375/",
+   "date": "2026-12-18T13:39:00+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Odesa Oblast",
+   "iso": "UKR",
+   "province": "Odessa Oblast",
+   "province_id": "14850775B53240635394722",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Russians strike car park in Odesa Oblast: lorries and cars destroyed by fire – photos, video",
+   "sentence": "Russian forces attacked civilian infrastructure in Odesa Oblast on the afternoon of 18 December, causing several lorries, cars and a minibus to catch fire.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/18/8068365/",
+   "date": "2026-12-18T12:27:00+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "RT",
+   "host": "rt-english.com",
+   "partisan": false,
+   "title": "Israel vows to crack down on violent settlers",
+   "sentence": "Israel has announced a crackdown on settler violence in the occupied West Bank, including outpost removals and possible arrests Read Full Article at RT.com",
+   "url": "https://rt-english.com/news/650295-israel-crackdown-illegal-settlers/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+   "date": "2026-12-17T19:55:54+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Kherson Region",
+   "iso": "UKR",
+   "province": "Kherson Oblast",
+   "province_id": "14850775B65901307765467",
+   "outlet": "TASS",
+   "host": "tass.com",
+   "partisan": true,
+   "title": "Four civilians killed, 28 wounded this week in Ukrainian attacks on Kherson Region",
+   "sentence": "Four civilians killed, 28 wounded this week in Ukrainian attacks on Kherson Region.",
+   "url": "https://tass.com/politics/2237975",
+   "date": "2026-12-18T14:33:48+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Crimea Bridge",
+   "iso": "UKR",
+   "province": "Autonomous Republic of Crimea",
+   "province_id": "14850775B24260608407062",
+   "outlet": "TASS",
+   "host": "tass.com",
+   "partisan": true,
+   "title": "Specialists inspect all parts of Crimea Bridge after Ukrainian attack — regional official",
+   "sentence": "Specialists inspect all parts of Crimea Bridge after Ukrainian attack",
+   "url": "https://tass.com/politics/2237759",
+   "date": "2026-12-18T11:56:28+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Lugansk",
+   "iso": "UKR",
+   "province": "Luhansk Oblast",
+   "province_id": "14850775B31033086218351",
+   "outlet": "TASS",
+   "host": "tass.com",
+   "partisan": true,
+   "title": "Three people killed in Ukrainian attack on passenger minibus in Lugansk",
+   "sentence": "Three people killed in Ukrainian attack on passenger minibus in Lugansk.",
+   "url": "https://tass.com/emergencies/2237555",
+   "date": "2026-12-18T09:07:28+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Crimea",
+   "iso": "UKR",
+   "province": "Autonomous Republic of Crimea",
+   "province_id": "14850775B24260608407062",
+   "outlet": "Meduza",
+   "host": "meduza.io",
+   "partisan": false,
+   "title": "Ukrainian forces attack Crimean Bridge again. Train service across it suspended.",
+   "sentence": "Ukrainian drones attacked occupied Crimea overnight on December 18.",
+   "url": "https://meduza.io/en/news/2026/12/18/ukrainian-forces-attack-crimean-bridge-again-train-service-across-it-suspended",
+   "date": "2026-12-18T08:09:48+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Al Jazeera",
+   "host": "aljazeera.com",
+   "partisan": false,
+   "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
+   "sentence": "Palestinian families in the occupied West Bank have buried two teenagers after Israel returned their bodies.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
+   "date": "2026-12-18T16:35:11+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Anadolu Agency",
+   "host": "aa.com.tr",
+   "partisan": false,
+   "title": "‘Same doctrine, same tactic’: Israel’s settlement expansion continues under Eisenkot",
+   "sentence": "Israel advances plans for 3,104 housing units in occupied West Bank less than a week after new government takes office",
+   "url": "https://www.aa.com.tr/en/middle-east/-same-doctrine-same-tactic-israel-s-settlement-expansion-continues-under-eisenkot/4163852",
+   "date": "2026-12-18T13:18:48+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Luhansk",
+   "iso": "UKR",
+   "province": "Luhansk Oblast",
+   "province_id": "14850775B31033086218351",
+   "outlet": "The Hindu",
+   "host": "thehindu.com",
+   "partisan": false,
+   "title": "Ukrainian strike kills three in occupied territory, says pro-Russian authorities",
+   "sentence": "The attack targeted a minibus in the city of Luhansk “during rush hour”, Leonid Pasechnik, the regional leader installed by Moscow, said on Telegram",
+   "url": "https://www.thehindu.com/news/international/ukrainian-strike-kills-3-in-occupied-territory-pro-russian-authorities/article71830108.ece",
+   "date": "2026-12-18T06:44:16+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Dawn",
+   "host": "dawn.com",
+   "partisan": false,
+   "title": "At UNSC, Pakistan warns Israeli settlements in West Bank are making two-state solution a 'geographical impossibility'",
+   "sentence": "UNITED NATIONS: Pakistan has warned that the expansion of Israeli settlements and the displacement of Palestinians in the occupied West Bank are making the two-state solution “a geographical impossibility” and called for an immediate halt to settlement activities.",
+   "url": "https://www.dawn.com/news/2052110/at-unsc-pakistan-warns-israeli-settlements-in-west-bank-are-making-two-state-solution-a-geographical-impossibility",
+   "date": "2026-12-18T09:42:25+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Hoptivka",
+   "iso": "UKR",
+   "province": "Kharkiv Oblast",
+   "province_id": "14850775B15913324833724",
+   "outlet": "UNITED24 Media",
+   "host": "united24media.com",
+   "partisan": false,
+   "title": "After Kupiansk, Ukraine’s Khartiia Reports New Success Against Russian Forces in Kharkiv Region",
+   "sentence": "Khartiia formation cleared Russian troops from Hoptivka, with ongoing missions near Kozacha Lopan, Ukrainian commander Oleksandr Pivnenko stated.",
+   "url": "https://united24media.com/war-in-ukraine/after-kupiansk-ukraines-khartiia-reports-new-success-against-russian-forces-in-kharkiv-region-25346",
+   "date": "2026-12-18T04:41:00+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "National Guard",
+   "iso": "RUS",
+   "province": "Moscow",
+   "province_id": "28173009B19676032168465",
+   "outlet": "militarnyi",
+   "host": "militarnyi.com",
+   "partisan": false,
+   "title": "Khartiia Clears Russian Forces From Hoptivka in Kharkiv Region and Captures POWs",
+   "sentence": "Fighters of the 2nd Khartiia Corps of the National Guard of Ukraine have cleared the settlement of Hoptivka in ...",
+   "url": "https://militarnyi.com/en/news/khartiia-clears-russian-forces-from-hoptivka-in-kharkiv-region-and-captures-pows/",
+   "date": "2026-12-18T05:53:00+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Hoptivka",
+   "iso": "UKR",
+   "province": "Kharkiv Oblast",
+   "province_id": "14850775B15913324833724",
+   "outlet": "militarnyi",
+   "host": "militarnyi.com",
+   "partisan": false,
+   "title": "Khartiia Clears Russian Forces From Hoptivka in Kharkiv Region and Captures POWs",
+   "sentence": "Fighters of the 2nd Khartiia Corps of the National Guard of Ukraine have cleared the settlement of Hoptivka in ...",
+   "url": "https://militarnyi.com/en/news/khartiia-clears-russian-forces-from-hoptivka-in-kharkiv-region-and-captures-pows/",
+   "date": "2026-12-18T05:53:00+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Hoptivka",
+   "iso": "UKR",
+   "province": "Kharkiv Oblast",
+   "province_id": "14850775B15913324833724",
+   "outlet": "The New Voice of Ukraine",
+   "host": "english.nv.ua",
+   "partisan": false,
+   "title": "Ukraine sweeps Russian troops out of Hoptivka in Kharkiv Oblast",
+   "sentence": "Ukraine's Defense Forces cleared the village of Hoptivka in Kharkiv Oblast of Russian troops and are advancing near Kozacha Lopan, National Guard Commander Oleksandr Pivnenko announced on Dec.",
+   "url": "https://english.nv.ua/russian-war/khartiia-frees-hoptivka-clears-area-near-kozacha-lopan-in-kharkiv-oblast-50669184.html",
+   "date": "2026-12-18T00:27:00+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Goptovka",
+   "iso": "UKR",
+   "province": "Kharkiv Oblast",
+   "province_id": "14850775B15913324833724",
+   "outlet": "Charter97",
+   "host": "charter97.org",
+   "partisan": false,
+   "title": "\"Charter\" Fighters Cleared Goptovka In The Kharkiv Region Of Occupiers",
+   "sentence": "Ukrainian defense forces have cleared the village of Goptovka in the Kharkiv region of Russian occupiers and are continuing to clear the area toward Kazachya Lopan, said the commander of the Ukrainian ...",
+   "url": "https://charter97.org/en/news/2026/12/18/709358/",
+   "date": "2026-12-18T01:33:00+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis",
+    "Government"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Arab News",
+   "host": "arabnews.com",
+   "partisan": false,
+   "title": "Yemeni army reports heavy fighting and Houthi attacks on civilians in Taiz",
+   "sentence": "Yemeni army reports heavy fighting and Houthi attacks on civilians in Taiz.",
+   "url": "https://www.arabnews.com/middle-east/yemeni-army-reports-heavy-fighting-and-houthi-attacks-on-civilians-in-taiz-3016988",
+   "date": "2026-12-18T00:13:00+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Al-Bur",
+   "iso": "YEM",
+   "province": "‘Adan Governorate",
+   "province_id": "18629408B11945654439238",
+   "outlet": "Arab News",
+   "host": "arabnews.com",
+   "partisan": false,
+   "title": "Yemeni army reports heavy fighting and Houthi attacks on civilians in Taiz",
+   "sentence": "Across the Marib, Al-Jawf and Hajjah fronts, the army reported attacks on Houthi positions in Al-Bur, Al-Bashayer camp, Wadi Al-Fulaiha and the summit of Jabal Hilan, as well as rear positions and ...",
+   "url": "https://www.arabnews.com/middle-east/yemeni-army-reports-heavy-fighting-and-houthi-attacks-on-civilians-in-taiz-3016988",
+   "date": "2026-12-18T00:13:00+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "WISH-TV",
+   "host": "wishtv.com",
+   "partisan": false,
+   "title": "Israel advances approval for more settler homes in the West Bank, and other Mideast news",
+   "sentence": "Israel advances approval for more settler homes in the West Bank, and other Mideast news.",
+   "url": "https://www.wishtv.com/news/international/israel-advances-approval-for-more-settler-homes-in-the-west-bank-and-other-mideast-news/",
+   "date": "2026-12-17T14:05:00+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "WRTV",
+   "host": "wrtv.com",
+   "partisan": false,
+   "title": "Israel moves to expand West Bank settlements while ordering some outposts cleared",
+   "sentence": "Israel’s Defense Ministry has advanced approval for thousands of settler homes in the West Bank while also ordering the evacuation of illegal outposts in parts of the occupied territory.",
+   "url": "https://www.wrtv.com/news/international/israel-moves-to-expand-west-bank-settlements-while-ordering-some-outposts-cleared/",
+   "date": "2026-12-17T14:10:00+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "sahel",
+   "sides": [
+    "Insurgents"
+   ],
+   "place": "Gao",
+   "iso": "MLI",
+   "province": "Gao",
+   "province_id": "92416918B98496355207236",
+   "outlet": "Diplomat News Network",
+   "host": "diplomat.so",
+   "partisan": false,
+   "title": "JNIM Claims Strike on Russian and Malian Forces in Gao",
+   "sentence": "Jama'at Nusrat al-Islam wal-Muslimin (JNIM), an al-Qaeda-linked militant group, claimed responsibility Thursday for an attack on a military airbase in Gao, northern Mali, amid unverified reports of ...",
+   "url": "https://diplomat.so/articles/1648/JNIM-Claims-Strike-on-Russian-and-Malian-Forces-in-Gao",
+   "date": "2026-12-17T14:56:00+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "sahel",
+   "sides": [
+    "Insurgents"
+   ],
+   "place": "Gao",
+   "iso": "MLI",
+   "province": "Gao",
+   "province_id": "92416918B98496355207236",
+   "outlet": "Horn Observer",
+   "host": "hornobserver.com",
+   "partisan": false,
+   "title": "Russian-Linked Military Base Attacked in Mali's Gao",
+   "sentence": "Jama'at Nusrat al-Islam wal-Muslimin (JNIM), an al-Qaeda-linked militant group, claimed responsibility Thursday for an attack on a military airbase in Gao, northern Mali, amid unverified reports of ...",
+   "url": "https://hornobserver.com/articles/3831/Russian-Linked-Military-Base-Attacked-in-Malis-Gao",
+   "date": "2026-12-17T15:13:00+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Binghamton Homepage",
+   "host": "binghamtonhomepage.com",
+   "partisan": false,
+   "title": "Israel advances approval for more settler homes in the West Bank, and other Mideast news",
+   "sentence": "Israel advances approval for more settler homes in the West Bank, and other Mideast news.",
+   "url": "https://www.binghamtonhomepage.com/news/international/ap-saudi-arabia-intercepts-2-ballistic-missiles-fired-by-houthi-rebels-and-other-mideast-news/",
+   "date": "2026-12-17T13:11:00+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Jerusalem",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "The Times of India on MSN",
+   "host": "msn.com",
+   "partisan": false,
+   "title": "'Stolen Election': Israeli Conservatives Unleash Chaos In Jerusalem, Tel Aviv Against Eisenkot Govt",
+   "sentence": "Israel witnessed fresh political turmoil as anti-government demonstrations descended into clashes in Jerusalem and Tel Aviv.",
+   "url": "https://www.msn.com/en-in/news/other/stolen-election-israeli-conservatives-unleash-chaos-in-jerusalem-tel-aviv-against-eisenkot-govt/vi-AA2jQdSh",
+   "date": "2026-12-18T04:07:02+00:00",
+   "seen": "2026-12-18T16:56:19.457218+00:00"
   }
  ],
  "truce": [
