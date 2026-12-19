@@ -1,43 +1,6 @@
 {
  "reports": [
   {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Kharkiv",
-   "iso": "UKR",
-   "province": "Kharkiv Oblast",
-   "province_id": "14850775B15913324833724",
-   "outlet": "BBC News",
-   "host": "bbc.co.uk",
-   "partisan": false,
-   "title": "'The drones don't fly here' - BBC reports from Ukraine's new front line",
-   "sentence": "Ukrainian forces are fighting Russian troops in an old Soviet tunnel in the Kharkiv region.",
-   "url": "https://www.bbc.co.uk/news/articles/c32l507ev4v4o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-18T17:00:04+00:00",
-   "seen": "2026-11-18T19:35:24.509889+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Kharkiv Oblast",
-   "iso": "UKR",
-   "province": "Kharkiv Oblast",
-   "province_id": "14850775B15913324833724",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Russians launch evening attack on Kharkiv Oblast: apartment building hit, one injured",
-   "sentence": "Russians launch evening attack on Kharkiv Oblast: apartment building hit, one injured.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/18/8063512/",
-   "date": "2026-11-18T18:18:00+00:00",
-   "seen": "2026-11-18T19:35:24.509889+00:00"
-  },
-  {
    "war": "israel-gaza",
    "sides": [
     "Israel"
@@ -77,42 +40,6 @@
   {
    "war": "russia-ukraine",
    "sides": [
-    "Russia"
-   ],
-   "place": "Crimea",
-   "iso": "UKR",
-   "province": "Autonomous Republic of Crimea",
-   "province_id": "14850775B24260608407062",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Open-source analyst shows satellite images of Kerch Bridge after Neptune attack",
-   "sentence": "New visuals mark impact points on both the road and rail sections of the crossing linking occupied Crimea with Russia in overnight strikes.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/19/8063662/",
-   "date": "2026-11-19T15:57:00+00:00",
-   "seen": "2026-11-19T19:38:47.718956+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Odesa",
-   "iso": "UKR",
-   "province": "Odessa Oblast",
-   "province_id": "14850775B53240635394722",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "UNESCO condemns Russian attack on historic centre of Odesa",
-   "sentence": "UNESCO condemns Russian attack on historic centre of Odesa.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/19/8063642/",
-   "date": "2026-11-19T14:40:00+00:00",
-   "seen": "2026-11-19T19:38:47.718956+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
     "Ukraine"
    ],
    "place": "Kursk",
@@ -126,61 +53,6 @@
    "sentence": "Number of people injured in Ukrainian attack on Kursk rises to 13.",
    "url": "https://tass.com/politics/2222021",
    "date": "2026-11-19T16:11:02+00:00",
-   "seen": "2026-11-19T19:38:47.718956+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Ukraine"
-   ],
-   "place": "Kursk",
-   "iso": "RUS",
-   "province": "Kursk Oblast",
-   "province_id": "28173009B94971452660823",
-   "outlet": "TASS",
-   "host": "tass.com",
-   "partisan": true,
-   "title": "IN BRIEF: What is known about Ukrainian attack on Kursk",
-   "sentence": "IN BRIEF: What is known about Ukrainian attack on Kursk.",
-   "url": "https://tass.com/politics/2221505",
-   "date": "2026-11-19T11:54:19+00:00",
-   "seen": "2026-11-19T19:38:47.718956+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Crimea",
-   "iso": "UKR",
-   "province": "Autonomous Republic of Crimea",
-   "province_id": "14850775B24260608407062",
-   "outlet": "Meduza",
-   "host": "meduza.io",
-   "partisan": false,
-   "title": "Train traffic across Crimean Bridge suspended after another Ukrainian strike",
-   "sentence": "Ukrainian forces again struck the Crimean Bridge, which connects occupied Crimea to Russia’s Krasnodar Krai.",
-   "url": "https://meduza.io/en/news/2026/11/19/ukraine-strikes-crimean-bridge-again-halting-train-traffic",
-   "date": "2026-11-19T08:06:04+00:00",
-   "seen": "2026-11-19T19:38:47.718956+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Crimea",
-   "iso": "UKR",
-   "province": "Autonomous Republic of Crimea",
-   "province_id": "14850775B24260608407062",
-   "outlet": "Japan Times",
-   "host": "japantimes.co.jp",
-   "partisan": false,
-   "title": "New attack on Crimea bridge: Russian official",
-   "sentence": "New attack on Crimea bridge: Russian official.",
-   "url": "https://www.japantimes.co.jp/news/2026/11/19/world/new-attack-crimea-bridge/",
-   "date": "2026-11-19T05:52:00+00:00",
    "seen": "2026-11-19T19:38:47.718956+00:00"
   },
   {
@@ -217,42 +89,6 @@
    "sentence": "Israeli non-profit helping Britons move to occupied West Bank to tour UK cities.",
    "url": "https://www.middleeasteye.net/news/israeli-non-profit-helping-britons-move-occupied-west-bank-tour-uk-cities",
    "date": "2026-11-19T16:31:38+00:00",
-   "seen": "2026-11-19T19:38:47.718956+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Donetsk",
-   "iso": "UKR",
-   "province": "Donetsk Oblast",
-   "province_id": "14850775B15615817748403",
-   "outlet": "UA.NEWS",
-   "host": "ua.news",
-   "partisan": false,
-   "title": "Shilivka remains under the control of the Ukrainian Armed Forces; the Russians' claims are untrue",
-   "sentence": "Russian media outlets claimed that the “Typhoon” assault unit had allegedly captured Shylivka in the Donetsk region.",
-   "url": "https://ua.news/en/war-vs-rf/shilivka-zalishaietsia-pid-kontrolem-zsu-zaiavi-rosiian-ne-vidpovidaiut-diisnosti",
-   "date": "2026-11-18T21:57:00+00:00",
-   "seen": "2026-11-19T19:38:47.718956+00:00"
-  },
-  {
-   "war": "sudan",
-   "sides": [
-    "RSF"
-   ],
-   "place": "Kernoi",
-   "iso": "SDN",
-   "province": "North Darfur",
-   "province_id": "86620642B32784125865646",
-   "outlet": "The Rio Times",
-   "host": "riotimesonline.com",
-   "partisan": false,
-   "title": "Darfur Force Says It Repelled Kernoi Attack",
-   "sentence": "Darfur’s Joint Force says it repelled a Rapid Support Forces attack on Kernoi on 18 November and destroyed 31 vehicles.",
-   "url": "https://www.riotimesonline.com/darfur-joint-force-says-it-repelled-kernoi-attack/",
-   "date": "2026-11-19T03:16:00+00:00",
    "seen": "2026-11-19T19:38:47.718956+00:00"
   },
   {
@@ -9446,6 +9282,225 @@
    "url": "https://www.msn.com/en-in/news/other/stolen-election-israeli-conservatives-unleash-chaos-in-jerusalem-tel-aviv-against-eisenkot-govt/vi-AA2jQdSh",
    "date": "2026-12-18T04:07:02+00:00",
    "seen": "2026-12-18T16:56:19.457218+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Palestinian",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "The Guardian",
+   "host": "theguardian.com",
+   "partisan": false,
+   "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
+   "sentence": "Prime minister points finger at predecessor and promises his government will crack down on the violence Israel’s prime minister, Gadi Eisenkot, has said that the country’s far-right opposition is inciting racist violence for political gain, after days of attacks on Palestinian citizens including a b",
+   "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
+   "date": "2026-12-18T17:00:44+00:00",
+   "seen": "2026-12-19T16:02:56.198270+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Zaporizhzhia",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Kyiv Independent",
+   "host": "kyivindependent.com",
+   "partisan": false,
+   "title": "Russian attack on Zaporizhzhia kills 1, injures 3, including 5-year-old child",
+   "sentence": "Russian attack on Zaporizhzhia kills 1, injures 3, including 5-year-old child.",
+   "url": "https://kyivindependent.com/russian-attack-on-zaporizhzhia-kills-1-injures-3-including-5-year-old-child/",
+   "date": "2026-12-19T01:00:38+00:00",
+   "seen": "2026-12-19T16:02:56.198270+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Zaporizhzhia",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "One person killed, three injured in two more Russian attacks on Zaporizhzhia",
+   "sentence": "One person killed, three injured in two more Russian attacks on Zaporizhzhia.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/19/8068508/",
+   "date": "2026-12-19T12:28:00+00:00",
+   "seen": "2026-12-19T16:02:56.198270+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Dnipro",
+   "iso": "UKR",
+   "province": "Dnipropetrovsk Oblast",
+   "province_id": "14850775B41808765507575",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Lorries catch fire near Dnipro following Russian attack",
+   "sentence": "Lorries catch fire near Dnipro following Russian attack.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/19/8068471/",
+   "date": "2026-12-19T07:05:00+00:00",
+   "seen": "2026-12-19T16:02:56.198270+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Al Jazeera",
+   "host": "aljazeera.com",
+   "partisan": false,
+   "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+   "sentence": "Jerusalem Daily: Israel tightens grip on occupied West Bank.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+   "date": "2026-12-19T15:11:58+00:00",
+   "seen": "2026-12-19T16:02:56.198270+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Al Jazeera",
+   "host": "aljazeera.com",
+   "partisan": false,
+   "title": "What is the scale of Israel’s ‘operation’ in the occupied West Bank?",
+   "sentence": "What is the scale of Israel’s ‘operation’ in the occupied West Bank?.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss",
+   "date": "2026-12-19T11:08:04+00:00",
+   "seen": "2026-12-19T16:02:56.198270+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "The Hindu",
+   "host": "thehindu.com",
+   "partisan": false,
+   "title": "Israel advances approval for more settler homes in the West Bank",
+   "sentence": "Israel advances approval for more settler homes in the West Bank.",
+   "url": "https://www.thehindu.com/news/international/israel-advances-approval-for-more-settler-homes-in-the-west-bank/article71832529.ece",
+   "date": "2026-12-18T17:22:12+00:00",
+   "seen": "2026-12-19T16:02:56.198270+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Kharkov",
+   "iso": "UKR",
+   "province": "Kharkiv Oblast",
+   "province_id": "14850775B15913324833724",
+   "outlet": "Voennoe Delo",
+   "host": "voennoedelo.com",
+   "partisan": false,
+   "title": "Russian forces advance towards Piskunovka and repel eight Ukrainian counterattacks",
+   "sentence": "Russian forces advance in the Seversk sector, fighting continues in the Kharkov and Sumy sectors, and eight Ukrainian counterattacks are repelled in the Dnepropetrovsk sector.",
+   "url": "https://voennoedelo.com/en/posts/id23687-russian-military-operation-in-ukraine-frontline-developments-on-19-december-2026",
+   "date": "2026-12-19T02:01:00+00:00",
+   "seen": "2026-12-19T16:02:56.198270+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Maiske",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "The New Voice of Ukraine",
+   "host": "english.nv.ua",
+   "partisan": false,
+   "title": "Russian forces advance near Maiske in Donetsk Oblast — DeepState",
+   "sentence": "Russian forces advance near Maiske in Donetsk Oblast",
+   "url": "https://english.nv.ua/russian-war/russian-troops-advance-near-maiske-in-donetsk-oblast-50669476.html",
+   "date": "2026-12-18T16:17:00+00:00",
+   "seen": "2026-12-19T16:02:56.198270+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis",
+    "Government"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Arab News PK",
+   "host": "arabnews.pk",
+   "partisan": false,
+   "title": "Yemeni army reports heavy fighting and Houthi attacks on civilians in Taiz",
+   "sentence": "Yemeni army reports heavy fighting and Houthi attacks on civilians in Taiz.",
+   "url": "https://www.arabnews.pk/middle-east/yemeni-army-reports-heavy-fighting-and-houthi-attacks-on-civilians-in-taiz-3010406",
+   "date": "2026-12-18T13:13:00+00:00",
+   "seen": "2026-12-19T16:02:56.198270+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Xinhua",
+   "host": "english.news.cn",
+   "partisan": false,
+   "title": "Yemen's Houthis claim fresh territorial gains as fighting intensifies around Taiz",
+   "sentence": "Yemen's Houthis claim fresh territorial gains as fighting intensifies around Taiz.",
+   "url": "https://english.news.cn/20261218/2e8232e0dc2444669adf5af9827043bd/c.html",
+   "date": "2026-12-18T09:03:00+00:00",
+   "seen": "2026-12-19T16:02:56.198270+00:00"
+  },
+  {
+   "war": "sudan",
+   "sides": [
+    "SAF",
+    "RSF"
+   ],
+   "place": "Blue Nile",
+   "iso": "SDN",
+   "province": "Blue Nile",
+   "province_id": "86620642B86272532082738",
+   "outlet": "Sudan Tribune",
+   "host": "sudantribune.com",
+   "partisan": false,
+   "title": "Sudanese army says it repelled RSF, SPLM-N attack in Blue Nile region",
+   "sentence": "Sudanese army says it repelled RSF, SPLM-N attack in Blue Nile region.",
+   "url": "https://sudantribune.com/article/322501",
+   "date": "2026-12-18T11:31:00+00:00",
+   "seen": "2026-12-19T16:02:56.198270+00:00"
   }
  ],
  "truce": [
@@ -9922,6 +9977,11 @@
    "examples": [
     {
      "outlet": "Al Jazeera",
+     "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss"
+    },
+    {
+     "outlet": "Al Jazeera",
      "title": "Israeli forces raid school, detain students in occupied West Bank",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss"
     },
@@ -9929,14 +9989,9 @@
      "outlet": "Anadolu Agency",
      "title": "Israeli forces arrest at least 64 Palestinians in occupied West Bank",
      "url": "https://www.aa.com.tr/en/middle-east/israeli-forces-arrest-at-least-64-palestinians-in-occupied-west-bank-/4161212"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "title": "Israeli forces arrest Al Jazeera correspondent in occupied West Bank",
-     "url": "https://www.aljazeera.com/news/2026/12/15/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank?traffic_source=rss"
     }
    ],
-   "last": "2026-12-16"
+   "last": "2026-12-19"
   }
  ]
 }

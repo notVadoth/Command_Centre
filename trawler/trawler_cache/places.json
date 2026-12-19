@@ -5380,5 +5380,160 @@
  "Gao|MMR": [],
  "Mali's Gao|RUS,UKR": [],
  "Israeli-occupied|SDN": [],
- "Lebanon Test Whether|LBN": []
+ "Lebanon Test Whether|LBN": [],
+ "CBC News|PSE": [],
+ "CBC News|LBN": [],
+ "Polymarket|SDN": [],
+ "Romania|RUS,UKR": [
+  {
+   "qid": "Q7913",
+   "iso": "UKR",
+   "lat": 45,
+   "lon": 26
+  }
+ ],
+ "Polymarket|MMR": [],
+ "Nepalese|PSE": [],
+ "Damascus|PSE": [],
+ "Nepalese|LBN": [],
+ "Damascus|LBN": [],
+ "Eastern Province|YEM": [],
+ "Telegram|YEM": [],
+ "Piskunovka|RUS,UKR": [
+  {
+   "qid": "Q36211802",
+   "iso": "RUS",
+   "lat": 48.159166666667,
+   "lon": 135.18305555556
+  },
+  {
+   "qid": "Q36224177",
+   "iso": "RUS",
+   "lat": 57.5502,
+   "lon": 93.339
+  }
+ ],
+ "Seversk|RUS,UKR": [
+  {
+   "qid": "Q193909",
+   "iso": "RUS",
+   "lat": 56.6,
+   "lon": 84.85
+  },
+  {
+   "qid": "Q191238",
+   "iso": "UKR",
+   "lat": 51.007222,
+   "lon": 37.0595
+  },
+  {
+   "qid": "Q606229",
+   "iso": "RUS",
+   "lat": 44.85555556,
+   "lon": 38.67944444
+  },
+  {
+   "qid": "Q984411",
+   "iso": "RUS",
+   "lat": 44.85,
+   "lon": 38.666666666667
+  }
+ ],
+ "Dnepropetrovsk|RUS,UKR": [
+  {
+   "qid": "Q48256",
+   "iso": "UKR",
+   "lat": 48.4675,
+   "lon": 35.04
+  },
+  {
+   "qid": "Q170672",
+   "iso": "UKR",
+   "lat": 48.39,
+   "lon": 34.71
+  },
+  {
+   "qid": "Q4163228",
+   "iso": "UKR",
+   "lat": 48.445,
+   "lon": 35.052777777778
+  },
+  {
+   "qid": "Q4163247",
+   "iso": "UKR",
+   "lat": 48.457107,
+   "lon": 35.055184
+  },
+  {
+   "qid": "Q4163213",
+   "iso": "RUS",
+   "lat": 55.622777777778,
+   "lon": 37.599722222222
+  }
+ ],
+ "Maiske|RUS,UKR": [
+  {
+   "qid": "Q4275129",
+   "iso": "UKR",
+   "lat": 45.5925,
+   "lon": 34.546111111111
+  },
+  {
+   "qid": "Q4275135",
+   "iso": "UKR",
+   "lat": 48.479215990425,
+   "lon": 35.612968564314
+  },
+  {
+   "qid": "Q4275117",
+   "iso": "UKR",
+   "lat": 50.280363275893,
+   "lon": 35.287507744728
+  },
+  {
+   "qid": "Q4275140",
+   "iso": "UKR",
+   "lat": 51.461111111111,
+   "lon": 32.181944444444
+  },
+  {
+   "qid": "Q4275124",
+   "iso": "UKR",
+   "lat": 50.41,
+   "lon": 31.871111111111
+  },
+  {
+   "qid": "Q4275125",
+   "iso": "UKR",
+   "lat": 47.850277777778,
+   "lon": 32.046944444444
+  },
+  {
+   "qid": "Q4275131",
+   "iso": "UKR",
+   "lat": 47.705,
+   "lon": 32.203333333333
+  },
+  {
+   "qid": "Q4275138",
+   "iso": "UKR",
+   "lat": 47.298611111111,
+   "lon": 33.524444444444
+  },
+  {
+   "qid": "Q4275118",
+   "iso": "UKR",
+   "lat": 48.625555555556,
+   "lon": 37.7775
+  },
+  {
+   "qid": "Q4275141",
+   "iso": "UKR",
+   "lat": 48.4788,
+   "lon": 35.6273
+  }
+ ],
+ "Donetsk Oblast’s Kramatorsk|RUS,UKR": [],
+ "Kostiantynivka|MMR": [],
+ "Yarda|SDN": []
 }
