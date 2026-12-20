@@ -5535,5 +5535,125 @@
  ],
  "Donetsk Oblast’s Kramatorsk|RUS,UKR": [],
  "Kostiantynivka|MMR": [],
- "Yarda|SDN": []
+ "Yarda|SDN": [],
+ "Kerch|RUS,UKR": [
+  {
+   "qid": "Q157065",
+   "iso": "UKR",
+   "lat": 45.338611111111,
+   "lon": 36.468055555556
+  },
+  {
+   "qid": "Q12109671",
+   "iso": "RUS",
+   "lat": 45.3631,
+   "lon": 36.4275
+  },
+  {
+   "qid": "Q6557839",
+   "iso": "RUS",
+   "lat": 55.966666666667,
+   "lon": 87.5
+  },
+  {
+   "qid": "Q187890",
+   "iso": "RUS",
+   "lat": 45.35,
+   "lon": 36.65
+  }
+ ],
+ "Yemen's Ras Isa|YEM": [],
+ "Congress|MMR": [],
+ "Deir al-Balah|PSE": [
+  {
+   "qid": "Q557383",
+   "iso": "PSE",
+   "lat": 31.416666666666668,
+   "lon": 34.35
+  },
+  {
+   "qid": "Q592249",
+   "iso": "PSE",
+   "lat": 31.42,
+   "lon": 34.35
+  },
+  {
+   "qid": "Q3021326",
+   "iso": "PSE",
+   "lat": 31.425833333333,
+   "lon": 34.340555555556
+  },
+  {
+   "qid": "Q136749589",
+   "iso": "PSE",
+   "lat": 31.4167,
+   "lon": 34.3518
+  }
+ ],
+ "Palestinian-controlled|PSE": [],
+ "Deir al-Balah|LBN": [],
+ "Palestinian-controlled|LBN": [],
+ "Deir el-Balah|PSE": [
+  {
+   "qid": "Q557383",
+   "iso": "PSE",
+   "lat": 31.416666666666668,
+   "lon": 34.35
+  },
+  {
+   "qid": "Q592249",
+   "iso": "PSE",
+   "lat": 31.42,
+   "lon": 34.35
+  },
+  {
+   "qid": "Q3021326",
+   "iso": "PSE",
+   "lat": 31.425833333333,
+   "lon": 34.340555555556
+  }
+ ],
+ "Deir el-Balah|LBN": [],
+ "Azzun|PSE": [
+  {
+   "qid": "Q4119457",
+   "iso": "PSE",
+   "lat": 32.123055555556,
+   "lon": 35.016111111111
+  },
+  {
+   "qid": "Q2918963",
+   "iso": "PSE",
+   "lat": 32.176483333333,
+   "lon": 35.059563888889
+  }
+ ],
+ "Immatin|PSE": [
+  {
+   "qid": "Q2896986",
+   "iso": "PSE",
+   "lat": 32.191944444444,
+   "lon": 35.1575
+  }
+ ],
+ "Azzun|LBN": [],
+ "Immatin|LBN": [],
+ "Jeddah LPG|YEM": [],
+ "Max|RUS,UKR": [],
+ "Berezhnoye|RUS,UKR": [
+  {
+   "qid": "Q3987574",
+   "iso": "RUS",
+   "lat": 59.908333333333,
+   "lon": 39.276666666667
+  }
+ ],
+ "Al-Dhale’ Amidst Houthi|YEM": [],
+ "Al-Dhale|MMR": [],
+ "Fighting Against Houthis|YEM": [],
+ "Three Fronts|YEM": [],
+ "Yemen|SDN": [],
+ "Gaza|SDN": [],
+ "Beirut's Cola|MMR": [],
+ "Beirut's Cola|LBN": []
 }

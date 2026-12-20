@@ -1,6 +1,6 @@
 // written by trawler.py — loaded automatically by commandcenter-map.html
 window.TRAWLER_GROUPINGS = {
- "generated": "2026-12-19T16:02:13.036942+00:00",
+ "generated": "2026-12-20T16:18:26.720611+00:00",
  "extractor": "rules",
  "verification": {
   "wikidata": true,
@@ -13,7 +13,7 @@ window.TRAWLER_GROUPINGS = {
    "conflict": "Wikidata contradicts the claim — review"
   }
  },
- "articles_in_store": 5617,
+ "articles_in_store": 5720,
  "blocs": {
   "EU": {
    "name": "European Union",
@@ -550,6 +550,16 @@ window.TRAWLER_GROUPINGS = {
        "date": "2026-12-14T18:11:00+00:00",
        "sentence": "Volunteers prepare aid for residents affected by deadly explosions at the area housing an explosives plant run by Prva Iskra-Namenska Proizvodnja, a state-owned defence and chemical manufacturing company in Baric, at a hangar in the Dorcol neigbourhood of Belgrade, Serbia, on Monday. (Zorana Jevtic/Reuters)\nRussia, China and Western nations have all sent condolence messages to Serbia, a candidate ",
        "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+       "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+       "date": "2026-12-20T15:28:15+00:00",
+       "sentence": "The revelations about the alleged Russian attack on the factory in Serbia come at a tricky time for the country, which is an aspiring member of the EU but not a member of Nato.",
+       "hedged": true,
        "syndicated_copy": false
       }
      ]
@@ -2983,6 +2993,44 @@ window.TRAWLER_GROUPINGS = {
      ]
     },
     {
+     "country": "ROU",
+     "action": "left",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "independent_outlets": 1,
+     "evidence": [
+      {
+       "source": "CBC World",
+       "domain": "cbc.ca",
+       "title": "Romania accuses Russia of drones attacks on commercial ships in Black Sea",
+       "url": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000?cmp=rss",
+       "date": "2026-12-19T21:43:58+00:00",
+       "sentence": "Three vessels were struck by drones Friday evening in Romanian waters, the latest in a string of maritime incidents since October off the coasts of NATO members Romania and Bulgaria that have been attributed to drones and left dozens dead or missing.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "BGR",
+     "action": "left",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "independent_outlets": 1,
+     "evidence": [
+      {
+       "source": "CBC World",
+       "domain": "cbc.ca",
+       "title": "Romania accuses Russia of drones attacks on commercial ships in Black Sea",
+       "url": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000?cmp=rss",
+       "date": "2026-12-19T21:43:58+00:00",
+       "sentence": "Three vessels were struck by drones Friday evening in Romanian waters, the latest in a string of maritime incidents since October off the coasts of NATO members Romania and Bulgaria that have been attributed to drones and left dozens dead or missing.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
      "country": "CYP",
      "action": "joined",
      "status": "speculative",
@@ -3129,6 +3177,25 @@ window.TRAWLER_GROUPINGS = {
        "url": "https://www.theguardian.com/politics/2026/dec/13/healey-indicates-uk-may-seek-to-redefine-defence-spending-to-meet-nato-target",
        "date": "2026-12-13T18:00:10+00:00",
        "sentence": "Asked on a trip to Qatar whether the Treasury was seeking to include some private defence investment in the definition of 3.5% core spending, Healey said: “We’re having continuing discussions with Nato about defence spending.",
+       "hedged": true,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "SRB",
+     "action": "applied",
+     "status": "speculative",
+     "wikidata": "unknown",
+     "independent_outlets": 0,
+     "evidence": [
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+       "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+       "date": "2026-12-20T15:28:15+00:00",
+       "sentence": "The revelations about the alleged Russian attack on the factory in Serbia come at a tricky time for the country, which is an aspiring member of the EU but not a member of Nato.",
        "hedged": true,
        "syndicated_copy": false
       }
@@ -5573,6 +5640,16 @@ window.TRAWLER_GROUPINGS = {
      "sentence": "Volunteers prepare aid for residents affected by deadly explosions at the area housing an explosives plant run by Prva Iskra-Namenska Proizvodnja, a state-owned defence and chemical manufacturing company in Baric, at a hangar in the Dorcol neigbourhood of Belgrade, Serbia, on Monday. (Zorana Jevtic/Reuters)\nRussia, China and Western nations have all sent condolence messages to Serbia, a candidate ",
      "hedged": false,
      "syndicated_copy": false
+    },
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+     "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+     "date": "2026-12-20T15:28:15+00:00",
+     "sentence": "The revelations about the alleged Russian attack on the factory in Serbia come at a tricky time for the country, which is an aspiring member of the EU but not a member of Nato.",
+     "hedged": true,
+     "syndicated_copy": false
     }
    ]
   },
@@ -7952,6 +8029,46 @@ window.TRAWLER_GROUPINGS = {
      "date": "2026-12-08T20:24:44+00:00",
      "sentence": "The US president issued an ultimatum to US lawmakers on Monday, threatening to end aid to Ukraine and withdraw US troops from Nato countries and other American allies if Congress does not agree to extend government funding beyond Friday.",
      "hedged": true,
+     "syndicated_copy": false
+    }
+   ]
+  },
+  {
+   "group": "NATO",
+   "country": "ROU",
+   "action": "left",
+   "status": "single-source",
+   "wikidata": "unknown",
+   "independent_outlets": 1,
+   "evidence": [
+    {
+     "source": "CBC World",
+     "domain": "cbc.ca",
+     "title": "Romania accuses Russia of drones attacks on commercial ships in Black Sea",
+     "url": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000?cmp=rss",
+     "date": "2026-12-19T21:43:58+00:00",
+     "sentence": "Three vessels were struck by drones Friday evening in Romanian waters, the latest in a string of maritime incidents since October off the coasts of NATO members Romania and Bulgaria that have been attributed to drones and left dozens dead or missing.",
+     "hedged": false,
+     "syndicated_copy": false
+    }
+   ]
+  },
+  {
+   "group": "NATO",
+   "country": "BGR",
+   "action": "left",
+   "status": "single-source",
+   "wikidata": "unknown",
+   "independent_outlets": 1,
+   "evidence": [
+    {
+     "source": "CBC World",
+     "domain": "cbc.ca",
+     "title": "Romania accuses Russia of drones attacks on commercial ships in Black Sea",
+     "url": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000?cmp=rss",
+     "date": "2026-12-19T21:43:58+00:00",
+     "sentence": "Three vessels were struck by drones Friday evening in Romanian waters, the latest in a string of maritime incidents since October off the coasts of NATO members Romania and Bulgaria that have been attributed to drones and left dozens dead or missing.",
+     "hedged": false,
      "syndicated_copy": false
     }
    ]
