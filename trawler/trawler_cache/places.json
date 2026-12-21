@@ -5655,5 +5655,231 @@
  "Yemen|SDN": [],
  "Gaza|SDN": [],
  "Beirut's Cola|MMR": [],
- "Beirut's Cola|LBN": []
+ "Beirut's Cola|LBN": [],
+ "Polish|RUS,UKR": [],
+ "Gdansk|RUS,UKR": [],
+ "Nikopol|RUS,UKR": [
+  {
+   "qid": "Q156760",
+   "iso": "UKR",
+   "lat": 47.566667,
+   "lon": 34.4
+  },
+  {
+   "qid": "Q428007",
+   "iso": "UKR",
+   "lat": 47.6231,
+   "lon": 34.5327
+  },
+  {
+   "qid": "Q103820607",
+   "iso": "UKR",
+   "lat": 47.743778,
+   "lon": 34.44617
+  },
+  {
+   "qid": "Q4321169",
+   "iso": "UKR",
+   "lat": 48.8888963,
+   "lon": 37.1183768
+  },
+  {
+   "qid": "Q12134659",
+   "iso": "UKR",
+   "lat": 47.5867,
+   "lon": 34.3944
+  }
+ ],
+ "Thrones|RUS,UKR": [],
+ "Kurgannoye|RUS,UKR": [
+  {
+   "qid": "Q37851405",
+   "iso": "RUS",
+   "lat": 58.494166666667,
+   "lon": 32.1825
+  }
+ ],
+ "Serbian|RUS,UKR": [],
+ "Russia-Serbia|RUS,UKR": [],
+ "Beirut|MMR": [],
+ "Lebanon|MMR": [],
+ "Cyprus|MMR": [],
+ "India|SDN": [],
+ "USF|RUS,UKR": [],
+ "Donbas Counteroffensive|RUS,UKR": [],
+ "Novoliubivka|RUS,UKR": [
+  {
+   "qid": "Q4324425",
+   "iso": "UKR",
+   "lat": 49.155,
+   "lon": 37.949444444444
+  }
+ ],
+ "Krasnorichenska|RUS,UKR": [
+  {
+   "qid": "Q60985473",
+   "iso": "UKR",
+   "lat": 49.16028,
+   "lon": 38.21944
+  },
+  {
+   "qid": "Q61115027",
+   "iso": "UKR",
+   "lat": 49.442222222222,
+   "lon": 38.118888888889
+  }
+ ],
+ "Svatove|RUS,UKR": [
+  {
+   "qid": "Q2414524",
+   "iso": "UKR",
+   "lat": 49.415,
+   "lon": 38.155
+  },
+  {
+   "qid": "Q2216155",
+   "iso": "UKR",
+   "lat": 49.46111111,
+   "lon": 38.20472222
+  },
+  {
+   "qid": "Q4410000",
+   "iso": "UKR",
+   "lat": 45.813333333333,
+   "lon": 33.867222222222
+  },
+  {
+   "qid": "Q99532940",
+   "iso": "UKR",
+   "lat": 49.42836815905342,
+   "lon": 38.31490342310889
+  },
+  {
+   "qid": "Q103810985",
+   "iso": "UKR",
+   "lat": 49.585612,
+   "lon": 38.396809
+  },
+  {
+   "qid": "Q18399974",
+   "iso": "UKR",
+   "lat": 49.4086111111111,
+   "lon": 38.1652777777778
+  }
+ ],
+ "Ivanivka|RUS,UKR": [
+  {
+   "qid": "Q617758",
+   "iso": "UKR",
+   "lat": 46.975611111111114,
+   "lon": 30.469722222222224
+  },
+  {
+   "qid": "Q50824",
+   "iso": "UKR",
+   "lat": 48.2325,
+   "lon": 38.9525
+  },
+  {
+   "qid": "Q2010751",
+   "iso": "UKR",
+   "lat": 46.71,
+   "lon": 34.55
+  },
+  {
+   "qid": "Q1706550",
+   "iso": "UKR",
+   "lat": 46.93333333,
+   "lon": 30.53333333
+  },
+  {
+   "qid": "Q799996",
+   "iso": "UKR",
+   "lat": 49.461388888889,
+   "lon": 30.132777777778
+  },
+  {
+   "qid": "Q7265043",
+   "iso": "UKR",
+   "lat": 49.564444444444,
+   "lon": 24.620833333333
+  },
+  {
+   "qid": "Q100110",
+   "iso": "UKR",
+   "lat": 47.476816872465,
+   "lon": 34.760263753125
+  },
+  {
+   "qid": "Q4196479",
+   "iso": "UKR",
+   "lat": 48.755,
+   "lon": 31.248888888889
+  },
+  {
+   "qid": "Q101007",
+   "iso": "UKR",
+   "lat": 50.6675,
+   "lon": 26.924722222222
+  },
+  {
+   "qid": "Q100972",
+   "iso": "UKR",
+   "lat": 49.146494714946,
+   "lon": 34.389576734809
+  },
+  {
+   "qid": "Q4196501",
+   "iso": "UKR",
+   "lat": 51.376111111111,
+   "lon": 31.280555555556
+  },
+  {
+   "qid": "Q799989",
+   "iso": "UKR",
+   "lat": 49.534296671365,
+   "lon": 32.84817783069
+  }
+ ],
+ "Saudi Facilities Raise|YEM": [],
+ "Iran-backed Yemen's Houthis|YEM": [],
+ "Saudi Arabia's Jazan|YEM": [],
+ "Iran-backed Houthi|YEM": [],
+ "Jabal Sabr|YEM": [
+  {
+   "qid": "Q12226471",
+   "iso": "YEM",
+   "lat": 13.23386,
+   "lon": 44.15201
+  },
+  {
+   "qid": "Q29875693",
+   "iso": "YEM",
+   "lat": 16.436944444444,
+   "lon": 45.172777777778
+  }
+ ],
+ "Crimea's Kerch Bridge|RUS,UKR": [],
+ "Kanpetlet|MMR": [
+  {
+   "qid": "Q6364328",
+   "iso": "MMR",
+   "lat": 21.2,
+   "lon": 94.016666666667
+  },
+  {
+   "qid": "Q17045671",
+   "iso": "MMR",
+   "lat": 21.2,
+   "lon": 94.01666667
+  }
+ ],
+ "Congo|YEM": [],
+ "Uvira|YEM": [],
+ "Congo|SOM": [],
+ "Uvira|SOM": [],
+ "Jazan Port|YEM": [],
+ "Hezbollah|BFA,MLI,NER": [],
+ "Lebanese|BFA,MLI,NER": [],
+ "Hezbollah|PSE": []
 }

@@ -1,284 +1,6 @@
 {
  "reports": [
   {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Kharkiv",
-   "iso": "UKR",
-   "province": "Kharkiv Oblast",
-   "province_id": "14850775B15913324833724",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Russians attack outskirts of Kharkiv, injuring two people",
-   "sentence": "Russians attack outskirts of Kharkiv, injuring two people.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/20/8063879/",
-   "date": "2026-11-20T18:48:00+00:00",
-   "seen": "2026-11-20T19:15:49.198565+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Dnipropetrovsk Oblast",
-   "iso": "UKR",
-   "province": "Dnipropetrovsk Oblast",
-   "province_id": "14850775B41808765507575",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "One killed and another injured in Russian attacks on Dnipropetrovsk Oblast",
-   "sentence": "One killed and another injured in Russian attacks on Dnipropetrovsk Oblast.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/20/8063864/",
-   "date": "2026-11-20T17:37:00+00:00",
-   "seen": "2026-11-20T19:15:49.198565+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Kerch Bridge",
-   "iso": "UKR",
-   "province": "Autonomous Republic of Crimea",
-   "province_id": "14850775B24260608407062",
-   "outlet": "DW",
-   "host": "dw.com",
-   "partisan": false,
-   "title": "Russia strikes Zelenskyy's hometown, killing 2",
-   "sentence": "The attacks follow Russian President Vladimir Putin's vow of a \"painful\" response to Ukraine's attacks this week on the Kerch Bridge, linking Russian-occupied Crimea.",
-   "url": "https://www.dw.com/en/russia-strikes-zelenskyy-s-hometown-killing-2/a-80009458?maca=en-rss-en-world-4025-rdf",
-   "date": "2026-11-21T14:44:00+00:00",
-   "seen": "2026-11-21T18:12:37.529815+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Donetsk",
-   "iso": "UKR",
-   "province": "Donetsk Oblast",
-   "province_id": "14850775B15615817748403",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Ukraine's National Guard destroys US$15m Russian Pantsir air defence system with bomber drone – video",
-   "sentence": "Lasar's Group, part of Ukraine's National Guard, has destroyed a US$15 million Russian Pantsir-S1 air defence system near occupied Donetsk using a heavy bomber drone.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/21/8063989/",
-   "date": "2026-11-21T17:12:00+00:00",
-   "seen": "2026-11-21T18:12:37.529815+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Dnipropetrovsk",
-   "iso": "UKR",
-   "province": "Dnipropetrovsk Oblast",
-   "province_id": "14850775B41808765507575",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Eleven injured in Russian attacks on Dnipropetrovsk and Kherson oblasts",
-   "sentence": "Eleven injured in Russian attacks on Dnipropetrovsk and Kherson oblasts.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/21/8063987/",
-   "date": "2026-11-21T16:48:00+00:00",
-   "seen": "2026-11-21T18:12:37.529815+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Zhytomyr Oblast",
-   "iso": "UKR",
-   "province": "Zhytomyr Oblast",
-   "province_id": "14850775B79197734087513",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "One person injured in Russian attack on railway station in Zhytomyr Oblast",
-   "sentence": "One person injured in Russian attack on railway station in Zhytomyr Oblast.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/21/8063982/",
-   "date": "2026-11-21T15:52:00+00:00",
-   "seen": "2026-11-21T18:12:37.529815+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Crimea",
-   "iso": "UKR",
-   "province": "Autonomous Republic of Crimea",
-   "province_id": "14850775B24260608407062",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Russia attacked Ukrainian bridges 109 times before our strike on Crimean Bridge – Zelenskyy",
-   "sentence": "Zelenskyy said Russia attacked Ukrainian bridges 109 times before the Crimean Bridge strike, calling it a logistics route to militarise occupied Crimea.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/21/8063973/",
-   "date": "2026-11-21T14:41:00+00:00",
-   "seen": "2026-11-21T18:12:37.529815+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Kherson",
-   "iso": "UKR",
-   "province": "Kherson Oblast",
-   "province_id": "14850775B65901307765467",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Zelenskyy names 15 settlements for evacuations similar to Oleshky operation",
-   "sentence": "Zelenskyy has named 15 settlements in Russian-occupied Kherson and Zaporizhzhia oblasts where Ukraine proposes humanitarian evacuations similar to the Oleshky operation.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/21/8063949/",
-   "date": "2026-11-21T12:31:00+00:00",
-   "seen": "2026-11-21T18:12:37.529815+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Sumy Oblast",
-   "iso": "UKR",
-   "province": "Sumy Oblast",
-   "province_id": "14850775B14512392274127",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Zelenskyy: Russia attacks railway station in Sumy Oblast",
-   "sentence": "Zelenskyy: Russia attacks railway station in Sumy Oblast.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/21/8063945/",
-   "date": "2026-11-21T11:52:00+00:00",
-   "seen": "2026-11-21T18:12:37.529815+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Zaporizhzhia",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Ukraine hits ammunition depot in Crimea and bridge in Luhansk Oblast",
-   "sentence": "Ukraine's defence forces struck an ammunition depot in Russian-occupied Crimea, two Russian command posts in Zaporizhzhia and Donetsk oblasts, and a road bridge near Luhansk on 20 November and the night of 20-21 November.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/21/8063937/",
-   "date": "2026-11-21T10:28:00+00:00",
-   "seen": "2026-11-21T18:12:37.529815+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Luhansk",
-   "iso": "UKR",
-   "province": "Luhansk Oblast",
-   "province_id": "14850775B31033086218351",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Ukraine hits ammunition depot in Crimea and bridge in Luhansk Oblast",
-   "sentence": "Ukraine's defence forces struck an ammunition depot in Russian-occupied Crimea, two Russian command posts in Zaporizhzhia and Donetsk oblasts, and a road bridge near Luhansk on 20 November and the night of 20-21 November.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/21/8063937/",
-   "date": "2026-11-21T10:28:00+00:00",
-   "seen": "2026-11-21T18:12:37.529815+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Crimea",
-   "iso": "UKR",
-   "province": "Autonomous Republic of Crimea",
-   "province_id": "14850775B24260608407062",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Ukraine hits ammunition depot in Crimea and bridge in Luhansk Oblast",
-   "sentence": "Ukraine's defence forces struck an ammunition depot in Russian-occupied Crimea, two Russian command posts in Zaporizhzhia and Donetsk oblasts, and a road bridge near Luhansk on 20 November and the night of 20-21 November.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/21/8063937/",
-   "date": "2026-11-21T10:28:00+00:00",
-   "seen": "2026-11-21T18:12:37.529815+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "Jabalia",
-   "iso": "PSE",
-   "province": "Gaza",
-   "province_id": "83478781B7121896376882",
-   "outlet": "Al Jazeera",
-   "host": "aljazeera.com",
-   "partisan": false,
-   "title": "Israeli strike on vehicle distributing food aid in Gaza kills three",
-   "sentence": "Separately, Palestinian man is shot dead by Israeli forces in Jabalia and three people injured in attack in Khan Younis.",
-   "url": "https://www.aljazeera.com/news/2026/11/21/at-least-four-palestinians-killed-in-israeli-attacks-on-gaza?traffic_source=rss",
-   "date": "2026-11-21T12:29:49+00:00",
-   "seen": "2026-11-21T18:12:37.529815+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Zelensky",
-   "iso": "RUS",
-   "province": "Nizhny Novgorod Oblast",
-   "province_id": "28173009B18259284234443",
-   "outlet": "CNN on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Russian ‘triple-tap’ attack in Ukraine kills emergency worker and 7-year-old in Zelensky’s home city",
-   "sentence": "Russian ‘triple-tap’ attack in Ukraine kills emergency worker and 7-year-old in Zelensky’s home city.",
-   "url": "https://www.msn.com/en-us/news/other/russian-triple-tap-attack-in-ukraine-kills-emergency-worker-and-7-year-old-in-zelensky-s-home-city/ar-AA2hUzKE",
-   "date": "2026-11-21T05:00:43+00:00",
-   "seen": "2026-11-21T18:12:37.529815+00:00"
-  },
-  {
-   "war": "drc-m23",
-   "sides": [
-    "Government"
-   ],
-   "place": "North Kivu",
-   "iso": "COD",
-   "province": "North Kivu",
-   "province_id": "28894549B19306184040235",
-   "outlet": "Taarifa Rwanda",
-   "host": "taarifa.rw",
-   "partisan": false,
-   "title": "FRN Rebels Clash With Wazalendo",
-   "sentence": "Residents of Masisi territory in North Kivu are fleeing their homes following deadly clashes between FRN rebels and government militia, Wazalendo.",
-   "url": "https://taarifa.rw/2026/11/21/frn-rebels-clash-with-wazalendo/",
-   "date": "2026-11-21T06:43:00+00:00",
-   "seen": "2026-11-21T18:12:37.529815+00:00"
-  },
-  {
    "war": "israel-gaza",
    "sides": [
     "Israel"
@@ -727,24 +449,6 @@
    "sentence": "Battles in Lahij and Taiz as Airstrikes Target Houthi Capabilities.",
    "url": "https://www.msn.com/en-ae/news/other/battles-in-lahij-and-taiz-as-airstrikes-target-houthi-capabilities/ar-AA2hXiFJ",
    "date": "2026-11-21T22:02:59+00:00",
-   "seen": "2026-11-22T18:39:21.514695+00:00"
-  },
-  {
-   "war": "sudan",
-   "sides": [
-    "RSF"
-   ],
-   "place": "Abu Zabad",
-   "iso": "SDN",
-   "province": "West Kordofan",
-   "province_id": "86620642B26042209819562",
-   "outlet": "africa.dailynewsegypt",
-   "host": "africa.dailynewsegypt.com",
-   "partisan": false,
-   "title": "Sudan’s West Kordofan fighting displaces thousands around Abu Zabad",
-   "sentence": "West Kordofan fighting has driven 3,670 people from Abu Zabad since 14 November, the IOM said, as a relief group accused the RSF militia of killing villagers.",
-   "url": "https://africa.dailynewsegypt.com/west-kordofan-abu-zabad-fighting/",
-   "date": "2026-11-21T15:17:00+00:00",
    "seen": "2026-11-22T18:39:21.514695+00:00"
   },
   {
@@ -9519,6 +9223,517 @@
    "url": "https://fakti.bg/en/world/1113112-at-least-10-killed-in-israeli-attacks-in-gaza",
    "date": "2026-12-19T21:39:00+00:00",
    "seen": "2026-12-20T16:19:36.833567+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Crimea",
+   "iso": "UKR",
+   "province": "Autonomous Republic of Crimea",
+   "province_id": "14850775B24260608407062",
+   "outlet": "The Guardian",
+   "host": "theguardian.com",
+   "partisan": false,
+   "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+   "sentence": "Stoppage means hazardous journey via occupied southern Ukraine is only overland route from Russia to Crimea Russia has suspended rail traffic across the Kerch bridge linking mainland Russia to occupied Crimea after Ukraine struck the crossing on Sunday, further isolating the peninsula weeks after Ky",
+   "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
+   "date": "2026-12-21T13:49:18+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Crimea",
+   "iso": "UKR",
+   "province": "Autonomous Republic of Crimea",
+   "province_id": "14850775B24260608407062",
+   "outlet": "DW",
+   "host": "dw.com",
+   "partisan": false,
+   "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+   "sentence": "Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.",
+   "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf",
+   "date": "2026-12-20T19:04:00+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Gaza",
+   "iso": "PSE",
+   "province": "Gaza",
+   "province_id": "83478781B7121896376882",
+   "outlet": "France 24",
+   "host": "france24.com",
+   "partisan": false,
+   "title": "France's Barrot says enters Gaza briefly, first foreign minister since war",
+   "sentence": "France's top diplomat Jean-Noël Barrot said he briefly entered Gaza on Monday to deliver aid, the first such visit by a foreign minister since the war, following the arrival of a new, more conciliatory government in Israel.",
+   "url": "https://www.france24.com/en/france/20261221-france-s-barrot-says-enters-gaza-briefly-first-foreign-minister-since-war",
+   "date": "2026-12-21T09:45:32+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Zaporizhzhia",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Kyiv Independent",
+   "host": "kyivindependent.com",
+   "partisan": false,
+   "title": "Zelensky pledges to bolster air defenses in Zaporizhzhia as new wave of Russian attacks hits city",
+   "sentence": "Zelensky pledges to bolster air defenses in Zaporizhzhia as new wave of Russian attacks hits city.",
+   "url": "https://kyivindependent.com/zelensky-pledges-to-bolster-air-defenses-in-zaporizhzhia-amid-intensifying-russian-strikes/",
+   "date": "2026-12-21T14:50:08+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Crimea",
+   "iso": "UKR",
+   "province": "Autonomous Republic of Crimea",
+   "province_id": "14850775B24260608407062",
+   "outlet": "Kyiv Independent",
+   "host": "kyivindependent.com",
+   "partisan": false,
+   "title": "Russia to transport passengers to occupied Crimea by ferry following Ukrainian attack on Crimean Bridge",
+   "sentence": "Russia to transport passengers to occupied Crimea by ferry following Ukrainian attack on Crimean Bridge.",
+   "url": "https://kyivindependent.com/russia-to-transport-passengers-to-occupied-crimea-by-ferry-following-ukrainian-attack-on-crimean-bridge/",
+   "date": "2026-12-21T11:29:34+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Zaporizhzhia",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Mobile network disruptions reported in Zaporizhzhia after Russian attack",
+   "sentence": "Mobile network disruptions reported in Zaporizhzhia after Russian attack.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/21/8068794/",
+   "date": "2026-12-21T18:04:00+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Sloviansk",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Two killed and three injured in Russian attack on utility workers in Sloviansk",
+   "sentence": "Two killed and three injured in Russian attack on utility workers in Sloviansk.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/21/8068793/",
+   "date": "2026-12-21T18:01:00+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Sumy",
+   "iso": "UKR",
+   "province": "Sumy Oblast",
+   "province_id": "14850775B14512392274127",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Widespread power cuts hit two Ukrainian oblasts",
+   "sentence": "Russian attacks have caused widespread power outages in Sumy and Ternopil oblasts; Ukrenergo says no scheduled power cuts are currently in effect there.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/21/8068790/",
+   "date": "2026-12-21T17:34:00+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Nikopol",
+   "iso": "UKR",
+   "province": "Dnipropetrovsk Oblast",
+   "province_id": "14850775B41808765507575",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Russians attack Nikopol: three injured, medical facility and shopping centre damaged – photos",
+   "sentence": "A Russian attack on Nikopol in Dnipropetrovsk Oblast on 21 December injured three people and damaged a medical facility, a shopping centre and cars.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/21/8068768/",
+   "date": "2026-12-21T15:28:00+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Kramatorsk",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "\"Ukraine's front line is like the Wall in the North\": soldier plays Game of Thrones theme in Kramatorsk – video",
+   "sentence": "\"Ukraine's front line is like the Wall in the North\": soldier plays Game of Thrones theme in Kramatorsk",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/21/8068751/",
+   "date": "2026-12-21T13:37:00+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Kurgannoye",
+   "iso": "RUS",
+   "province": "Novgorod Oblast",
+   "province_id": "28173009B16533507618293",
+   "outlet": "TASS",
+   "host": "tass.com",
+   "partisan": true,
+   "title": "Ukraine loses about 1,025 troops in special military operation zone in past day",
+   "sentence": "Russian troops liberated the community of Kurgannoye in the Kharkov Region over the past 24 hours",
+   "url": "https://tass.com/politics/2238833",
+   "date": "2026-12-21T12:52:34+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Kharkov Region",
+   "iso": "UKR",
+   "province": "Kharkiv Oblast",
+   "province_id": "14850775B15913324833724",
+   "outlet": "TASS",
+   "host": "tass.com",
+   "partisan": true,
+   "title": "Ukraine loses about 1,025 troops in special military operation zone in past day",
+   "sentence": "Russian troops liberated the community of Kurgannoye in the Kharkov Region over the past 24 hours",
+   "url": "https://tass.com/politics/2238833",
+   "date": "2026-12-21T12:52:34+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Zaporizhzhia",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Meduza",
+   "host": "meduza.io",
+   "partisan": false,
+   "title": "Russian occupation officials in Zaporizhzhia legalize marriage from age 14 in cases of pregnancy. A Russian lawmaker calls it ‘feudal’; social media users call it ‘legalizing pedophilia.’",
+   "sentence": "Russia’s administration in the occupied part of the Zaporizhzhia region has allowed marriage with children as young as 14 in cases of pregnancy or childbirth.",
+   "url": "https://meduza.io/en/feature/2026/12/21/russian-occupation-officials-in-zaporizhzhia-legalize-marriage-from-age-14-in-cases-of-pregnancy-a-russian-lawmaker-calls-it-feudal-social-media-users-call-it-legalizing-pedophilia",
+   "date": "2026-12-21T15:45:52+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Crimea",
+   "iso": "UKR",
+   "province": "Autonomous Republic of Crimea",
+   "province_id": "14850775B24260608407062",
+   "outlet": "Meduza",
+   "host": "meduza.io",
+   "partisan": false,
+   "title": "Ukrainian strikes bring traffic across the Crimean Bridge to a complete halt, with both road and rail links now out of service",
+   "sentence": "Ukraine’s armed forces struck the Crimean Bridge with missiles and drones overnight on December 20, launching more than 200 drones and missiles at the span, Sergey Aksyonov, the Russian-installed head of occupied Crimea, said.",
+   "url": "https://meduza.io/en/feature/2026/12/21/ukrainian-strikes-bring-traffic-across-the-crimean-bridge-to-a-complete-halt-with-both-road-and-rail-links-now-out-of-service",
+   "date": "2026-12-21T14:23:23+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Zaporizhzhia",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "UA.NEWS",
+   "host": "ua.news",
+   "partisan": false,
+   "title": "Areas fighters foiled a Russian underground operation in the Zaporizhzhia region and took dozens of prisoners",
+   "sentence": "Areas fighters foiled a Russian underground operation in the Zaporizhzhia region and took dozens of prisoners.",
+   "url": "https://ua.news/en/war-vs-rf/biitsi-areia-zirvali-pidzemnu-operatsiiu-rosiian-na-zaporizhzhi-ta-vziali-desiatki-polonenikh",
+   "date": "2026-12-20T23:00:00+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Zaporizhzhia Oblast",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Fakti.bg",
+   "host": "fakti.bg",
+   "partisan": false,
+   "title": "Russia Masses Armored Vehicles Near Huliaipole",
+   "sentence": "A Ukrainian officer reports increased pressure and preparations for new assaults in Zaporizhzhia Oblast.",
+   "url": "https://fakti.bg/en/world/1113597-russia-masses-armored-vehicles-near-huliaipole",
+   "date": "2026-12-21T11:11:00+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Novoliubivka",
+   "iso": "UKR",
+   "province": "Luhansk Oblast",
+   "province_id": "14850775B31033086218351",
+   "outlet": "Interfax-Ukraine",
+   "host": "en.interfax.com.ua",
+   "partisan": false,
+   "title": "Ukraine retakes 78 sq km in Donetsk, Luhansk – DeepState",
+   "sentence": "Ukrainian troops have liberated the village of Novoliubivka in Krasnorichenska community of Svatove district, Luhansk region, the villages of Ivanivka and Myrne in Lyman community of Donetsk region, ...",
+   "url": "https://en.interfax.com.ua/news/general/1255635.html",
+   "date": "2026-12-21T05:50:00+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Lyman",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "Interfax-Ukraine",
+   "host": "en.interfax.com.ua",
+   "partisan": false,
+   "title": "Ukraine retakes 78 sq km in Donetsk, Luhansk – DeepState",
+   "sentence": "Ukrainian troops have liberated the village of Novoliubivka in Krasnorichenska community of Svatove district, Luhansk region, the villages of Ivanivka and Myrne in Lyman community of Donetsk region, ...",
+   "url": "https://en.interfax.com.ua/news/general/1255635.html",
+   "date": "2026-12-21T05:50:00+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Sumy",
+   "iso": "UKR",
+   "province": "Sumy Oblast",
+   "province_id": "14850775B14512392274127",
+   "outlet": "koroldanylo",
+   "host": "koroldanylo.com.ua",
+   "partisan": false,
+   "title": "In two regions of Ukraine, large-scale power outages due to Russian attacks",
+   "sentence": "Russian attacks on energy infrastructure have caused large-scale power outages in Sumy and Ternopil regions.",
+   "url": "https://www.koroldanylo.com.ua/en/news/u_dvox_regionax_ukrayini_masstabni_znestrumlennia_cerez_rosiiski_ataki_39335",
+   "date": "2026-12-21T11:57:00+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Arab News PK",
+   "host": "arabnews.pk",
+   "partisan": false,
+   "title": "Mount Sabir: The battle with the Houthis over the fate of Taiz",
+   "sentence": "Mount Sabir: The battle with the Houthis over the fate of Taiz.",
+   "url": "https://www.arabnews.pk/middle-east/mount-sabir-the-battle-with-the-houthis-over-the-fate-of-taiz-3010625",
+   "date": "2026-12-21T04:54:00+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis",
+    "Government"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Arab News",
+   "host": "arabnews.com",
+   "partisan": false,
+   "title": "Yemeni forces claim they repelled Houthi attacks on Taiz",
+   "sentence": "Yemeni forces claim they repelled Houthi attacks on Taiz.",
+   "url": "https://www.arabnews.com/middle-east/yemeni-forces-claim-they-repelled-houthi-attacks-on-taiz-3017301",
+   "date": "2026-12-20T23:45:00+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis",
+    "Government"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Iran International",
+   "host": "iranintl.com",
+   "partisan": false,
+   "title": "Yemeni army says it repels Iran-backed Houthi attacks in Taiz",
+   "sentence": "Yemeni army says it repels Iran-backed Houthi attacks in Taiz.",
+   "url": "https://www.iranintl.com/en/202612214532",
+   "date": "2026-12-20T21:59:00+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "alquds",
+   "host": "alquds.com",
+   "partisan": false,
+   "title": "Military escalation in Taiz with Houthi advance on the Jabal Sabr front and government airstrikes",
+   "sentence": "Battles are escalating in Taiz with a Houthi advance on the Jabal Sabr front, government airstrikes, and a worsening health crisis due to the siege.",
+   "url": "https://alquds.com/en/posts/530331-military-escalation-in-taiz-with-houthi-advance-on-the-jabal-sabr-front-and",
+   "date": "2026-12-20T16:20:00+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Donetsk",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "Independent Journal Review",
+   "host": "ijr.com",
+   "partisan": false,
+   "title": "Ukraine's Third Army Corps claims another 100 square kilometers in Donbas",
+   "sentence": "Ukraine’s Third Army Corps says it recaptured another 100 square kilometers in Donetsk and Luhansk during the latest phase of Operation Vivaldi, bringing claimed gains to about 400 square kilometers ...",
+   "url": "https://ijr.com/discover/ukraine-reports-recapturing-100-sq-km-in-donbas-8616fa77",
+   "date": "2026-12-21T00:36:00+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
+  },
+  {
+   "war": "myanmar",
+   "sides": [
+    "Military",
+    "Resistance"
+   ],
+   "place": "Kanpetlet",
+   "iso": "MMR",
+   "province": "Chin",
+   "province_id": "20573499B58864057590207",
+   "outlet": "Myanmar Now",
+   "host": "myanmar-now.org",
+   "partisan": false,
+   "title": "How Myanmar’s junta recaptured a strategic town in southern Chin State",
+   "sentence": "The Myanmar military recaptured the strategically important town of Kanpetlet in southern Chin State’s Kanpetlet Township last week, marking a significant setback for resistance forces nearly two ...",
+   "url": "https://myanmar-now.org/en/news/how-myanmars-junta-recaptured-a-strategic-town-in-southern-chin-state/",
+   "date": "2026-12-20T23:50:00+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Libya",
+   "iso": "RUS",
+   "province": "Novgorod Oblast",
+   "province_id": "28173009B16533507618293",
+   "outlet": "The Washington Post on MSN",
+   "host": "msn.com",
+   "partisan": false,
+   "title": "A bolder Ukraine targets Russians far from the front lines",
+   "sentence": "From an audacious attack off the coast of Libya to covert missions in Africa, Kyiv's operations are causing unease among its allies in Europe.",
+   "url": "https://www.msn.com/en-us/news/other/a-bolder-ukraine-targets-russians-far-from-the-front-lines/ar-AA2k2hrs",
+   "date": "2026-12-21T05:36:00+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Gaza",
+   "iso": "PSE",
+   "province": "Gaza",
+   "province_id": "83478781B7121896376882",
+   "outlet": "T&#252;rkiye Today",
+   "host": "turkiyetoday.com",
+   "partisan": false,
+   "title": "France's Barrot says he entered Gaza, Israel says he did not",
+   "sentence": "France's Barrot says he entered Gaza, Israel says he did not.",
+   "url": "https://www.turkiyetoday.com/region/frances-barrot-says-he-entered-gaza-israel-says-he-did-not-3235001",
+   "date": "2026-12-21T09:11:00+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "hngn",
+   "host": "hngn.com",
+   "partisan": false,
+   "title": "Israel Detains 63 in West Bank Raids After Checkpoint Closures",
+   "sentence": "Israeli forces detained at least 63 Palestinians in West Bank raids, a day after closing 50+ checkpoints over a warning of an imminent attack.",
+   "url": "https://www.hngn.com/articles/274183/20261220/israel-seals-west-bank-checkpoints-after-warning-planned-attack.htm",
+   "date": "2026-12-20T17:19:00+00:00",
+   "seen": "2026-12-21T20:27:30.916966+00:00"
   }
  ],
  "truce": [
@@ -9991,6 +10206,16 @@
    "sentence": "UN Extends DR Congo Peacekeeping Mission Until December 2027 Amid Renewed Fighting.",
    "url": "https://www.arise.tv/un-extends-dr-congo-peacekeeping-mission-until-december-2027-amid-renewed-fighting/",
    "date": "2026-12-19T09:02:00+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "TRT World",
+   "partisan": false,
+   "title": "Nearly 446,000 displaced in Yemen this year as fighting intensifies",
+   "sentence": "Around 98 percent of those displaced fled their homes after renewed fighting escalated in early August, with southern provinces bearing the brunt of the latest displacement, the UN migration agency ...",
+   "url": "https://www.trtworld.com/article/345e9fef968f",
+   "date": "2026-12-21T11:06:00+00:00"
   }
  ],
  "withdrawals": [],

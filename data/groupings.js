@@ -1,6 +1,6 @@
 // written by trawler.py — loaded automatically by commandcenter-map.html
 window.TRAWLER_GROUPINGS = {
- "generated": "2026-12-20T16:18:26.720611+00:00",
+ "generated": "2026-12-21T20:26:37.163510+00:00",
  "extractor": "rules",
  "verification": {
   "wikidata": true,
@@ -13,7 +13,7 @@ window.TRAWLER_GROUPINGS = {
    "conflict": "Wikidata contradicts the claim — review"
   }
  },
- "articles_in_store": 5720,
+ "articles_in_store": 5844,
  "blocs": {
   "EU": {
    "name": "European Union",
@@ -520,7 +520,7 @@ window.TRAWLER_GROUPINGS = {
      "action": "applied",
      "status": "corroborated",
      "wikidata": "unknown",
-     "independent_outlets": 2,
+     "independent_outlets": 3,
      "evidence": [
       {
        "source": "The Guardian World",
@@ -560,6 +560,16 @@ window.TRAWLER_GROUPINGS = {
        "date": "2026-12-20T15:28:15+00:00",
        "sentence": "The revelations about the alleged Russian attack on the factory in Serbia come at a tricky time for the country, which is an aspiring member of the EU but not a member of Nato.",
        "hedged": true,
+       "syndicated_copy": false
+      },
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
+       "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
+       "date": "2026-12-21T14:34:22+00:00",
+       "sentence": "Although Serbia is an EU candidate, under former President Aleksandar Vucic it was an ally of Russia and did not impose sanctions on the country over its invasion of Ukraine.",
+       "hedged": false,
        "syndicated_copy": false
       }
      ]
@@ -708,6 +718,16 @@ window.TRAWLER_GROUPINGS = {
        "url": "https://www.theguardian.com/world/2026/dec/13/uk-and-denmark-exploring-youth-mobility-scheme-to-get-round-exclusion-from-eu-deal",
        "date": "2026-12-13T08:40:09+00:00",
        "sentence": "Under the YES agreement, each participating EU member state will operate a quota system dictating the precise numbers that can travel to the UK each year and in the other direction.\n\n\nafter newsletter promotion\nIf the same formula were applied in a parallel agreement, the reciprocal quota for Denmark and the UK would be about 1,400 a year, similar to that of Belgium and Bulgaria.",
+       "hedged": true,
+       "syndicated_copy": false
+      },
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "Serbia seeks probe into blasts: Why is Russia being blamed?",
+       "url": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
+       "date": "2026-12-21T13:24:24+00:00",
+       "sentence": "On Saturday, Acting President Aleksandar Cupic said that Belgrade would be seeking international assistance, from European Union countries, the United Kingdom and the United States.",
        "hedged": true,
        "syndicated_copy": false
       }
@@ -976,6 +996,16 @@ window.TRAWLER_GROUPINGS = {
        "date": "2026-12-07T13:09:00+00:00",
        "sentence": "The EU says the pause also applies to European companies, although Brussels was not party to the US-China agreement.",
        "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "Serbia seeks probe into blasts: Why is Russia being blamed?",
+       "url": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
+       "date": "2026-12-21T13:24:24+00:00",
+       "sentence": "On Saturday, Acting President Aleksandar Cupic said that Belgrade would be seeking international assistance, from European Union countries, the United Kingdom and the United States.",
+       "hedged": true,
        "syndicated_copy": false
       }
      ]
@@ -5609,7 +5639,7 @@ window.TRAWLER_GROUPINGS = {
    "action": "applied",
    "status": "corroborated",
    "wikidata": "unknown",
-   "independent_outlets": 2,
+   "independent_outlets": 3,
    "evidence": [
     {
      "source": "The Guardian World",
@@ -5649,6 +5679,16 @@ window.TRAWLER_GROUPINGS = {
      "date": "2026-12-20T15:28:15+00:00",
      "sentence": "The revelations about the alleged Russian attack on the factory in Serbia come at a tricky time for the country, which is an aspiring member of the EU but not a member of Nato.",
      "hedged": true,
+     "syndicated_copy": false
+    },
+    {
+     "source": "Al Jazeera",
+     "domain": "aljazeera.com",
+     "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
+     "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
+     "date": "2026-12-21T14:34:22+00:00",
+     "sentence": "Although Serbia is an EU candidate, under former President Aleksandar Vucic it was an ally of Russia and did not impose sanctions on the country over its invasion of Ukraine.",
+     "hedged": false,
      "syndicated_copy": false
     }
    ]
@@ -5838,6 +5878,16 @@ window.TRAWLER_GROUPINGS = {
      "url": "https://www.theguardian.com/world/2026/dec/13/uk-and-denmark-exploring-youth-mobility-scheme-to-get-round-exclusion-from-eu-deal",
      "date": "2026-12-13T08:40:09+00:00",
      "sentence": "Under the YES agreement, each participating EU member state will operate a quota system dictating the precise numbers that can travel to the UK each year and in the other direction.\n\n\nafter newsletter promotion\nIf the same formula were applied in a parallel agreement, the reciprocal quota for Denmark and the UK would be about 1,400 a year, similar to that of Belgium and Bulgaria.",
+     "hedged": true,
+     "syndicated_copy": false
+    },
+    {
+     "source": "Al Jazeera",
+     "domain": "aljazeera.com",
+     "title": "Serbia seeks probe into blasts: Why is Russia being blamed?",
+     "url": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
+     "date": "2026-12-21T13:24:24+00:00",
+     "sentence": "On Saturday, Acting President Aleksandar Cupic said that Belgrade would be seeking international assistance, from European Union countries, the United Kingdom and the United States.",
      "hedged": true,
      "syndicated_copy": false
     }
@@ -6339,6 +6389,16 @@ window.TRAWLER_GROUPINGS = {
      "date": "2026-12-07T13:09:00+00:00",
      "sentence": "The EU says the pause also applies to European companies, although Brussels was not party to the US-China agreement.",
      "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "Al Jazeera",
+     "domain": "aljazeera.com",
+     "title": "Serbia seeks probe into blasts: Why is Russia being blamed?",
+     "url": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
+     "date": "2026-12-21T13:24:24+00:00",
+     "sentence": "On Saturday, Acting President Aleksandar Cupic said that Belgrade would be seeking international assistance, from European Union countries, the United Kingdom and the United States.",
+     "hedged": true,
      "syndicated_copy": false
     }
    ]
