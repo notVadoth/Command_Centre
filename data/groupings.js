@@ -1,6 +1,6 @@
 // written by trawler.py — loaded automatically by commandcenter-map.html
 window.TRAWLER_GROUPINGS = {
- "generated": "2026-12-21T20:26:37.163510+00:00",
+ "generated": "2026-12-22T18:15:11.672697+00:00",
  "extractor": "rules",
  "verification": {
   "wikidata": true,
@@ -13,7 +13,7 @@ window.TRAWLER_GROUPINGS = {
    "conflict": "Wikidata contradicts the claim — review"
   }
  },
- "articles_in_store": 5844,
+ "articles_in_store": 5965,
  "blocs": {
   "EU": {
    "name": "European Union",
@@ -288,6 +288,26 @@ window.TRAWLER_GROUPINGS = {
        "sentence": "Burnham says the 2008 global financial crisis, public spending cuts by previous Conservative governments, Britain's exit from the EU, the COVID-19 pandemic and the Iran war have all made things tougher for millions of people.",
        "hedged": false,
        "syndicated_copy": false
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "Sweden has highest rate of post-Brexit residency rejections in EU, data shows",
+       "url": "https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data",
+       "date": "2026-12-22T07:00:56+00:00",
+       "sentence": "Jane Golding, a co-chair of British in Europe, said the organisation raised the topic at last Tuesday’s meeting on the EU-UK specialised committee on EU citizens, an official post-Brexit platform to ensure correct implementation of the withdrawal agreement.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "Sweden has highest rate of post-Brexit residency rejections in EU, data shows",
+       "url": "https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data",
+       "date": "2026-12-22T07:00:56+00:00",
+       "sentence": "Jane Golding, a co-chair of British in Europe, said the organisation raised the topic at last Tuesday’s meeting on the EU-UK specialised committee on EU citizens, an official post-Brexit platform to ensure correct implementation of the withdrawal agreement.",
+       "hedged": false,
+       "syndicated_copy": true
       }
      ]
     },
@@ -417,6 +437,25 @@ window.TRAWLER_GROUPINGS = {
      ]
     },
     {
+     "country": "SWE",
+     "action": "left",
+     "status": "conflict",
+     "wikidata": "disagrees",
+     "independent_outlets": 0,
+     "evidence": [
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "Sweden has highest rate of post-Brexit residency rejections in EU, data shows",
+       "url": "https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data",
+       "date": "2026-12-22T07:00:56+00:00",
+       "sentence": "Sweden’s migration agency has previously denied breaching the withdrawal agreement or being extreme in its implementation.\n\n\nafter newsletter promotion\nDeportations and removal orders made headlines this summer when it emerged that Sweden had ordered several elderly and vulnerable British citizens to leave the country despite being there for decades, having arrived in the state under EU free movem",
+       "hedged": true,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
      "country": "UKR",
      "action": "joined",
      "status": "corroborated",
@@ -520,7 +559,7 @@ window.TRAWLER_GROUPINGS = {
      "action": "applied",
      "status": "corroborated",
      "wikidata": "unknown",
-     "independent_outlets": 3,
+     "independent_outlets": 4,
      "evidence": [
       {
        "source": "The Guardian World",
@@ -569,6 +608,26 @@ window.TRAWLER_GROUPINGS = {
        "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
        "date": "2026-12-21T14:34:22+00:00",
        "sentence": "Although Serbia is an EU candidate, under former President Aleksandar Vucic it was an ally of Russia and did not impose sanctions on the country over its invasion of Ukraine.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "BBC World",
+       "domain": "bbc.co.uk",
+       "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+       "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+       "date": "2026-12-22T12:57:35+00:00",
+       "sentence": "Under former president Aleksandar Vučić, Serbia had sought to maintain strong ties with Russia while maintaining its bid to join the European Union.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
+       "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
+       "date": "2026-12-22T12:58:29+00:00",
+       "sentence": "Serbia is formally seeking EU membership, but has been vacillating between aligning with the West and nurturing ties with its longtime Slavic ally Russia.",
        "hedged": false,
        "syndicated_copy": false
       }
@@ -728,6 +787,16 @@ window.TRAWLER_GROUPINGS = {
        "url": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
        "date": "2026-12-21T13:24:24+00:00",
        "sentence": "On Saturday, Acting President Aleksandar Cupic said that Belgrade would be seeking international assistance, from European Union countries, the United Kingdom and the United States.",
+       "hedged": true,
+       "syndicated_copy": false
+      },
+      {
+       "source": "BBC World",
+       "domain": "bbc.co.uk",
+       "title": "China and EU criticise US move to restrict AI chip exports",
+       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+       "date": "2026-12-22T14:38:28+00:00",
+       "sentence": "Terry Haines, founder of Washington DC-based consultancy Pangaea Policy, said the EU - and the UK - could seek a carveout from the new rules.",
        "hedged": true,
        "syndicated_copy": false
       }
@@ -1006,6 +1075,45 @@ window.TRAWLER_GROUPINGS = {
        "date": "2026-12-21T13:24:24+00:00",
        "sentence": "On Saturday, Acting President Aleksandar Cupic said that Belgrade would be seeking international assistance, from European Union countries, the United Kingdom and the United States.",
        "hedged": true,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "RUS",
+     "action": "left",
+     "status": "corroborated",
+     "wikidata": "unknown",
+     "independent_outlets": 2,
+     "evidence": [
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "Theresa May’s blast from the past calls Tories back to their unhappy place | Peter Walker",
+       "url": "https://www.theguardian.com/politics/2026/nov/22/theresa-may-blast-from-the-past-tories-brexit",
+       "date": "2026-11-22T16:12:54+00:00",
+       "sentence": "In her BBC interview, May, who comments sparingly on live political subjects despite being an active Tory peer, did not even try to argue that Brexit had been a success, instead saying it was impossible to know, given events such as Covid and Russia’s invasion of Ukraine, and then adding: “I don’t think Britain’s state today is about whether or not we left the European Union.”\nMany voters are much",
+       "hedged": true,
+       "syndicated_copy": false
+      },
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "Russia warns Ukraine of ‘dangerous trend’ after Libya and Baltic attacks",
+       "url": "https://www.aljazeera.com/news/2026/11/23/russia-warns-ukraine-of-dangerous-trend-after-libya-and-baltic-attacks?traffic_source=rss",
+       "date": "2026-11-23T16:23:33+00:00",
+       "sentence": "Lithuania restricted the transit of goods, including construction materials, from Russia to the exclave in line with European Union sanctions in 2022, leaving Kaliningrad heavily dependent on sea-borne supplies.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "France 24",
+       "domain": "france24.com",
+       "title": "The EU or Moscow? How Armenia's proposed referendums could reshape its geopolitical ties",
+       "url": "https://www.france24.com/en/asia-pacific/20261222-the-eu-or-moscow-how-armenia-proposed-referendums-could-reshape-its-geopolitical-ties",
+       "date": "2026-12-22T10:43:10+00:00",
+       "sentence": "The first referendum is on leaving the Russia-led Eurasian Economic Union (EEU) in favour of pursuing European Union membership.",
+       "hedged": false,
        "syndicated_copy": false
       }
      ]
@@ -1570,35 +1678,6 @@ window.TRAWLER_GROUPINGS = {
        "date": "2026-12-17T17:12:00+00:00",
        "sentence": "The plan reiterates the existing options the UK believes may be available: joining the customs union, the single market or returning to membership of the EU.",
        "hedged": true,
-       "syndicated_copy": false
-      }
-     ]
-    },
-    {
-     "country": "RUS",
-     "action": "left",
-     "status": "single-source",
-     "wikidata": "unknown",
-     "independent_outlets": 1,
-     "evidence": [
-      {
-       "source": "The Guardian World",
-       "domain": "theguardian.com",
-       "title": "Theresa May’s blast from the past calls Tories back to their unhappy place | Peter Walker",
-       "url": "https://www.theguardian.com/politics/2026/nov/22/theresa-may-blast-from-the-past-tories-brexit",
-       "date": "2026-11-22T16:12:54+00:00",
-       "sentence": "In her BBC interview, May, who comments sparingly on live political subjects despite being an active Tory peer, did not even try to argue that Brexit had been a success, instead saying it was impossible to know, given events such as Covid and Russia’s invasion of Ukraine, and then adding: “I don’t think Britain’s state today is about whether or not we left the European Union.”\nMany voters are much",
-       "hedged": true,
-       "syndicated_copy": false
-      },
-      {
-       "source": "Al Jazeera",
-       "domain": "aljazeera.com",
-       "title": "Russia warns Ukraine of ‘dangerous trend’ after Libya and Baltic attacks",
-       "url": "https://www.aljazeera.com/news/2026/11/23/russia-warns-ukraine-of-dangerous-trend-after-libya-and-baltic-attacks?traffic_source=rss",
-       "date": "2026-11-23T16:23:33+00:00",
-       "sentence": "Lithuania restricted the transit of goods, including construction materials, from Russia to the exclave in line with European Union sanctions in 2022, leaving Kaliningrad heavily dependent on sea-borne supplies.",
-       "hedged": false,
        "syndicated_copy": false
       }
      ]
@@ -5174,6 +5253,74 @@ window.TRAWLER_GROUPINGS = {
    ]
   },
   {
+   "name": "Syria and the Abraham Accords",
+   "status": "single-source",
+   "wikidata": null,
+   "color": "#f84541",
+   "members": [
+    {
+     "country": "IRN",
+     "status": "speculative",
+     "wikidata": "unknown",
+     "action": "applied",
+     "independent_outlets": 0,
+     "hedged_only": true,
+     "evidence": [
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
+       "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
+       "date": "2026-12-22T13:00:55+00:00",
+       "sentence": "“What is required is not changing the occupation’s language before the world, but changing its practices on the ground”.,\nAt Mar-a-Lago, Eisenkot would seek “a practical plan and timetable” against Hamas alongside talks on Iran’s enriched uranium, US military aid, Lebanon, Syria and the Abraham Accords, The Jerusalem Post reported, citing an official in his office,\nBut Mohammed Hawash, a Palestini",
+       "hedged": true,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "LBN",
+     "status": "speculative",
+     "wikidata": "unknown",
+     "action": "applied",
+     "independent_outlets": 0,
+     "hedged_only": true,
+     "evidence": [
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
+       "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
+       "date": "2026-12-22T13:00:55+00:00",
+       "sentence": "“What is required is not changing the occupation’s language before the world, but changing its practices on the ground”.,\nAt Mar-a-Lago, Eisenkot would seek “a practical plan and timetable” against Hamas alongside talks on Iran’s enriched uranium, US military aid, Lebanon, Syria and the Abraham Accords, The Jerusalem Post reported, citing an official in his office,\nBut Mohammed Hawash, a Palestini",
+       "hedged": true,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "USA",
+     "status": "speculative",
+     "wikidata": "unknown",
+     "action": "applied",
+     "independent_outlets": 0,
+     "hedged_only": true,
+     "evidence": [
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
+       "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
+       "date": "2026-12-22T13:00:55+00:00",
+       "sentence": "“What is required is not changing the occupation’s language before the world, but changing its practices on the ground”.,\nAt Mar-a-Lago, Eisenkot would seek “a practical plan and timetable” against Hamas alongside talks on Iran’s enriched uranium, US military aid, Lebanon, Syria and the Abraham Accords, The Jerusalem Post reported, citing an official in his office,\nBut Mohammed Hawash, a Palestini",
+       "hedged": true,
+       "syndicated_copy": false
+      }
+     ]
+    }
+   ]
+  },
+  {
    "name": "Government of National Accord",
    "status": "single-source",
    "wikidata": {
@@ -5639,7 +5786,7 @@ window.TRAWLER_GROUPINGS = {
    "action": "applied",
    "status": "corroborated",
    "wikidata": "unknown",
-   "independent_outlets": 3,
+   "independent_outlets": 4,
    "evidence": [
     {
      "source": "The Guardian World",
@@ -5688,6 +5835,26 @@ window.TRAWLER_GROUPINGS = {
      "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
      "date": "2026-12-21T14:34:22+00:00",
      "sentence": "Although Serbia is an EU candidate, under former President Aleksandar Vucic it was an ally of Russia and did not impose sanctions on the country over its invasion of Ukraine.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "BBC World",
+     "domain": "bbc.co.uk",
+     "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+     "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-22T12:57:35+00:00",
+     "sentence": "Under former president Aleksandar Vučić, Serbia had sought to maintain strong ties with Russia while maintaining its bid to join the European Union.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "Al Jazeera",
+     "domain": "aljazeera.com",
+     "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
+     "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
+     "date": "2026-12-22T12:58:29+00:00",
+     "sentence": "Serbia is formally seeking EU membership, but has been vacillating between aligning with the West and nurturing ties with its longtime Slavic ally Russia.",
      "hedged": false,
      "syndicated_copy": false
     }
@@ -5888,6 +6055,16 @@ window.TRAWLER_GROUPINGS = {
      "url": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
      "date": "2026-12-21T13:24:24+00:00",
      "sentence": "On Saturday, Acting President Aleksandar Cupic said that Belgrade would be seeking international assistance, from European Union countries, the United Kingdom and the United States.",
+     "hedged": true,
+     "syndicated_copy": false
+    },
+    {
+     "source": "BBC World",
+     "domain": "bbc.co.uk",
+     "title": "China and EU criticise US move to restrict AI chip exports",
+     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-22T14:38:28+00:00",
+     "sentence": "Terry Haines, founder of Washington DC-based consultancy Pangaea Policy, said the EU - and the UK - could seek a carveout from the new rules.",
      "hedged": true,
      "syndicated_copy": false
     }
@@ -6467,9 +6644,9 @@ window.TRAWLER_GROUPINGS = {
    "group": "European Union",
    "country": "RUS",
    "action": "left",
-   "status": "single-source",
+   "status": "corroborated",
    "wikidata": "unknown",
-   "independent_outlets": 1,
+   "independent_outlets": 2,
    "evidence": [
     {
      "source": "The Guardian World",
@@ -6488,6 +6665,16 @@ window.TRAWLER_GROUPINGS = {
      "url": "https://www.aljazeera.com/news/2026/11/23/russia-warns-ukraine-of-dangerous-trend-after-libya-and-baltic-attacks?traffic_source=rss",
      "date": "2026-11-23T16:23:33+00:00",
      "sentence": "Lithuania restricted the transit of goods, including construction materials, from Russia to the exclave in line with European Union sanctions in 2022, leaving Kaliningrad heavily dependent on sea-borne supplies.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "France 24",
+     "domain": "france24.com",
+     "title": "The EU or Moscow? How Armenia's proposed referendums could reshape its geopolitical ties",
+     "url": "https://www.france24.com/en/asia-pacific/20261222-the-eu-or-moscow-how-armenia-proposed-referendums-could-reshape-its-geopolitical-ties",
+     "date": "2026-12-22T10:43:10+00:00",
+     "sentence": "The first referendum is on leaving the Russia-led Eurasian Economic Union (EEU) in favour of pursuing European Union membership.",
      "hedged": false,
      "syndicated_copy": false
     }
@@ -7319,6 +7506,26 @@ window.TRAWLER_GROUPINGS = {
      "date": "2026-12-18T06:39:00+00:00",
      "sentence": "For Malian journalist Tiambel Guimbayara, these developments are proof that \"we are living in a changing world, in which EU countries believe they have been supplanted by other powers.\" \n\"The Ankara-Moscow-Beijing axis has left its mark,\" the editor of La Voix du Mali radio told DW.",
      "hedged": false,
+     "syndicated_copy": false
+    }
+   ]
+  },
+  {
+   "group": "European Union",
+   "country": "SWE",
+   "action": "left",
+   "status": "conflict",
+   "wikidata": "disagrees",
+   "independent_outlets": 0,
+   "evidence": [
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "Sweden has highest rate of post-Brexit residency rejections in EU, data shows",
+     "url": "https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data",
+     "date": "2026-12-22T07:00:56+00:00",
+     "sentence": "Sweden’s migration agency has previously denied breaching the withdrawal agreement or being extreme in its implementation.\n\n\nafter newsletter promotion\nDeportations and removal orders made headlines this summer when it emerged that Sweden had ordered several elderly and vulnerable British citizens to leave the country despite being there for decades, having arrived in the state under EU free movem",
+     "hedged": true,
      "syndicated_copy": false
     }
    ]
@@ -9383,6 +9590,44 @@ window.TRAWLER_GROUPINGS = {
      "date": "2026-12-14T20:14:38+00:00",
      "sentence": "\"Relations between Israel and Morocco are founded on a shared history, a rich heritage and values of cooperation and fraternity, which constitute a central pillar of stability and prosperity in the Middle East.\"\nUS envoy Steve Witkoff and presidential adviser Jared Kushner also welcomed the move, hailing on X the US-brokered Abraham Accords that saw Israel establish ties with a number of Arab coun",
      "hedged": false,
+     "syndicated_copy": false
+    }
+   ]
+  },
+  {
+   "group": "Syria and the Abraham Accords",
+   "country": "IRN,USA,LBN",
+   "action": "new grouping",
+   "status": "single-source",
+   "evidence": [
+    {
+     "source": "Al Jazeera",
+     "domain": "aljazeera.com",
+     "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
+     "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
+     "date": "2026-12-22T13:00:55+00:00",
+     "sentence": "“What is required is not changing the occupation’s language before the world, but changing its practices on the ground”.,\nAt Mar-a-Lago, Eisenkot would seek “a practical plan and timetable” against Hamas alongside talks on Iran’s enriched uranium, US military aid, Lebanon, Syria and the Abraham Accords, The Jerusalem Post reported, citing an official in his office,\nBut Mohammed Hawash, a Palestini",
+     "hedged": true,
+     "syndicated_copy": false
+    },
+    {
+     "source": "Al Jazeera",
+     "domain": "aljazeera.com",
+     "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
+     "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
+     "date": "2026-12-22T13:00:55+00:00",
+     "sentence": "“What is required is not changing the occupation’s language before the world, but changing its practices on the ground”.,\nAt Mar-a-Lago, Eisenkot would seek “a practical plan and timetable” against Hamas alongside talks on Iran’s enriched uranium, US military aid, Lebanon, Syria and the Abraham Accords, The Jerusalem Post reported, citing an official in his office,\nBut Mohammed Hawash, a Palestini",
+     "hedged": true,
+     "syndicated_copy": false
+    },
+    {
+     "source": "Al Jazeera",
+     "domain": "aljazeera.com",
+     "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
+     "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
+     "date": "2026-12-22T13:00:55+00:00",
+     "sentence": "“What is required is not changing the occupation’s language before the world, but changing its practices on the ground”.,\nAt Mar-a-Lago, Eisenkot would seek “a practical plan and timetable” against Hamas alongside talks on Iran’s enriched uranium, US military aid, Lebanon, Syria and the Abraham Accords, The Jerusalem Post reported, citing an official in his office,\nBut Mohammed Hawash, a Palestini",
+     "hedged": true,
      "syndicated_copy": false
     }
    ]
