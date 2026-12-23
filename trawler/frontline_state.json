@@ -9,247 +9,6 @@
    "iso": "RUS",
    "province": "Novgorod Oblast",
    "province_id": "28173009B16533507618293",
-   "outlet": "BBC News",
-   "host": "bbc.co.uk",
-   "partisan": false,
-   "title": "Russian warship hit by Ukrainian drones in Libya, Zelensky says",
-   "sentence": "The Kremlin warns of an \"escalation of tensions in the region\", but declines to comment directly on the attacks in Libya.",
-   "url": "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-23T15:41:23+00:00",
-   "seen": "2026-11-23T22:55:15.274853+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Donetsk",
-   "iso": "UKR",
-   "province": "Donetsk Oblast",
-   "province_id": "14850775B15615817748403",
-   "outlet": "The Guardian",
-   "host": "theguardian.com",
-   "partisan": false,
-   "title": "Leaked data shows more than 1,000 Russian military suicides during Ukraine war",
-   "sentence": "Exclusive: Figures from cache of 11m death certificates reveal suicides account for about a regiment of Russia’s war dead Russia’s war dead: the hidden toll of the Ukraine conflict In late October 2024, Alexei Bolgov, a sergeant guarding a military headquarters in the occupied Donetsk region, told h",
-   "url": "https://www.theguardian.com/world/2026/nov/23/leaked-data-shows-more-than-1000-russian-military-suicides-during-ukraine-war",
-   "date": "2026-11-23T16:00:51+00:00",
-   "seen": "2026-11-23T22:55:15.274853+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Libya",
-   "iso": "RUS",
-   "province": "Novgorod Oblast",
-   "province_id": "28173009B16533507618293",
-   "outlet": "France 24",
-   "host": "france24.com",
-   "partisan": false,
-   "title": "Ukraine claims strikes on Russian ships off Libyan coast",
-   "sentence": "Ukraine claimed responsibility on Monday for attacks on two Russian vessels off the coast of Libya the previous day.",
-   "url": "https://www.france24.com/en/video/20261123-ukraine-claims-strikes-on-russian-ships-off-libyan-coast",
-   "date": "2026-11-23T14:36:26+00:00",
-   "seen": "2026-11-23T22:55:15.274853+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Libya",
-   "iso": "RUS",
-   "province": "Novgorod Oblast",
-   "province_id": "28173009B16533507618293",
-   "outlet": "France 24",
-   "host": "france24.com",
-   "partisan": false,
-   "title": "Ukraine sending the message that 'we can attack you where we want'",
-   "sentence": "Ukraine carried out an attack on a Russian warship moored at a port in Libya, President Volodymyr Zelensky said Monday, claiming that maritime drones sank the navy vessel in a surprise assault the previous day.",
-   "url": "https://www.france24.com/en/video/20261123-ukraine-sending-the-message-that-we-can-attack-you-where-we-want",
-   "date": "2026-11-23T14:04:23+00:00",
-   "seen": "2026-11-23T22:55:15.274853+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Libya",
-   "iso": "RUS",
-   "province": "Novgorod Oblast",
-   "province_id": "28173009B16533507618293",
-   "outlet": "NPR",
-   "host": "npr.org",
-   "partisan": false,
-   "title": "Zelenskyy hails Ukraine's attack on a Russian warship docked at a naval base in Libya",
-   "sentence": "Zelenskyy hails Ukraine's attack on a Russian warship docked at a naval base in Libya.",
-   "url": "https://www.npr.org/2026/11/23/g-s1-155017/ukraine-attack-russian-warship-libya",
-   "date": "2026-11-23T10:16:33+00:00",
-   "seen": "2026-11-23T22:55:15.274853+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Libya",
-   "iso": "RUS",
-   "province": "Novgorod Oblast",
-   "province_id": "28173009B16533507618293",
-   "outlet": "CBC News",
-   "host": "cbc.ca",
-   "partisan": false,
-   "title": "Zelenskyy confirms Ukraine was behind attack on Russian warship off Libya",
-   "sentence": "Ukraine carried out an attack on a Russian warship moored at a naval base in Libya, President Volodymyr Zelenskyy said Monday, claiming that sea drones sank the vessel in a surprise assault the previous day.",
-   "url": "https://www.cbc.ca/news/world/ukraine-attack-russian-warship-libya-merkury-9.7432215?cmp=rss",
-   "date": "2026-11-23T09:47:02+00:00",
-   "seen": "2026-11-23T22:55:15.274853+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Dymer",
-   "iso": "UKR",
-   "province": "Kyiv Oblast",
-   "province_id": "14850775B37539954297462",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "\"A little miracle\": three cats rescued at site of Russian strike in Dymer, one found completely buried – photo",
-   "sentence": "Rescue workers found a cat under the rubble of a building destroyed in a Russian attack in Dymer, Kyiv Oblast.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/23/8064241/",
-   "date": "2026-11-23T14:55:00+00:00",
-   "seen": "2026-11-23T22:55:15.274853+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "Gaza",
-   "iso": "PSE",
-   "province": "Gaza",
-   "province_id": "83478781B7121896376882",
-   "outlet": "RT",
-   "host": "rt-english.com",
-   "partisan": false,
-   "title": "Gaza faces decades of toxic fallout from Israeli offensive – report",
-   "sentence": "Israel’s offensive left signs of possible contamination across more than 99% of Gaza, according to a report by Oxfam Read Full Article at RT.com",
-   "url": "https://rt-english.com/news/649252-gaza-toxic-fallout-report/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-   "date": "2026-11-23T12:46:27+00:00",
-   "seen": "2026-11-23T22:55:15.274853+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "RT",
-   "host": "rt-english.com",
-   "partisan": false,
-   "title": "Eisenkot brands settler attacks ‘Jewish terrorism’",
-   "sentence": "Gadi Eisenkot, the leader of Israel’s Yashar Party, called Sunday’s settler attacks on Palestinians in the West Bank “Jewish terrorism” Read Full Article at RT.com",
-   "url": "https://rt-english.com/news/649227-eisenkot-jewish-terrorism-west-bank/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-   "date": "2026-11-22T22:02:27+00:00",
-   "seen": "2026-11-23T22:55:15.274853+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Al Jazeera",
-   "host": "aljazeera.com",
-   "partisan": false,
-   "title": "Israeli soldiers assault Palestinian after raiding his home",
-   "sentence": "Israeli forces assault a Palestinian man during a raid on his home in the occupied West Bank.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/23/israeli-soldiers-assault-palestinian-after-raiding-his-home?traffic_source=rss",
-   "date": "2026-11-23T15:40:15+00:00",
-   "seen": "2026-11-23T22:55:15.274853+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Yemeni",
-   "iso": "YEM",
-   "province": "Hadhramaut",
-   "province_id": "18629408B49078263925584",
-   "outlet": "The Hindu",
-   "host": "thehindu.com",
-   "partisan": false,
-   "title": "17 killed in Saudi attack on Yemeni city: Houthis",
-   "sentence": "17 killed in Saudi attack on Yemeni city: Houthis.",
-   "url": "https://www.thehindu.com/news/international/17-killed-in-saudi-attack-on-yemeni-city-houthis/article71735986.ece",
-   "date": "2026-11-23T17:24:11+00:00",
-   "seen": "2026-11-23T22:55:15.274853+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Libya",
-   "iso": "RUS",
-   "province": "Novgorod Oblast",
-   "province_id": "28173009B16533507618293",
-   "outlet": "The Hindu",
-   "host": "thehindu.com",
-   "partisan": false,
-   "title": "Zelenskyy hails Ukraine's attack on a Russian warship in Libya",
-   "sentence": "Zelenskyy hails Ukraine's attack on a Russian warship in Libya.",
-   "url": "https://www.thehindu.com/news/international/zelenskyy-hails-ukraines-attack-on-a-russian-warship-in-libya/article71735901.ece",
-   "date": "2026-11-23T16:57:47+00:00",
-   "seen": "2026-11-23T22:55:15.274853+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "The Hindu",
-   "host": "thehindu.com",
-   "partisan": false,
-   "title": "Israel’s Eisenkot condemns arson attacks by Jewish settlers in West Bank",
-   "sentence": "Israel’s Eisenkot condemns arson attacks by Jewish settlers in West Bank.",
-   "url": "https://www.thehindu.com/news/international/israels-eisenkot-condemns-arson-attacks-by-jewish-settlers-in-west-bank/article71732544.ece",
-   "date": "2026-11-22T22:02:28+00:00",
-   "seen": "2026-11-23T22:55:15.274853+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Libya",
-   "iso": "RUS",
-   "province": "Novgorod Oblast",
-   "province_id": "28173009B16533507618293",
    "outlet": "Africanews",
    "host": "africanews.com",
    "partisan": false,
@@ -257,153 +16,6 @@
    "sentence": "Tensions are rising in Libya following an attack on two vessels off the coast of Benghazi, including a Russian ship.",
    "url": "http://www.africanews.com/2026/11/23/tensions-in-libya-and-cop31-climate-challenges-africanews-today/",
    "date": "2026-11-23T19:48:24+00:00",
-   "seen": "2026-11-23T22:55:15.274853+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Libya",
-   "iso": "RUS",
-   "province": "Novgorod Oblast",
-   "province_id": "28173009B16533507618293",
-   "outlet": "The Washington Post on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Ukraine says it sank Russian warship off coast of Libya, far from front line",
-   "sentence": "Ukraine says it sank Russian warship off coast of Libya, far from front line.",
-   "url": "https://www.msn.com/en-us/news/other/ukraine-says-it-sank-russian-warship-off-coast-of-libya-far-from-front-line/ar-AA2i2tgu",
-   "date": "2026-11-23T09:30:38+00:00",
-   "seen": "2026-11-23T22:55:15.274853+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Sumy",
-   "iso": "UKR",
-   "province": "Sumy Oblast",
-   "province_id": "14850775B14512392274127",
-   "outlet": "Voennoe Delo",
-   "host": "voennoedelo.com",
-   "partisan": false,
-   "title": "Ukraine Battlefield Update for November 23: Fighting Across Six Frontline Sectors",
-   "sentence": "Russian battlefield reports for November 23 describe fighting near Sumy, Kharkov, Kupyansk, Dobropolye, Gulyaypole and Zaporozhye, including counterattacks.",
-   "url": "https://voennoedelo.com/en/posts/id22558-ukraine-frontline-update-russian-reports-for-november-23",
-   "date": "2026-11-22T23:01:00+00:00",
-   "seen": "2026-11-23T22:55:15.274853+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Libya",
-   "iso": "RUS",
-   "province": "Novgorod Oblast",
-   "province_id": "28173009B16533507618293",
-   "outlet": "Los Angeles Times on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Zelensky hails Ukraine's attack on a Russian warship docked at a naval base in Libya",
-   "sentence": "Zelensky hails Ukraine's attack on a Russian warship docked at a naval base in Libya.",
-   "url": "https://www.msn.com/en-us/news/other/zelensky-hails-ukraines-attack-on-a-russian-warship-docked-at-a-naval-base-in-libya/ar-AA2i3CbP",
-   "date": "2026-11-23T07:00:07+00:00",
-   "seen": "2026-11-23T22:55:15.274853+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Libya",
-   "iso": "RUS",
-   "province": "Novgorod Oblast",
-   "province_id": "28173009B16533507618293",
-   "outlet": "Bastille Post",
-   "host": "bastillepost.com",
-   "partisan": false,
-   "title": "Ukrainian drones hit a Russian warship at a naval base in Libya, Zelenskyy says",
-   "sentence": "Ukraine carried out an attack on a Russian warship moored at a port in Libya, President Volodymyr Zelenskyy said Monday, claiming that sea drones sank the navy vessel in a surprise assault the ...",
-   "url": "https://www.bastillepost.com/global/article/6389260-ukrainian-drones-hit-a-russian-warship-at-a-naval-base-in-libya-zelenskyy-says",
-   "date": "2026-11-23T10:18:00+00:00",
-   "seen": "2026-11-23T22:55:15.274853+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Ukraine"
-   ],
-   "place": "Kharkiv",
-   "iso": "UKR",
-   "province": "Kharkiv Oblast",
-   "province_id": "14850775B15913324833724",
-   "outlet": "Around Prague",
-   "host": "aroundprague.cz",
-   "partisan": false,
-   "title": "Ukraine claims it liberated 200 sq km of land near Kharkiv",
-   "sentence": "Ukraine claims it liberated 200 sq km of land near Kharkiv.",
-   "url": "https://aroundprague.cz/en/news/war-in-ukraine/ukraine-claims-it-has-liberated-200-sq-km-in-northern-kharkiv-region",
-   "date": "2026-11-23T04:06:00+00:00",
-   "seen": "2026-11-23T22:55:15.274853+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Ukraine"
-   ],
-   "place": "Huliaipole",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "Interfax-Ukraine",
-   "host": "en.interfax.com.ua",
-   "partisan": false,
-   "title": "Fierce fighting continues for Verkhnia Tersa in Huliaipole sector – 7th Air Assault Corps",
-   "sentence": "Verkhnia Tersa-Vozdvyzhivka sector in Huliaipole direction is currently one of the most active; fighting continues for the town of Verkhnia Tersa in Zaporizhia region, while Ukrainian forces have ...",
-   "url": "https://en.interfax.com.ua/news/general/1241166.html",
-   "date": "2026-11-23T11:23:00+00:00",
-   "seen": "2026-11-23T22:55:15.274853+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Hodeida",
-   "iso": "YEM",
-   "province": "Al Hudaydah Governorate",
-   "province_id": "18629408B71394624267216",
-   "outlet": "Moneycontrol",
-   "host": "moneycontrol.com",
-   "partisan": false,
-   "title": "Houthis say Saudi-led strikes on Yemen's Hodeida telecoms sites kill 17",
-   "sentence": "Yemen's Houthis said a Saudi-led airstrike on a telecommunications facility in Hodeida killed 10 people and injured more than 20, as fighting intensifies between the group and forces backing Yemen's ...",
-   "url": "https://www.moneycontrol.com/world/houthis-say-saudi-led-strikes-on-yemen-s-hodeida-telecoms-sites-kill-17-article-14087492.html",
-   "date": "2026-11-23T08:04:00+00:00",
-   "seen": "2026-11-23T22:55:15.274853+00:00"
-  },
-  {
-   "war": "sudan",
-   "sides": [
-    "RSF"
-   ],
-   "place": "Blue Nile",
-   "iso": "SDN",
-   "province": "Blue Nile",
-   "province_id": "86620642B86272532082738",
-   "outlet": "Sudan Tribune on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Sudan condemns RSF execution of captured soldiers in Blue Nile",
-   "sentence": "Sudan condemns RSF execution of captured soldiers in Blue Nile.",
-   "url": "https://www.msn.com/en-xl/news/other/sudan-condemns-rsf-execution-of-captured-soldiers-in-blue-nile/ar-AA2i37P3",
-   "date": "2026-11-23T05:03:59+00:00",
    "seen": "2026-11-23T22:55:15.274853+00:00"
   },
   {
@@ -9563,6 +9175,351 @@
    "url": "https://www.irrawaddy.com/news/war-against-the-junta/myanmar-regime-battles-friendly-ethnic-force-in-southern-shan.html",
    "date": "2026-12-21T16:00:00+00:00",
    "seen": "2026-12-22T18:16:13.591693+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Zaporizhzhia",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "BBC News",
+   "host": "bbc.co.uk",
+   "partisan": false,
+   "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+   "sentence": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T13:37:26+00:00",
+   "seen": "2026-12-23T18:12:44.603441+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Zaporizhzhia",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Kyiv Independent",
+   "host": "kyivindependent.com",
+   "partisan": false,
+   "title": "Russia kills mother and two daughters in Zaporizhzhia as attacks on city intensify",
+   "sentence": "Russia kills mother and two daughters in Zaporizhzhia as attacks on city intensify.",
+   "url": "https://kyivindependent.com/6-killed-9-injured-in-zaporizhzhia-as-city-faces-mounting-russian-attacks/",
+   "date": "2026-12-23T01:59:11+00:00",
+   "seen": "2026-12-23T18:12:44.603441+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Zaporizhzhia",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Geneticist and librarian killed in Russian attack on Zaporizhzhia",
+   "sentence": "Geneticist and librarian killed in Russian attack on Zaporizhzhia.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069154/",
+   "date": "2026-12-23T15:35:00+00:00",
+   "seen": "2026-12-23T18:12:44.603441+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Al Jazeera",
+   "host": "aljazeera.com",
+   "partisan": false,
+   "title": "Israeli forces intensify occupied West Bank raids, arrest dozens",
+   "sentence": "Israeli forces intensify occupied West Bank raids, arrest dozens.",
+   "url": "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss",
+   "date": "2026-12-23T12:42:18+00:00",
+   "seen": "2026-12-23T18:12:44.603441+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Gaza Strip",
+   "iso": "PSE",
+   "province": "Gaza",
+   "province_id": "83478781B7121896376882",
+   "outlet": "Middle East Eye",
+   "host": "middleeasteye.net",
+   "partisan": false,
+   "title": "Israeli ambassador denies Gaza blockade ever existed in rebuke to French foreign minister",
+   "sentence": "“There has never been an Israeli blockade of the Gaza Strip,” Joshua Zarka told French broadcaster RTL on Tuesday, before insisting that humanitarian aid had always entered the besieged Palestinian enclave.",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-ambassador-denies-gaza-blockade-ever-existed-rebuke-french",
+   "date": "2026-12-23T16:46:30+00:00",
+   "seen": "2026-12-23T18:12:44.603441+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Gaza Strip",
+   "iso": "PSE",
+   "province": "Gaza",
+   "province_id": "83478781B7121896376882",
+   "outlet": "Middle East Eye",
+   "host": "middleeasteye.net",
+   "partisan": false,
+   "title": "Israeli ambassador denies Gaza blockade ever existed in rebuke to French foreign minister",
+   "sentence": "“There has never been an Israeli blockade of the Gaza Strip,” Joshua Zarka told French broadcaster RTL on Tuesday, before insisting that humanitarian aid had always entered the besieged Palestinian enclave.",
+   "url": "https://www.middleeasteye.net/news/israeli-ambassador-denies-gaza-blockade-ever-existed-rebuke-french-foreign-minister",
+   "date": "2026-12-23T15:39:40+00:00",
+   "seen": "2026-12-23T18:12:44.603441+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Middle East Eye",
+   "host": "middleeasteye.net",
+   "partisan": false,
+   "title": "Israel is committing genocide in the West Bank too",
+   "sentence": "That Israel is also committing genocide in the occupied West Bank with US support is not nearly as well understood.",
+   "url": "https://www.middleeasteye.net/opinion/israel-genocide-west-bank-palestinians-settlers-hebron-jenin-intent",
+   "date": "2026-12-23T11:24:21+00:00",
+   "seen": "2026-12-23T18:12:44.603441+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Anadolu Agency",
+   "host": "aa.com.tr",
+   "partisan": false,
+   "title": "UN reports record-high Israeli occupier attacks in West Bank in 2026",
+   "sentence": "UN reports record-high Israeli occupier attacks in West Bank in 2026.",
+   "url": "https://www.aa.com.tr/en/world/un-reports-record-high-israeli-occupier-attacks-in-west-bank-in-2026/4169028",
+   "date": "2026-12-23T17:26:04+00:00",
+   "seen": "2026-12-23T18:12:44.603441+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Kharkov",
+   "iso": "UKR",
+   "province": "Kharkiv Oblast",
+   "province_id": "14850775B15913324833724",
+   "outlet": "Voennoe Delo",
+   "host": "voennoedelo.com",
+   "partisan": false,
+   "title": "Ukraine Frontline Update for December 23: Russian Advances in Kharkov and Gulyaypole and Fighting Across Seven Sectors",
+   "sentence": "Ukraine Frontline Update for December 23: Russian Advances in Kharkov and Gulyaypole and Fighting Across Seven Sectors.",
+   "url": "https://voennoedelo.com/en/posts/id23843-ukraine-frontline-report-russian-gains-on-december-23",
+   "date": "2026-12-23T02:01:00+00:00",
+   "seen": "2026-12-23T18:12:44.603441+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Malaya Tokmachka",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Censor.NET",
+   "host": "censor.net",
+   "partisan": false,
+   "title": "Russians once again decide to storm Mala Tokmachka in Zaporizhzhia region: 5 ruscists killed, as many wounded. VIDEO",
+   "sentence": "The 118th Mechanised Brigade reported that Russian troops had once again launched an assault on Malaya Tokmachka in the Zaporizhzhia region.",
+   "url": "https://censor.net/en/news/4039954/russians-once-again-decide-to-storm-mala-tokmachka-in-zaporizhzhia-region-5-ruscists-killed-as-many",
+   "date": "2026-12-22T12:15:00+00:00",
+   "seen": "2026-12-23T18:12:44.603441+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Zaporizhzhia",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Censor.NET",
+   "host": "censor.net",
+   "partisan": false,
+   "title": "Russians launch mechanized assault in Zaporizhzhia region ahead of Christmas ceasefire – DeepState. MAP",
+   "sentence": "Russians launch mechanized assault in Zaporizhzhia region ahead of Christmas ceasefire",
+   "url": "https://censor.net/en/news/4040257/russians-launch-mechanized-assault-in-zaporizhzhia-region-ahead-of-christmas-ceasefire-deepstate",
+   "date": "2026-12-23T01:12:00+00:00",
+   "seen": "2026-12-23T18:12:44.603441+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis",
+    "Government"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Anadolu Agency",
+   "host": "aa.com.tr",
+   "partisan": false,
+   "title": "Yemeni army says 300 Houthis killed, 500 injured in Taiz",
+   "sentence": "The Yemeni army said Wednesday that its forces had killed 300 Houthi fighters and injured 500 others in clashes and airstrikes in the southwestern province of Taiz.",
+   "url": "https://www.aa.com.tr/en/middle-east/yemeni-army-says-300-houthis-killed-500-injured-in-taiz/4168754",
+   "date": "2026-12-23T08:45:00+00:00",
+   "seen": "2026-12-23T18:12:44.603441+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis",
+    "Government"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "operativmm",
+   "host": "operativmm.az",
+   "partisan": false,
+   "title": "Yemeni army says 300 Houthis killed in Taiz clashes",
+   "sentence": "Yemeni army says 300 Houthis killed in Taiz clashes.",
+   "url": "https://operativmm.az/en/post/yemeni-army-says-300-houthis-killed-in-taiz-clashes/93899",
+   "date": "2026-12-23T09:50:00+00:00",
+   "seen": "2026-12-23T18:12:44.603441+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "yemenmonitor",
+   "host": "yemenmonitor.com",
+   "partisan": false,
+   "title": "Yemeni Army Forces Repel Houthi Attacks on Taiz Fronts Amid Airstrikes",
+   "sentence": "Taiz Military Axis Media Centre said army forces, backed by popular resistance fighters, thwarted a Houthi attack early Tuesday in the Al-Mukammala area on the eastern front of Taiz city.",
+   "url": "https://www.yemenmonitor.com/en/Details/ArtMID/908/ArticleID/191794",
+   "date": "2026-12-22T16:01:00+00:00",
+   "seen": "2026-12-23T18:12:44.603441+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Yemen",
+   "iso": "YEM",
+   "province": "‘Adan Governorate",
+   "province_id": "18629408B11945654439238",
+   "outlet": "Financial Times",
+   "host": "ft.com",
+   "partisan": false,
+   "title": "The battle that could decide Yemen’s future",
+   "sentence": "When Houthi missiles began striking Aden, Basheer Essam took it as a warning that he and his family had to prepare for war in Yemen’s second city.",
+   "url": "https://www.ft.com/content/25dc66ad-2f89-4e09-b119-9bf270186318?syn-25a6b1a6=1",
+   "date": "2026-12-22T19:00:00+00:00",
+   "seen": "2026-12-23T18:12:44.603441+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Mocha",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Warfronts on MSN",
+   "host": "msn.com",
+   "partisan": false,
+   "title": "Houthis captured Yemen’s port of Mocha - and moved closer to a key Red Sea shipping route",
+   "sentence": "Houthis captured Yemen’s port of Mocha",
+   "url": "https://www.msn.com/en-us/news/other/houthis-captured-yemen-s-port-of-mocha-and-moved-closer-to-a-key-red-sea-shipping-route/vi-AA2kddz1",
+   "date": "2026-12-23T07:20:34+00:00",
+   "seen": "2026-12-23T18:12:44.603441+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "UA.NEWS",
+   "host": "ua.news",
+   "partisan": false,
+   "title": "Chief of staff of a brigade and six soldiers killed in Taiz — Anadolu Agency",
+   "sentence": "The chief of staff of Yemen’s 5th Presidential Brigade and six servicemen were killed in clashes with Houthi fighters in Taiz province, Anadolu Agency reported.",
+   "url": "https://ua.news/en/dovkolo-svitu/u-tayizi-zaginuli-nachalnik-shtabu-brigadi-ta-shestero-viiskovikh-anadolu-agency",
+   "date": "2026-12-23T03:19:00+00:00",
+   "seen": "2026-12-23T18:12:44.603441+00:00"
+  },
+  {
+   "war": "myanmar",
+   "sides": [
+    "Military"
+   ],
+   "place": "Shan State",
+   "iso": "MMR",
+   "province": "Shan",
+   "province_id": "20573499B82952573339616",
+   "outlet": "english.shannews",
+   "host": "english.shannews.org",
+   "partisan": false,
+   "title": "A SHIFTING REALITY: How Public Pressure and the Collapse of the NCA Pushed the RCSS to Defend Shan State",
+   "sentence": "The recent clashes between the Restoration Council of Shan State (RCSS) and Myanmar's military junta in Lawksawk, known as Yatsauk in Burmese, Township were not simply the result of a broken ceasefire ...",
+   "url": "https://english.shannews.org/archives/30641",
+   "date": "2026-12-22T20:25:00+00:00",
+   "seen": "2026-12-23T18:12:44.603441+00:00"
+  },
+  {
+   "war": "myanmar",
+   "sides": [
+    "Military"
+   ],
+   "place": "Burmese",
+   "iso": "MMR",
+   "province": "Ayeyarwady",
+   "province_id": "20573499B9779674920937",
+   "outlet": "english.shannews",
+   "host": "english.shannews.org",
+   "partisan": false,
+   "title": "A SHIFTING REALITY: How Public Pressure and the Collapse of the NCA Pushed the RCSS to Defend Shan State",
+   "sentence": "The recent clashes between the Restoration Council of Shan State (RCSS) and Myanmar's military junta in Lawksawk, known as Yatsauk in Burmese, Township were not simply the result of a broken ceasefire ...",
+   "url": "https://english.shannews.org/archives/30641",
+   "date": "2026-12-22T20:25:00+00:00",
+   "seen": "2026-12-23T18:12:44.603441+00:00"
   }
  ],
  "truce": [
@@ -10079,6 +10036,11 @@
    "examples": [
     {
      "outlet": "Al Jazeera",
+     "title": "Israeli forces intensify occupied West Bank raids, arrest dozens",
+     "url": "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss"
+    },
+    {
+     "outlet": "Al Jazeera",
      "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss"
     },
@@ -10086,14 +10048,9 @@
      "outlet": "Al Jazeera",
      "title": "Israeli forces raid school, detain students in occupied West Bank",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss"
-    },
-    {
-     "outlet": "Anadolu Agency",
-     "title": "Israeli forces arrest at least 64 Palestinians in occupied West Bank",
-     "url": "https://www.aa.com.tr/en/middle-east/israeli-forces-arrest-at-least-64-palestinians-in-occupied-west-bank-/4161212"
     }
    ],
-   "last": "2026-12-19"
+   "last": "2026-12-23"
   }
  ]
 }

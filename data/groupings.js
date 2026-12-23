@@ -1,6 +1,6 @@
 // written by trawler.py — loaded automatically by commandcenter-map.html
 window.TRAWLER_GROUPINGS = {
- "generated": "2026-12-22T18:15:11.672697+00:00",
+ "generated": "2026-12-23T18:11:53.851460+00:00",
  "extractor": "rules",
  "verification": {
   "wikidata": true,
@@ -13,7 +13,7 @@ window.TRAWLER_GROUPINGS = {
    "conflict": "Wikidata contradicts the claim — review"
   }
  },
- "articles_in_store": 5965,
+ "articles_in_store": 6090,
  "blocs": {
   "EU": {
    "name": "European Union",
@@ -559,7 +559,7 @@ window.TRAWLER_GROUPINGS = {
      "action": "applied",
      "status": "corroborated",
      "wikidata": "unknown",
-     "independent_outlets": 4,
+     "independent_outlets": 5,
      "evidence": [
       {
        "source": "The Guardian World",
@@ -628,6 +628,16 @@ window.TRAWLER_GROUPINGS = {
        "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
        "date": "2026-12-22T12:58:29+00:00",
        "sentence": "Serbia is formally seeking EU membership, but has been vacillating between aligning with the West and nurturing ties with its longtime Slavic ally Russia.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "France 24",
+       "domain": "france24.com",
+       "title": "Deadly factory blast in Serbia puts spotlight on complex relations with Russia",
+       "url": "https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia",
+       "date": "2026-12-23T14:13:34+00:00",
+       "sentence": "Read moreSerbian explosives factory blast threatens Europe's tight TNT supply\nWestern countries have long accused Russia of using Serbia, which wants to join the European Union, as a base for its intelligence operations in Europe.",
        "hedged": false,
        "syndicated_copy": false
       }
@@ -898,6 +908,16 @@ window.TRAWLER_GROUPINGS = {
        "sentence": "Volunteers prepare aid for residents affected by deadly explosions at the area housing an explosives plant run by Prva Iskra-Namenska Proizvodnja, a state-owned defence and chemical manufacturing company in Baric, at a hangar in the Dorcol neigbourhood of Belgrade, Serbia, on Monday. (Zorana Jevtic/Reuters)\nRussia, China and Western nations have all sent condolence messages to Serbia, a candidate ",
        "hedged": false,
        "syndicated_copy": false
+      },
+      {
+       "source": "France 24",
+       "domain": "france24.com",
+       "title": "Deadly factory blast in Serbia puts spotlight on complex relations with Russia",
+       "url": "https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia",
+       "date": "2026-12-23T14:13:34+00:00",
+       "sentence": "Read moreSerbian explosives factory blast threatens Europe's tight TNT supply\nWestern countries have long accused Russia of using Serbia, which wants to join the European Union, as a base for its intelligence operations in Europe.",
+       "hedged": false,
+       "syndicated_copy": false
       }
      ]
     },
@@ -1162,6 +1182,16 @@ window.TRAWLER_GROUPINGS = {
        "url": "https://www.france24.com/en/europe/20261218-shared-success-ukraine-moldova-reach-milestone-in-eu-accession-bids",
        "date": "2026-12-18T13:58:32+00:00",
        "sentence": "The European Union opened the remaining areas of accession negotiations with Ukraine and Moldova, marking progress in their bids to join the bloc.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "France 24",
+       "domain": "france24.com",
+       "title": "Deadly factory blast in Serbia puts spotlight on complex relations with Russia",
+       "url": "https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia",
+       "date": "2026-12-23T14:13:34+00:00",
+       "sentence": "Moldova has also sought to join the EU.",
        "hedged": false,
        "syndicated_copy": false
       }
@@ -5786,7 +5816,7 @@ window.TRAWLER_GROUPINGS = {
    "action": "applied",
    "status": "corroborated",
    "wikidata": "unknown",
-   "independent_outlets": 4,
+   "independent_outlets": 5,
    "evidence": [
     {
      "source": "The Guardian World",
@@ -5855,6 +5885,16 @@ window.TRAWLER_GROUPINGS = {
      "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
      "date": "2026-12-22T12:58:29+00:00",
      "sentence": "Serbia is formally seeking EU membership, but has been vacillating between aligning with the West and nurturing ties with its longtime Slavic ally Russia.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "France 24",
+     "domain": "france24.com",
+     "title": "Deadly factory blast in Serbia puts spotlight on complex relations with Russia",
+     "url": "https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia",
+     "date": "2026-12-23T14:13:34+00:00",
+     "sentence": "Read moreSerbian explosives factory blast threatens Europe's tight TNT supply\nWestern countries have long accused Russia of using Serbia, which wants to join the European Union, as a base for its intelligence operations in Europe.",
      "hedged": false,
      "syndicated_copy": false
     }
@@ -6185,6 +6225,16 @@ window.TRAWLER_GROUPINGS = {
      "url": "https://www.cbc.ca/news/world/serbia-explosives-factory-blast-investigation-9.7460939?cmp=rss",
      "date": "2026-12-14T18:11:00+00:00",
      "sentence": "Volunteers prepare aid for residents affected by deadly explosions at the area housing an explosives plant run by Prva Iskra-Namenska Proizvodnja, a state-owned defence and chemical manufacturing company in Baric, at a hangar in the Dorcol neigbourhood of Belgrade, Serbia, on Monday. (Zorana Jevtic/Reuters)\nRussia, China and Western nations have all sent condolence messages to Serbia, a candidate ",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "France 24",
+     "domain": "france24.com",
+     "title": "Deadly factory blast in Serbia puts spotlight on complex relations with Russia",
+     "url": "https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia",
+     "date": "2026-12-23T14:13:34+00:00",
+     "sentence": "Read moreSerbian explosives factory blast threatens Europe's tight TNT supply\nWestern countries have long accused Russia of using Serbia, which wants to join the European Union, as a base for its intelligence operations in Europe.",
      "hedged": false,
      "syndicated_copy": false
     }
@@ -6875,6 +6925,16 @@ window.TRAWLER_GROUPINGS = {
      "url": "https://www.france24.com/en/europe/20261218-shared-success-ukraine-moldova-reach-milestone-in-eu-accession-bids",
      "date": "2026-12-18T13:58:32+00:00",
      "sentence": "The European Union opened the remaining areas of accession negotiations with Ukraine and Moldova, marking progress in their bids to join the bloc.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "France 24",
+     "domain": "france24.com",
+     "title": "Deadly factory blast in Serbia puts spotlight on complex relations with Russia",
+     "url": "https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia",
+     "date": "2026-12-23T14:13:34+00:00",
+     "sentence": "Moldova has also sought to join the EU.",
      "hedged": false,
      "syndicated_copy": false
     }

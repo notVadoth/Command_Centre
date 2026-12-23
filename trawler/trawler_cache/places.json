@@ -6185,5 +6185,39 @@
  ],
  "South Kivu Province|MMR": [],
  "Sange|MMR": [],
- "Uvira|SDN": []
+ "Uvira|SDN": [],
+ "Christmas|RUS,UKR": [],
+ "Greater Risk|RUS,UKR": [],
+ "Ukraine’s Military Revolution|RUS,UKR": [],
+ "Malaya Tokmachka|RUS,UKR": [
+  {
+   "qid": "Q12161790",
+   "iso": "UKR",
+   "lat": 47.23052,
+   "lon": 35.59556
+  }
+ ],
+ "Al-Mukammala|YEM": [],
+ "Al-Mukammala|SDN": [],
+ "Al-Mukammala|MMR": [],
+ "Mocha|YEM": [
+  {
+   "qid": "Q339258",
+   "iso": "YEM",
+   "lat": 13.31666667,
+   "lon": 43.25
+  }
+ ],
+ "Yemen’s Houthi-controlled|YEM": [],
+ "Burmese|MMR": [
+  {
+   "qid": "Q9228",
+   "iso": "MMR",
+   "lat": 18,
+   "lon": 95
+  }
+ ],
+ "Baidoa Attacks|SOM": [],
+ "Experts|SOM": [],
+ "Tehran|YEM": []
 }
