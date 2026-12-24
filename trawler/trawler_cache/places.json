@@ -6219,5 +6219,124 @@
  ],
  "Baidoa Attacks|SOM": [],
  "Experts|SOM": [],
- "Tehran|YEM": []
+ "Tehran|YEM": [],
+ "Christmas Eve|RUS,UKR": [],
+ "Russian POWs|MMR": [],
+ "US Ambassador Michel|LBN": [],
+ "Energodar|RUS,UKR": [
+  {
+   "qid": "Q760617",
+   "iso": "UKR",
+   "lat": 47.498888888889,
+   "lon": 34.655833333333
+  }
+ ],
+ "Black|MMR": [],
+ "Rostov-on-Don|RUS,UKR": [
+  {
+   "qid": "Q908",
+   "iso": "RUS",
+   "lat": 47.2225,
+   "lon": 39.71
+  },
+  {
+   "qid": "Q16534881",
+   "iso": "RUS",
+   "lat": 47.47155556,
+   "lon": 39.92397222
+  },
+  {
+   "qid": "Q1432638",
+   "iso": "RUS",
+   "lat": 47.258333333333,
+   "lon": 39.818333333333
+  },
+  {
+   "qid": "Q4398482",
+   "iso": "RUS",
+   "lat": 47.2147,
+   "lon": 39.7049
+  },
+  {
+   "qid": "Q4155956",
+   "iso": "RUS",
+   "lat": 47.2279,
+   "lon": 39.6964
+  },
+  {
+   "qid": "Q105556717",
+   "iso": "RUS",
+   "lat": 47.217549,
+   "lon": 39.70726
+  },
+  {
+   "qid": "Q52843100",
+   "iso": "RUS",
+   "lat": 47.231091,
+   "lon": 39.732359
+  },
+  {
+   "qid": "Q13668721",
+   "iso": "RUS",
+   "lat": 47.272563055556,
+   "lon": 39.724083333333
+  }
+ ],
+ "Western Christmas|RUS,UKR": [],
+ "Ukrainian|SDN": [],
+ "Western Christmas|SDN": [],
+ "Western Christmas|MMR": [],
+ "Palestinian Christian|PSE": [],
+ "Palestinian Christian|LBN": [],
+ "Manger Square|LBN": [],
+ "ICRC|RUS,UKR": [
+  {
+   "qid": "Q3145324",
+   "iso": "RUS",
+   "lat": 43.136803,
+   "lon": 45.775288
+  }
+ ],
+ "New Year|RUS,UKR": [],
+ "Bilohiria|RUS,UKR": [
+  {
+   "qid": "Q2630044",
+   "iso": "UKR",
+   "lat": 50.005,
+   "lon": 26.415833333333
+  },
+  {
+   "qid": "Q2342339",
+   "iso": "UKR",
+   "lat": 50.01955,
+   "lon": 26.36631
+  },
+  {
+   "qid": "Q61371210",
+   "iso": "UKR",
+   "lat": 50.003333333333,
+   "lon": 26.410277777778
+  },
+  {
+   "qid": "Q55404136",
+   "iso": "UKR",
+   "lat": 50.005,
+   "lon": 26.415833333333
+  },
+  {
+   "qid": "Q4082352",
+   "iso": "UKR",
+   "lat": 47.525501411008,
+   "lon": 35.991433287434
+  }
+ ],
+ "Polohivskyi|RUS,UKR": [],
+ "Orikhiv|MMR": [],
+ "Stormtroopers|RUS,UKR": [],
+ "Zaporizhzhia Before Ceasefire|RUS,UKR": [],
+ "Tai|YEM": [],
+ "Tai|SDN": [],
+ "Two Baidoa Attacks|SOM": [],
+ "Aug|SOM": [],
+ "Somalia’s South West|SOM": []
 }

@@ -1,6 +1,6 @@
 // written by trawler.py — loaded automatically by commandcenter-map.html
 window.TRAWLER_GROUPINGS = {
- "generated": "2026-12-23T18:11:53.851460+00:00",
+ "generated": "2026-12-24T17:55:24.322988+00:00",
  "extractor": "rules",
  "verification": {
   "wikidata": true,
@@ -13,7 +13,7 @@ window.TRAWLER_GROUPINGS = {
    "conflict": "Wikidata contradicts the claim — review"
   }
  },
- "articles_in_store": 6090,
+ "articles_in_store": 6203,
  "blocs": {
   "EU": {
    "name": "European Union",
@@ -1364,6 +1364,35 @@ window.TRAWLER_GROUPINGS = {
      ]
     },
     {
+     "country": "ISR",
+     "action": "suspended",
+     "status": "corroborated",
+     "wikidata": "unknown",
+     "independent_outlets": 2,
+     "evidence": [
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "New Israeli foreign minister promises to crack down on settler violence",
+       "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
+       "date": "2026-12-15T20:31:46+00:00",
+       "sentence": "The EU proposed a part suspension of Israel’s participation in the Horizon Europe research programme and the freezing of preferential trade terms.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
+       "url": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
+       "date": "2026-12-24T13:00:19+00:00",
+       "sentence": "For its part, in June, Netanyahu’s government suspended contact with the EU’s Kallas after reports that she had compared Israel’s treatment of Palestinians to South Africa’s former apartheid system.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
      "country": "IND",
      "action": "applied",
      "status": "corroborated",
@@ -1709,6 +1738,16 @@ window.TRAWLER_GROUPINGS = {
        "sentence": "The plan reiterates the existing options the UK believes may be available: joining the customs union, the single market or returning to membership of the EU.",
        "hedged": true,
        "syndicated_copy": false
+      },
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
+       "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+       "date": "2026-12-24T14:06:53+00:00",
+       "sentence": "Read more:\nUK prime minister Andy Burnham has joined the leaders of four other European nations and the EU in calling for the Christmas ceasefire between Russian and Ukraine to lead to lasting peace.",
+       "hedged": false,
+       "syndicated_copy": false
       }
      ]
     },
@@ -2021,25 +2060,6 @@ window.TRAWLER_GROUPINGS = {
      ]
     },
     {
-     "country": "ISR",
-     "action": "suspended",
-     "status": "single-source",
-     "wikidata": "unknown",
-     "independent_outlets": 1,
-     "evidence": [
-      {
-       "source": "The Guardian World",
-       "domain": "theguardian.com",
-       "title": "New Israeli foreign minister promises to crack down on settler violence",
-       "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
-       "date": "2026-12-15T20:31:46+00:00",
-       "sentence": "The EU proposed a part suspension of Israel’s participation in the Horizon Europe research programme and the freezing of preferential trade terms.",
-       "hedged": false,
-       "syndicated_copy": false
-      }
-     ]
-    },
-    {
      "country": "IND",
      "action": "left",
      "status": "single-source",
@@ -2140,6 +2160,25 @@ window.TRAWLER_GROUPINGS = {
        "url": "https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-sahel/a-80230135?maca=en-rss-en-world-4025-rdf",
        "date": "2026-12-18T06:39:00+00:00",
        "sentence": "For Malian journalist Tiambel Guimbayara, these developments are proof that \"we are living in a changing world, in which EU countries believe they have been supplanted by other powers.\" \n\"The Ankara-Moscow-Beijing axis has left its mark,\" the editor of La Voix du Mali radio told DW.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "ZAF",
+     "action": "suspended",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "independent_outlets": 1,
+     "evidence": [
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
+       "url": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
+       "date": "2026-12-24T13:00:19+00:00",
+       "sentence": "For its part, in June, Netanyahu’s government suspended contact with the EU’s Kallas after reports that she had compared Israel’s treatment of Palestinians to South Africa’s former apartheid system.",
        "hedged": false,
        "syndicated_copy": false
       }
@@ -6687,6 +6726,16 @@ window.TRAWLER_GROUPINGS = {
      "sentence": "The plan reiterates the existing options the UK believes may be available: joining the customs union, the single market or returning to membership of the EU.",
      "hedged": true,
      "syndicated_copy": false
+    },
+    {
+     "source": "The Guardian World",
+     "domain": "theguardian.com",
+     "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
+     "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+     "date": "2026-12-24T14:06:53+00:00",
+     "sentence": "Read more:\nUK prime minister Andy Burnham has joined the leaders of four other European nations and the EU in calling for the Christmas ceasefire between Russian and Ukraine to lead to lasting peace.",
+     "hedged": false,
+     "syndicated_copy": false
     }
    ]
   },
@@ -7414,9 +7463,9 @@ window.TRAWLER_GROUPINGS = {
    "group": "European Union",
    "country": "ISR",
    "action": "suspended",
-   "status": "single-source",
+   "status": "corroborated",
    "wikidata": "unknown",
-   "independent_outlets": 1,
+   "independent_outlets": 2,
    "evidence": [
     {
      "source": "The Guardian World",
@@ -7425,6 +7474,16 @@ window.TRAWLER_GROUPINGS = {
      "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
      "date": "2026-12-15T20:31:46+00:00",
      "sentence": "The EU proposed a part suspension of Israel’s participation in the Horizon Europe research programme and the freezing of preferential trade terms.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "Al Jazeera",
+     "domain": "aljazeera.com",
+     "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
+     "url": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
+     "date": "2026-12-24T13:00:19+00:00",
+     "sentence": "For its part, in June, Netanyahu’s government suspended contact with the EU’s Kallas after reports that she had compared Israel’s treatment of Palestinians to South Africa’s former apartheid system.",
      "hedged": false,
      "syndicated_copy": false
     }
@@ -7586,6 +7645,26 @@ window.TRAWLER_GROUPINGS = {
      "date": "2026-12-22T07:00:56+00:00",
      "sentence": "Sweden’s migration agency has previously denied breaching the withdrawal agreement or being extreme in its implementation.\n\n\nafter newsletter promotion\nDeportations and removal orders made headlines this summer when it emerged that Sweden had ordered several elderly and vulnerable British citizens to leave the country despite being there for decades, having arrived in the state under EU free movem",
      "hedged": true,
+     "syndicated_copy": false
+    }
+   ]
+  },
+  {
+   "group": "European Union",
+   "country": "ZAF",
+   "action": "suspended",
+   "status": "single-source",
+   "wikidata": "unknown",
+   "independent_outlets": 1,
+   "evidence": [
+    {
+     "source": "Al Jazeera",
+     "domain": "aljazeera.com",
+     "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
+     "url": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
+     "date": "2026-12-24T13:00:19+00:00",
+     "sentence": "For its part, in June, Netanyahu’s government suspended contact with the EU’s Kallas after reports that she had compared Israel’s treatment of Palestinians to South Africa’s former apartheid system.",
+     "hedged": false,
      "syndicated_copy": false
     }
    ]
