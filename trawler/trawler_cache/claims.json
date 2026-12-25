@@ -49623,6 +49623,742 @@
    "date": "2026-12-23T18:18:28+00:00",
    "seen": "2026-12-24T17:55:24.322988+00:00",
    "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss": {
+   "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-25T13:03:48+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss": {
+   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-24T20:56:02+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss": {
+   "title": "China warns of global economic chaos over US chip law",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-25T14:01:20+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss": {
+   "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-25T17:30:13+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss": {
+   "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-25T16:09:00+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss": {
+   "title": "Demand for cash jumps in Canada after cyber-attack warning",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-24T19:16:27+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss": {
+   "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-25T17:00:53+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss": {
+   "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-25T00:22:28+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss": {
+   "title": "DR Congo floods kill at least 115 in Kinshasa",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-24T23:14:26+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss": {
+   "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-24T20:54:43+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss": {
+   "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-24T19:53:56+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss": {
+   "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-24T22:55:49+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss": {
+   "title": "Why are tensions high between the US and Cuba right now?",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-25T14:55:53+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss": {
+   "title": "The Nairobi roundabout home to 50 churches",
+   "source": "BBC World",
+   "domain": "bbc.co.uk",
+   "date": "2026-12-25T00:09:13+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood": {
+   "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-25T05:00:46+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil": {
+   "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-25T14:00:54+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer": {
+   "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-25T08:50:57+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb": {
+   "title": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-25T05:24:13+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather": {
+   "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-25T04:15:30+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb": {
+   "title": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-25T02:23:50+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message": {
+   "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-25T14:57:53+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe": {
+   "title": "Italian town votes on granting rights to bees as sentient beings in European first",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-25T14:00:56+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations": {
+   "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-25T11:58:39+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni": {
+   "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-25T08:00:47+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land": {
+   "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-25T06:00:44+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress": {
+   "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-25T05:00:43+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1": {
+   "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-25T15:30:56+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity": {
+   "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-25T15:10:36+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock": {
+   "title": "‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-25T13:00:54+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/uk-news/2026/dec/25/queen-camilla-miss-christmas-day-church-service-recovers-flu": {
+   "title": "Queen Camilla to miss Christmas Day church service as she recovers from flu",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-25T10:51:45+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines": {
+   "title": "Several UK festive swims cancelled over new water safety guidelines",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-25T09:45:58+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs": {
+   "title": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-25T16:49:53+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas": {
+   "title": "Potent US Christmas storm knocks out power and disrupts travel",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-25T15:00:48+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans": {
+   "title": "Epstein scandal to continue in 2027 after Congress overrides Trump veto",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-25T12:00:54+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military": {
+   "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-25T00:33:24+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights": {
+   "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
+   "source": "The Guardian World",
+   "domain": "theguardian.com",
+   "date": "2026-12-24T22:56:45+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss": {
+   "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-25T16:09:27+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss": {
+   "title": "Europe’s far right says it is saving Christmas; but from whom?",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-25T15:11:51+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss": {
+   "title": "Finland says it likely shot down an armed Russian cruise missile",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-25T15:10:00+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 2
+  },
+  "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss": {
+   "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-25T15:02:20+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss": {
+   "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-25T14:29:32+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss": {
+   "title": "China launches remote-sensing satellites",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-25T14:28:11+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss": {
+   "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-25T14:15:09+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss": {
+   "title": "Russia says ceasefire holding as both sides report thousands of violations",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-25T13:23:27+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss": {
+   "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-25T12:38:55+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss": {
+   "title": "‘Somali refugees can seek other relief options against deportation,’ says U",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-25T12:20:19+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss": {
+   "title": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-25T12:05:58+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss": {
+   "title": "Sudan accuses RSF of launching attacks from Ethiopia",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-25T12:05:27+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss": {
+   "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-25T11:32:57+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss": {
+   "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-25T11:17:31+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss": {
+   "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-25T10:48:41+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss": {
+   "title": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-25T10:37:24+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss": {
+   "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-25T10:04:12+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss": {
+   "title": "Israel finds its military most likely killed captive soldier in Gaza",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-25T09:54:06+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss": {
+   "title": "The language of Jesus, on the lips of Syria’s children",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-25T09:28:42+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss": {
+   "title": "Syrians celebrate Christmas amid instability",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-25T09:00:52+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss": {
+   "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-25T08:54:51+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss": {
+   "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-25T08:49:21+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss": {
+   "title": "A Christmas of grief for Venezuela families six months after earthquake",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-25T08:46:24+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss": {
+   "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-25T08:15:01+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss": {
+   "title": "Christmas is becoming a luxury for too many Africans",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-25T08:06:18+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf": {
+   "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+   "source": "DW World",
+   "domain": "dw.com",
+   "date": "2026-12-25T13:34:00+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-world-4025-rdf": {
+   "title": "Iran: Victims without justice one year after protests",
+   "source": "DW World",
+   "domain": "dw.com",
+   "date": "2026-12-25T13:20:00+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-world-4025-rdf": {
+   "title": "Georgia's surrogacy industry is booming, but at what cost?",
+   "source": "DW World",
+   "domain": "dw.com",
+   "date": "2026-12-25T10:51:00+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 1
+  },
+  "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-rdf": {
+   "title": "Storms spark US holiday travel chaos",
+   "source": "DW World",
+   "domain": "dw.com",
+   "date": "2026-12-24T21:31:00+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message": {
+   "title": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-25T17:18:34+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh": {
+   "title": "Ex-PM Hasina plans to enter Bangladesh",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-25T16:42:59+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/myanmar-tense-christmas-in-karen-region": {
+   "title": "Myanmar: Tense Christmas in Karen region",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-25T14:50:44+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace": {
+   "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-25T14:42:36+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 1
+  },
+  "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides": {
+   "title": "Ndjili River overflows banks, causing landslides",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-25T13:54:41+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/culture/20261225-from-the-iss-to-paris-s-concert-halls-some-of-the-women-who-made-history-in-2026": {
+   "title": "From the ISS to Paris concert halls: Some of the women who made history in 2026",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-25T12:50:00+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness": {
+   "title": "Pope seeks end to humanity's darkness",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-25T12:18:27+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/santa-visits-war-torn-goma-drc": {
+   "title": "Santa visits war-torn Goma, DRC",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-25T11:37:59+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations": {
+   "title": "Kyiv, Moscow trade blame over ceasefire violations",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-25T11:33:43+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa": {
+   "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-25T10:38:01+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/tv-shows/sports/20261225-premier-league-manchester-united-s-strange-christmas-between-crisis-and-festivities": {
+   "title": "Premier League: Manchester United's strange Christmas, between crisis and festivities",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-25T10:24:36+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/americas/20261225-wretched-us-weather-prompts-holiday-travel-chaos": {
+   "title": "Hundreds of flights cancelled as wretched US weather sparks holiday travel chaos",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-25T10:09:40+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence": {
+   "title": "What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-25T09:42:12+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba": {
+   "title": "Trump refuses to rule out military action against Cuba",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-25T09:37:54+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action": {
+   "title": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-25T08:22:34+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce": {
+   "title": "Live: NATO chief slams Finland airspace violation as 'dangerous' result of Russia-Ukraine war",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-25T06:18:22+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas": {
+   "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-25T05:42:05+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas": {
+   "title": "Pope prays for an end to the 'darkness of humanity' in traditional Urbi et Orbi blessing",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-25T03:25:43+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary": {
+   "title": "Trump to decide on Cuba intervention in the 'next couple of weeks'",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-24T21:29:40+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides": {
+   "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-24T19:54:09+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque": {
+   "title": "France to get accelerated access to pancreatic cancer treatment Rasonque",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-24T18:59:47+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names": {
+   "title": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-12-24T17:03:38+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message": {
+   "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+   "source": "NPR World",
+   "domain": "npr.org",
+   "date": "2026-12-25T12:21:37+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips": {
+   "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+   "source": "NPR World",
+   "domain": "npr.org",
+   "date": "2026-12-25T10:56:42+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily": {
+   "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
+   "source": "NPR World",
+   "domain": "npr.org",
+   "date": "2026-12-25T09:47:23+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel": {
+   "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+   "source": "NPR World",
+   "domain": "npr.org",
+   "date": "2026-12-24T21:27:24+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
+  },
+  "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828?cmp=rss": {
+   "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
+   "source": "CBC World",
+   "domain": "cbc.ca",
+   "date": "2026-12-25T12:11:28+00:00",
+   "seen": "2026-12-25T17:56:18.080945+00:00",
+   "n_claims": 0
   }
  },
  "claims": [
@@ -55904,6 +56640,58 @@
    "source": "Al Jazeera",
    "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
    "date": "2026-12-24T13:00:19+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "NATO",
+   "country": "FIN",
+   "action": "joined",
+   "hedged": false,
+   "sentence": "Finland, which shares a 1,340km (830-mile) border with Russia, joined NATO in 2023.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+   "domain": "aljazeera.com",
+   "source": "Al Jazeera",
+   "title": "Finland says it likely shot down an armed Russian cruise missile",
+   "date": "2026-12-25T15:10:00+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "NATO",
+   "country": "RUS",
+   "action": "joined",
+   "hedged": false,
+   "sentence": "Finland, which shares a 1,340km (830-mile) border with Russia, joined NATO in 2023.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+   "domain": "aljazeera.com",
+   "source": "Al Jazeera",
+   "title": "Finland says it likely shot down an armed Russian cruise missile",
+   "date": "2026-12-25T15:10:00+00:00"
+  },
+  {
+   "kind": "new",
+   "group": "Rights Watch and the International Women's Health Coalition",
+   "country": "GEO",
+   "action": "joined",
+   "hedged": false,
+   "sentence": "Several human rights groups, including Human Rights Watch and the International Women's Health Coalition, say the established practice in Georgia violates women's rights to reproductive self-determination.",
+   "url": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-world-4025-rdf",
+   "domain": "dw.com",
+   "source": "DW World",
+   "title": "Georgia's surrogacy industry is booming, but at what cost?",
+   "date": "2026-12-25T10:51:00+00:00"
+  },
+  {
+   "kind": "bloc",
+   "group": "NATO",
+   "country": "FIN",
+   "action": "joined",
+   "hedged": false,
+   "sentence": "Finland joined NATO in 2023 after decades of military nonalignment.",
+   "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
+   "domain": "france24.com",
+   "source": "France 24",
+   "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
+   "date": "2026-12-25T14:42:36+00:00"
   }
  ]
 }

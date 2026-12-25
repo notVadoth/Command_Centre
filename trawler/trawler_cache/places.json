@@ -6338,5 +6338,77 @@
  "Tai|SDN": [],
  "Two Baidoa Attacks|SOM": [],
  "Aug|SOM": [],
- "Somalia’s South West|SOM": []
+ "Somalia’s South West|SOM": [],
+ "West Bank Israel|PSE": [],
+ "West Bank Israel|LBN": [],
+ "Yemen Read Full|YEM": [],
+ "Islamic|MMR": [],
+ "Gadarif|SDN": [
+  {
+   "qid": "Q309478",
+   "iso": "SDN",
+   "lat": 13.85917,
+   "lon": 34.92528
+  },
+  {
+   "qid": "Q311199",
+   "iso": "SDN",
+   "lat": 14.033333333333,
+   "lon": 35.383333333333
+  }
+ ],
+ "Holy Family Church|PSE": [
+  {
+   "qid": "Q15958519",
+   "iso": "PSE",
+   "lat": 31.524083501650786,
+   "lon": 34.451993035431215
+  }
+ ],
+ "Holy Family Church|LBN": [],
+ "Beit Duqqu|PSE": [
+  {
+   "qid": "Q4881426",
+   "iso": "PSE",
+   "lat": 31.859166666667,
+   "lon": 35.128611111111
+  }
+ ],
+ "Beit Duqqu|LBN": [],
+ "Hebron|MMR": [],
+ "Ramada|MMR": [],
+ "Ramada|PSE": [],
+ "Ramada|LBN": [],
+ "Manger Square|PSE": [
+  {
+   "qid": "Q2557689",
+   "iso": "PSE",
+   "lat": 31.70427,
+   "lon": 35.20592
+  }
+ ],
+ "Kalinoŭski Regiment|RUS,UKR": [],
+ "US-brokered Christmas|RUS,UKR": [],
+ "Central Prison|YEM": [],
+ "Central Prison|SOM": [],
+ "Taiz Battles|YEM": [],
+ "Jabal Al-Arous|YEM": [],
+ "Jabal Al-Arous|SOM": [],
+ "Mount Al-Arous|YEM": [],
+ "Taiz Mosques|YEM": [],
+ "Jabal Sabir|SDN": [],
+ "Clashes|YEM": [],
+ "Ethiopia|MMR": [],
+ "Amhara|SDN": [
+  {
+   "qid": "Q28244",
+   "iso": "SDN",
+   "lat": 12,
+   "lon": 38
+  }
+ ],
+ "Wagner|RUS,UKR": [],
+ "Wagner|BFA,MLI,NER": [],
+ "Iran-backed Houthis|YEM": [],
+ "Iran-backed Houthis|MMR": []
 }
