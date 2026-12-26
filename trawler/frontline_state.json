@@ -1,42 +1,6 @@
 {
  "reports": [
   {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "Palestinian",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "The Guardian",
-   "host": "theguardian.com",
-   "partisan": false,
-   "title": "Israel ‘officially sanctions’ torture of Palestinian prisoners to extract confessions, report concludes",
-   "sentence": "Public Committee Against Torture in Israel examined 42 complaints against Shin Bet interrogators over past decade Israel has institutionalised the use of torture to extract confessions from Palestinian prisoners, sometimes documenting abuse in official records or granting advanced approval for “spec",
-   "url": "https://www.theguardian.com/world/2026/nov/26/israel-officially-sanctions-torture-palestinian-prisoners-confessions-report",
-   "date": "2026-11-26T10:00:52+00:00",
-   "seen": "2026-11-26T20:32:08.627176+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Crimea",
-   "iso": "UKR",
-   "province": "Autonomous Republic of Crimea",
-   "province_id": "14850775B24260608407062",
-   "outlet": "Kyiv Independent",
-   "host": "kyivindependent.com",
-   "partisan": false,
-   "title": "Large-scale power outage hits Russian-occupied Crimea, disrupts transport",
-   "sentence": "Large-scale power outage hits Russian-occupied Crimea, disrupts transport.",
-   "url": "https://kyivindependent.com/large-scale-power-outage-hits-russian-occupied-crimea-disrupts-transport/",
-   "date": "2026-11-26T15:05:36+00:00",
-   "seen": "2026-11-26T20:32:08.627176+00:00"
-  },
-  {
    "war": "russia-ukraine",
    "sides": [
     "Russia"
@@ -52,207 +16,6 @@
    "sentence": "Fire breaks out at business premises in Khmelnytskyi district following Russian attack.",
    "url": "https://www.pravda.com.ua/eng/news/2026/11/26/8064869/",
    "date": "2026-11-26T19:24:00+00:00",
-   "seen": "2026-11-26T20:32:08.627176+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Crimea",
-   "iso": "UKR",
-   "province": "Autonomous Republic of Crimea",
-   "province_id": "14850775B24260608407062",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Large-scale power outage reported in Crimea",
-   "sentence": "A major blackout has affected Russian-occupied Crimea; Sevastopol is completely without electricity and outages have been reported in dozens of settlements across the peninsula.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/26/8064806/",
-   "date": "2026-11-26T13:24:00+00:00",
-   "seen": "2026-11-26T20:32:08.627176+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Odesa",
-   "iso": "UKR",
-   "province": "Odessa Oblast",
-   "province_id": "14850775B53240635394722",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Russian attack on Odesa kills 70-year-old man",
-   "sentence": "Russian attack on Odesa kills 70-year-old man.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/26/8064800/",
-   "date": "2026-11-26T13:06:00+00:00",
-   "seen": "2026-11-26T20:32:08.627176+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Libya",
-   "iso": "RUS",
-   "province": "Novgorod Oblast",
-   "province_id": "28173009B16533507618293",
-   "outlet": "Africanews",
-   "host": "africanews.com",
-   "partisan": false,
-   "title": "Italy's Meloni concerned after Ukraine attack on Russian ship in Libya",
-   "sentence": "Italy's Meloni concerned after Ukraine attack on Russian ship in Libya.",
-   "url": "http://www.africanews.com/2026/11/26/italys-meloni-concerned-after-ukraine-attack-on-russian-ship-in-libya/",
-   "date": "2026-11-26T15:42:06+00:00",
-   "seen": "2026-11-26T20:32:08.627176+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Marib",
-   "iso": "YEM",
-   "province": "Ma'rib Governorate",
-   "province_id": "18629408B1777518619063",
-   "outlet": "operativmm",
-   "host": "operativmm.az",
-   "partisan": false,
-   "title": "Yemen army reports clashes 80 km from Sanaa as casualties top 13,000",
-   "sentence": "Yemen’s army says it clashed with Houthi forces in Marib province, about 80 km from Sanaa.",
-   "url": "https://operativmm.az/en/post/yemen-army-reports-clashes-80-km-from-sanaa-as-casualties-top-13000/88911",
-   "date": "2026-11-26T01:42:00+00:00",
-   "seen": "2026-11-26T20:32:08.627176+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Sanaa",
-   "iso": "YEM",
-   "province": "Sanʿaʾ Governorate",
-   "province_id": "18629408B64822604790923",
-   "outlet": "operativmm",
-   "host": "operativmm.az",
-   "partisan": false,
-   "title": "Yemen army reports clashes 80 km from Sanaa as casualties top 13,000",
-   "sentence": "Yemen’s army says it clashed with Houthi forces in Marib province, about 80 km from Sanaa.",
-   "url": "https://operativmm.az/en/post/yemen-army-reports-clashes-80-km-from-sanaa-as-casualties-top-13000/88911",
-   "date": "2026-11-26T01:42:00+00:00",
-   "seen": "2026-11-26T20:32:08.627176+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Government"
-   ],
-   "place": "Sanaa",
-   "iso": "YEM",
-   "province": "Sanʿaʾ Governorate",
-   "province_id": "18629408B64822604790923",
-   "outlet": "Anadolu Agency",
-   "host": "aa.com.tr",
-   "partisan": false,
-   "title": "Yemeni army reports clashes 80 kilometers from Sanaa as casualties exceed 13,000 since August",
-   "sentence": "Yemeni army reports clashes 80 kilometers from Sanaa as casualties exceed 13,000 since August.",
-   "url": "https://www.aa.com.tr/en/middle-east/yemeni-army-reports-clashes-80-kilometers-from-sanaa-as-casualties-exceed-13-000-since-august/4139629",
-   "date": "2026-11-26T00:37:00+00:00",
-   "seen": "2026-11-26T20:32:08.627176+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Marib",
-   "iso": "YEM",
-   "province": "Ma'rib Governorate",
-   "province_id": "18629408B1777518619063",
-   "outlet": "Anadolu Agency",
-   "host": "aa.com.tr",
-   "partisan": false,
-   "title": "Yemeni army reports clashes 80 kilometers from Sanaa as casualties exceed 13,000 since August",
-   "sentence": "Army reports clashes with the Houthis in Marib and Al-Jawf and airstrikes on the group’s positions in Taiz",
-   "url": "https://www.aa.com.tr/en/middle-east/yemeni-army-reports-clashes-80-kilometers-from-sanaa-as-casualties-exceed-13-000-since-august/4139629",
-   "date": "2026-11-26T00:37:00+00:00",
-   "seen": "2026-11-26T20:32:08.627176+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Taiz",
-   "iso": "YEM",
-   "province": "Ta'izz Governorate",
-   "province_id": "18629408B66245584752084",
-   "outlet": "Anadolu Agency",
-   "host": "aa.com.tr",
-   "partisan": false,
-   "title": "Yemeni army reports clashes 80 kilometers from Sanaa as casualties exceed 13,000 since August",
-   "sentence": "Army reports clashes with the Houthis in Marib and Al-Jawf and airstrikes on the group’s positions in Taiz",
-   "url": "https://www.aa.com.tr/en/middle-east/yemeni-army-reports-clashes-80-kilometers-from-sanaa-as-casualties-exceed-13-000-since-august/4139629",
-   "date": "2026-11-26T00:37:00+00:00",
-   "seen": "2026-11-26T20:32:08.627176+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Aden",
-   "iso": "YEM",
-   "province": "‘Adan Governorate",
-   "province_id": "18629408B11945654439238",
-   "outlet": "SBS News",
-   "host": "news.sbs.co.kr",
-   "partisan": false,
-   "title": "Houthis Advance on Yemen's Interim Capital of Aden, Leaving Residents Terrified and Preparing to Flee",
-   "sentence": "Houthis Advance on Yemen's Interim Capital of Aden, Leaving Residents Terrified and Preparing to Flee.",
-   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008864233",
-   "date": "2026-11-26T01:23:00+00:00",
-   "seen": "2026-11-26T20:32:08.627176+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis",
-    "Government"
-   ],
-   "place": "Yemeni",
-   "iso": "YEM",
-   "province": "Hadhramaut",
-   "province_id": "18629408B49078263925584",
-   "outlet": "The Chosun Ilbo on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Iran-backed Houthis advance toward Yemeni government's Aden stronghold",
-   "sentence": "Iran-backed Houthis advance toward Yemeni government's Aden stronghold.",
-   "url": "https://www.msn.com/en-xl/news/other/iran-backed-houthis-advance-toward-yemeni-governments-aden-stronghold/ar-AA2iguRj",
-   "date": "2026-11-26T06:26:15+00:00",
-   "seen": "2026-11-26T20:32:08.627176+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel",
-    "Hamas"
-   ],
-   "place": "Gaza",
-   "iso": "PSE",
-   "province": "Gaza",
-   "province_id": "83478781B7121896376882",
-   "outlet": "The Jerusalem Post on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "After losing his leg in a Hamas ambush in Gaza, IDF veteran sets sights on 2028 Paralympics",
-   "sentence": "After losing his leg in a Hamas ambush in Gaza, IDF veteran sets sights on 2028 Paralympics.",
-   "url": "https://www.msn.com/en-ca/news/other/after-losing-his-leg-in-a-hamas-ambush-in-gaza-idf-veteran-sets-sights-on-2028-paralympics/ar-AA2iiKkF",
-   "date": "2026-11-25T22:35:00+00:00",
    "seen": "2026-11-26T20:32:08.627176+00:00"
   },
   {
@@ -9327,6 +9090,393 @@
    "url": "https://www.iranintl.com/en/202612259213",
    "date": "2026-12-24T19:36:00+00:00",
    "seen": "2026-12-25T17:57:04.775716+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Bryansk Oblast",
+   "iso": "RUS",
+   "province": "Bryansk Oblast",
+   "province_id": "28173009B9124867987859",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Ukraine's defence forces strike Russian UAV ground control station and mesh network repeater",
+   "sentence": "Ukraine's General Staff said defence forces struck a Russian UAV ground control station in occupied Kherson Oblast and a mesh repeater in Bryansk Oblast.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/26/8069534/",
+   "date": "2026-12-26T15:14:00+00:00",
+   "seen": "2026-12-26T16:58:39.491886+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Kherson Oblast",
+   "iso": "UKR",
+   "province": "Kherson Oblast",
+   "province_id": "14850775B65901307765467",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Ukraine's defence forces strike Russian UAV ground control station and mesh network repeater",
+   "sentence": "Ukraine's General Staff said defence forces struck a Russian UAV ground control station in occupied Kherson Oblast and a mesh repeater in Bryansk Oblast.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/26/8069534/",
+   "date": "2026-12-26T15:14:00+00:00",
+   "seen": "2026-12-26T16:58:39.491886+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Donetsk Oblast",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Russians lost 350 troops in 12 hours in pre-Christmas assault they spent month preparing – Azov Corps",
+   "sentence": "Russian forces lost 350 soldiers killed or wounded and 142 pieces of equipment during a large-scale assault in Donetsk Oblast on 21 December, Ukraine's Azov Corps reports.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/26/8069502/",
+   "date": "2026-12-26T10:03:00+00:00",
+   "seen": "2026-12-26T16:58:39.491886+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Odesa Oblast",
+   "iso": "UKR",
+   "province": "Odessa Oblast",
+   "province_id": "14850775B53240635394722",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "House catches fire as Russia attacks Odesa Oblast again",
+   "sentence": "A Russian attack on Odesa Oblast damaged a house in Bilhorod-Dnistrovskyi and set its roof alight.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/26/8069499/",
+   "date": "2026-12-26T09:26:00+00:00",
+   "seen": "2026-12-26T16:58:39.491886+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Oleshky",
+   "iso": "UKR",
+   "province": "Kherson Oblast",
+   "province_id": "14850775B65901307765467",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Christmas mail: Ukrainian military deliver food parcels to occupied Oleshky",
+   "sentence": "Christmas mail: Ukrainian military deliver food parcels to occupied Oleshky.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/26/8069497/",
+   "date": "2026-12-26T09:07:00+00:00",
+   "seen": "2026-12-26T16:58:39.491886+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Gaza",
+   "iso": "PSE",
+   "province": "Gaza",
+   "province_id": "83478781B7121896376882",
+   "outlet": "Al Jazeera",
+   "host": "aljazeera.com",
+   "partisan": false,
+   "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+   "sentence": "Israeli attacks on Gaza kill at least four Palestinians, wound girl.",
+   "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+   "date": "2026-12-26T13:13:59+00:00",
+   "seen": "2026-12-26T16:58:39.491886+00:00"
+  },
+  {
+   "war": "sudan",
+   "sides": [
+    "RSF"
+   ],
+   "place": "Sudan",
+   "iso": "SDN",
+   "province": "North Kordofan",
+   "province_id": "86620642B75144405979625",
+   "outlet": "The Hindu",
+   "host": "thehindu.com",
+   "partisan": false,
+   "title": "Ethiopia rejects Sudan's accusations of supporting RSF attacks",
+   "sentence": "A day earlier, Ethiopian Prime Minister Abiy Ahmed said his government had instructed RSF fighters \"to stay away from\" the border and pledged to prevent attacks on Sudan from his country",
+   "url": "https://www.thehindu.com/news/international/ethiopia-rejects-sudans-accusations-of-supporting-rsf-attacks/article71859110.ece",
+   "date": "2026-12-26T12:33:33+00:00",
+   "seen": "2026-12-26T16:58:39.491886+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Druzhkivka",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "Around Prague",
+   "host": "aroundprague.cz",
+   "partisan": false,
+   "title": "Azov says assault near Druzhkivka repelled, up to 350 Russian losses",
+   "sentence": "Azov says assault near Druzhkivka repelled, up to 350 Russian losses.",
+   "url": "https://aroundprague.cz/en/news/war-in-ukraine/azov-says-russian-assault-near-druzhkivka-was-repelled-with-up-to-350-casualties",
+   "date": "2026-12-26T07:14:00+00:00",
+   "seen": "2026-12-26T16:58:39.491886+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Belgorod",
+   "iso": "RUS",
+   "province": "Belgorod Oblast",
+   "province_id": "28173009B21416061393121",
+   "outlet": "Nasha Niva",
+   "host": "nashaniva.com",
+   "partisan": false,
+   "title": "“I didn’t sign up to be cannon fodder.” An American went to fight for Russia and find an Orthodox wife, and now fears his own side will kill him",
+   "sentence": "US citizen Caleb Ortiz Edwin, who fought in the Russian army, recorded a video message from a hospital in Belgorod.",
+   "url": "https://nashaniva.com/en/412447",
+   "date": "2026-12-26T00:35:00+00:00",
+   "seen": "2026-12-26T16:58:39.491886+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Donetsk Oblast",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "Ukrainska Pravda on MSN",
+   "host": "msn.com",
+   "partisan": false,
+   "title": "Russians lose 350 troops in 12 hours in pre-Christmas assault they spent month preparing – Azov Corps",
+   "sentence": "Russian forces lost 350 soldiers killed or wounded and 142 pieces of equipment during a large-scale assault in Donetsk Oblast on 21 December, Ukraine's Azov Corps reports.",
+   "url": "https://www.msn.com/en-us/news/other/russians-lose-350-troops-in-12-hours-in-pre-christmas-assault-they-spent-month-preparing-azov-corps/ar-AA2kmqAv",
+   "date": "2026-12-26T02:03:00+00:00",
+   "seen": "2026-12-26T16:58:39.491886+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Donetsk",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "militarnyi",
+   "host": "militarnyi.com",
+   "partisan": false,
+   "title": "350 Killed and Wounded, Dozens of Vehicles: Defense Forces Repel Russian Assault on Pokrovsk Axis",
+   "sentence": "Russian forces spent a month preparing for the offensive but lost 350 personnel during the assault in the Donetsk region.",
+   "url": "https://militarnyi.com/en/news/350-killed-and-wounded-dozens-of-vehicles-defense-forces-repel-russian-assault-on-pokrovsk-axis/",
+   "date": "2026-12-26T03:56:00+00:00",
+   "seen": "2026-12-26T16:58:39.491886+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Druzhkivka",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "Ukrinform",
+   "host": "ukrinform.net",
+   "partisan": true,
+   "title": "Ukrainian forces repel 12-hour Russian assault near Druzhkivka, inflicting 350 casualties",
+   "sentence": "Ukrainian forces repel 12-hour Russian assault near Druzhkivka, inflicting 350 casualties.",
+   "url": "https://www.ukrinform.net/rubric-ato/4199081-ukrainian-forces-repel-12hour-russian-assault-near-druzhkivka-inflicting-350-casualties.html",
+   "date": "2026-12-26T03:24:00+00:00",
+   "seen": "2026-12-26T16:58:39.491886+00:00"
+  },
+  {
+   "war": "sudan",
+   "sides": [
+    "SAF"
+   ],
+   "place": "Gedaref",
+   "iso": "SDN",
+   "province": "Gedaref",
+   "province_id": "86620642B51630913908628",
+   "outlet": "Sudan Tribune",
+   "host": "sudantribune.com",
+   "partisan": false,
+   "title": "Sudan’s army accuses Ethiopia of joining attack on Gedaref state",
+   "sentence": "Sudan’s army accuses Ethiopia of joining attack on Gedaref state.",
+   "url": "https://sudantribune.com/article/322755",
+   "date": "2026-12-26T06:35:00+00:00",
+   "seen": "2026-12-26T16:58:39.491886+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "National Guard",
+   "iso": "RUS",
+   "province": "Moscow",
+   "province_id": "28173009B19676032168465",
+   "outlet": "Ukrainian National News",
+   "host": "unn.ua",
+   "partisan": false,
+   "title": "Defense Forces repelled a 12-hour assault on the approaches to Druzhkivka: \"Azov\" showed video",
+   "sentence": "Slider ✎ Units of the 1st Corps of the National Guard of Ukraine, \"Azov,\" repelled an enemy assault.",
+   "url": "https://unn.ua/en/news/the-defense-forces-repelled-a-12-hour-assault-on-the-approaches-to-druzhkivka-azov-showed-video",
+   "date": "2026-12-25T17:24:00+00:00",
+   "seen": "2026-12-26T16:58:39.491886+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "alquds",
+   "host": "alquds.com",
+   "partisan": false,
+   "title": "Houthis announce control of Al-Arous Mountain in Taiz amid fears of a worsening humanitarian crisis",
+   "sentence": "The Houthis announced their control over the strategic Al-Arous Mountain in Taiz, sparking fears that fighting will move into the city and exacerbate the ...",
+   "url": "https://alquds.com/en/posts/532674-houthis-announce-control-of-al-arous-mountain-in-taiz-amid-fears-of-a-worsening",
+   "date": "2026-12-26T02:02:00+00:00",
+   "seen": "2026-12-26T16:58:39.491886+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Al Jazeera on MSN",
+   "host": "msn.com",
+   "partisan": false,
+   "title": "Air attack kills two at Yemen fuel port",
+   "sentence": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.",
+   "url": "https://www.msn.com/en-us/news/world/air-attack-kills-two-at-yemen-fuel-port/ar-AA2kl1hb",
+   "date": "2026-12-25T09:51:58+00:00",
+   "seen": "2026-12-26T16:58:39.491886+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Al Jazeera on MSN",
+   "host": "msn.com",
+   "partisan": false,
+   "title": "Air attack kills two at Yemen fuel port",
+   "sentence": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.",
+   "url": "https://www.msn.com/en-us/news/other/air-attack-kills-two-at-yemen-fuel-port/ar-AA2kl1hb",
+   "date": "2026-12-25T09:51:58+00:00",
+   "seen": "2026-12-26T16:58:39.491886+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis",
+    "Government"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Arab News Japan",
+   "host": "arabnews.jp",
+   "partisan": false,
+   "title": "‘Dawn of Yemen’ combat missions continue against Houthis",
+   "sentence": "RIYADH: Yemeni government troops continue to carry out combat missions against the Houthis under the ‘Dawn of Yemen’ operation, hitting targets in military fronts from Taiz to ...",
+   "url": "https://www.arabnews.jp/en/middle-east/dawn-of-yemen-combat-missions-continue-against-houthis-3002084",
+   "date": "2026-12-26T05:03:00+00:00",
+   "seen": "2026-12-26T16:58:39.491886+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis",
+    "Government"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "english.ajel",
+   "host": "english.ajel.sa",
+   "partisan": false,
+   "title": "Artillery shelling and fierce fighting in Taiz as government forces repel Houthi attempt to storm city",
+   "sentence": "Artillery shelling and fierce fighting in Taiz as government forces repel Houthi attempt to storm city.",
+   "url": "https://english.ajel.sa/world/sqc60syw8",
+   "date": "2026-12-25T13:55:00+00:00",
+   "seen": "2026-12-26T16:58:39.491886+00:00"
+  },
+  {
+   "war": "sudan",
+   "sides": [
+    "SAF",
+    "RSF"
+   ],
+   "place": "Sudan",
+   "iso": "SDN",
+   "province": "North Kordofan",
+   "province_id": "86620642B75144405979625",
+   "outlet": "africa.dailynewsegypt",
+   "host": "africa.dailynewsegypt.com",
+   "partisan": false,
+   "title": "Sudan’s army and RSF militia both claim control of Gallabat",
+   "sentence": "Gallabat, on Sudan's border with Ethiopia, is claimed by the RSF militia and by Sudan's army after Friday's fighting.",
+   "url": "https://africa.dailynewsegypt.com/gallabat-rsf-militia-claim/",
+   "date": "2026-12-25T14:42:00+00:00",
+   "seen": "2026-12-26T16:58:39.491886+00:00"
+  },
+  {
+   "war": "sudan",
+   "sides": [
+    "SAF",
+    "RSF"
+   ],
+   "place": "Sudan",
+   "iso": "SDN",
+   "province": "North Kordofan",
+   "province_id": "86620642B75144405979625",
+   "outlet": "Al-Monitor",
+   "host": "al-monitor.com",
+   "partisan": false,
+   "title": "Sudan's military and rival RSF battle near Ethiopian border",
+   "sentence": "The rival armies in Sudan's civil war clashed near the border with Ethiopia on Friday after the Sudanese Armed Forces and local residents said the paramilitary Rapid Support Forces had launched an ...",
+   "url": "https://www.al-monitor.com/originals/2026/12/sudans-military-and-rival-rsf-battle-near-ethiopian-border",
+   "date": "2026-12-25T13:19:00+00:00",
+   "seen": "2026-12-26T16:58:39.491886+00:00"
   }
  ],
  "truce": [
@@ -9899,6 +10049,76 @@
    "sentence": "DRC: Fear of renewed fighting overshadows Christmas in Uvira.",
    "url": "https://www.msn.com/en-xl/africa/top-stories/drc-fear-of-renewed-fighting-overshadows-christmas-in-uvira/ar-AA2kjuf6",
    "date": "2026-12-25T02:50:00+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "The Guardian",
+   "partisan": false,
+   "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+   "sentence": "One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least 12 shortly after a 48-hour Christmas ceasefire ended with Moscow ignoring calls to extend a Christmas truce ",
+   "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+   "date": "2026-12-26T14:39:23+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "France 24",
+   "partisan": false,
+   "title": "Ukraine war live: Russian strikes on Kyiv leave more than 3,000 residential buildings without heat",
+   "sentence": "More than 3,000 residential apartment blocks in Kyiv were left without heat in near-freezing temperatures after Russia launched an attack \"less than an hour\" after a 48-hour Christmas ceasefire ended, President Volodymyr Zelensky said on Saturday.",
+   "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+   "date": "2026-12-26T06:05:34+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "NPR",
+   "partisan": false,
+   "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+   "sentence": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+   "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+   "date": "2026-12-26T09:09:57+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "CBC News",
+   "partisan": false,
+   "title": "Kyiv hit by Russia after truce ends, Finland probes suspected Russian airspace breach",
+   "sentence": "Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrainian authorities said.",
+   "url": "https://www.cbc.ca/news/world/russia-strikes-ukraine-finland-airspace-9.7474971?cmp=rss",
+   "date": "2026-12-26T13:22:13+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "South China Morning Post",
+   "partisan": false,
+   "title": "Ukraine’s Kyiv ‘under ballistic missile attack’ after Christmas truce ends",
+   "sentence": "Russia pounded Ukrainian cities with resumed attacks overnight into Saturday, Kyiv said, as a brief Christmas ceasefire ended with Moscow refusing calls to extend it.",
+   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says",
+   "date": "2026-12-26T02:00:36+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "Sky News",
+   "partisan": false,
+   "title": "Ukraine war latest: One killed in 'ballistic missile attack' on Kyiv - hours after ceasefire ended",
+   "sentence": "hours after ceasefire ended.",
+   "url": "https://news.sky.com/story/ukraine-russia-war-latest-kyiv-sailing-close-to-the-wind-as-airborne-counteroffensive-begins-russian-spy-whale-in-swedish-waters-12541713",
+   "date": "2026-12-25T23:40:00+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "Yahoo News New Zealand",
+   "partisan": false,
+   "title": "Ukraine-Russia war latest: One killed in missile attack on Kyiv as Christmas ceasefire ends",
+   "sentence": "The Ukrainian capital of Kyiv came under attack after a 48-hour Christmas ceasefire ended, leaving at least 11 people injured.",
+   "url": "https://nz.news.yahoo.com/ukraine-russia-war-latest-kyiv-065457256.html",
+   "date": "2026-12-25T17:05:00+00:00"
   }
  ],
  "withdrawals": [],

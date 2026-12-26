@@ -6410,5 +6410,79 @@
  "Wagner|RUS,UKR": [],
  "Wagner|BFA,MLI,NER": [],
  "Iran-backed Houthis|YEM": [],
- "Iran-backed Houthis|MMR": []
+ "Iran-backed Houthis|MMR": [],
+ "Lake Chad|SDN": [
+  {
+   "qid": "Q575245",
+   "iso": "SDN",
+   "lat": 16.5,
+   "lon": 18
+  }
+ ],
+ "Lake Chad|MMR": [],
+ "Lake Chad|BFA,MLI,NER": [],
+ "Bilhorod-Dnistrovskyi|RUS,UKR": [
+  {
+   "qid": "Q672990",
+   "iso": "UKR",
+   "lat": 46.193917,
+   "lon": 30.341111
+  },
+  {
+   "qid": "Q2034651",
+   "iso": "UKR",
+   "lat": 46.16666667,
+   "lon": 30.16666667
+  },
+  {
+   "qid": "Q103842889",
+   "iso": "UKR",
+   "lat": 46.01384,
+   "lon": 29.940205
+  },
+  {
+   "qid": "Q12086551",
+   "iso": "UKR",
+   "lat": 46.1847,
+   "lon": 30.3392
+  },
+  {
+   "qid": "Q1968086",
+   "iso": "UKR",
+   "lat": 46.200588,
+   "lon": 30.350702
+  },
+  {
+   "qid": "Q106103924",
+   "iso": "UKR",
+   "lat": 46.192222,
+   "lon": 30.333333
+  },
+  {
+   "qid": "Q20829639",
+   "iso": "UKR",
+   "lat": 46.191896,
+   "lon": 30.336637
+  },
+  {
+   "qid": "Q44548829",
+   "iso": "UKR",
+   "lat": 46.194455555556,
+   "lon": 30.343166666667
+  }
+ ],
+ "Oleshky|MMR": [],
+ "Al Batha|LBN": [],
+ "Iraq's Dhi Qar|LBN": [],
+ "Kuwait|LBN": [],
+ "Mount al-Arous|YEM": [],
+ "Belgorod|SDN": [],
+ "Vehicles|RUS,UKR": [],
+ "Pokrovsk Axis|RUS,UKR": [],
+ "Azov Group|RUS,UKR": [],
+ "Yemen’s Houthi-run Ras|YEM": [],
+ "Strait|YEM": [],
+ "Mount Sabir|YEM": [],
+ "Ethiopian|MMR": [],
+ "Imminent Clash Between|LBN": []
 }
