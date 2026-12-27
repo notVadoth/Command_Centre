@@ -6484,5 +6484,33 @@
  "Strait|YEM": [],
  "Mount Sabir|YEM": [],
  "Ethiopian|MMR": [],
- "Imminent Clash Between|LBN": []
+ "Imminent Clash Between|LBN": [],
+ "Hezbollah|MMR": [],
+ "Mount Lebanon|MMR": [],
+ "Mount Lebanon|PSE": [],
+ "Mount Lebanon|LBN": [
+  {
+   "qid": "Q333711",
+   "iso": "LBN",
+   "lat": 34.30083333333334,
+   "lon": 36.115833333333335
+  },
+  {
+   "qid": "Q216945",
+   "iso": "LBN",
+   "lat": 33.833333333333,
+   "lon": 35.533333333333
+  }
+ ],
+ "Kyiv's Desnianskyi|RUS,UKR": [],
+ "Saudi Arabia’s Jeddah|YEM": [],
+ "PLA Daily|MMR": [],
+ "Nabi Chit|LBN": [],
+ "Doha al-Hoss|PSE": [],
+ "Doha al-Hoss|LBN": [],
+ "Dec|PSE": [],
+ "Dec|LBN": [],
+ "Houthi-Saudi Attacks|YEM": [],
+ "Saudi Capital|YEM": [],
+ "Sabr Front|YEM": []
 }
