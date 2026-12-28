@@ -6512,5 +6512,97 @@
  "Dec|LBN": [],
  "Houthi-Saudi Attacks|YEM": [],
  "Saudi Capital|YEM": [],
- "Sabr Front|YEM": []
+ "Sabr Front|YEM": [],
+ "Bekaa|MMR": [],
+ "Bekaa|PSE": [],
+ "Bekaa|LBN": [
+  {
+   "qid": "Q319632",
+   "iso": "LBN",
+   "lat": 33.833333333333,
+   "lon": 35.9
+  },
+  {
+   "qid": "Q3551795",
+   "iso": "LBN",
+   "lat": 33.88472222,
+   "lon": 35.49555556
+  },
+  {
+   "qid": "Q202322",
+   "iso": "LBN",
+   "lat": 34.008888888889,
+   "lon": 36.145277777778
+  },
+  {
+   "qid": "Q4881577",
+   "iso": "LBN",
+   "lat": 34.24027778,
+   "lon": 36.00277778
+  },
+  {
+   "qid": "Q21576015",
+   "iso": "LBN",
+   "lat": 33.833333333333,
+   "lon": 36
+  }
+ ],
+ "Nordic|RUS,UKR": [],
+ "Cuban|MMR": [],
+ "Havana|MMR": [],
+ "Cuba|RUS,UKR": [],
+ "Cuba|MMR": [],
+ "Finnish|RUS,UKR": [
+  {
+   "qid": "Q1412",
+   "iso": "RUS",
+   "lat": 62,
+   "lon": 26
+  }
+ ],
+ "Africa|MMR": [],
+ "Abu Zabad|MMR": [],
+ "Beijing|MMR": [],
+ "Caracas|MMR": [],
+ "Venezuelan|MMR": [],
+ "Lebanese|MMR": [],
+ "Latin America|MMR": [],
+ "Addis Ababa|SDN": [],
+ "Taiz Military Axis|SOM": [],
+ "Yemen’s Taiz Province|YEM": [],
+ "Yemens Taiz|YEM": [],
+ "Yemens Taiz|SOM": [],
+ "Fourth Military Region|MMR": [],
+ "Gadaref|SDN": [
+  {
+   "qid": "Q309478",
+   "iso": "SDN",
+   "lat": 13.85917,
+   "lon": 34.92528
+  },
+  {
+   "qid": "Q311199",
+   "iso": "SDN",
+   "lat": 14.033333333333,
+   "lon": 35.383333333333
+  }
+ ],
+ "Al Qalabat|SDN": [],
+ "Gallabat|SDN": [
+  {
+   "qid": "Q1014416",
+   "iso": "SDN",
+   "lat": 12.96666667,
+   "lon": 36.15
+  }
+ ],
+ "Christmas Day|SDN": [],
+ "Chad|PSE": [],
+ "Sahel|PSE": [],
+ "Chad|LBN": [],
+ "Sahel|LBN": [],
+ "Niger|SDN": [],
+ "Niger|BFA,MLI,NER": [],
+ "Haredi|PSE": [],
+ "Haredi|LBN": []
 }
