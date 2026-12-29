@@ -6604,5 +6604,48 @@
  "Niger|SDN": [],
  "Niger|BFA,MLI,NER": [],
  "Haredi|PSE": [],
- "Haredi|LBN": []
+ "Haredi|LBN": [],
+ "Alexander Nevsky Military|RUS,UKR": [],
+ "Gyumri|RUS,UKR": [],
+ "Bokovoye|RUS,UKR": [],
+ "Bokovoye|SDN": [],
+ "Belozerskoye|SDN": [],
+ "Novopskovsky|RUS,UKR": [
+  {
+   "qid": "Q427188",
+   "iso": "UKR",
+   "lat": 49.62361111,
+   "lon": 39.1275
+  }
+ ],
+ "Pigs|MMR": [],
+ "Ad al-Khair|SDN": [],
+ "Air Assault Forces|RUS,UKR": [],
+ "Novokasianivka|RUS,UKR": [
+  {
+   "qid": "Q4324198",
+   "iso": "UKR",
+   "lat": 47.95207791712,
+   "lon": 36.052516059375
+  }
+ ],
+ "Lahj|MMR": [],
+ "Yemen’s Red Sea|YEM": [],
+ "Tubas|PSE": [
+  {
+   "qid": "Q275919",
+   "iso": "PSE",
+   "lat": 32.322222222222,
+   "lon": 35.368611111111
+  },
+  {
+   "qid": "Q948228",
+   "iso": "PSE",
+   "lat": 32.323889,
+   "lon": 35.486528
+  }
+ ],
+ "Tubas|LBN": [],
+ "Hizbullah|PSE": [],
+ "Hizbullah|LBN": []
 }

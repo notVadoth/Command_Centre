@@ -1,6 +1,6 @@
 // written by trawler.py — loaded automatically by commandcenter-map.html
 window.TRAWLER_GROUPINGS = {
- "generated": "2026-12-28T21:41:05.004414+00:00",
+ "generated": "2026-12-29T19:05:40.706164+00:00",
  "extractor": "rules",
  "verification": {
   "wikidata": true,
@@ -13,7 +13,7 @@ window.TRAWLER_GROUPINGS = {
    "conflict": "Wikidata contradicts the claim — review"
   }
  },
- "articles_in_store": 6614,
+ "articles_in_store": 6726,
  "blocs": {
   "EU": {
    "name": "European Union",
@@ -2644,6 +2644,16 @@ window.TRAWLER_GROUPINGS = {
        "sentence": "In a Q&A with journalists, Rutte said that Ukraine remains on a “irreversible” path to Nato membership, but hinted there are divisions among the alliance’s 32 members. (Rutte has previously suggested that Germany, Slovakia, Hungary and the US were holding back Ukraine’s accession to the alliance).",
        "hedged": false,
        "syndicated_copy": false
+      },
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "Finland boosts air defences after shooting down Russian missile",
+       "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+       "date": "2026-12-29T15:53:32+00:00",
+       "sentence": "Following Russia’s full-scale invasion of Ukraine, Finland, which shares a 1,340km (830-mile) border with Russia, ended decades of its Cold War-era neutrality by joining NATO in 2023.",
+       "hedged": false,
+       "syndicated_copy": false
       }
      ]
     },
@@ -3068,6 +3078,16 @@ window.TRAWLER_GROUPINGS = {
        "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785?cmp=rss",
        "date": "2026-12-28T19:13:58+00:00",
        "sentence": "Finland, which shares a 1,340-kilometre eastern land border with Russia, joined the NATO alliance in 2023 in response to Russia's full-scale invasion of Ukraine, ending decades of neutrality that had survived the Cold War.",
+       "hedged": false,
+       "syndicated_copy": false
+      },
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "Finland boosts air defences after shooting down Russian missile",
+       "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+       "date": "2026-12-29T15:53:32+00:00",
+       "sentence": "Following Russia’s full-scale invasion of Ukraine, Finland, which shares a 1,340km (830-mile) border with Russia, ended decades of its Cold War-era neutrality by joining NATO in 2023.",
        "hedged": false,
        "syndicated_copy": false
       }
@@ -4434,6 +4454,16 @@ window.TRAWLER_GROUPINGS = {
        "date": "2026-12-11T05:00:47+00:00",
        "sentence": "In recent weeks the UAE, in an apparent attempt to resolve the impasse, has released a British businessman from jail and exited the Quad diplomatic alliance, saying it would confine itself to humanitarian work in Sudan, an undertaking that has been challenged.",
        "hedged": true,
+       "syndicated_copy": false
+      },
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+       "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
+       "date": "2026-12-29T11:55:12+00:00",
+       "sentence": "This month, the UAE withdrew from the mediation group known as the Quad, which it created with the United States, Saudi Arabia and Egypt.",
+       "hedged": false,
        "syndicated_copy": false
       }
      ]
@@ -7956,6 +7986,16 @@ window.TRAWLER_GROUPINGS = {
      "sentence": "In a Q&A with journalists, Rutte said that Ukraine remains on a “irreversible” path to Nato membership, but hinted there are divisions among the alliance’s 32 members. (Rutte has previously suggested that Germany, Slovakia, Hungary and the US were holding back Ukraine’s accession to the alliance).",
      "hedged": false,
      "syndicated_copy": false
+    },
+    {
+     "source": "Al Jazeera",
+     "domain": "aljazeera.com",
+     "title": "Finland boosts air defences after shooting down Russian missile",
+     "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+     "date": "2026-12-29T15:53:32+00:00",
+     "sentence": "Following Russia’s full-scale invasion of Ukraine, Finland, which shares a 1,340km (830-mile) border with Russia, ended decades of its Cold War-era neutrality by joining NATO in 2023.",
+     "hedged": false,
+     "syndicated_copy": false
     }
    ]
   },
@@ -8434,6 +8474,16 @@ window.TRAWLER_GROUPINGS = {
      "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785?cmp=rss",
      "date": "2026-12-28T19:13:58+00:00",
      "sentence": "Finland, which shares a 1,340-kilometre eastern land border with Russia, joined the NATO alliance in 2023 in response to Russia's full-scale invasion of Ukraine, ending decades of neutrality that had survived the Cold War.",
+     "hedged": false,
+     "syndicated_copy": false
+    },
+    {
+     "source": "Al Jazeera",
+     "domain": "aljazeera.com",
+     "title": "Finland boosts air defences after shooting down Russian missile",
+     "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+     "date": "2026-12-29T15:53:32+00:00",
+     "sentence": "Following Russia’s full-scale invasion of Ukraine, Finland, which shares a 1,340km (830-mile) border with Russia, ended decades of its Cold War-era neutrality by joining NATO in 2023.",
      "hedged": false,
      "syndicated_copy": false
     }
@@ -9215,6 +9265,16 @@ window.TRAWLER_GROUPINGS = {
      "date": "2026-12-11T05:00:47+00:00",
      "sentence": "In recent weeks the UAE, in an apparent attempt to resolve the impasse, has released a British businessman from jail and exited the Quad diplomatic alliance, saying it would confine itself to humanitarian work in Sudan, an undertaking that has been challenged.",
      "hedged": true,
+     "syndicated_copy": false
+    },
+    {
+     "source": "Al Jazeera",
+     "domain": "aljazeera.com",
+     "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+     "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
+     "date": "2026-12-29T11:55:12+00:00",
+     "sentence": "This month, the UAE withdrew from the mediation group known as the Quad, which it created with the United States, Saudi Arabia and Egypt.",
+     "hedged": false,
      "syndicated_copy": false
     }
    ]

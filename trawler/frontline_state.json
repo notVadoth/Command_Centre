@@ -1,24 +1,6 @@
 {
  "reports": [
   {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "Gaza",
-   "iso": "PSE",
-   "province": "Gaza",
-   "province_id": "83478781B7121896376882",
-   "outlet": "France 24",
-   "host": "france24.com",
-   "partisan": false,
-   "title": "Two staff killed in Israeli attacks in Gaza: MSF demands accountability",
-   "sentence": "Two staff killed in Israeli attacks in Gaza: MSF demands accountability.",
-   "url": "https://www.france24.com/en/two-staff-killed-in-israeli-attacks-in-gaza-msf-demands-accountability",
-   "date": "2026-11-29T11:54:58+00:00",
-   "seen": "2026-11-29T19:34:28.663208+00:00"
-  },
-  {
    "war": "russia-ukraine",
    "sides": [
     "Russia"
@@ -34,368 +16,6 @@
    "sentence": "The drone fell in Cayeli, a coastal district of Turkey's Rize Province, roughly 675 km (420 miles) from Russian-occupied Crimea.",
    "url": "https://kyivindependent.com/apparent-ukrainian-drone-crashes-in-turkey-media-reports/",
    "date": "2026-11-29T19:11:24+00:00",
-   "seen": "2026-11-29T19:34:28.663208+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Zaporizhzhia Oblast",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "Kyiv Independent",
-   "host": "kyivindependent.com",
-   "partisan": false,
-   "title": "Ukraine war latest: Ukraine hits Russia's elite 'Rubicon' drone unit base in occupied Zaporizhzhia Oblast",
-   "sentence": "Ukraine war latest: Ukraine hits Russia's elite 'Rubicon' drone unit base in occupied Zaporizhzhia Oblast.",
-   "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/",
-   "date": "2026-11-29T17:56:34+00:00",
-   "seen": "2026-11-29T19:34:28.663208+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Odesa",
-   "iso": "UKR",
-   "province": "Odessa Oblast",
-   "province_id": "14850775B53240635394722",
-   "outlet": "Kyiv Independent",
-   "host": "kyivindependent.com",
-   "partisan": false,
-   "title": "Elderly woman killed, others injured in Russian attack on Odesa",
-   "sentence": "Elderly woman killed, others injured in Russian attack on Odesa.",
-   "url": "https://kyivindependent.com/elderly-woman-killed-others-injured-in-russian-attack-on-odesa/",
-   "date": "2026-11-29T05:08:50+00:00",
-   "seen": "2026-11-29T19:34:28.663208+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Zaporizhzhia",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "Kyiv Independent",
-   "host": "kyivindependent.com",
-   "partisan": false,
-   "title": "Russian attack on Zaporizhzhia kills 1, injures 2, including child",
-   "sentence": "Russian attack on Zaporizhzhia kills 1, injures 2, including child.",
-   "url": "https://kyivindependent.com/russian-attack-on-zaporizhzhia-kills-1-injures-2-including-child/",
-   "date": "2026-11-29T02:57:29+00:00",
-   "seen": "2026-11-29T19:34:28.663208+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Vinnytsia",
-   "iso": "UKR",
-   "province": "Vinnytsia Oblast",
-   "province_id": "14850775B93300237551625",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Two hospital staff injured in Russian attack on Vinnytsia",
-   "sentence": "Two hospital staff injured in Russian attack on Vinnytsia.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065250/",
-   "date": "2026-11-29T18:12:00+00:00",
-   "seen": "2026-11-29T19:34:28.663208+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Dnipro",
-   "iso": "UKR",
-   "province": "Dnipropetrovsk Oblast",
-   "province_id": "14850775B41808765507575",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Six-year-old boy injured and apartment block ablaze in Dnipro due to Russian attack",
-   "sentence": "Six-year-old boy injured and apartment block ablaze in Dnipro due to Russian attack.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065240/",
-   "date": "2026-11-29T16:21:00+00:00",
-   "seen": "2026-11-29T19:34:28.663208+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Rivne Oblast",
-   "iso": "UKR",
-   "province": "Rivne Oblast",
-   "province_id": "14850775B83802928232754",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Thirteen injured as Russians attack Rivne Oblast throughout the day",
-   "sentence": "Oleksandr Koval has said Russian attacks on Rivne Oblast on 29 November have injured 13 civilians, five of them seriously.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065229/",
-   "date": "2026-11-29T15:34:00+00:00",
-   "seen": "2026-11-29T19:34:28.663208+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Kostiantynivka",
-   "iso": "UKR",
-   "province": "Donetsk Oblast",
-   "province_id": "14850775B15615817748403",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Zelenskyy on Kostiantynivka: \"We must do everything possible to continue destroying the occupiers\"",
-   "sentence": "President Volodymyr Zelenskyy has described the frontline situation as difficult but stable, praised Airborne Assault Forces in Kostiantynivka, Donetsk Oblast, and received an intelligence briefing on Russian missile production and stockpiling",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065220/",
-   "date": "2026-11-29T14:17:00+00:00",
-   "seen": "2026-11-29T19:34:28.663208+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Zhytomyr Oblast",
-   "iso": "UKR",
-   "province": "Zhytomyr Oblast",
-   "province_id": "14850775B79197734087513",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "One injured in Russian attack on businesses and student accommodation in Zhytomyr Oblast",
-   "sentence": "One injured in Russian attack on businesses and student accommodation in Zhytomyr Oblast.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065216/",
-   "date": "2026-11-29T13:44:00+00:00",
-   "seen": "2026-11-29T19:34:28.663208+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "Al-Aqsa Mosque",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Al Jazeera",
-   "host": "aljazeera.com",
-   "partisan": false,
-   "title": "Israeli politician vows to build Jewish temple at Al-Aqsa",
-   "sentence": "Israeli politician Moshe Feiglin vowed to build a Jewish temple at Al-Aqsa Mosque in occupied East Jerusalem.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/israeli-politician-vows-to-build-jewish-temple-at-al-aqsa?traffic_source=rss",
-   "date": "2026-11-29T17:20:51+00:00",
-   "seen": "2026-11-29T19:34:28.663208+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "Jericho",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Al Jazeera",
-   "host": "aljazeera.com",
-   "partisan": false,
-   "title": "Israeli settlers assault Spanish journalist as troops stand by",
-   "sentence": "Video published by Telecinco shows a reporter pushed into a wall by a settler in Jericho as Israeli soldiers look on.",
-   "url": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss",
-   "date": "2026-11-29T15:58:52+00:00",
-   "seen": "2026-11-29T19:34:28.663208+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "Gaza",
-   "iso": "PSE",
-   "province": "Gaza",
-   "province_id": "83478781B7121896376882",
-   "outlet": "Anadolu Agency",
-   "host": "aa.com.tr",
-   "partisan": false,
-   "title": "2 Palestinians killed, others wounded in Israel's ongoing attacks on Gaza",
-   "sentence": "2 Palestinians killed, others wounded in Israel's ongoing attacks on Gaza.",
-   "url": "https://www.aa.com.tr/en/middle-east/2-palestinians-killed-others-wounded-in-israels-ongoing-attacks-on-gaza/4141820",
-   "date": "2026-11-29T07:40:20+00:00",
-   "seen": "2026-11-29T19:34:28.663208+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Sumy",
-   "iso": "UKR",
-   "province": "Sumy Oblast",
-   "province_id": "14850775B14512392274127",
-   "outlet": "Voennoe Delo",
-   "host": "voennoedelo.com",
-   "partisan": false,
-   "title": "Ukraine Frontline Update, November 29: Russian Advances and Fighting Across Five Sectors",
-   "sentence": "Russian forces report advances near Rayskoye and Novoyavlenka, with fighting in Sumy, Kharkov and Zaporozhye sectors.",
-   "url": "https://voennoedelo.com/en/posts/id22815-ukraine-frontline-update-russian-advances-on-november-29",
-   "date": "2026-11-29T02:23:00+00:00",
-   "seen": "2026-11-29T19:34:28.663208+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Luhansk",
-   "iso": "UKR",
-   "province": "Luhansk Oblast",
-   "province_id": "14850775B31033086218351",
-   "outlet": "The Moscow Times",
-   "host": "themoscowtimes.com",
-   "partisan": false,
-   "title": "Ukraine Claims Strike on Chemical Plant in Samara Region",
-   "sentence": "Meanwhile, Kremlin-appointed authorities reported 2 deaths from Ukrainian attacks in Luhansk and the Russian military said it captured a Dnipropetrovsk region village.",
-   "url": "https://www.themoscowtimes.com/2026/11/29/ukraine-claims-strike-on-chemical-plant-in-samara-region-a812403",
-   "date": "2026-11-29T07:55:00+00:00",
-   "seen": "2026-11-29T19:34:28.663208+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "The Tribune-Democrat",
-   "host": "tribdem.com",
-   "partisan": false,
-   "title": "Israeli military kills a Palestinian in occupied West Bank, and other Mideast news",
-   "sentence": "Israeli military kills a Palestinian in occupied West Bank, and other Mideast news.",
-   "url": "https://www.tribdem.com/news/latest_news/israeli-military-kills-a-palestinian-in-occupied-west-bank-and-other-mideast-news/article_9a0085a0-c7f2-5ccf-8ae6-72126d84cd78.html",
-   "date": "2026-11-29T02:40:00+00:00",
-   "seen": "2026-11-29T19:34:28.663208+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Aden",
-   "iso": "YEM",
-   "province": "‘Adan Governorate",
-   "province_id": "18629408B11945654439238",
-   "outlet": "Al Jazeera on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "As Houthis advance on Aden, another aid lifeline for Yemen is at risk",
-   "sentence": "As Houthis advance on Aden, another aid lifeline for Yemen is at risk.",
-   "url": "https://www.msn.com/en-us/news/other/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk/ar-AA2it4qy",
-   "date": "2026-11-29T05:12:25+00:00",
-   "seen": "2026-11-29T19:34:28.663208+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Manistee News Advocate on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Israeli military kills a Palestinian in the occupied West Bank and other Mideast news",
-   "sentence": "Israeli military kills a Palestinian in the occupied West Bank and other Mideast news.",
-   "url": "https://www.msn.com/en-us/news/other/israeli-military-kills-a-palestinian-in-the-occupied-west-bank-and-other-mideast-news/ar-AA2isrsy",
-   "date": "2026-11-29T07:49:06+00:00",
-   "seen": "2026-11-29T19:34:28.663208+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Associated Press News on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Israel shoots and kills Palestinian man in the occupied West Bank and other Mideast news",
-   "sentence": "Israel shoots and kills Palestinian man in the occupied West Bank and other Mideast news.",
-   "url": "https://www.msn.com/en-us/news/other/israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news/ar-AA2iseqJ",
-   "date": "2026-11-29T01:48:01+00:00",
-   "seen": "2026-11-29T19:34:28.663208+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "Gaza",
-   "iso": "PSE",
-   "province": "Gaza",
-   "province_id": "83478781B7121896376882",
-   "outlet": "Business Standard",
-   "host": "business-standard.com",
-   "partisan": false,
-   "title": "Israeli forces kill Palestinian man in West Bank, Gaza strike kills one",
-   "sentence": "Israeli forces shot dead a 62-year-old Palestinian man in the occupied West Bank, while an Israeli strike killed one person and wounded others in Gaza on Sunday ...",
-   "url": "https://www.business-standard.com/world-news/israeli-forces-kill-palestinian-man-in-west-bank-gaza-strike-kills-one-126112900315_1.html",
-   "date": "2026-11-29T01:42:00+00:00",
-   "seen": "2026-11-29T19:34:28.663208+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Business Standard",
-   "host": "business-standard.com",
-   "partisan": false,
-   "title": "Israeli forces kill Palestinian man in West Bank, Gaza strike kills one",
-   "sentence": "Israeli forces shot dead a 62-year-old Palestinian man in the occupied West Bank, while an Israeli strike killed one person and wounded others in Gaza on Sunday ...",
-   "url": "https://www.business-standard.com/world-news/israeli-forces-kill-palestinian-man-in-west-bank-gaza-strike-kills-one-126112900315_1.html",
-   "date": "2026-11-29T01:42:00+00:00",
-   "seen": "2026-11-29T19:34:28.663208+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Bastille Post",
-   "host": "bastillepost.com",
-   "partisan": false,
-   "title": "Israeli military kills a Palestinian in the occupied West Bank, and other Mideast news",
-   "sentence": "Israeli military kills a Palestinian in the occupied West Bank, and other Mideast news.",
-   "url": "https://www.bastillepost.com/global/article/6405789-israel-shoots-and-kills-palestinian-man-in-the-occupied-west-bank-and-other-mideast-news",
-   "date": "2026-11-28T22:54:00+00:00",
    "seen": "2026-11-29T19:34:28.663208+00:00"
   },
   {
@@ -9146,6 +8766,427 @@
    "url": "https://theexchange.africa/why-sudan-accuses-ethiopia-of-backing-the-rsf/",
    "date": "2026-12-27T23:14:00+00:00",
    "seen": "2026-12-28T21:41:53.644797+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Gaza",
+   "iso": "PSE",
+   "province": "Gaza",
+   "province_id": "83478781B7121896376882",
+   "outlet": "The Guardian",
+   "host": "theguardian.com",
+   "partisan": false,
+   "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+   "sentence": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings since Israel’s new prime minister, Gadi E",
+   "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+   "date": "2026-12-29T16:58:14+00:00",
+   "seen": "2026-12-29T19:06:30.999076+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Zaporizhzhia",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Kyiv Independent",
+   "host": "kyivindependent.com",
+   "partisan": false,
+   "title": "Terror in Zaporizhzhia: As battlefield gains stall, Russia turns to destroying a city the size of Detroit",
+   "sentence": "Russian attacks on Zaporizhzhia are intensifying as the front line inches closer to the city, putting one of southeastern Ukraine's largest urban centers under growing pressure.",
+   "url": "https://kyivindependent.com/why-russia-is-set-on-destroying-zaporizhzhia-a-ukrainian-city-the-size-of-detroit/",
+   "date": "2026-12-29T15:46:52+00:00",
+   "seen": "2026-12-29T19:06:30.999076+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Kherson Oblast",
+   "iso": "UKR",
+   "province": "Kherson Oblast",
+   "province_id": "14850775B65901307765467",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Ukrainian forces strike Russian drone hub in occupied Donetsk and repeater in Kherson Oblast",
+   "sentence": "Ukrainian forces strike Russian drone hub in occupied Donetsk and repeater in Kherson Oblast.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/29/8069942/",
+   "date": "2026-12-29T15:30:00+00:00",
+   "seen": "2026-12-29T19:06:30.999076+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Donetsk",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Ukrainian forces strike Russian drone hub in occupied Donetsk and repeater in Kherson Oblast",
+   "sentence": "Ukrainian forces strike Russian drone hub in occupied Donetsk and repeater in Kherson Oblast.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/29/8069942/",
+   "date": "2026-12-29T15:30:00+00:00",
+   "seen": "2026-12-29T19:06:30.999076+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Belozerskoye",
+   "iso": "RUS",
+   "province": "Kurgan Oblast",
+   "province_id": "28173009B71296032393878",
+   "outlet": "TASS",
+   "host": "tass.com",
+   "partisan": true,
+   "title": "Liberation of Bokovoye, Uritskoye allows Russian army to advance at Belozerskoye — expert",
+   "sentence": "Liberation of Bokovoye, Uritskoye allows Russian army to advance at Belozerskoye",
+   "url": "https://tass.com/politics/2242835",
+   "date": "2026-12-29T12:43:39+00:00",
+   "seen": "2026-12-29T19:06:30.999076+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Novopskovsky",
+   "iso": "UKR",
+   "province": "Luhansk Oblast",
+   "province_id": "14850775B31033086218351",
+   "outlet": "TASS",
+   "host": "tass.com",
+   "partisan": true,
+   "title": "Five people, two children among them, injured in Ukrainian attack on LPR",
+   "sentence": "According to LPR head Leonid Pasechnik, in the Novopskovsky district near the bus station, the Ukrainian armed forces attacked passenger cars, injuring a three-year-old boy and his father",
+   "url": "https://tass.com/politics/2242811",
+   "date": "2026-12-29T12:06:35+00:00",
+   "seen": "2026-12-29T19:06:30.999076+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Anadolu Agency",
+   "host": "aa.com.tr",
+   "partisan": false,
+   "title": "Israel to consider plans for 427 new settlement units in occupied West Bank",
+   "sentence": "Israel to consider plans for 427 new settlement units in occupied West Bank.",
+   "url": "https://www.aa.com.tr/en/middle-east/israel-to-consider-plans-for-427-new-settlement-units-in-occupied-west-bank/4174714",
+   "date": "2026-12-29T12:55:14+00:00",
+   "seen": "2026-12-29T19:06:30.999076+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Mokha",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "The Hindu",
+   "host": "thehindu.com",
+   "partisan": false,
+   "title": "28 people killed by strike in Yemeni port: Health Ministry",
+   "sentence": "The Houthis seized the port city of Mokha in September, an area vital to controlling shipping through the Red Sea.",
+   "url": "https://www.thehindu.com/news/international/28-people-killed-by-strike-in-yemeni-port-health-ministry/article71870148.ece",
+   "date": "2026-12-29T18:12:27+00:00",
+   "seen": "2026-12-29T19:06:30.999076+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Sumy",
+   "iso": "UKR",
+   "province": "Sumy Oblast",
+   "province_id": "14850775B14512392274127",
+   "outlet": "Voennoe Delo",
+   "host": "voennoedelo.com",
+   "partisan": false,
+   "title": "December 29 Ukraine Frontline Update: Russian Advances and Fighting Across Five Sectors",
+   "sentence": "Russian advances reported in the Sumy and Dobropolye sectors, with heavy fighting in Kharkov, Krasny Liman and Gulyaypole sectors.",
+   "url": "https://voennoedelo.com/en/posts/id24093-ukraine-frontline-update-russian-gains-on-december-29",
+   "date": "2026-12-29T01:59:00+00:00",
+   "seen": "2026-12-29T19:06:30.999076+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Kharkov",
+   "iso": "UKR",
+   "province": "Kharkiv Oblast",
+   "province_id": "14850775B15913324833724",
+   "outlet": "Voennoe Delo",
+   "host": "voennoedelo.com",
+   "partisan": false,
+   "title": "December 29 Ukraine Frontline Update: Russian Advances and Fighting Across Five Sectors",
+   "sentence": "Russian advances reported in the Sumy and Dobropolye sectors, with heavy fighting in Kharkov, Krasny Liman and Gulyaypole sectors.",
+   "url": "https://voennoedelo.com/en/posts/id24093-ukraine-frontline-update-russian-gains-on-december-29",
+   "date": "2026-12-29T01:59:00+00:00",
+   "seen": "2026-12-29T19:06:30.999076+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Novokasianivka",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "uawire.org",
+   "host": "uawire.org",
+   "partisan": false,
+   "title": "Ukrainian forces say they retain full control of Novokasianivka, rejecting Russia’s claim of capturing it",
+   "sentence": "Ukraine’s 7th Rapid Reaction Corps of the Air Assault Forces responded to a Russian claim that its troops had captured Novokasianivka.",
+   "url": "https://uawire.org/ukrainian-forces-say-they-retain-full-control-of-novokasianivka-rejecting-russia-s-claim-of-capturing-it",
+   "date": "2026-12-29T05:30:00+00:00",
+   "seen": "2026-12-29T19:06:30.999076+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Donetsk",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "Censor.NET",
+   "host": "censor.net",
+   "partisan": false,
+   "title": "210th Separate Assault Regiment’s Grad crew repels enemy drone attack, saves launcher and evacuates wounded soldier. VIDEO",
+   "sentence": "Ukraine’s 210th Separate Assault Regiment repelled an attack by four Russian FPV drones in the Donetsk region, saving a Grad launcher and evacuating a wounded soldier.",
+   "url": "https://censor.net/en/news/4041238/210th-separate-assault-regiment-s-grad-crew-repels-enemy-drone-attack-saves-launcher-and-evacuates",
+   "date": "2026-12-28T22:45:00+00:00",
+   "seen": "2026-12-29T19:06:30.999076+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis",
+    "Government"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Anadolu Agency",
+   "host": "aa.com.tr",
+   "partisan": false,
+   "title": "Yemeni army says at least 260 Houthi fighters killed in Taiz",
+   "sentence": "At least 260 Houthi fighters were killed and more than 400 others wounded in clashes with government forces and airstrikes in Yemen’s southwestern province of Taiz, the Yemeni army said Tuesday.",
+   "url": "https://www.aa.com.tr/en/middle-east/yemeni-army-says-at-least-260-houthi-fighters-killed-in-taiz/4174323",
+   "date": "2026-12-29T03:35:00+00:00",
+   "seen": "2026-12-29T19:06:30.999076+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis",
+    "Government"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Minute Mirror",
+   "host": "minutemirror.com.pk",
+   "partisan": false,
+   "title": "Yemeni army says 260 Houthi fighters killed in Taiz clashes",
+   "sentence": "Yemeni army says 260 Houthi fighters killed in Taiz clashes.",
+   "url": "https://minutemirror.com.pk/yemeni-army-says-260-houthi-fighters-killed-in-taiz-clashes-680931/",
+   "date": "2026-12-29T07:50:00+00:00",
+   "seen": "2026-12-29T19:06:30.999076+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Lahj",
+   "iso": "YEM",
+   "province": "Lahij Governorate",
+   "province_id": "18629408B46389326189415",
+   "outlet": "Al Bawaba",
+   "host": "albawaba.com",
+   "partisan": false,
+   "title": "Senior Yemeni military officers among dozens killed in Houthi attacks in Lahj",
+   "sentence": "Senior Yemeni military officers among dozens killed in Houthi attacks in Lahj.",
+   "url": "https://www.albawaba.com/news/senior-yemeni-military-officers-among-1644263",
+   "date": "2026-12-28T15:39:00+00:00",
+   "seen": "2026-12-29T19:06:30.999076+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Al Bawaba",
+   "host": "albawaba.com",
+   "partisan": false,
+   "title": "Senior Yemeni military officers among dozens killed in Houthi attacks in Lahj",
+   "sentence": "ALBAWABA- Houthi forces made significant progress in Taiz and Lahj, central and southern Yemen, following 48 hours of intense clashes involving pro-gove ...",
+   "url": "https://www.albawaba.com/news/senior-yemeni-military-officers-among-1644263",
+   "date": "2026-12-28T15:39:00+00:00",
+   "seen": "2026-12-29T19:06:30.999076+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Mocha",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Agencia EFE",
+   "host": "efe.com",
+   "partisan": false,
+   "title": "26 killed in strikes near Yemen’s Mocha Port",
+   "sentence": "Houthi media report at least 26 killed in strikes near Yemen’s Red Sea port of Mocha amid renewed fighting; claims remain unverified.",
+   "url": "https://efe.com/english/latest-news/2026-12-29/saudi-airstrikes-yemen-mocha-port/",
+   "date": "2026-12-29T03:14:00+00:00",
+   "seen": "2026-12-29T19:06:30.999076+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Government"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "The Times of Israel",
+   "host": "timesofisrael.com",
+   "partisan": false,
+   "title": "Saudi strike on market in southwest Yemen kills 12, Iran-backed Houthis claim",
+   "sentence": "Riyadh-backed Yemeni government says missile from rebels' barrage hit the market in Taiz province, where battle for control has been going on for months ...",
+   "url": "https://www.timesofisrael.com/saudi-strike-on-market-in-southwest-yemen-kills-12-iran-backed-houthis-claim/",
+   "date": "2026-12-28T15:59:00+00:00",
+   "seen": "2026-12-29T19:06:30.999076+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Anadolu Agency",
+   "host": "aa.com.tr",
+   "partisan": false,
+   "title": "Yemeni army claims 863 Houthis ‘neutralized’ in 1,237 military operations",
+   "sentence": "Army spokesman says 660 Houthi members were ‘neutralized’ in Taiz as part of ‘Dawn of Yemen’ offensive",
+   "url": "https://www.aa.com.tr/en/middle-east/yemeni-army-claims-863-houthis-neutralized-in-1-237-military-operations/4174930",
+   "date": "2026-12-28T21:31:00+00:00",
+   "seen": "2026-12-29T19:06:30.999076+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "english.ajel",
+   "host": "english.ajel.sa",
+   "partisan": false,
+   "title": "Yemeni armed forces announce thwarting of Houthi attack and two infiltration attempts in Taiz",
+   "sentence": "Yemeni armed forces announce thwarting of Houthi attack and two infiltration attempts in Taiz.",
+   "url": "https://english.ajel.sa/world/6hwtx6fri",
+   "date": "2026-12-28T22:17:00+00:00",
+   "seen": "2026-12-29T19:06:30.999076+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Arab News PK",
+   "host": "arabnews.pk",
+   "partisan": false,
+   "title": "US envoy condemns ‘Houthi brutality’ as fighting rages in Taiz",
+   "sentence": "US envoy condemns ‘Houthi brutality’ as fighting rages in Taiz.",
+   "url": "https://www.arabnews.pk/middle-east/us-envoy-condemns-houthi-brutality-as-fighting-rages-in-taiz-3011347",
+   "date": "2026-12-29T06:09:00+00:00",
+   "seen": "2026-12-29T19:06:30.999076+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "TRT World",
+   "host": "trtworld.com",
+   "partisan": false,
+   "title": "Netanyahu’s far-right fuels attacks on Palestinians in occupied West Bank",
+   "sentence": "Average daily number of documented attacks by illegal Israeli settlers against Palestinians in the occupied West Bank in 2026 ...",
+   "url": "https://www.trtworld.com/article/90cdc68f2d9e",
+   "date": "2026-12-29T05:32:00+00:00",
+   "seen": "2026-12-29T19:06:30.999076+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "TRT World",
+   "host": "trtworld.com",
+   "partisan": false,
+   "title": "Israeli forces kill 16-year-old Palestinian boy in occupied West Bank raid",
+   "sentence": "Israeli forces kill 16-year-old Palestinian boy in occupied West Bank raid.",
+   "url": "https://www.trtworld.com/article/416ae8a05303",
+   "date": "2026-12-28T23:47:00+00:00",
+   "seen": "2026-12-29T19:06:30.999076+00:00"
   }
  ],
  "truce": [
@@ -9818,6 +9859,46 @@
    "sentence": "Washington has reportedly demanded that Tehran drop mediators and establish direct contact within days to avoid renewed hostilities Read Full Article at RT.com",
    "url": "https://rt-english.com/news/650637-us-offers-direct-talks-iran/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
    "date": "2026-12-28T04:08:17+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "France 24",
+   "partisan": false,
+   "title": "Russian strikes kill three in battered southern Ukrainian city",
+   "sentence": "A 48-hour Christmas truce between Russia and Ukraine ended last week, ahead of two other ceasefire periods Moscow and Kyiv have agreed to within the next fortnight.",
+   "url": "https://www.france24.com/en/video/20261229-russian-strikes-kill-three-in-battered-southern-ukrainian-city",
+   "date": "2026-12-29T14:47:37+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "start",
+   "outlet": "The Hindu",
+   "partisan": false,
+   "title": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
+   "sentence": "The world's two largest economies have, for over a year, navigated a shaky truce to a trade war started by U.S.",
+   "url": "https://www.thehindu.com/news/international/chinese-foreign-minister-hails-historic-year-in-us-ties/article71867431.ece",
+   "date": "2026-12-29T04:36:45+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "Dawn",
+   "partisan": false,
+   "title": "Sheikh Hasina's failed return threatens India's Bangladesh reset",
+   "sentence": "Sheikh Hasina’s failed return to Bangladesh may have averted an explosive political crisis in Dhaka, but India’s help in getting the ousted prime minister to the border has renewed hostilities and complicated both governments’ efforts to repair ties.",
+   "url": "https://www.dawn.com/news/2054591/sheikh-hasinas-failed-return-threatens-indias-bangladesh-reset",
+   "date": "2026-12-29T18:17:30+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "Agencia EFE",
+   "partisan": false,
+   "title": "26 killed in strikes near Yemen’s Mocha Port",
+   "sentence": "Houthi media report at least 26 killed in strikes near Yemen’s Red Sea port of Mocha amid renewed fighting; claims remain unverified.",
+   "url": "https://efe.com/english/latest-news/2026-12-29/saudi-airstrikes-yemen-mocha-port/",
+   "date": "2026-12-29T03:14:00+00:00"
   }
  ],
  "withdrawals": [],
