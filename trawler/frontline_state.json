@@ -1,563 +1,6 @@
 {
  "reports": [
   {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Crimea",
-   "iso": "UKR",
-   "province": "Autonomous Republic of Crimea",
-   "province_id": "14850775B24260608407062",
-   "outlet": "Kyiv Independent",
-   "host": "kyivindependent.com",
-   "partisan": false,
-   "title": "Apparent Ukrainian drone crashes in Turkey, media reports",
-   "sentence": "The drone fell in Cayeli, a coastal district of Turkey's Rize Province, roughly 675 km (420 miles) from Russian-occupied Crimea.",
-   "url": "https://kyivindependent.com/apparent-ukrainian-drone-crashes-in-turkey-media-reports/",
-   "date": "2026-11-29T19:11:24+00:00",
-   "seen": "2026-11-29T19:34:28.663208+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "Jericho",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "France 24",
-   "host": "france24.com",
-   "partisan": false,
-   "title": "What we know: Spanish journalist assaulted by Israeli settler in the West Bank",
-   "sentence": "Israeli police have opened two investigations after three European journalists were assaulted by Israeli settlers near Jericho in the occupied West Bank.",
-   "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261130-what-we-know-spanish-journalist-assaulted-by-israeli-settler-in-the-west-bank",
-   "date": "2026-11-30T21:57:37+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Zaporizhzhia Oblast",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "Kyiv Independent",
-   "host": "kyivindependent.com",
-   "partisan": false,
-   "title": "Ukraine war latest: Russian mechanized assault repelled in Zaporizhzhia Oblast, military says",
-   "sentence": "Ukraine war latest: Russian mechanized assault repelled in Zaporizhzhia Oblast, military says.",
-   "url": "https://kyivindependent.com/ukraine-war-latest-russian-mechanized-assault-repelled-in-zaporizhzhia-oblast-military-says/",
-   "date": "2026-11-30T19:03:18+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Kharkiv",
-   "iso": "UKR",
-   "province": "Kharkiv Oblast",
-   "province_id": "14850775B15913324833724",
-   "outlet": "Kyiv Independent",
-   "host": "kyivindependent.com",
-   "partisan": false,
-   "title": "Ukraine war latest: Russian mechanized assault repelled in Zaporizhzhia Oblast, military says",
-   "sentence": "Russian mechanized assault repelled in Zaporizhzhia Oblast, military says*Ukraine liberates village on border between Dnipropetrovsk, Donetsk oblasts, Azov says*Military Ombudsman's Office proposes points-based system for gradual discharge of service members*Russian drone hits vehicle belonging to P",
-   "url": "https://kyivindependent.com/ukraine-war-latest-russian-mechanized-assault-repelled-in-zaporizhzhia-oblast-military-says/",
-   "date": "2026-11-30T19:03:18+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Crimea",
-   "iso": "UKR",
-   "province": "Autonomous Republic of Crimea",
-   "province_id": "14850775B24260608407062",
-   "outlet": "Kyiv Independent",
-   "host": "kyivindependent.com",
-   "partisan": false,
-   "title": "Up to 38,601 Ukrainian children forcibly moved to Russia and occupied Crimea, Yale researchers say",
-   "sentence": "Up to 38,601 Ukrainian children forcibly moved to Russia and occupied Crimea, Yale researchers say.",
-   "url": "https://kyivindependent.com/up-to-38-601-ukrainian-children-forcibly-moved-to-russia-and-occupied-crimea-yale-researchers-say/",
-   "date": "2026-11-30T18:24:04+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Zaporizhzhia Oblast",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "Kyiv Independent",
-   "host": "kyivindependent.com",
-   "partisan": false,
-   "title": "Ukraine repels Russian mechanized assault in Zaporizhzhia Oblast, military says",
-   "sentence": "Ukraine repels Russian mechanized assault in Zaporizhzhia Oblast, military says.",
-   "url": "https://kyivindependent.com/ukraine-repels-russian-mechanized-assault-in-zaporizhzhia-oblast-military-says/",
-   "date": "2026-11-30T16:26:34+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Hirke",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Start of Russia's winter offensive: Ukrainian forces repel assault on Huliaipole front – video",
-   "sentence": "Ukraine's defence forces repelled a Russian mechanised assault near Hirke and Tsvitkove on the Huliaipole front using drones, remote mining and HIMARS.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/30/8065345/",
-   "date": "2026-11-30T12:50:00+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "RT",
-   "host": "rt-english.com",
-   "partisan": false,
-   "title": "Blindfolded by Israeli soldiers, attacked by settlers: Palestinian boy speaks to RT (VIDEO)",
-   "sentence": "Three Palestinian schoolchildren were detained by Israeli troops and later attacked by settlers in the West Bank, one of them told RT Read Full Article at RT.com",
-   "url": "https://rt-english.com/news/649518-palestinian-boy-detention-settler-attack/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-   "date": "2026-11-30T20:54:16+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Ukraine"
-   ],
-   "place": "Zaporozhye",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "TASS",
-   "host": "tass.com",
-   "partisan": true,
-   "title": "Ukraine attacks power grid in Zaporozhye, leaving region in the dark",
-   "sentence": "Ukraine attacks power grid in Zaporozhye, leaving region in the dark.",
-   "url": "https://tass.com/politics/2227051",
-   "date": "2026-11-30T14:00:00+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Crimea",
-   "iso": "UKR",
-   "province": "Autonomous Republic of Crimea",
-   "province_id": "14850775B24260608407062",
-   "outlet": "Meduza",
-   "host": "meduza.io",
-   "partisan": false,
-   "title": "Russian rapper Scally Milano loses his Schengen visa after renouncing his anti-war stance and performing in occupied Crimea",
-   "sentence": "Russian rapper Scally Milano loses his Schengen visa after renouncing his anti-war stance and performing in occupied Crimea.",
-   "url": "https://meduza.io/en/news/2026/11/30/russian-rapper-scally-milano-loses-his-schengen-visa-after-renouncing-his-anti-war-stance-and-performing-in-occupied-crimea",
-   "date": "2026-11-30T20:33:45+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Anadolu Agency",
-   "host": "aa.com.tr",
-   "partisan": false,
-   "title": "Foreign journalists in West Bank caught between Israeli restrictions, occupier attacks",
-   "sentence": "Foreign journalists in West Bank caught between Israeli restrictions, occupier attacks.",
-   "url": "https://www.aa.com.tr/en/middle-east/foreign-journalists-in-west-bank-caught-between-israeli-restrictions-occupier-attacks/4142822",
-   "date": "2026-11-30T11:41:17+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "The Hindu",
-   "host": "thehindu.com",
-   "partisan": false,
-   "title": "Israel probes alleged attacks on foreign journalists in West Bank",
-   "sentence": "Israel probes alleged attacks on foreign journalists in West Bank.",
-   "url": "https://www.thehindu.com/news/international/israel-probes-alleged-attacks-on-foreign-journalists-in-west-bank/article71759906.ece",
-   "date": "2026-11-30T09:13:29+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Ukraine"
-   ],
-   "place": "Zaporizhzhia",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "Africanews",
-   "host": "africanews.com",
-   "partisan": false,
-   "title": "Ukraine: Deadly attacks hit residential buildings in Zaporizhzhia and Odesa",
-   "sentence": "Ukraine: Deadly attacks hit residential buildings in Zaporizhzhia and Odesa.",
-   "url": "http://www.africanews.com/2026/11/29/ukraine-deadly-attacks-hit-residential-buildings-in-zaporizhzhia-and-odesa/",
-   "date": "2026-11-29T20:19:08+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Zaporizhzhia Oblast",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "Yahoo",
-   "host": "yahoo.com",
-   "partisan": false,
-   "title": "Ukraine war latest: Russian mechanized assault repelled in Zaporizhzhia Oblast, military says",
-   "sentence": "Ukraine war latest: Russian mechanized assault repelled in Zaporizhzhia Oblast, military says.",
-   "url": "https://www.yahoo.com/news/world/articles/ukraine-war-latest-russian-mechanized-190318397.html",
-   "date": "2026-11-30T11:03:00+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Dnipropetrovsk",
-   "iso": "UKR",
-   "province": "Dnipropetrovsk Oblast",
-   "province_id": "14850775B41808765507575",
-   "outlet": "UNITED24 Media",
-   "host": "united24media.com",
-   "partisan": false,
-   "title": "Russia Planned to Use This Village for Its Next Offensive—Ukraine’s Assault Troops Took It Back",
-   "sentence": "Ukrainian assault troops retook Filiia village after a three-week battle, thwarting Russian infiltration in the Dnipropetrovsk region, Azov Corps reports.",
-   "url": "https://united24media.com/war-in-ukraine/russia-planned-to-use-this-village-for-its-next-offensive-ukraines-assault-troops-took-it-back-24817",
-   "date": "2026-11-30T04:14:00+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Ukraine"
-   ],
-   "place": "Donetsk",
-   "iso": "UKR",
-   "province": "Donetsk Oblast",
-   "province_id": "14850775B15615817748403",
-   "outlet": "RBC Ukraine on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Ukrainian forces advance in two areas of Donetsk region, ISW reports",
-   "sentence": "Ukrainian forces advance in two areas of Donetsk region, ISW reports.",
-   "url": "https://www.msn.com/en-ca/news/news/ukrainian-forces-advance-in-two-areas-of-donetsk-region-isw-reports/ar-AA2iwXfY",
-   "date": "2026-11-30T02:23:00+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Donetsk Oblast",
-   "iso": "UKR",
-   "province": "Donetsk Oblast",
-   "province_id": "14850775B15615817748403",
-   "outlet": "UA.NEWS",
-   "host": "ua.news",
-   "partisan": false,
-   "title": "The Ukrainian Armed Forces have advanced in two areas of Donetsk Oblast; the Russians are continuing their offensive, according to the ISW",
-   "sentence": "The Ukrainian Armed Forces have advanced in two areas of Donetsk Oblast; the Russians are continuing their offensive, according to the ISW.",
-   "url": "https://ua.news/en/war-vs-rf/zsu-prosunulisia-na-dvokh-diliankakh-donechchini-rosiiani-prodovzhuiut-nastup-isw",
-   "date": "2026-11-30T02:34:00+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Hirke",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "Ukrainian National News",
-   "host": "unn.ua",
-   "partisan": false,
-   "title": "The beginning of Russia's winter offensive — the Defense Forces repelled an assault in the Huliaipole direction",
-   "sentence": "War in Ukraine ✎ The Russians attacked with three infantry fighting vehicles and more than 20 infantrymen near Hirke and Tsvitkove.",
-   "url": "https://unn.ua/en/news/the-beginning-of-russias-winter-offensive-the-defense-forces-repelled-an-assault-in-the-huliaipole-direction",
-   "date": "2026-11-29T21:50:00+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Zaporizhzhia Oblast",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "The Kyiv Independent on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Ukraine repels Russian mechanized assault in Zaporizhzhia Oblast, military says",
-   "sentence": "Ukraine repels Russian mechanized assault in Zaporizhzhia Oblast, military says.",
-   "url": "https://www.msn.com/en-ca/news/other/ukraine-repels-russian-mechanized-assault-in-zaporizhzhia-oblast-military-says/ar-AA2iyoME",
-   "date": "2026-11-30T08:26:34+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Zaporizhzhia",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "UA.NEWS",
-   "host": "ua.news",
-   "partisan": false,
-   "title": "Video: Ukrainian Armed Forces Repelled Russian Mechanized Assaults in Zaporizhzhia",
-   "sentence": "Video: Ukrainian Armed Forces Repelled Russian Mechanized Assaults in Zaporizhzhia.",
-   "url": "https://ua.news/en/war-vs-rf/video-zsu-vidbili-mekhanizovani-shturmi-rosiian-na-zaporizhzhi",
-   "date": "2026-11-30T12:49:00+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Huliaipole",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "hromadske",
-   "host": "hromadske.ua",
-   "partisan": false,
-   "title": "Ukrainian forces repel Russian mechanized assault as winter offensive intensifies near Huliaipole",
-   "sentence": "Ukrainian forces repel Russian mechanized assault as winter offensive intensifies near Huliaipole.",
-   "url": "https://hromadske.ua/en/war/275254-ukrainian-forces-repel-russian-mechanized-assault-as-winter-offensive-intensifies-near-huliaipole",
-   "date": "2026-11-30T08:36:00+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Hirke",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "Ukrainska Pravda on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Start of Russia's winter offensive: Ukrainian forces repel assault on Huliaipole front – video",
-   "sentence": "Ukraine's defence forces repelled a Russian mechanised assault near Hirke and Tsvitkove on the Huliaipole front using drones, remote mining and HIMARS.",
-   "url": "https://www.msn.com/en-us/news/other/start-of-russia-s-winter-offensive-ukrainian-forces-repel-assault-on-huliaipole-front-video/ar-AA2ixwAW",
-   "date": "2026-11-30T04:50:00+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Hirke",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "militarnyi",
-   "host": "militarnyi.com",
-   "partisan": false,
-   "title": "Russians Deployed Armored Vehicles in an Attempt to Break Through Near Huliaipole: HIMARS Used Against Them",
-   "sentence": "Ukrainian defense forces repelled a mechanized assault by Russian troops in the area of the villages of Hirke and Tsvitkove on the Huliaipole sector.",
-   "url": "https://militarnyi.com/en/news/russian-armored-vehicles-attempt-break-through-huliaipole/",
-   "date": "2026-11-30T10:57:00+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Zaporizhzhia",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "UNITED24 Media",
-   "host": "united24media.com",
-   "partisan": false,
-   "title": "Russia Throws Everything From Armored Vehicles to Motorcycles Into Assaults—Ukraine Stops Them All",
-   "sentence": "Ukrainian special forces and Lasar’s Group repelled successive Russian assaults in Zaporizhzhia, eliminating all attackers.",
-   "url": "https://united24media.com/war-in-ukraine/russia-throws-everything-from-armored-vehicles-to-motorcycles-into-assaults-ukraine-stops-them-all-24826",
-   "date": "2026-11-30T07:53:00+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Aden",
-   "iso": "YEM",
-   "province": "‘Adan Governorate",
-   "province_id": "18629408B11945654439238",
-   "outlet": "ABC (Australian Broadcasting Corporation) on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Tens of thousands mark Independence Day in Aden as Houthis advance towards Yemeni city",
-   "sentence": "Tens of thousands mark Independence Day in Aden as Houthis advance towards Yemeni city.",
-   "url": "https://www.msn.com/en-au/news/australia/tens-of-thousands-mark-independence-day-in-aden-as-houthis-advance-towards-yemeni-city/ar-AA2iz0Jr",
-   "date": "2026-11-30T11:09:57+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "yemen",
-   "sides": [
-    "Houthis"
-   ],
-   "place": "Yemeni",
-   "iso": "YEM",
-   "province": "Hadhramaut",
-   "province_id": "18629408B49078263925584",
-   "outlet": "ABC (Australian Broadcasting Corporation) on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Tens of thousands mark Independence Day in Aden as Houthis advance towards Yemeni city",
-   "sentence": "Tens of thousands mark Independence Day in Aden as Houthis advance towards Yemeni city.",
-   "url": "https://www.msn.com/en-au/news/australia/tens-of-thousands-mark-independence-day-in-aden-as-houthis-advance-towards-yemeni-city/ar-AA2iz0Jr",
-   "date": "2026-11-30T11:09:57+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "sudan",
-   "sides": [
-    "RSF"
-   ],
-   "place": "Blue Nile",
-   "iso": "SDN",
-   "province": "Blue Nile",
-   "province_id": "86620642B86272532082738",
-   "outlet": "Radio Tamazuj",
-   "host": "radiotamazuj.org",
-   "partisan": false,
-   "title": "South Sudan accused of backing RSF offensive in Blue Nile",
-   "sentence": "South Sudan accused of backing RSF offensive in Blue Nile.",
-   "url": "https://www.radiotamazuj.org/en/news/article/south-sudan-accused-of-backing-rsf-offensive-in-blue-nile",
-   "date": "2026-11-30T12:42:00+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "sudan",
-   "sides": [
-    "SAF",
-    "RSF"
-   ],
-   "place": "Blue Nile",
-   "iso": "SDN",
-   "province": "Blue Nile",
-   "province_id": "86620642B86272532082738",
-   "outlet": "Sudan Tribune on MSN",
-   "host": "msn.com",
-   "partisan": false,
-   "title": "Sudanese army says it destroyed air defence system in Blue Nile region",
-   "sentence": "Sudan’s army said on Monday it had destroyed an advanced air defence system in the Blue Nile region, as the rival Rapid Support Forces (RSF) said it had seized control ...",
-   "url": "https://www.msn.com/en-xl/news/other/sudanese-army-says-it-destroyed-air-defence-system-in-blue-nile-region/ar-AA2iy8j1",
-   "date": "2026-11-30T05:07:39+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "sudan",
-   "sides": [
-    "SAF",
-    "RSF"
-   ],
-   "place": "Darfur",
-   "iso": "SDN",
-   "province": "North Darfur",
-   "province_id": "86620642B32784125865646",
-   "outlet": "TRT Afrika",
-   "host": "trtafrika.com",
-   "partisan": false,
-   "title": "Sudan's RSF faces internal collapse as senior commanders defect",
-   "sentence": "Senior defections, battlefield setbacks and accusations of mass atrocities are deepening the crisis inside RSF militia as the army advances toward Darfur.",
-   "url": "https://www.trtafrika.com/english/article/518fba4a5a94",
-   "date": "2026-11-30T04:32:00+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "The New Arab",
-   "host": "newarab.com",
-   "partisan": false,
-   "title": "Andrey X tells The New Arab he will fight Israel's move to revoke his passport",
-   "sentence": "Andrey X, who moved to Israel in 2022, has been active in documenting settler violence in the occupied West Bank ...",
-   "url": "https://www.newarab.com/news/andrey-x-tells-tna-he-will-fight-israels-passport-revocation",
-   "date": "2026-11-30T09:40:00+00:00",
-   "seen": "2026-12-01T00:21:37.464788+00:00"
-  },
-  {
    "war": "israel-gaza",
    "sides": [
     "Israel"
@@ -9187,6 +8630,317 @@
    "url": "https://www.trtworld.com/article/416ae8a05303",
    "date": "2026-12-28T23:47:00+00:00",
    "seen": "2026-12-29T19:06:30.999076+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Kursk Oblast",
+   "iso": "RUS",
+   "province": "Kursk Oblast",
+   "province_id": "28173009B94971452660823",
+   "outlet": "Kyiv Independent",
+   "host": "kyivindependent.com",
+   "partisan": false,
+   "title": "Russian governor claims Ukrainian attack on Kursk Oblast killed 18, injured 40",
+   "sentence": "Russian governor claims Ukrainian attack on Kursk Oblast killed 18, injured 40.",
+   "url": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/",
+   "date": "2026-12-30T22:25:54+00:00",
+   "seen": "2026-12-30T23:38:31.600410+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Hoptivka",
+   "iso": "UKR",
+   "province": "Kharkiv Oblast",
+   "province_id": "14850775B15913324833724",
+   "outlet": "Kyiv Independent",
+   "host": "kyivindependent.com",
+   "partisan": false,
+   "title": "Latin American volunteers retake three Kharkiv Oblast border villages, regiment says",
+   "sentence": "The villages of Hoptivka, Alisivka and Vysoka Yaruha were liberated, returning more than 7 square kilometers to Ukrainian control.",
+   "url": "https://kyivindependent.com/latin-american-volunteers-retake-three-kharkiv-oblast-border-villages-regiment-says/",
+   "date": "2026-12-30T11:44:08+00:00",
+   "seen": "2026-12-30T23:38:31.600410+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Sloviansk",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Russians attack minibus in Sloviansk, injuring five",
+   "sentence": "Russians attack minibus in Sloviansk, injuring five.",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/30/8070144/",
+   "date": "2026-12-30T17:33:00+00:00",
+   "seen": "2026-12-30T23:38:31.600410+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Kursk Region",
+   "iso": "RUS",
+   "province": "Kursk Oblast",
+   "province_id": "28173009B94971452660823",
+   "outlet": "TASS",
+   "host": "tass.com",
+   "partisan": true,
+   "title": "IN BRIEF: Power goes out, ten people die: Ukrainian attack on Kursk Region",
+   "sentence": "IN BRIEF: Power goes out, ten people die: Ukrainian attack on Kursk Region.",
+   "url": "https://tass.com/politics/2243555",
+   "date": "2026-12-30T14:49:28+00:00",
+   "seen": "2026-12-30T23:38:31.600410+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Kherson Region",
+   "iso": "UKR",
+   "province": "Kherson Oblast",
+   "province_id": "14850775B65901307765467",
+   "outlet": "TASS",
+   "host": "tass.com",
+   "partisan": true,
+   "title": "Ukraine kills one, wounds two people in attack on bus in Kherson Region — governor",
+   "sentence": "Ukraine kills one, wounds two people in attack on bus in Kherson Region",
+   "url": "https://tass.com/politics/2243561",
+   "date": "2026-12-30T14:46:01+00:00",
+   "seen": "2026-12-30T23:38:31.600410+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Palestinian",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Al Jazeera",
+   "host": "aljazeera.com",
+   "partisan": false,
+   "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+   "sentence": "Israeli president condemns racism after attacks on Palestinian citizens.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+   "date": "2026-12-30T23:29:19+00:00",
+   "seen": "2026-12-30T23:38:31.600410+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Gaza",
+   "iso": "PSE",
+   "province": "Gaza",
+   "province_id": "83478781B7121896376882",
+   "outlet": "Middle East Eye",
+   "host": "middleeasteye.net",
+   "partisan": false,
+   "title": "Gaza's 2026: A year of death, displacement and deepening despair",
+   "sentence": "Under the October 2025 ceasefire agreement, the demarcation line marking areas under Israeli military control was supposed to move further away, not advance deeper into Gaza.",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/gazas-2026-year-death-displacement-and-deepening-despair",
+   "date": "2026-12-30T14:15:06+00:00",
+   "seen": "2026-12-30T23:38:31.600410+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "The Hindu",
+   "host": "thehindu.com",
+   "partisan": false,
+   "title": "Israel to advance settlement expansion plans in the occupied West Bank",
+   "sentence": "Israel to advance settlement expansion plans in the occupied West Bank.",
+   "url": "https://www.thehindu.com/news/international/israel-to-advance-settlement-expansion-plans-in-the-occupied-west-bank/article71873617.ece",
+   "date": "2026-12-30T15:33:33+00:00",
+   "seen": "2026-12-30T23:38:31.600410+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Sumy",
+   "iso": "UKR",
+   "province": "Sumy Oblast",
+   "province_id": "14850775B14512392274127",
+   "outlet": "Voennoe Delo",
+   "host": "voennoedelo.com",
+   "partisan": false,
+   "title": "December 30 Ukraine Frontline Update: Russian Advances and Clashes Across Six Sectors",
+   "sentence": "Russian advances are reported in the Sumy, Kharkov and Gulyaypole sectors, with ongoing clashes in the Krasny Liman sector.",
+   "url": "https://voennoedelo.com/en/posts/id24138-december-30-ukraine-frontline-update-russian-advances",
+   "date": "2026-12-30T02:00:00+00:00",
+   "seen": "2026-12-30T23:38:31.600410+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis",
+    "Government"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Daily Times on MSN",
+   "host": "msn.com",
+   "partisan": false,
+   "title": "Yemeni army says at least 260 Houthi fighters killed in TaizPublished on: December 30, 2026 3:12 AM",
+   "sentence": "30 -- At least 260 Houthi fighters were killed, and more than 400 others were wounded in clashes with government forces and airstrikes in Yemen's southwestern province of Taiz, the ...",
+   "url": "https://www.msn.com/en-xl/asia/pakistan/yemeni-army-says-at-least-260-houthi-fighters-killed-in-taizpublished-on-december-30-2026-312-am/ar-AA2kz0VD",
+   "date": "2026-12-29T19:42:00+00:00",
+   "seen": "2026-12-30T23:38:31.600410+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis",
+    "Government"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Daily Times on MSN",
+   "host": "msn.com",
+   "partisan": false,
+   "title": "Yemeni army says at least 260 Houthi fighters killed in TaizPublished on: December 30, 2026 3:12 AM",
+   "sentence": "30 -- At least 260 Houthi fighters were killed, and more than 400 others were wounded in clashes with government forces and airstrikes in Yemen's southwestern province of Taiz, the ...",
+   "url": "https://www.msn.com/en-xl/news/other/yemeni-army-says-at-least-260-houthi-fighters-killed-in-taizpublished-on-december-30-2026-3-12-am/ar-AA2kz0VD",
+   "date": "2026-12-29T19:42:00+00:00",
+   "seen": "2026-12-30T23:38:31.600410+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "en.yenisafak",
+   "host": "en.yenisafak.com",
+   "partisan": false,
+   "title": "Yemeni army claims at least 160 Houthis killed, over 370 injured in Taiz",
+   "sentence": "Yemen's army claims at least 160 Houthi fighters were killed in Taiz clashes, as Houthis claim Saudi forces carried out 238 airstrikes and missile attacks.",
+   "url": "https://en.yenisafak.com/world/yemeni-army-claims-160-houthis-killed-in-taiz-clashes-3727314",
+   "date": "2026-12-29T15:49:00+00:00",
+   "seen": "2026-12-30T23:38:31.600410+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "yemenmonitor",
+   "host": "yemenmonitor.com",
+   "partisan": false,
+   "title": "Yemeni Army: 160 Houthis Killed and Over 370 Injured in Clashes in Taiz",
+   "sentence": "Yemeni Army: 160 Houthis Killed and Over 370 Injured in Clashes in Taiz.",
+   "url": "https://www.yemenmonitor.com/en/Details/ArtMID/908/ArticleID/192490",
+   "date": "2026-12-29T16:00:00+00:00",
+   "seen": "2026-12-30T23:38:31.600410+00:00"
+  },
+  {
+   "war": "sudan",
+   "sides": [
+    "SAF",
+    "RSF"
+   ],
+   "place": "Sudan",
+   "iso": "SDN",
+   "province": "North Kordofan",
+   "province_id": "86620642B75144405979625",
+   "outlet": "The New Arab",
+   "host": "newarab.com",
+   "partisan": false,
+   "title": "Satellite images show destruction after RSF offensive in eastern Sudan",
+   "sentence": "Satellite images reveal fires and destruction in Sudan’s border town of Gallabat as fighting between the army and RSF forces displaces thousands.",
+   "url": "https://www.newarab.com/news/satellite-images-show-destruction-after-rsf-offensive-sudan",
+   "date": "2026-12-29T17:02:00+00:00",
+   "seen": "2026-12-30T23:38:31.600410+00:00"
+  },
+  {
+   "war": "sudan",
+   "sides": [
+    "SAF",
+    "RSF"
+   ],
+   "place": "Gallabat",
+   "iso": "SDN",
+   "province": "Gedaref",
+   "province_id": "86620642B51630913908628",
+   "outlet": "The New Arab",
+   "host": "newarab.com",
+   "partisan": false,
+   "title": "Satellite images show destruction after RSF offensive in eastern Sudan",
+   "sentence": "Satellite images reveal fires and destruction in Sudan’s border town of Gallabat as fighting between the army and RSF forces displaces thousands.",
+   "url": "https://www.newarab.com/news/satellite-images-show-destruction-after-rsf-offensive-sudan",
+   "date": "2026-12-29T17:02:00+00:00",
+   "seen": "2026-12-30T23:38:31.600410+00:00"
+  },
+  {
+   "war": "sudan",
+   "sides": [
+    "RSF"
+   ],
+   "place": "Al Qallabat",
+   "iso": "SDN",
+   "province": "Gedaref",
+   "province_id": "86620642B51630913908628",
+   "outlet": "UA.NEWS",
+   "host": "ua.news",
+   "partisan": false,
+   "title": "RSF suspected of drone attacks in eastern and southern Sudan — The National",
+   "sentence": "The incidents came less than a week after the RSF captured the Al Qallabat border crossing with Ethiopia.",
+   "url": "https://ua.news/en/dovkolo-svitu/u-sudani-zapidozrili-rsf-u-dronovikh-atakakh-na-skhodi-ta-pivdni-the-national",
+   "date": "2026-12-30T08:29:00+00:00",
+   "seen": "2026-12-30T23:38:31.600410+00:00"
+  },
+  {
+   "war": "sudan",
+   "sides": [
+    "SAF"
+   ],
+   "place": "Sudan",
+   "iso": "SDN",
+   "province": "North Kordofan",
+   "province_id": "86620642B75144405979625",
+   "outlet": "The Defense Post",
+   "host": "thedefensepost.com",
+   "partisan": false,
+   "title": "Arab League Backs Sudan Against Ethiopia as Addis Ababa Accuses Sudan’s Army",
+   "sentence": "Arab League condemns Ethiopian attacks on Sudan and backs its right to self-defense, while Ethiopia accuses Sudan's army of arming Tigrayan forces.",
+   "url": "https://thedefensepost.com/2026/12/30/arab-league-sudan-ethiopia/",
+   "date": "2026-12-30T03:56:00+00:00",
+   "seen": "2026-12-30T23:38:31.600410+00:00"
   }
  ],
  "truce": [
@@ -9899,6 +9653,36 @@
    "sentence": "Houthi media report at least 26 killed in strikes near Yemen’s Red Sea port of Mocha amid renewed fighting; claims remain unverified.",
    "url": "https://efe.com/english/latest-news/2026-12-29/saudi-airstrikes-yemen-mocha-port/",
    "date": "2026-12-29T03:14:00+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "start",
+   "outlet": "TASS",
+   "partisan": true,
+   "title": "Ceasefire announced by Putin begins",
+   "sentence": "Ceasefire announced by Putin begins.",
+   "url": "https://tass.com/politics/2243753",
+   "date": "2026-12-30T21:05:03+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "Council on Foreign Relations",
+   "partisan": false,
+   "title": "How Renewed Civil War in Yemen Is Deepening the Humanitarian Crisis",
+   "sentence": "Renewed fighting between the Iran-backed Houthis and the internationally recognized Yemeni government threatens to deepen one of the world’s worst humanitarian crises, putting millions at greater risk ...",
+   "url": "https://www.cfr.org/articles/how-renewed-civil-war-in-yemen-is-deepening-the-humanitarian-crisis",
+   "date": "2026-12-30T03:05:00+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "News.az",
+   "partisan": false,
+   "title": "Could renewed fighting in Taiz push Yemen into another devastating nationwide war?",
+   "sentence": "Could renewed fighting in Taiz push Yemen into another devastating nationwide war?.",
+   "url": "https://news.az/news/could-renewed-fighting-in-taiz-push-yemen-into-another-devastating-nationwide-war",
+   "date": "2026-12-29T22:07:00+00:00"
   }
  ],
  "withdrawals": [],

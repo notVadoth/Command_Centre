@@ -6647,5 +6647,99 @@
  ],
  "Tubas|LBN": [],
  "Hizbullah|PSE": [],
- "Hizbullah|LBN": []
+ "Hizbullah|LBN": [],
+ "Lgov|RUS,UKR": [
+  {
+   "qid": "Q157790",
+   "iso": "RUS",
+   "lat": 51.666666666667,
+   "lon": 35.266666666667
+  },
+  {
+   "qid": "Q4271150",
+   "iso": "RUS",
+   "lat": 59.346666666667,
+   "lon": 38.416388888889
+  },
+  {
+   "qid": "Q2629625",
+   "iso": "RUS",
+   "lat": 51.66666667,
+   "lon": 35.26666667
+  },
+  {
+   "qid": "Q4271145",
+   "iso": "RUS",
+   "lat": 51.636831,
+   "lon": 35.26918
+  },
+  {
+   "qid": "Q23848052",
+   "iso": "RUS",
+   "lat": 53.4759556,
+   "lon": 35.6985056
+  },
+  {
+   "qid": "Q4271142",
+   "iso": "RUS",
+   "lat": 51.653122222222,
+   "lon": 35.243283333333
+  },
+  {
+   "qid": "Q4271157",
+   "iso": "UKR",
+   "lat": 45.096666666667,
+   "lon": 34.9575
+  },
+  {
+   "qid": "Q20637050",
+   "iso": "RUS",
+   "lat": 56.953,
+   "lon": 43.187
+  },
+  {
+   "qid": "Q21852126",
+   "iso": "RUS",
+   "lat": 54.822153,
+   "lon": 37.046612
+  }
+ ],
+ "Starobelsky|RUS,UKR": [],
+ "Zaporozhye NPP|RUS,UKR": [],
+ "West Bank's Ofer|PSE": [],
+ "West Bank's Ofer|LBN": [],
+ "Cuba|PSE": [],
+ "Cuba|LBN": [],
+ "Taiwan|MMR": [],
+ "Abha International Airport|YEM": [],
+ "South Africa|MMR": [],
+ "Niassa|BFA,MLI,NER": [],
+ "Northern Lahj|YEM": [],
+ "Al-Qabaytah|YEM": [],
+ "Al-Qabaytah|MMR": [],
+ "Al-Qabaytah|SOM": [],
+ "Caribbean|YEM": [],
+ "Iraqi|LBN": [],
+ "Prime Minister Ali|LBN": [],
+ "Iraq|LBN": [],
+ "Ras Isa|YEM": [
+  {
+   "qid": "Q20423452",
+   "iso": "YEM",
+   "lat": 15.133333333333333,
+   "lon": 42.6
+  }
+ ],
+ "Al Qallabat|SDN": [
+  {
+   "qid": "Q1014416",
+   "iso": "SDN",
+   "lat": 12.96666667,
+   "lon": 36.15
+  }
+ ],
+ "Arab Israelis|PSE": [],
+ "Arab Israelis|LBN": [],
+ "Zaporozhye Nuclear Power|RUS,UKR": [],
+ "Zaporozhye Nuclear Power|MMR": []
 }
