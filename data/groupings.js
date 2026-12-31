@@ -1,6 +1,6 @@
 // written by trawler.py — loaded automatically by commandcenter-map.html
 window.TRAWLER_GROUPINGS = {
- "generated": "2026-12-30T23:37:41.494733+00:00",
+ "generated": "2026-12-31T18:59:29.249388+00:00",
  "extractor": "rules",
  "verification": {
   "wikidata": true,
@@ -13,7 +13,7 @@ window.TRAWLER_GROUPINGS = {
    "conflict": "Wikidata contradicts the claim — review"
   }
  },
- "articles_in_store": 6861,
+ "articles_in_store": 6973,
  "blocs": {
   "EU": {
    "name": "European Union",
@@ -3214,6 +3214,16 @@ window.TRAWLER_GROUPINGS = {
        "sentence": "The US president issued an ultimatum to US lawmakers on Monday, threatening to end aid to Ukraine and withdraw US troops from Nato countries and other American allies if Congress does not agree to extend government funding beyond Friday.",
        "hedged": true,
        "syndicated_copy": false
+      },
+      {
+       "source": "Al Jazeera",
+       "domain": "aljazeera.com",
+       "title": "Turkiye expects return to F-35 programme after removal of S-400s",
+       "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
+       "date": "2026-12-31T11:29:04+00:00",
+       "sentence": "On Wednesday, the ministry announced that the S-400s had left the country, marking a key step in ending the years-long dispute between the NATO allies that resulted in US sanctions and Ankara’s removal from the F-35 stealth fighter jet programme, where it was a buyer and manufacturer.",
+       "hedged": false,
+       "syndicated_copy": false
       }
      ]
     },
@@ -3834,6 +3844,16 @@ window.TRAWLER_GROUPINGS = {
        "sentence": "We'll be discussing that as a group of people that understand both countries.\"\nAlthough Trump invited 16 non-G20 nations to attend the summit — including Qatar, Kazakhstan and Nigeria — he did not invite Ukrainian President Volodymyr Zelenskyy.",
        "hedged": false,
        "syndicated_copy": false
+      },
+      {
+       "source": "CBC World",
+       "domain": "cbc.ca",
+       "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
+       "url": "https://www.cbc.ca/news/world/analysis-trump-finds-praise-cuba-criticism-9.7477752?cmp=rss",
+       "date": "2026-12-31T09:00:00+00:00",
+       "sentence": "The G20 host invited leaders of small Central and Western Asian states like Azerbaijan, Uzbekistan, Armenia and Kazakhstan to sign a new accord toward a trade and transit corridor called the Trump Route for International Peace and Prosperity or TRIPP.",
+       "hedged": false,
+       "syndicated_copy": false
       }
      ]
     },
@@ -3889,6 +3909,63 @@ window.TRAWLER_GROUPINGS = {
        "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
        "date": "2026-12-15T23:24:19+00:00",
        "sentence": "At a signing ceremony on the sidelines of the G20 summit, Trump said Turkiye, Uzbekistan and Kazakhstan were formally joining the initiative.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "AZE",
+     "action": "applied",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "independent_outlets": 1,
+     "evidence": [
+      {
+       "source": "CBC World",
+       "domain": "cbc.ca",
+       "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
+       "url": "https://www.cbc.ca/news/world/analysis-trump-finds-praise-cuba-criticism-9.7477752?cmp=rss",
+       "date": "2026-12-31T09:00:00+00:00",
+       "sentence": "The G20 host invited leaders of small Central and Western Asian states like Azerbaijan, Uzbekistan, Armenia and Kazakhstan to sign a new accord toward a trade and transit corridor called the Trump Route for International Peace and Prosperity or TRIPP.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "UZB",
+     "action": "applied",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "independent_outlets": 1,
+     "evidence": [
+      {
+       "source": "CBC World",
+       "domain": "cbc.ca",
+       "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
+       "url": "https://www.cbc.ca/news/world/analysis-trump-finds-praise-cuba-criticism-9.7477752?cmp=rss",
+       "date": "2026-12-31T09:00:00+00:00",
+       "sentence": "The G20 host invited leaders of small Central and Western Asian states like Azerbaijan, Uzbekistan, Armenia and Kazakhstan to sign a new accord toward a trade and transit corridor called the Trump Route for International Peace and Prosperity or TRIPP.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
+    {
+     "country": "ARM",
+     "action": "applied",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "independent_outlets": 1,
+     "evidence": [
+      {
+       "source": "CBC World",
+       "domain": "cbc.ca",
+       "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
+       "url": "https://www.cbc.ca/news/world/analysis-trump-finds-praise-cuba-criticism-9.7477752?cmp=rss",
+       "date": "2026-12-31T09:00:00+00:00",
+       "sentence": "The G20 host invited leaders of small Central and Western Asian states like Azerbaijan, Uzbekistan, Armenia and Kazakhstan to sign a new accord toward a trade and transit corridor called the Trump Route for International Peace and Prosperity or TRIPP.",
        "hedged": false,
        "syndicated_copy": false
       }
@@ -5138,6 +5215,26 @@ window.TRAWLER_GROUPINGS = {
    },
    "color": "#a2d9ae",
    "members": [
+    {
+     "country": "AUS",
+     "status": "single-source",
+     "wikidata": "unknown",
+     "action": "joined",
+     "independent_outlets": 1,
+     "hedged_only": false,
+     "evidence": [
+      {
+       "source": "The Guardian World",
+       "domain": "theguardian.com",
+       "title": "Revelation of John Howard-Peter Costello leadership ‘deal’ sparked huge cabinet row in 2006, former minister says",
+       "url": "https://www.theguardian.com/australia-news/2027/jan/01/revelation-of-john-howard-peter-costello-leadership-deal-sparked-huge-cabinet-row-in-2006-former-minister-says",
+       "date": "2026-12-31T13:05:50+00:00",
+       "sentence": "Speaking at a National Archives of Australia event about the release of cabinet papers from 2006, Minchin, the former finance minister, said the revelations created turmoil for the Coalition.",
+       "hedged": false,
+       "syndicated_copy": false
+      }
+     ]
+    },
     {
      "country": "EST",
      "status": "speculative",
@@ -8861,6 +8958,16 @@ window.TRAWLER_GROUPINGS = {
      "sentence": "The US president issued an ultimatum to US lawmakers on Monday, threatening to end aid to Ukraine and withdraw US troops from Nato countries and other American allies if Congress does not agree to extend government funding beyond Friday.",
      "hedged": true,
      "syndicated_copy": false
+    },
+    {
+     "source": "Al Jazeera",
+     "domain": "aljazeera.com",
+     "title": "Turkiye expects return to F-35 programme after removal of S-400s",
+     "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
+     "date": "2026-12-31T11:29:04+00:00",
+     "sentence": "On Wednesday, the ministry announced that the S-400s had left the country, marking a key step in ending the years-long dispute between the NATO allies that resulted in US sanctions and Ankara’s removal from the F-35 stealth fighter jet programme, where it was a buyer and manufacturer.",
+     "hedged": false,
+     "syndicated_copy": false
     }
    ]
   },
@@ -9171,6 +9278,16 @@ window.TRAWLER_GROUPINGS = {
      "sentence": "We'll be discussing that as a group of people that understand both countries.\"\nAlthough Trump invited 16 non-G20 nations to attend the summit — including Qatar, Kazakhstan and Nigeria — he did not invite Ukrainian President Volodymyr Zelenskyy.",
      "hedged": false,
      "syndicated_copy": false
+    },
+    {
+     "source": "CBC World",
+     "domain": "cbc.ca",
+     "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
+     "url": "https://www.cbc.ca/news/world/analysis-trump-finds-praise-cuba-criticism-9.7477752?cmp=rss",
+     "date": "2026-12-31T09:00:00+00:00",
+     "sentence": "The G20 host invited leaders of small Central and Western Asian states like Azerbaijan, Uzbekistan, Armenia and Kazakhstan to sign a new accord toward a trade and transit corridor called the Trump Route for International Peace and Prosperity or TRIPP.",
+     "hedged": false,
+     "syndicated_copy": false
     }
    ]
   },
@@ -9229,6 +9346,66 @@ window.TRAWLER_GROUPINGS = {
      "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
      "date": "2026-12-15T23:24:19+00:00",
      "sentence": "At a signing ceremony on the sidelines of the G20 summit, Trump said Turkiye, Uzbekistan and Kazakhstan were formally joining the initiative.",
+     "hedged": false,
+     "syndicated_copy": false
+    }
+   ]
+  },
+  {
+   "group": "G20 (countries)",
+   "country": "AZE",
+   "action": "applied",
+   "status": "single-source",
+   "wikidata": "unknown",
+   "independent_outlets": 1,
+   "evidence": [
+    {
+     "source": "CBC World",
+     "domain": "cbc.ca",
+     "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
+     "url": "https://www.cbc.ca/news/world/analysis-trump-finds-praise-cuba-criticism-9.7477752?cmp=rss",
+     "date": "2026-12-31T09:00:00+00:00",
+     "sentence": "The G20 host invited leaders of small Central and Western Asian states like Azerbaijan, Uzbekistan, Armenia and Kazakhstan to sign a new accord toward a trade and transit corridor called the Trump Route for International Peace and Prosperity or TRIPP.",
+     "hedged": false,
+     "syndicated_copy": false
+    }
+   ]
+  },
+  {
+   "group": "G20 (countries)",
+   "country": "UZB",
+   "action": "applied",
+   "status": "single-source",
+   "wikidata": "unknown",
+   "independent_outlets": 1,
+   "evidence": [
+    {
+     "source": "CBC World",
+     "domain": "cbc.ca",
+     "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
+     "url": "https://www.cbc.ca/news/world/analysis-trump-finds-praise-cuba-criticism-9.7477752?cmp=rss",
+     "date": "2026-12-31T09:00:00+00:00",
+     "sentence": "The G20 host invited leaders of small Central and Western Asian states like Azerbaijan, Uzbekistan, Armenia and Kazakhstan to sign a new accord toward a trade and transit corridor called the Trump Route for International Peace and Prosperity or TRIPP.",
+     "hedged": false,
+     "syndicated_copy": false
+    }
+   ]
+  },
+  {
+   "group": "G20 (countries)",
+   "country": "ARM",
+   "action": "applied",
+   "status": "single-source",
+   "wikidata": "unknown",
+   "independent_outlets": 1,
+   "evidence": [
+    {
+     "source": "CBC World",
+     "domain": "cbc.ca",
+     "title": "As criticism swirls over Cuba strike, Trump surrounds himself with praise",
+     "url": "https://www.cbc.ca/news/world/analysis-trump-finds-praise-cuba-criticism-9.7477752?cmp=rss",
+     "date": "2026-12-31T09:00:00+00:00",
+     "sentence": "The G20 host invited leaders of small Central and Western Asian states like Azerbaijan, Uzbekistan, Armenia and Kazakhstan to sign a new accord toward a trade and transit corridor called the Trump Route for International Peace and Prosperity or TRIPP.",
      "hedged": false,
      "syndicated_copy": false
     }
@@ -9840,7 +10017,7 @@ window.TRAWLER_GROUPINGS = {
   },
   {
    "group": "Coalition",
-   "country": "UKR,USA,EST",
+   "country": "UKR,USA,EST,AUS",
    "action": "new grouping",
    "status": "single-source",
    "evidence": [

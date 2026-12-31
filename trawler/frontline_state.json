@@ -1,78 +1,6 @@
 {
  "reports": [
   {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "BBC News",
-   "host": "bbc.co.uk",
-   "partisan": false,
-   "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
-   "sentence": "The retired Israeli generals protecting Palestinians from West Bank settler attacks.",
-   "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-01T06:12:20+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "The Guardian",
-   "host": "theguardian.com",
-   "partisan": false,
-   "title": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches",
-   "sentence": "Italy considering joining boycott on settler goods, as attacks draw rare condemnation from across Israeli political spectrum Israeli militants have attacked two Palestinian churches and a monastery in the occupied West Bank, burning a nativity scene and altar, setting fire to a priest’s car, and lea",
-   "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism",
-   "date": "2026-12-01T14:14:49+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "CBC News",
-   "host": "cbc.ca",
-   "partisan": false,
-   "title": "Israeli settlers attack 2 churches, monastery in the West Bank: residents and church officials",
-   "sentence": "Israeli settlers attack 2 churches, monastery in the West Bank: residents and church officials.",
-   "url": "https://www.cbc.ca/news/world/west-bank-israeli-settler-attacks-9.7443067?cmp=rss",
-   "date": "2026-12-01T15:25:51+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Ukraine"
-   ],
-   "place": "Crimea",
-   "iso": "UKR",
-   "province": "Autonomous Republic of Crimea",
-   "province_id": "14850775B24260608407062",
-   "outlet": "Kyiv Independent",
-   "host": "kyivindependent.com",
-   "partisan": false,
-   "title": "Analysis: Ukraine tightens the noose around occupied Crimea",
-   "sentence": "Analysis: Ukraine tightens the noose around occupied Crimea.",
-   "url": "https://kyivindependent.com/analysis-ukraine-tightens-the-noose-around-occupied-crimea/",
-   "date": "2026-12-01T18:23:42+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
    "war": "russia-ukraine",
    "sides": [
     "Russia"
@@ -127,24 +55,6 @@
    "seen": "2026-12-02T09:25:30.169958+00:00"
   },
   {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "RT",
-   "host": "rt-english.com",
-   "partisan": false,
-   "title": "Israeli settlers attack Catholic churches and Russian monastery (PHOTOS, VIDEOS)",
-   "sentence": "Israeli settlers have set fire to Christian places of worship and desecrated religious icons in the occupied West Bank ahead of Christmas Read Full Article at RT.com",
-   "url": "https://rt-english.com/news/649560-israeli-settlers-violence-churches/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-   "date": "2026-12-01T18:03:33+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
    "war": "russia-ukraine",
    "sides": [
     "Ukraine"
@@ -178,24 +88,6 @@
    "sentence": "Three killed, three injured after Ukraine’s attack on passenger bus in Zaporozhye Region.",
    "url": "https://tass.com/emergencies/2227909",
    "date": "2026-12-01T20:26:54+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "CGTN",
-   "host": "news.cgtn.com",
-   "partisan": false,
-   "title": "Israeli settlers set fire to West Bank churches, sparking outcry",
-   "sentence": "Israeli settlers set fire to churches and a priest's vehicle in two Palestinian villages in the occupied West Bank on Tuesday, prompting condemnation from religious leaders, Israeli politicians and foreign officials, who called for those responsible to be brought to justice.",
-   "url": "https://news.cgtn.com/news/2026-12-01/news-1SwjXxf61FK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-   "date": "2026-12-01T08:22:23+00:00",
    "seen": "2026-12-02T09:25:30.169958+00:00"
   },
   {
@@ -297,24 +189,6 @@
    "iso": "PSE",
    "province": "West Bank",
    "province_id": "83478781B28849486138516",
-   "outlet": "The Hindu",
-   "host": "thehindu.com",
-   "partisan": false,
-   "title": "Israeli settler attacks on West Bank churches spark outcry",
-   "sentence": "Israeli settler attacks on West Bank churches spark outcry.",
-   "url": "https://www.thehindu.com/news/international/israeli-settler-attacks-on-west-bank-churches-spark-outcry/article71766451.ece",
-   "date": "2026-12-01T17:33:14+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
    "outlet": "Dawn",
    "host": "dawn.com",
    "partisan": false,
@@ -322,265 +196,6 @@
    "sentence": "Israeli settler attacks on West Bank churches spark outcry.",
    "url": "https://www.dawn.com/news/2048445/israeli-settler-attacks-on-west-bank-churches-spark-outcry",
    "date": "2026-12-02T01:44:29+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "Palestinian",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "UN News",
-   "host": "news.un.org",
-   "partisan": false,
-   "title": "World News in Brief: Guterres condemns West Bank church attacks, first Ebola vaccine trial doses given, Yemen water crisis",
-   "sentence": "UN Secretary-General António Guterres on Tuesday strongly condemned an arson attack by Israeli settlers on a church in the Palestinian village of Taybeh and a separate attack on another church near the village of Aboud, in the occupied West Bank.",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1168914",
-   "date": "2026-12-01T12:00:00+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Yunakovka",
-   "iso": "UKR",
-   "province": "Sumy Oblast",
-   "province_id": "14850775B14512392274127",
-   "outlet": "Voennoe Delo",
-   "host": "voennoedelo.com",
-   "partisan": false,
-   "title": "Ukraine Frontline Update, December 1: Russian Advances and Heavy Fighting Across Seven Sectors",
-   "sentence": "Ukraine frontline update for December 1: fighting intensifies near Yunakovka and Tokarevka as Russian troops report gains around Dibrova, Gorkoye and Yurkovka.",
-   "url": "https://voennoedelo.com/en/posts/id22896-ukraine-frontline-update-fighting-across-seven-sectors",
-   "date": "2026-12-01T02:00:00+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Sumy",
-   "iso": "UKR",
-   "province": "Sumy Oblast",
-   "province_id": "14850775B14512392274127",
-   "outlet": "Voennoe Delo",
-   "host": "voennoedelo.com",
-   "partisan": false,
-   "title": "Ukraine War Update, December 2: Russian Forces Report Advances Across Multiple Frontline Sectors",
-   "sentence": "Russian forces claim gains in Sumy, Kupyansk and Primorskoye as fighting continues across seven major sectors.",
-   "url": "https://voennoedelo.com/en/posts/id22948-ukraine-frontline-update-russian-advances-on-december-2",
-   "date": "2026-12-01T12:01:00+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Zaporizhzhia",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "UA.NEWS",
-   "host": "ua.news",
-   "partisan": false,
-   "title": "Video: Russian volunteers took occupiers prisoner in the Zaporizhzhia sector",
-   "sentence": "Video: Russian volunteers took occupiers prisoner in the Zaporizhzhia sector.",
-   "url": "https://ua.news/en/war-vs-rf/video-rosiiski-dobrovoltsi-vziali-okupantiv-u-polon-na-zaporizkomu-napriamku",
-   "date": "2026-12-01T12:44:00+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Ukraine"
-   ],
-   "place": "Main Intelligence Directorate",
-   "iso": "RUS",
-   "province": "Moscow",
-   "province_id": "28173009B19676032168465",
-   "outlet": "UA.NEWS",
-   "host": "ua.news",
-   "partisan": false,
-   "title": "Video: Russian volunteers took occupiers prisoner in the Zaporizhzhia sector",
-   "sentence": "Fighters from the “Siberian Battalion,” part of the “Timur Special Forces Unit” of the Main Intelligence Directorate of the Ukrainian Ministry of Defense, cleared a section of the front line in the ...",
-   "url": "https://ua.news/en/war-vs-rf/video-rosiiski-dobrovoltsi-vziali-okupantiv-u-polon-na-zaporizkomu-napriamku",
-   "date": "2026-12-01T12:44:00+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Sumy",
-   "iso": "UKR",
-   "province": "Sumy Oblast",
-   "province_id": "14850775B14512392274127",
-   "outlet": "UA.NEWS",
-   "host": "ua.news",
-   "partisan": false,
-   "title": "The Ukrainian Armed Forces have denied Russia's claims that it captured Velyka Rybitsa in the Sumy region",
-   "sentence": "The Ukrainian Armed Forces have denied Russia's claims that it captured Velyka Rybitsa in the Sumy region.",
-   "url": "https://ua.news/en/war-vs-rf/zsu-sprostuvali-zaiavi-rosiyi-pro-zakhoplennia-velikoyi-ribitsi-na-sumshchini",
-   "date": "2026-12-01T06:39:00+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Zaporizhzhia Region",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "Kyiv Post",
-   "host": "kyivpost.com",
-   "partisan": false,
-   "title": "Ukraine Repels Russian Armored Push in Zaporizhzhia Region as Winter Offensive Begins",
-   "sentence": "Ukraine Repels Russian Armored Push in Zaporizhzhia Region as Winter Offensive Begins.",
-   "url": "https://www.kyivpost.com/post/91763",
-   "date": "2026-12-01T09:45:00+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Stepnogorsk",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "EADaily",
-   "host": "eadaily.com",
-   "partisan": false,
-   "title": "The Russian Armed Forces are developing an attack north of Stepnogorsk — summary",
-   "sentence": "The Russian Armed Forces are developing an attack north of Stepnogorsk",
-   "url": "https://eadaily.com/en/news/2026/12/01/the-russian-armed-forces-are-developing-an-attack-north-of-stepnogorsk-summary",
-   "date": "2026-12-01T14:39:00+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Donetsk",
-   "iso": "UKR",
-   "province": "Donetsk Oblast",
-   "province_id": "14850775B15615817748403",
-   "outlet": "UNITED24 Media",
-   "host": "united24media.com",
-   "partisan": false,
-   "title": "Ukraine’s Special Forces Seize Strategic High Ground in Donetsk After Crushing Russian Positions",
-   "sentence": "Ukrainian special operations forces seized a strategic height in the Donetsk sector, using attack drones to destroy Russian fortifications and control airspace.",
-   "url": "https://united24media.com/war-in-ukraine/ukraines-special-forces-seize-strategic-high-ground-in-donetsk-after-crushing-russian-positions-24882",
-   "date": "2026-12-01T11:49:00+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "sudan",
-   "sides": [
-    "SAF",
-    "RSF"
-   ],
-   "place": "Darfur",
-   "iso": "SDN",
-   "province": "North Darfur",
-   "province_id": "86620642B32784125865646",
-   "outlet": "The New Arab",
-   "host": "newarab.com",
-   "partisan": false,
-   "title": "How Sudan's shifting battle lines could prolong a bloody war",
-   "sentence": "Analysis: As Sudan’s army advances towards Darfur and the RSF pushes into Blue Nile, both risk a war of attrition that is difficult to win and harder to end ...",
-   "url": "https://www.newarab.com/analysis/how-sudans-shifting-battle-lines-could-prolong-bloody-war",
-   "date": "2026-12-01T07:11:00+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "sudan",
-   "sides": [
-    "SAF",
-    "RSF"
-   ],
-   "place": "Blue Nile",
-   "iso": "SDN",
-   "province": "Blue Nile",
-   "province_id": "86620642B86272532082738",
-   "outlet": "The New Arab",
-   "host": "newarab.com",
-   "partisan": false,
-   "title": "How Sudan's shifting battle lines could prolong a bloody war",
-   "sentence": "Analysis: As Sudan’s army advances towards Darfur and the RSF pushes into Blue Nile, both risk a war of attrition that is difficult to win and harder to end ...",
-   "url": "https://www.newarab.com/analysis/how-sudans-shifting-battle-lines-could-prolong-bloody-war",
-   "date": "2026-12-01T07:11:00+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "sudan",
-   "sides": [
-    "SAF",
-    "RSF"
-   ],
-   "place": "Blue Nile",
-   "iso": "SDN",
-   "province": "Blue Nile",
-   "province_id": "86620642B86272532082738",
-   "outlet": "Sudan Tribune",
-   "host": "sudantribune.com",
-   "partisan": false,
-   "title": "Sudanese army says it repelled RSF, SPLM-N attack in Blue Nile",
-   "sentence": "Sudanese army says it repelled RSF, SPLM-N attack in Blue Nile.",
-   "url": "https://sudantribune.com/article/321850",
-   "date": "2026-12-01T10:35:00+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "drc-m23",
-   "sides": [
-    "M23"
-   ],
-   "place": "North Kivu",
-   "iso": "COD",
-   "province": "North Kivu",
-   "province_id": "28894549B19306184040235",
-   "outlet": "The Standard",
-   "host": "standardmedia.co.ke",
-   "partisan": false,
-   "title": "DR Congo armed rebellion advances, threatening strategic city",
-   "sentence": "After seizing swathes of North Kivu and South Kivu provinces since taking up arms again in 2021, the M23 captured their provincial capitals early last year.",
-   "url": "https://www.standardmedia.co.ke/business/africa/article/2001563484/dr-congo-armed-rebellion-advances-threatening-strategic-city",
-   "date": "2026-12-01T10:29:00+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "Khan Yunis",
-   "iso": "PSE",
-   "province": "Gaza",
-   "province_id": "83478781B7121896376882",
-   "outlet": "Israel National News",
-   "host": "israelnationalnews.com",
-   "partisan": false,
-   "title": "60 km of tunnels, over 550 launch sites: IDF reveals Hamas stronghold in Khan Yunis",
-   "sentence": "IDF: Thousands of terror sites found during fighting in Khan Yunis, including over 550 rocket-launch sites; about 60 km of tunnels destroyed.",
-   "url": "https://www.israelnationalnews.com/news/437578",
-   "date": "2026-12-01T10:51:00+00:00",
    "seen": "2026-12-02T09:25:30.169958+00:00"
   },
   {
@@ -8941,6 +8556,259 @@
    "url": "https://thedefensepost.com/2026/12/30/arab-league-sudan-ethiopia/",
    "date": "2026-12-30T03:56:00+00:00",
    "seen": "2026-12-30T23:38:31.600410+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "Lgov",
+   "iso": "RUS",
+   "province": "Kursk Oblast",
+   "province_id": "28173009B94971452660823",
+   "outlet": "TASS",
+   "host": "tass.com",
+   "partisan": true,
+   "title": "Death toll from Ukrainian attack on Lgov increased to 21 — governor",
+   "sentence": "Death toll from Ukrainian attack on Lgov increased to 21",
+   "url": "https://tass.com/emergencies/2243899",
+   "date": "2026-12-31T11:01:14+00:00",
+   "seen": "2026-12-31T19:00:07.906035+00:00"
+  },
+  {
+   "war": "sudan",
+   "sides": [
+    "RSF"
+   ],
+   "place": "Sudan",
+   "iso": "SDN",
+   "province": "North Kordofan",
+   "province_id": "86620642B75144405979625",
+   "outlet": "Meduza",
+   "host": "meduza.io",
+   "partisan": false,
+   "title": "Ukrainian troops fought alongside Sudanese rebels accused of mass killings, WSJ reports",
+   "sentence": "Ukrainian soldiers fought in Sudan alongside the Rapid Support Forces, a rebel group fighting Sudan’s Russian-backed government, The Wall Street Journal reported, citing Sudanese rebels and Ukrainian troops.",
+   "url": "https://meduza.io/en/news/2026/12/31/ukrainian-troops-fought-alongside-sudanese-rebels-accused-of-mass-killings-wsj-reports",
+   "date": "2026-12-31T16:18:49+00:00",
+   "seen": "2026-12-31T19:00:07.906035+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Al Jazeera",
+   "host": "aljazeera.com",
+   "partisan": false,
+   "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+   "sentence": "Yemeni parties demand UN action after Houthi attack kills two in Taiz.",
+   "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
+   "date": "2026-12-31T12:59:41+00:00",
+   "seen": "2026-12-31T19:00:07.906035+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Middle East Eye",
+   "host": "middleeasteye.net",
+   "partisan": false,
+   "title": "Israel to return Palestinian detainee’s body after 18 months",
+   "sentence": "Israeli authorities have agreed to return the body of a Palestinian detainee from the occupied West Bank after withholding it for about 18 months.",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-return-palestinian-detainees-body-after-18-months",
+   "date": "2026-12-31T17:24:49+00:00",
+   "seen": "2026-12-31T19:00:07.906035+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Gaza",
+   "iso": "PSE",
+   "province": "Gaza",
+   "province_id": "83478781B7121896376882",
+   "outlet": "Middle East Eye",
+   "host": "middleeasteye.net",
+   "partisan": false,
+   "title": "UN says Israeli attacks on civilians in Gaza may constitute war crimes",
+   "sentence": "UN says Israeli attacks on civilians in Gaza may constitute war crimes.",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-says-israeli-attacks-civilians-gaza-may-constitute-war-crimes",
+   "date": "2026-12-31T15:29:09+00:00",
+   "seen": "2026-12-31T19:00:07.906035+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Ukraine"
+   ],
+   "place": "RSF",
+   "iso": "RUS",
+   "province": "Moscow",
+   "province_id": "28173009B19676032168465",
+   "outlet": "Middle East Eye",
+   "host": "middleeasteye.net",
+   "partisan": false,
+   "title": "Sudan: Ukraine helped genocidal paramilitaries capture el-Fasher, report reveals",
+   "sentence": "Ukrainian soldiers carried out near-continuous drone strikes on behalf of the RSF until the city was finally captured in October 2025, even",
+   "url": "https://www.middleeasteye.net/news/ukraine-helped-genocidal-sudanese-paramilitary-group-capture-el-fasher-report-reveals",
+   "date": "2026-12-31T13:34:11+00:00",
+   "seen": "2026-12-31T19:00:07.906035+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Donetsk",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "Fakti.bg",
+   "host": "fakti.bg",
+   "partisan": false,
+   "title": "DeepState: Russian forces advance near Belitske in Donetsk region",
+   "sentence": "DeepState: Russian forces advance near Belitske in Donetsk region.",
+   "url": "https://fakti.bg/en/world/1116250-deepstate-russian-forces-advance-near-belitske-in-donetsk-region",
+   "date": "2026-12-30T22:00:00+00:00",
+   "seen": "2026-12-31T19:00:07.906035+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Donetsk Oblast",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "The New Voice of Ukraine",
+   "host": "english.nv.ua",
+   "partisan": false,
+   "title": "Russia edges forward near Bilytske in Donetsk Oblast amid Putin's inflated frontline boasts",
+   "sentence": "Russia edges forward near Bilytske in Donetsk Oblast amid Putin's inflated frontline boasts.",
+   "url": "https://english.nv.ua/russian-war/russian-troops-advance-near-bilytske-in-donetsk-oblast-50672230.html",
+   "date": "2026-12-30T16:00:00+00:00",
+   "seen": "2026-12-31T19:00:07.906035+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Yemen Online",
+   "host": "yemenonline.info",
+   "partisan": false,
+   "title": "Yemen: One Killed, 52 Injured in Houthi Shelling of Taiz as Fighting Escalates Across Multiple Fronts",
+   "sentence": "Yemen: One Killed, 52 Injured in Houthi Shelling of Taiz as Fighting Escalates Across Multiple Fronts.",
+   "url": "https://yemenonline.info/special-reports/15116",
+   "date": "2026-12-31T09:31:00+00:00",
+   "seen": "2026-12-31T19:00:07.906035+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Yemen Online",
+   "host": "yemenonline.info",
+   "partisan": false,
+   "title": "Yemeni Army, Resistance Forces Engage in Fierce Clashes with Houthis South of Taiz, Inflicting Heavy Losses",
+   "sentence": "Yemeni Army, Resistance Forces Engage in Fierce Clashes with Houthis South of Taiz, Inflicting Heavy Losses.",
+   "url": "https://yemenonline.info/special-reports/15114",
+   "date": "2026-12-31T08:13:00+00:00",
+   "seen": "2026-12-31T19:00:07.906035+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Mokha",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Las Vegas Review-Journal",
+   "host": "reviewjournal.com",
+   "partisan": false,
+   "title": "UN peacekeeping mandate in Lebanon ends",
+   "sentence": "The Houthis advanced along the Red Sea coast in September, capturing the port city of Mokha and a number of strategic islands, extending their reach to the Bab el-Mandeb Strait, a key waterway.",
+   "url": "https://www.reviewjournal.com/news/politics-and-government/un-peacekeeping-mandate-in-lebanon-ends-3933526/",
+   "date": "2026-12-31T02:31:00+00:00",
+   "seen": "2026-12-31T19:00:07.906035+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Arab News",
+   "host": "arabnews.com",
+   "partisan": false,
+   "title": "Yemeni forces say they repelled Houthi attack in Taiz, report 764 strikes",
+   "sentence": "ADEN: Yemen’s Armed Forced said on Thursday they repelled a Houthi assault on Taiz’s eastern front and carried out 764 strikes across several sectors.",
+   "url": "https://www.arabnews.com/middle-east/yemeni-forces-say-they-repelled-houthi-attack-in-taiz-report-764-strikes-3018423",
+   "date": "2026-12-30T22:57:00+00:00",
+   "seen": "2026-12-31T19:00:07.906035+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis",
+    "Government"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Vijesti",
+   "host": "en.vijesti.me",
+   "partisan": false,
+   "title": "Yemeni army targets Houthi rebel positions",
+   "sentence": "Previously, the Yemeni army announced that, with the help of allied fighters, it had repelled a Houthi attack on the eastern front in Taiz.",
+   "url": "https://en.vijesti.me/world-a/globus/844098/Yemeni-army-targets-Houthi-rebel-positions",
+   "date": "2026-12-31T10:05:00+00:00",
+   "seen": "2026-12-31T19:00:07.906035+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Judea",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "J-Wire",
+   "host": "jwire.com.au",
+   "partisan": false,
+   "title": "Israel Struck More Than 17,000 targets in Iran, Gaza and Lebanon in 2026",
+   "sentence": "The Israel Defence Forces struck more than 17,000 targets in Iran, Lebanon and the Gaza Strip in 2026.Israeli forces seized thousands of weapons and millions of shekels during operations in Judea and ...",
+   "url": "https://www.jwire.com.au/israel-struck-more-than-17000-targets-in-iran-gaza-and-lebanon-in-2026/",
+   "date": "2026-12-30T23:58:00+00:00",
+   "seen": "2026-12-31T19:00:07.906035+00:00"
   }
  ],
  "truce": [
@@ -9683,6 +9551,66 @@
    "sentence": "Could renewed fighting in Taiz push Yemen into another devastating nationwide war?.",
    "url": "https://news.az/news/could-renewed-fighting-in-taiz-push-yemen-into-another-devastating-nationwide-war",
    "date": "2026-12-29T22:07:00+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "start",
+   "outlet": "Kyiv Independent",
+   "partisan": false,
+   "title": "Child killed, 2 other people injured in Kharkiv as Russia violates New Year's ceasefire",
+   "sentence": "The attack occurred after the ceasefire between Ukraine and Russia took effect at 11 p.m.",
+   "url": "https://kyivindependent.com/child-killed-2-other-people-injured-in-kharkiv-as-russia-violates-new-years-ceasefire/",
+   "date": "2026-12-31T13:34:51+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "start",
+   "outlet": "Meduza",
+   "partisan": false,
+   "title": "Russia began 2026 advancing on the battlefield and expecting a peace deal to hand it Donbas. Ukraine ended the year counterattacking and bringing the war deeper into Russia.",
+   "sentence": "Russia began 2026 advancing on the battlefield and expecting a peace deal to hand it Donbas.",
+   "url": "https://meduza.io/en/feature/2026/12/31/russia-began-2026-advancing-on-the-battlefield-and-expecting-a-peace-deal-to-hand-it-donbas-ukraine-ended-the-year-counterattacking-and-bringing-the-war-deeper-into-russia",
+   "date": "2026-12-31T08:23:14+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "South China Morning Post",
+   "partisan": false,
+   "title": "‘No war, no peace’? Iran braces for status quo even as renewed fighting looms",
+   "sentence": "Iran braces for status quo even as renewed fighting looms.",
+   "url": "https://www.scmp.com/week-asia/politics/article/3379989/no-war-no-peace-iran-braces-status-quo-even-renewed-fighting-looms",
+   "date": "2026-12-31T14:45:56+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "start",
+   "outlet": "Japan Times",
+   "partisan": false,
+   "title": "New Year ceasefire between Russia and Ukraine begins after deadly strikes",
+   "sentence": "The ceasefire began at 2101 GMT Wednesday and will last until the same time on Friday.",
+   "url": "https://www.japantimes.co.jp/news/2026/12/31/world/politics/new-year-ceasefire-russia-ukraine/",
+   "date": "2026-12-31T01:26:00+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "Pune Mirror",
+   "partisan": false,
+   "title": "2026: The Year Wars Refused to End! 5 Major Conflicts That Kept the World on Edge",
+   "sentence": "From the US-Israel war with Iran to Pakistan-Afghanistan tensions and renewed fighting in Ethiopia and Mali, here are five major conflicts of 2026.",
+   "url": "https://punemirror.com/world/major-global-conflicts-2026-five-wars-crises/",
+   "date": "2026-12-31T03:36:00+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "Israel Hayom",
+   "partisan": false,
+   "title": "Israel, US want one kind of war. Will Iran play along?",
+   "sentence": "Renewed fighting in Iran appears to be just days away.",
+   "url": "https://www.israelhayom.com/2026/12/31/israel-and-the-us-want-one-kind-of-war-will-iran-play-along/",
+   "date": "2026-12-30T22:14:00+00:00"
   }
  ],
  "withdrawals": [],

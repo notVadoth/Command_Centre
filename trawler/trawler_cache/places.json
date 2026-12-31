@@ -6741,5 +6741,80 @@
  "Arab Israelis|PSE": [],
  "Arab Israelis|LBN": [],
  "Zaporozhye Nuclear Power|RUS,UKR": [],
- "Zaporozhye Nuclear Power|MMR": []
+ "Zaporozhye Nuclear Power|MMR": [],
+ "Pentagon|RUS,UKR": [],
+ "Sports Oleksii Babenko|RUS,UKR": [],
+ "Strait|MMR": [],
+ "Hormuz|MMR": [],
+ "Strait|PSE": [],
+ "Hormuz|PSE": [],
+ "Strait|LBN": [],
+ "Hormuz|LBN": [],
+ "Sudan|RUS,UKR": [],
+ "Workers' Party|MMR": [],
+ "Korea|MMR": [],
+ "State Affairs|MMR": [],
+ "RSF|RUS,UKR": [
+  {
+   "qid": "Q30297418",
+   "iso": "RUS",
+   "lat": 55.752267,
+   "lon": 37.640493
+  }
+ ],
+ "Balochistan’s Noshki|MMR": [],
+ "Carnegie Endowment|RUS,UKR": [],
+ "Carnegie Endowment|MMR": [],
+ "Belitske|RUS,UKR": [],
+ "Bilytske|RUS,UKR": [
+  {
+   "qid": "Q2354480",
+   "iso": "UKR",
+   "lat": 48.40858333333333,
+   "lon": 37.17963888888889
+  }
+ ],
+ "Mashra'a|YEM": [
+  {
+   "qid": "Q4118869",
+   "iso": "YEM",
+   "lat": 13.541666666667,
+   "lon": 43.998055555556
+  },
+  {
+   "qid": "Q20301227",
+   "iso": "YEM",
+   "lat": 13.213611111111,
+   "lon": 43.982777777778
+  },
+  {
+   "qid": "Q138248905",
+   "iso": "YEM",
+   "lat": 13.2140496,
+   "lon": 43.9824473
+  }
+ ],
+ "Sabir|YEM": [],
+ "Mashra'a|MMR": [],
+ "Sabir|BFA,MLI,NER": [],
+ "Mashra'a|SOM": [],
+ "Sabir|SOM": [],
+ "El Fasher|RUS,UKR": [],
+ "Ethiopia|PSE": [],
+ "Ethiopia|LBN": [],
+ "Judea|PSE": [
+  {
+   "qid": "Q36678",
+   "iso": "PSE",
+   "lat": 32,
+   "lon": 35.35
+  },
+  {
+   "qid": "Q2328820",
+   "iso": "PSE",
+   "lat": 31.666666666667,
+   "lon": 35.166666666667
+  }
+ ],
+ "Judea|LBN": []
 }
