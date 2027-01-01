@@ -6816,5 +6816,35 @@
    "lon": 35.166666666667
   }
  ],
- "Judea|LBN": []
+ "Judea|LBN": [],
+ "Timor-Leste|MMR": [],
+ "Howard-Costello|MMR": [],
+ "West Bank Israeli|PSE": [],
+ "West Bank Israeli|LBN": [],
+ "Balochistan|MMR": [],
+ "Russian-occupied Donetsk Oblast|RUS,UKR": [],
+ "Wadi al-Raqad|PSE": [],
+ "Daraa|PSE": [],
+ "Wadi al-Raqad|LBN": [],
+ "Daraa|LBN": [],
+ "Hebron|RUS,UKR": [],
+ "Gadarif|MMR": [],
+ "Kashmir|SDN": [],
+ "Operation|YEM": [],
+ "Operation|MMR": [],
+ "Sudanese|RUS,UKR": [],
+ "Ramree Island|MMR": [
+  {
+   "qid": "Q2528002",
+   "iso": "MMR",
+   "lat": 19.066666666667,
+   "lon": 93.833333333333
+  }
+ ],
+ "Kyaukphyu District|MMR": [],
+ "New Year's Day|LBN": [],
+ "Friday Meanwhile|MMR": [],
+ "Friday Meanwhile|PSE": [],
+ "Friday Meanwhile|LBN": [],
+ "Taiz Meets Fierce|YEM": []
 }

@@ -3,241 +3,6 @@
   {
    "war": "russia-ukraine",
    "sides": [
-    "Russia"
-   ],
-   "place": "Konotop",
-   "iso": "UKR",
-   "province": "Sumy Oblast",
-   "province_id": "14850775B14512392274127",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Russian attack on Konotop disables several boiler houses and disrupts gas supplies",
-   "sentence": "Russian attack on Konotop disables several boiler houses and disrupts gas supplies.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065619/",
-   "date": "2026-12-02T08:38:00+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Kalynove",
-   "iso": "UKR",
-   "province": "Kharkiv Oblast",
-   "province_id": "14850775B15913324833724",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Man, 24, killed in Russian attack on house in Kalynove, Kharkiv Oblast",
-   "sentence": "Man, 24, killed in Russian attack on house in Kalynove, Kharkiv Oblast.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065611/",
-   "date": "2026-12-02T07:38:00+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Odesa",
-   "iso": "UKR",
-   "province": "Odessa Oblast",
-   "province_id": "14850775B53240635394722",
-   "outlet": "Ukrainska Pravda",
-   "host": "pravda.com.ua",
-   "partisan": false,
-   "title": "Russian attack damages warehouse storing food and chemicals in Odesa",
-   "sentence": "Russian attack damages warehouse storing food and chemicals in Odesa.",
-   "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065597/",
-   "date": "2026-12-02T06:25:00+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Ukraine"
-   ],
-   "place": "Melitopol",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "TASS",
-   "host": "tass.com",
-   "partisan": true,
-   "title": "Ukrainian attack on bus stop in Melitopol kills civilian",
-   "sentence": "Ukrainian attack on bus stop in Melitopol kills civilian.",
-   "url": "https://tass.com/politics/2227985",
-   "date": "2026-12-02T05:38:52+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Ukraine"
-   ],
-   "place": "Zaporozhye Region",
-   "iso": "UKR",
-   "province": "Zaporizhia Oblast",
-   "province_id": "14850775B92888097715572",
-   "outlet": "TASS",
-   "host": "tass.com",
-   "partisan": true,
-   "title": "Three killed, three injured after Ukraine’s attack on passenger bus in Zaporozhye Region",
-   "sentence": "Three killed, three injured after Ukraine’s attack on passenger bus in Zaporozhye Region.",
-   "url": "https://tass.com/emergencies/2227909",
-   "date": "2026-12-01T20:26:54+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Japan Times",
-   "host": "japantimes.co.jp",
-   "partisan": false,
-   "title": "Israeli settler attacks on West Bank churches spark outcry",
-   "sentence": "Israeli settler attacks on West Bank churches spark outcry.",
-   "url": "https://www.japantimes.co.jp/news/2026/12/02/world/israel-west-bank-churches/",
-   "date": "2026-12-02T05:49:00+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Al Jazeera",
-   "host": "aljazeera.com",
-   "partisan": false,
-   "title": "Israeli landfill closure fuels environmental crisis in occupied West Bank",
-   "sentence": "Israeli landfill closure fuels environmental crisis in occupied West Bank.",
-   "url": "https://www.aljazeera.com/news/2026/12/2/israeli-landfill-closure-fuels-environmental-crisis-in-occupied-west-bank?traffic_source=rss",
-   "date": "2026-12-02T05:52:42+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "Taybeh",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Tehran Times",
-   "host": "tehrantimes.com",
-   "partisan": false,
-   "title": "Burned churches, broken homes, and a West Bank pushed toward the edge",
-   "sentence": "Israeli settlers attacked two Palestinian churches and a fourth-century monastery in the occupied West Bank early on December 1, setting fire to a sanctuary in Taybeh, burning a priest’s car in Aboud and leaving racist graffiti at Faran Monastery.",
-   "url": "https://www.tehrantimes.com/news/532758/Burned-churches-broken-homes-and-a-West-Bank-pushed-toward",
-   "date": "2026-12-02T09:20:49+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Anadolu Agency",
-   "host": "aa.com.tr",
-   "partisan": false,
-   "title": "Israeli army launches operation in West Bank after occupiers attack churches",
-   "sentence": "Israeli army launches operation in West Bank after occupiers attack churches.",
-   "url": "https://www.aa.com.tr/en/world/israeli-army-launches-operation-in-west-bank-after-occupiers-attack-churches/4144879",
-   "date": "2026-12-02T07:37:07+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Anadolu Agency",
-   "host": "aa.com.tr",
-   "partisan": false,
-   "title": "Jerusalem church leaders urge global action after Israeli occupiers attack churches in West Bank",
-   "sentence": "Jerusalem church leaders urge global action after Israeli occupiers attack churches in West Bank.",
-   "url": "https://www.aa.com.tr/en/middle-east/jerusalem-church-leaders-urge-global-action-after-israeli-occupiers-attack-churches-in-west-bank/4144567",
-   "date": "2026-12-01T19:02:15+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Dawn",
-   "host": "dawn.com",
-   "partisan": false,
-   "title": "Israeli settler attacks on West Bank churches spark outcry",
-   "sentence": "Israeli settler attacks on West Bank churches spark outcry.",
-   "url": "https://www.dawn.com/news/2048445/israeli-settler-attacks-on-west-bank-churches-spark-outcry",
-   "date": "2026-12-02T01:44:29+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel",
-    "Hamas"
-   ],
-   "place": "Gaza",
-   "iso": "PSE",
-   "province": "Gaza",
-   "province_id": "83478781B7121896376882",
-   "outlet": "Asharq Al-Awsat",
-   "host": "english.aawsat.com",
-   "partisan": false,
-   "title": "Hamas Sources to Asharq Al-Awsat: Israel Refuses to Commit to Temporary Halt in Attacks",
-   "sentence": "A senior Hamas official said Tuesday that Israel had rejected calls from the United States and the Board of Peace to commit to a temporary halt to its attacks in Gaza, particularly targeted killings ...",
-   "url": "https://english.aawsat.com/arab-world/5348015-hamas-sources-asharq-al-awsat-israel-refuses-commit-temporary-halt-attacks",
-   "date": "2026-12-01T21:49:00+00:00",
-   "seen": "2026-12-02T09:25:30.169958+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "CBC News",
-   "host": "cbc.ca",
-   "partisan": false,
-   "title": "Pope Leo condemns 'racist' Israeli settler attacks on churches in West Bank",
-   "sentence": "Pope Leo condemns 'racist' Israeli settler attacks on churches in West Bank.",
-   "url": "https://www.cbc.ca/news/world/pope-leo-west-bank-violence-9.7444944?cmp=rss",
-   "date": "2026-12-02T17:53:24+00:00",
-   "seen": "2026-12-03T13:50:26.130282+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
     "Russia",
     "Ukraine"
    ],
@@ -364,61 +129,6 @@
    "seen": "2026-12-03T13:50:26.130282+00:00"
   },
   {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "Anadolu Agency",
-   "host": "aa.com.tr",
-   "partisan": false,
-   "title": "Russia condemns Israeli occupier attacks on West Bank churches",
-   "sentence": "Russia condemns Israeli occupier attacks on West Bank churches.",
-   "url": "https://www.aa.com.tr/en/world/russia-condemns-israeli-occupier-attacks-on-west-bank-churches/4145903",
-   "date": "2026-12-02T18:50:13+00:00",
-   "seen": "2026-12-03T13:50:26.130282+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Kharkiv",
-   "iso": "UKR",
-   "province": "Kharkiv Oblast",
-   "province_id": "14850775B15913324833724",
-   "outlet": "The Hindu",
-   "host": "thehindu.com",
-   "partisan": false,
-   "title": "Russian attack on bus station in Kharkiv kills 6 people, Ukrainian officials say",
-   "sentence": "Russian attack on bus station in Kharkiv kills 6 people, Ukrainian officials say.",
-   "url": "https://www.thehindu.com/news/international/russian-attack-on-bus-station-in-kharkiv/article71770554.ece",
-   "date": "2026-12-02T17:33:48+00:00",
-   "seen": "2026-12-03T13:50:26.130282+00:00"
-  },
-  {
-   "war": "israel-gaza",
-   "sides": [
-    "Israel"
-   ],
-   "place": "West Bank",
-   "iso": "PSE",
-   "province": "West Bank",
-   "province_id": "83478781B28849486138516",
-   "outlet": "The Hindu",
-   "host": "thehindu.com",
-   "partisan": false,
-   "title": "Pope slams ‘racist’ attacks on churches in West Bank",
-   "sentence": "Israel said it had dismantled six settler outposts in the West Bank, a day after the attacks on two churches and a monastery",
-   "url": "https://www.thehindu.com/news/international/pope-slams-racist-attacks-on-churches-in-west-bank/article71768736.ece",
-   "date": "2026-12-02T10:33:12+00:00",
-   "seen": "2026-12-03T13:50:26.130282+00:00"
-  },
-  {
    "war": "sudan",
    "sides": [
     "SAF",
@@ -479,25 +189,6 @@
     "Russia",
     "Ukraine"
    ],
-   "place": "Kostiantynivka",
-   "iso": "UKR",
-   "province": "Donetsk Oblast",
-   "province_id": "14850775B15615817748403",
-   "outlet": "The New Voice of Ukraine",
-   "host": "english.nv.ua",
-   "partisan": false,
-   "title": "Russian troops advance inside key Donetsk city as street battles rage",
-   "sentence": "Russian forces have advanced inside the city of Kostiantynivka in Donetsk Oblast amid ongoing street fighting, the Ukrainian battlefield monitoring project DeepState reported late on Dec.",
-   "url": "https://english.nv.ua/russian-war/russian-forces-advance-in-kostiantynivka-deepstate-says-50664731.html",
-   "date": "2026-12-02T13:23:00+00:00",
-   "seen": "2026-12-03T13:50:26.130282+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
    "place": "Zaporizhzhia",
    "iso": "UKR",
    "province": "Zaporizhia Oblast",
@@ -527,62 +218,6 @@
    "sentence": "Ukrainian special operations forces have captured a strategically important elevated position in the Donetsk region after using ...",
    "url": "https://www.sofx.com/ukrainian-special-forces-capture-strategic-high-ground-in-donetsk-after-drone-strikes/",
    "date": "2026-12-02T20:38:00+00:00",
-   "seen": "2026-12-03T13:50:26.130282+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia"
-   ],
-   "place": "Kharkiv",
-   "iso": "UKR",
-   "province": "Kharkiv Oblast",
-   "province_id": "14850775B15913324833724",
-   "outlet": "UA.NEWS",
-   "host": "ua.news",
-   "partisan": false,
-   "title": "A Russian occupier who escaped from captivity and kidnapped a civilian will stand trial in the Kharkiv region",
-   "sentence": "In July 2026, in the Kharkiv region, four Russian occupiers escaped from captivity and took a local resident hostage.",
-   "url": "https://ua.news/en/ukraine/na-kharkivshchini-suditimut-rosiiskogo-okupanta-iakii-utik-iz-polonu-ta-vikrav-tsivilnogo",
-   "date": "2026-12-02T16:38:00+00:00",
-   "seen": "2026-12-03T13:50:26.130282+00:00"
-  },
-  {
-   "war": "russia-ukraine",
-   "sides": [
-    "Russia",
-    "Ukraine"
-   ],
-   "place": "Sumy",
-   "iso": "UKR",
-   "province": "Sumy Oblast",
-   "province_id": "14850775B14512392274127",
-   "outlet": "EADaily",
-   "host": "eadaily.com",
-   "partisan": false,
-   "title": "The Russian Armed Forces delivered a sudden blow to the Ukrainian Armed Forces in the Sumy direction — summary",
-   "sentence": "Russian troops intend to disrupt the operation of the Armed Forces of Ukraine in the Sumy direction by forming an alternative base line of attack on the regional center.",
-   "url": "https://eadaily.com/en/news/2026/12/02/the-russian-armed-forces-delivered-a-sudden-blow-to-the-ukrainian-armed-forces-in-the-sumy-direction-summary",
-   "date": "2026-12-02T15:59:00+00:00",
-   "seen": "2026-12-03T13:50:26.130282+00:00"
-  },
-  {
-   "war": "sudan",
-   "sides": [
-    "SAF",
-    "RSF"
-   ],
-   "place": "Blue Nile",
-   "iso": "SDN",
-   "province": "Blue Nile",
-   "province_id": "86620642B86272532082738",
-   "outlet": "Anadolu Agency",
-   "host": "aa.com.tr",
-   "partisan": false,
-   "title": "Sudanese army captures key area in Blue Nile state",
-   "sentence": "The Sudanese army and allied forces captured Madim al-Jabal in Blue Nile state after clashes with the paramilitary Rapid Support Forces (RSF) and the allied Sudan People’s Liberation Movement-North ...",
-   "url": "https://www.aa.com.tr/en/middle-east/sudanese-army-captures-key-area-in-blue-nile-state/4146048",
-   "date": "2026-12-02T16:00:00+00:00",
    "seen": "2026-12-03T13:50:26.130282+00:00"
   },
   {
@@ -8809,6 +8444,444 @@
    "url": "https://www.jwire.com.au/israel-struck-more-than-17000-targets-in-iran-gaza-and-lebanon-in-2026/",
    "date": "2026-12-30T23:58:00+00:00",
    "seen": "2026-12-31T19:00:07.906035+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Gaza",
+   "iso": "PSE",
+   "province": "Gaza",
+   "province_id": "83478781B7121896376882",
+   "outlet": "BBC News",
+   "host": "bbc.co.uk",
+   "partisan": false,
+   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+   "sentence": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say.",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T16:22:45+00:00",
+   "seen": "2027-01-01T19:01:26.146482+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Gaza City",
+   "iso": "PSE",
+   "province": "Gaza",
+   "province_id": "83478781B7121896376882",
+   "outlet": "The Guardian",
+   "host": "theguardian.com",
+   "partisan": false,
+   "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
+   "sentence": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 18 Palestinians officials in the devastated territory have said, in the bloodiest single day since the government of Gadi Eisenkot took power in Is",
+   "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+   "date": "2027-01-01T15:56:35+00:00",
+   "seen": "2027-01-01T19:01:26.146482+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia",
+    "Ukraine"
+   ],
+   "place": "Donetsk Oblast",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Head of \"Donetsk People's Republic\" sentenced in absentia to 15 years in prison again",
+   "sentence": "A Ukrainian court has sentenced Denis Pushilin, head of the so-called Donetsk People's Republic, to 15 years in prison for organising illegal elections in Russian-occupied Donetsk Oblast.",
+   "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070354/",
+   "date": "2027-01-01T12:33:00+00:00",
+   "seen": "2027-01-01T19:01:26.146482+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Mala Tokmachka",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Russians continue assaults near Mala Tokmachka despite New Year ceasefire",
+   "sentence": "Russians continue assaults near Mala Tokmachka despite New Year ceasefire.",
+   "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070352/",
+   "date": "2027-01-01T12:08:00+00:00",
+   "seen": "2027-01-01T19:01:26.146482+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Donetsk Oblast",
+   "iso": "UKR",
+   "province": "Donetsk Oblast",
+   "province_id": "14850775B15615817748403",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Russian forces attack first responders during evacuation in Donetsk Oblast – State Emergency Service",
+   "sentence": "Russian forces attack first responders during evacuation in Donetsk Oblast",
+   "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070333/",
+   "date": "2027-01-01T09:58:00+00:00",
+   "seen": "2027-01-01T19:01:26.146482+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Zaporizhzhia Oblast",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Russian forces attack first responders during evacuation in Donetsk Oblast – State Emergency Service",
+   "sentence": "Russian forces have attacked first responders during the evacuation of civilians in Donetsk Oblast and recovery efforts in Zaporizhzhia Oblast.",
+   "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070333/",
+   "date": "2027-01-01T09:58:00+00:00",
+   "seen": "2027-01-01T19:01:26.146482+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "sides": [
+    "Russia"
+   ],
+   "place": "Zaporizhzhia Oblast",
+   "iso": "UKR",
+   "province": "Zaporizhia Oblast",
+   "province_id": "14850775B92888097715572",
+   "outlet": "Ukrainska Pravda",
+   "host": "pravda.com.ua",
+   "partisan": false,
+   "title": "Russian attacks injure one person and damage infrastructure and homes in Zaporizhzhia Oblast",
+   "sentence": "Russian attacks injure one person and damage infrastructure and homes in Zaporizhzhia Oblast.",
+   "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070319/",
+   "date": "2027-01-01T06:55:00+00:00",
+   "seen": "2027-01-01T19:01:26.146482+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Al Jazeera",
+   "host": "aljazeera.com",
+   "partisan": false,
+   "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
+   "sentence": "Two Palestinian children injured during Israeli settler attack in West Bank.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+   "date": "2027-01-01T17:06:40+00:00",
+   "seen": "2027-01-01T19:01:26.146482+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Hebron",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Tehran Times",
+   "host": "tehrantimes.com",
+   "partisan": false,
+   "title": "Occupiers loot Palestinian home, set car ablaze in West Bank",
+   "sentence": "Armed Israeli occupiers attacked Palestinian homes south of Hebron in the occupied West Bank early Friday, looting a house and setting a vehicle on fire, a local activist told Anadolu Agency.",
+   "url": "https://www.tehrantimes.com/news/533702/Occupiers-loot-Palestinian-home-set-car-ablaze-in-West-Bank",
+   "date": "2027-01-01T17:32:24+00:00",
+   "seen": "2027-01-01T19:01:26.146482+00:00"
+  },
+  {
+   "war": "sudan",
+   "sides": [
+    "RSF"
+   ],
+   "place": "Gadarif",
+   "iso": "SDN",
+   "province": "Gedaref",
+   "province_id": "86620642B51630913908628",
+   "outlet": "Tehran Times",
+   "host": "tehrantimes.com",
+   "partisan": false,
+   "title": "Fears grow of wider Sudan conflict involving RSF, Ethiopia and UAE",
+   "sentence": "In the early hours of Thursday, five drones targeted a hotel in Gadarif on Sudan’s eastern border with Ethiopia, where intense fighting erupted between the Sudanese military and the paramilitary Rapid Support Forces (RSF) last week.",
+   "url": "https://www.tehrantimes.com/news/533697/Fears-grow-of-wider-Sudan-conflict-involving-RSF-Ethiopia-and",
+   "date": "2027-01-01T14:25:37+00:00",
+   "seen": "2027-01-01T19:01:26.146482+00:00"
+  },
+  {
+   "war": "sudan",
+   "sides": [
+    "RSF"
+   ],
+   "place": "Sudan",
+   "iso": "SDN",
+   "province": "North Kordofan",
+   "province_id": "86620642B75144405979625",
+   "outlet": "Tehran Times",
+   "host": "tehrantimes.com",
+   "partisan": false,
+   "title": "Fears grow of wider Sudan conflict involving RSF, Ethiopia and UAE",
+   "sentence": "In the early hours of Thursday, five drones targeted a hotel in Gadarif on Sudan’s eastern border with Ethiopia, where intense fighting erupted between the Sudanese military and the paramilitary Rapid Support Forces (RSF) last week.",
+   "url": "https://www.tehrantimes.com/news/533697/Fears-grow-of-wider-Sudan-conflict-involving-RSF-Ethiopia-and",
+   "date": "2027-01-01T14:25:37+00:00",
+   "seen": "2027-01-01T19:01:26.146482+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "West Bank",
+   "iso": "PSE",
+   "province": "West Bank",
+   "province_id": "83478781B28849486138516",
+   "outlet": "Anadolu Agency",
+   "host": "aa.com.tr",
+   "partisan": false,
+   "title": "Israeli occupiers injure 2 Palestinian children, loot home in occupied West Bank",
+   "sentence": "Israeli occupiers injure 2 Palestinian children, loot home in occupied West Bank.",
+   "url": "https://www.aa.com.tr/en/world/israeli-occupiers-injure-2-palestinian-children-loot-home-in-occupied-west-bank/4177945",
+   "date": "2027-01-01T10:59:31+00:00",
+   "seen": "2027-01-01T19:01:26.146482+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Gaza",
+   "iso": "PSE",
+   "province": "Gaza",
+   "province_id": "83478781B7121896376882",
+   "outlet": "Anadolu Agency",
+   "host": "aa.com.tr",
+   "partisan": false,
+   "title": "New Year's Day death toll from Israeli attacks in Gaza rises to 20",
+   "sentence": "New Year's Day death toll from Israeli attacks in Gaza rises to 20.",
+   "url": "https://www.aa.com.tr/en/world/new-years-day-death-toll-from-israeli-attacks-in-gaza-rises-to-20/4177687",
+   "date": "2027-01-01T07:05:50+00:00",
+   "seen": "2027-01-01T19:01:26.146482+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Gaza",
+   "iso": "PSE",
+   "province": "Gaza",
+   "province_id": "83478781B7121896376882",
+   "outlet": "The Hindu",
+   "host": "thehindu.com",
+   "partisan": false,
+   "title": "Israeli strikes kill at least 18 in Gaza, highest daily toll under Eisenkot",
+   "sentence": "Near-daily Israeli attacks in Gaza have continued since Mr.",
+   "url": "https://www.thehindu.com/news/international/israeli-strikes-in-gaza-kill-13-including-two-children-rescue-services/article71879624.ece",
+   "date": "2027-01-01T14:10:42+00:00",
+   "seen": "2027-01-01T19:01:26.146482+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Asharq Al-Awsat on MSN",
+   "host": "msn.com",
+   "partisan": false,
+   "title": "Houthi offensive on Taiz meets fierce resistance and counterstrikes",
+   "sentence": "Houthi offensive on Taiz meets fierce resistance and counterstrikes.",
+   "url": "https://www.msn.com/en-ae/news/other/houthi-offensive-on-taiz-meets-fierce-resistance-and-counterstrikes/ar-AA2kKamO",
+   "date": "2027-01-01T09:02:25+00:00",
+   "seen": "2027-01-01T19:01:26.146482+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis",
+    "Government"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "TRT World",
+   "host": "trtworld.com",
+   "partisan": false,
+   "title": "Houthi militia attack on mosque in Yemen's Taiz leaves multiple casualties",
+   "sentence": "The Yemeni army says at least 120 Houthi militia members have been killed in clashes in the southwestern province of Taiz over the past 24 hours.",
+   "url": "https://www.trtworld.com/article/5069b9e3c187",
+   "date": "2027-01-01T04:46:00+00:00",
+   "seen": "2027-01-01T19:01:26.146482+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis",
+    "Government"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "Anadolu Agency",
+   "host": "aa.com.tr",
+   "partisan": false,
+   "title": "Yemeni army says at least 120 Houthi fighters killed in Taiz amid efforts to lift siege",
+   "sentence": "The Yemeni army said at least 120 Houthi fighters were killed and more than 165 others wounded in clashes in the southwestern province of Taiz over the past 24 hours, amid ongoing military operations ...",
+   "url": "https://www.aa.com.tr/en/middle-east/yemeni-army-says-at-least-120-houthi-fighters-killed-in-taiz-amid-efforts-to-lift-siege/4177937",
+   "date": "2027-01-01T05:51:00+00:00",
+   "seen": "2027-01-01T19:01:26.146482+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis",
+    "Government"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "en.yenisafak",
+   "host": "en.yenisafak.com",
+   "partisan": false,
+   "title": "Yemeni army says it ‘neutralized’ 593 Houthis in 2,101 operations",
+   "sentence": "The Yemeni army said its forces neutralized 593 Houthis in 2,101 operations, and accused the group of attacks on civilians in Taiz and Lahj.",
+   "url": "https://en.yenisafak.com/world/yemeni-army-says-593-houthis-neutralized-in-operations-3727412",
+   "date": "2026-12-31T22:18:00+00:00",
+   "seen": "2027-01-01T19:01:26.146482+00:00"
+  },
+  {
+   "war": "yemen",
+   "sides": [
+    "Houthis",
+    "Government"
+   ],
+   "place": "Taiz",
+   "iso": "YEM",
+   "province": "Ta'izz Governorate",
+   "province_id": "18629408B66245584752084",
+   "outlet": "operativmm",
+   "host": "operativmm.az",
+   "partisan": false,
+   "title": "Yemeni army says 120 Houthi fighters killed in Taiz clashes",
+   "sentence": "Yemeni army says 120 Houthi fighters killed in Taiz clashes.",
+   "url": "https://operativmm.az/en/post/yemeni-army-says-120-houthi-fighters-killed-in-taiz-clashes/95266",
+   "date": "2027-01-01T06:57:00+00:00",
+   "seen": "2027-01-01T19:01:26.146482+00:00"
+  },
+  {
+   "war": "sudan",
+   "sides": [
+    "RSF"
+   ],
+   "place": "Sudanese",
+   "iso": "SDN",
+   "province": "North Kordofan",
+   "province_id": "86620642B75144405979625",
+   "outlet": "Antiwar.com",
+   "host": "news.antiwar.com",
+   "partisan": false,
+   "title": "Ukrainian Soldiers Helped Sudan’s RSF Capture El Fasher Before Massacre of Thousands of Civilians: Report",
+   "sentence": "Ukrainian soldiers participated in the 2025 battle around the Sudanese city of El Fasher on the side of the Rapid Support Forces (RSF), which slaughtered thousands of civilians after its fighters ...",
+   "url": "https://news.antiwar.com/2026/12/31/ukrainian-soldiers-helped-sudans-rsf-capture-el-fasher-before-massacre-of-thousands-of-civilians-report/",
+   "date": "2026-12-31T11:25:00+00:00",
+   "seen": "2027-01-01T19:01:26.146482+00:00"
+  },
+  {
+   "war": "sudan",
+   "sides": [
+    "RSF"
+   ],
+   "place": "El Fasher",
+   "iso": "SDN",
+   "province": "North Darfur",
+   "province_id": "86620642B32784125865646",
+   "outlet": "Antiwar.com",
+   "host": "news.antiwar.com",
+   "partisan": false,
+   "title": "Ukrainian Soldiers Helped Sudan’s RSF Capture El Fasher Before Massacre of Thousands of Civilians: Report",
+   "sentence": "Ukrainian soldiers participated in the 2025 battle around the Sudanese city of El Fasher on the side of the Rapid Support Forces (RSF), which slaughtered thousands of civilians after its fighters ...",
+   "url": "https://news.antiwar.com/2026/12/31/ukrainian-soldiers-helped-sudans-rsf-capture-el-fasher-before-massacre-of-thousands-of-civilians-report/",
+   "date": "2026-12-31T11:25:00+00:00",
+   "seen": "2027-01-01T19:01:26.146482+00:00"
+  },
+  {
+   "war": "myanmar",
+   "sides": [
+    "Military",
+    "Resistance"
+   ],
+   "place": "Ramree Island",
+   "iso": "MMR",
+   "province": "Rakhine",
+   "province_id": "20573499B29373908448635",
+   "outlet": "The Star",
+   "host": "thestar.com.my",
+   "partisan": false,
+   "title": "Myanmar military forces recapture Dwe Cha Village in Rakhine State",
+   "sentence": "YANGON: Myanmar military columns have reportedly recaptured Dwe Cha Village on Ramree Island in Kyaukphyu District, Rakhine State, which had been temporarily controlled by the Arakan Army (AA) ...",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2027/01/01/myanmar-military-forces-recapture-dwe-cha-village-in-rakhine-state",
+   "date": "2026-12-31T16:00:00+00:00",
+   "seen": "2027-01-01T19:01:26.146482+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Gaza",
+   "iso": "PSE",
+   "province": "Gaza",
+   "province_id": "83478781B7121896376882",
+   "outlet": "The New Arab",
+   "host": "newarab.com",
+   "partisan": false,
+   "title": "Israeli attacks kill 18 Palestinians in Gaza on New Year's Day",
+   "sentence": "Israeli attacks kill 18 Palestinians in Gaza on New Year's Day.",
+   "url": "https://www.newarab.com/news/israeli-attacks-kill-18-palestinians-gaza-new-years-day",
+   "date": "2027-01-01T07:27:00+00:00",
+   "seen": "2027-01-01T19:01:26.146482+00:00"
+  },
+  {
+   "war": "israel-gaza",
+   "sides": [
+    "Israel"
+   ],
+   "place": "Gaza Strip",
+   "iso": "PSE",
+   "province": "Gaza",
+   "province_id": "83478781B7121896376882",
+   "outlet": "Yemen Online",
+   "host": "yemenonline.info",
+   "partisan": false,
+   "title": "Palestinians Killed in Israeli Strikes in Gaza...",
+   "sentence": "The Civil Defense in the Gaza Strip reported that 15 people were killed in Israeli attacks on the territory on Friday Meanwhile, the Israeli military announced that ...",
+   "url": "https://yemenonline.info/middle-east/15122",
+   "date": "2027-01-01T08:15:00+00:00",
+   "seen": "2027-01-01T19:01:26.146482+00:00"
   }
  ],
  "truce": [
@@ -9611,6 +9684,36 @@
    "sentence": "Renewed fighting in Iran appears to be just days away.",
    "url": "https://www.israelhayom.com/2026/12/31/israel-and-the-us-want-one-kind-of-war-will-iran-play-along/",
    "date": "2026-12-30T22:14:00+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "start",
+   "outlet": "The Guardian",
+   "partisan": false,
+   "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+   "sentence": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebol",
+   "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+   "date": "2027-01-01T15:49:49+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "Africanews",
+   "partisan": false,
+   "title": "Aid agencies in Burundi struggle to provide for new wave of refugees from South Kivu",
+   "sentence": "Thousands of people have fled renewed fighting in the Democratic Republic of Congo's South Kivu province and crossed into neighboring Burundi, where humanitarian agencies are struggling to provide food and shelter to the growing number of refugees.",
+   "url": "http://www.africanews.com/2027/01/01/aid-agencies-in-burundi-struggle-to-provide-for-new-wave-of-refugees-from-south-kivu/",
+   "date": "2027-01-01T06:08:41+00:00"
+  },
+  {
+   "war": "russia-ukraine",
+   "kind": "end",
+   "outlet": "Daily Sabah",
+   "partisan": false,
+   "title": "6 civilians killed as Russia-Ukraine New Year truce breaks down",
+   "sentence": "6 civilians killed as Russia-Ukraine New Year truce breaks down.",
+   "url": "https://www.dailysabah.com/world/europe/6-civilians-killed-as-russia-ukraine-new-year-truce-breaks-down",
+   "date": "2027-01-01T07:19:00+00:00"
   }
  ],
  "withdrawals": [],
